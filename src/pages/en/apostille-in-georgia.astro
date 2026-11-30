@@ -156,24 +156,24 @@ const datasetLd = {
   <style>
     .ap-card { margin: 18px 0; padding: 16px 18px; background: var(--grey-3); border: 1px solid var(--grey-4); max-width: 46em; }
     .ap-card h2, .ap-card h3 { margin: 0 0 8px; }
-    .ap-row { display: flex; gap: 10px; align-items: baseline; margin: 10px 0 0; font-size: 15px; }
-    .ap-badge { flex: 0 0 auto; font-family: var(--font-mono); font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .5px; color: #fff; background: var(--blue); padding: 2px 9px; }
+    .ap-row { display: flex; gap: 10px; align-items: baseline; margin: 10px 0 0; font-size:calc(15px * var(--fs)); }
+    .ap-badge { flex: 0 0 auto; font-family: var(--font-mono); font-size:calc(12px * var(--fs)); font-weight: 600; text-transform: uppercase; letter-spacing: .5px; color: #fff; background: var(--blue); padding: 2px 9px; }
     .ap-badge--alt { background: var(--navy); }
-    .ap-muted { max-width: 46em; color: var(--grey-1); font-size: 15px; }
+    .ap-muted { max-width: 46em; color: var(--grey-1); font-size:calc(15px * var(--fs)); }
     .ap-track { margin: 16px 0; max-width: 46em; }
-    .ap-track h3 { margin: 0 0 6px; font-size: 17px; }
-    .ap-note { margin: 4px 0 0; font-size: 14px; color: var(--grey-1); }
-    .ap-table { border-collapse: collapse; width: 100%; max-width: 32em; margin: 8px 0 0; font-size: 15px; }
+    .ap-track h3 { margin: 0 0 6px; font-size:calc(17px * var(--fs)); }
+    .ap-note { margin: 4px 0 0; font-size:calc(14px * var(--fs)); color: var(--grey-1); }
+    .ap-table { border-collapse: collapse; width: 100%; max-width: 32em; margin: 8px 0 0; font-size:calc(15px * var(--fs)); }
     .ap-table th, .ap-table td { text-align: left; padding: 7px 12px; border: 1px solid var(--grey-2); }
     .ap-table thead th { background: var(--grey-3); }
     .ap-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; max-width: 46em; }
     .ap-card--ok { border-left: 4px solid var(--green); }
     .ap-card--no { border-left: 4px solid var(--grey-1); }
     .ap-grid ul, .ap-card ul { margin: 6px 0 0; padding-inline-start: 20px; }
-    .ap-grid li, .ap-card li { margin: 5px 0; font-size: 14px; }
+    .ap-grid li, .ap-card li { margin: 5px 0; font-size:calc(14px * var(--fs)); }
     .sources { max-width: 46em; }
     .sources ul { margin: 8px 0 0; padding-inline-start: 20px; }
-    .tool-foot { margin-top: 30px; padding-top: 16px; border-top: 1px solid var(--grey-2); color: var(--grey-1); font-size: 15px; max-width: 46em; }
+    .tool-foot { margin-top: 30px; padding-top: 16px; border-top: 1px solid var(--grey-2); color: var(--grey-1); font-size:calc(15px * var(--fs)); max-width: 46em; }
     @media (max-width: 560px) { .ap-grid { grid-template-columns: 1fr; } }
   </style>
 </BaseLayout>

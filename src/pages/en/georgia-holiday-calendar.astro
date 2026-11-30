@@ -147,14 +147,14 @@ const description =
   }
   .hol-btn--primary { background: var(--navy); color: #fff; }
   .hol-btn:hover { text-decoration: underline; }
-  .hol-hint { color: var(--grey-1); font-size: 15px; margin: 0 0 30px; max-width: 46em; }
-  .hol-hint code { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; }
+  .hol-hint { color: var(--grey-1); font-size:calc(15px * var(--fs)); margin: 0 0 30px; max-width: 46em; }
+  .hol-hint code { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size:calc(14px * var(--fs)); }
 
   .hol-year { margin: 34px 0; }
   .hol-year h2 { display: flex; align-items: baseline; gap: 12px; margin: 0 0 10px; }
   .hol-year__count {
     font-family: 'IBM Plex Mono', ui-monospace, monospace;
-    font-size: 13px;
+    font-size:calc(13px * var(--fs));
     font-weight: 400;
     color: var(--grey-1);
   }
@@ -163,7 +163,7 @@ const description =
   .hol-table th {
     text-align: start;
     font-family: 'IBM Plex Mono', ui-monospace, monospace;
-    font-size: 12px;
+    font-size:calc(12px * var(--fs));
     text-transform: uppercase;
     letter-spacing: 0.5px;
     font-weight: 600;
@@ -174,16 +174,16 @@ const description =
   .hol-table tr.is-movable td { background: var(--grey-3); }
 
   .hol-date { white-space: nowrap; font-weight: 700; }
-  .hol-wd { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; color: var(--grey-1); }
-  .hol-art { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: var(--grey-1); white-space: nowrap; }
-  .hol-ka { display: block; font-size: 15px; color: var(--grey-1); }
+  .hol-wd { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size:calc(14px * var(--fs)); color: var(--grey-1); }
+  .hol-art { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size:calc(13px * var(--fs)); color: var(--grey-1); white-space: nowrap; }
+  .hol-ka { display: block; font-size:calc(15px * var(--fs)); color: var(--grey-1); }
   .hol-tag {
     display: inline-block;
     margin-left: 8px;
     padding: 1px 7px;
     background: var(--yellow);
     color: var(--black);
-    font-size: 12px;
+    font-size:calc(12px * var(--fs));
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.4px;
@@ -195,7 +195,7 @@ const description =
     padding-top: 16px;
     border-top: 1px solid var(--grey-2);
     color: var(--grey-1);
-    font-size: 15px;
+    font-size:calc(15px * var(--fs));
   }
 
   html[data-theme='dark'] .hol-table tr.is-movable td { background: transparent; }

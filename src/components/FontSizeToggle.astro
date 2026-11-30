@@ -1,0 +1,60 @@
+---
+// Text size control: A− / A+ in the header. Levels 0–3 map to --fs 1 / 1.15 /
+// 1.3 / 1.5 (global.css). The saved level is applied before paint by the inline
+// script in BaseLayout's <head>.
+---
+<div class="fs-toggle" role="group" aria-label="Text size">
+  <button type="button" class="fs-toggle__btn" data-step="-1" aria-label="Smaller text" title="Smaller text">A<span aria-hidden="true">−</span></button>
+  <button type="button" class="fs-toggle__btn fs-toggle__btn--up" data-step="1" aria-label="Larger text" title="Larger text">A<span aria-hidden="true">+</span></button>
+</div>
+
+<style is:global>
+  .fs-toggle {
+    display: inline-flex;
+    border: 1px solid #6f777b;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .fs-toggle__btn {
+    background: transparent;
+    color: #fff;
+    border: 0;
+    padding: 6px 10px;
+    font: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    min-width: 40px;
+    min-height: 32px;
+  }
+  .fs-toggle__btn--up { font-size: 19px; border-inline-start: 1px solid #6f777b; }
+  .fs-toggle__btn span { font-size: .8em; margin-inline-start: 1px; }
+  .fs-toggle__btn:hover:not(:disabled) { background: #2e3133; }
+  .fs-toggle__btn:focus { outline: 3px solid var(--yellow); outline-offset: -3px; }
+  .fs-toggle__btn:disabled { opacity: .4; cursor: default; }
+</style>
+
+<script is:inline>
+  (function () {
+    var MAX = 3;
+    var root = document.documentElement;
+    var btns = document.querySelectorAll('.fs-toggle__btn');
+    function level() { var v = parseInt(root.getAttribute('data-fs') || '0', 10); return isNaN(v) ? 0 : v; }
+    function sync() {
+      var l = level();
+      btns.forEach(function (b) {
+        b.disabled = b.getAttribute('data-step') === '-1' ? l <= 0 : l >= MAX;
+      });
+    }
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var l = Math.max(0, Math.min(MAX, level() + parseInt(b.getAttribute('data-step'), 10)));
+        if (l === 0) root.removeAttribute('data-fs'); else root.setAttribute('data-fs', String(l));
+        try { if (l === 0) localStorage.removeItem('fontScale'); else localStorage.setItem('fontScale', String(l)); } catch (e) {}
+        sync();
+      });
+    });
+    sync();
+  })();
+</script>
