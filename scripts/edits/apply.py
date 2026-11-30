@@ -59,7 +59,7 @@ def merge_squash() -> None:
         blocks = list(CONFLICT_RE.finditer(text))
         if not f.startswith("src/content/") or not blocks or any(m.start() > fm_end for m in blocks):
             subprocess.run(["git", "reset", "--hard", "-q"])
-            raise RuntimeError(f"конфликт в тексте {f} — нужна ручная правка")
+            raise RuntimeError(f"text conflict in {f} — manual edit needed")
         (ROOT / f).write_text(CONFLICT_RE.sub(lambda m: m.group(1) + m.group(2), text), encoding="utf-8")
         sh("git", "-C", str(ROOT), "add", f)
 
@@ -82,7 +82,7 @@ def publish() -> int:
     sh("gh", "workflow", "run", "deploy.yml", "--ref", "main")
     pages = ", ".join(f'<a href="{SITE}/{f["lang"]}/{f["slug"]}/">{f["slug"]} ({f["lang"]})</a>'
                       for f in prop.get("files", []))
-    telegram(f"✅ <b>Опубликовано</b> — документ {DOC_ID}\n{pages}\nСайт обновится через 2–3 минуты.")
+    telegram(f"✅ <b>Published</b> — document {DOC_ID}\n{pages}\nThe site will update in 2–3 minutes.")
     return 0
 
 
@@ -99,7 +99,7 @@ def reject() -> int:
     if branch_exists():
         sh("git", "push", "origin", "--delete", BRANCH)
     resolve_pending("edit rejected")
-    telegram(f"❌ Правка по документу {DOC_ID} отклонена. Сайт не изменён, пометка «готовится обновление» снята.")
+    telegram(f"❌ Edit for document {DOC_ID} rejected. Site unchanged; the 'update in progress' banner was removed.")
     return 0
 
 
@@ -107,7 +107,7 @@ def dismiss() -> int:
     if branch_exists():
         sh("git", "push", "origin", "--delete", BRANCH, check=False)
     resolve_pending("no change needed")
-    telegram(f"✅ Документ {DOC_ID}: отмечено «не требует изменений». Дата проверки страниц снова обновляется.")
+    telegram(f"✅ Document {DOC_ID} marked 'no change needed'. Page checked-dates update again.")
     return 0
 
 
@@ -128,7 +128,7 @@ def update() -> int:
         path.write_text(text.replace(c["find"], c.get("replace", ""), 1), encoding="utf-8")
         applied += 1
     if not applied:
-        telegram(f"⚠️ Не удалось применить ваши правки (документ {DOC_ID}): " + html.escape("; ".join(problems)))
+        telegram(f"⚠️ Could not apply your edits (document {DOC_ID}): " + html.escape("; ".join(problems)))
         return 1
 
     for f in prop.get("files", []):
@@ -146,12 +146,12 @@ def update() -> int:
     sh("git", "push", "origin", BRANCH)
     sha = sh("git", "rev-parse", "HEAD").strip().splitlines()[-1]
 
-    buttons = [[{"text": "👀 Посмотреть правку", "url": review_url(DOC_ID, sha)}]]
+    buttons = [[{"text": "👀 Review edit", "url": review_url(DOC_ID, sha)}]]
     if prop.get("preview_url"):
-        buttons.append([{"text": "🌐 Страница целиком", "url": prop["preview_url"]}])
-    buttons.append([{"text": "✅ Опубликовать", "url": action_url("publish", DOC_ID, sha)},
-                    {"text": "❌ Отклонить", "url": action_url("reject", DOC_ID, sha)}])
-    msg = f"✏️ <b>Правка обновлена</b> — документ {DOC_ID}: изменений применено: {applied}."
+        buttons.append([{"text": "🌐 Full page", "url": prop["preview_url"]}])
+    buttons.append([{"text": "✅ Publish", "url": action_url("publish", DOC_ID, sha)},
+                    {"text": "❌ Reject", "url": action_url("reject", DOC_ID, sha)}])
+    msg = f"✏️ <b>Edit updated</b> — document {DOC_ID}: changes applied: {applied}."
     if problems:
         msg += "\n⚠️ " + html.escape("; ".join(problems))
     telegram(msg, buttons)
@@ -162,7 +162,7 @@ def main() -> int:
     if ACTION == "dismiss":
         return dismiss()
     if not branch_exists():
-        telegram(f"ℹ️ Правка по документу {DOC_ID} уже опубликована или отклонена — ничего не сделано.")
+        telegram(f"ℹ️ The edit for document {DOC_ID} was already published or rejected — nothing done.")
         return 0
     return {"publish": publish, "reject": reject, "update": update}[ACTION]()
 
@@ -171,5 +171,5 @@ if __name__ == "__main__":
     try:
         sys.exit(main())
     except Exception as exc:  # noqa: BLE001
-        telegram(f"⚠️ Действие «{ACTION}» для документа {DOC_ID} не выполнено: {html.escape(str(exc)[:300])}")
+        telegram(f"⚠️ Action '{ACTION}' for document {DOC_ID} failed: {html.escape(str(exc)[:300])}")
         raise

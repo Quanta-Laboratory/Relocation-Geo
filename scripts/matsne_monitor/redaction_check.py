@@ -114,24 +114,104 @@ def load_json(path: Path, default):
     return default
 
 
-def notify_telegram(text: str) -> None:
+def notify_telegram(text: str, buttons: list | None = None) -> None:
     token = os.environ.get("TELEGRAM_BOT_TOKEN")
     chat = os.environ.get("TELEGRAM_CHAT_ID")
     if not token or not chat:
+        print("[telegram] not configured; message:\n" + text)
         return
-    import urllib.parse
-
-    data = urllib.parse.urlencode(
-        {"chat_id": chat, "text": text, "parse_mode": "Markdown",
-         "disable_web_page_preview": "true"}
-    ).encode()
+    payload = {"chat_id": chat, "text": text[:4000], "parse_mode": "HTML",
+               "disable_web_page_preview": True}
+    if buttons:
+        payload["reply_markup"] = {"inline_keyboard": buttons}
     try:
         urlopen(  # noqa: S310
-            Request(f"https://api.telegram.org/bot{token}/sendMessage", data=data),
+            Request(f"https://api.telegram.org/bot{token}/sendMessage",
+                    data=json.dumps(payload).encode(),
+                    headers={"content-type": "application/json"}),
             timeout=30,
         )
     except Exception as e:  # pragma: no cover
         print(f"[telegram] skipped: {e}", file=sys.stderr)
+
+
+def translate_title(title: str) -> str | None:
+    """Georgian title -> English via Claude (cheap model). None if unavailable."""
+    if not title or not os.environ.get("ANTHROPIC_API_KEY"):
+        return None
+    try:
+        sys.path.insert(0, str(ROOT / "scripts/edits"))
+        from lib import claude, CHEAP_MODEL  # type: ignore
+        out = claude(
+            "Translate the title of a Georgian legal act into English. "
+            "Return ONLY the translation, no quotes or preamble.",
+            title, max_tokens=400, model=CHEAP_MODEL,
+        ).strip()
+        return out or None
+    except Exception as e:  # translation must never block the alert
+        print(f"[translate] skipped: {e}", file=sys.stderr)
+        return None
+
+
+def page_link(page: dict) -> tuple[str, str | None]:
+    """(html link to the live page, guide slug or None) for a source_index entry."""
+    path = page.get("path", "")
+    m = re.match(r"content/guides/([a-z]{2})/(.+)\.mdx?$", path)
+    if m:
+        lang, slug = m.groups()
+        url, slug_out = f"https://relocation.ge/{lang}/{slug}/", slug
+    else:
+        m = re.match(r"pages/(.+?)(?:/index)?\.astro$", path)
+        url, slug_out = (f"https://relocation.ge/{m.group(1)}/" if m else None), None
+    label = page.get("title") or (url or path).replace("https://relocation.ge/", "")
+    link = f'<a href="{url}">{html_escape(label)}</a>' if url else html_escape(label)
+    return link, slug_out
+
+
+def html_escape(s: str) -> str:
+    return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def notify_change(doc_id: str, info: dict, prev: str, pages: list[dict]) -> None:
+    """One Telegram message per amended law: English title, affected site pages and,
+    for guide pages, the same signed 'Prepare edit' button monitor.py uses."""
+    title = info.get("title") or doc_id
+    en = translate_title(title)
+    links, slugs = [], []
+    for p in pages:
+        link, slug = page_link(p)
+        links.append(f"• {link}")
+        if slug and slug not in slugs:
+            slugs.append(slug)
+
+    lines = ["<b>⚠️ New redaction of a law the site cites</b>", ""]
+    lines.append(f"📄 <b>{html_escape(en)}</b>" if en else f"📄 {html_escape(title)}")
+    if en:
+        lines.append(f"<i>{html_escape(title)}</i>")
+    lines += [
+        f"📅 Redaction: {prev} → <b>{info['latest_redaction']}</b>",
+        f"🔗 https://matsne.gov.ge/ka/document/view/{doc_id}",
+        "",
+        "<b>Affected pages:</b>" if links else "No site pages cite this document.",
+        *links,
+    ]
+    if pages and not slugs:
+        lines += ["", "<i>This is a tool page, not an article: it is updated in code "
+                  "(via Claude), so the auto-edit button does not apply.</i>"]
+
+    buttons = None
+    if slugs and os.environ.get("ANTHROPIC_API_KEY"):
+        try:
+            sys.path.insert(0, str(ROOT / "scripts/edits"))
+            from lib import start_url, dismiss_url  # type: ignore
+            buttons = [
+                [{"text": "✍️ Prepare edit", "url": start_url(doc_id, slugs)}],
+                [{"text": "✅ No change needed", "url": dismiss_url(doc_id)}],
+            ]
+        except Exception as e:
+            print(f"[edit buttons] skipped: {e}", file=sys.stderr)
+
+    notify_telegram("\n".join(lines), buttons)
 
 
 def run(check_only: bool) -> int:
@@ -173,11 +253,8 @@ def run(check_only: bool) -> int:
     REPORT_FILE.write_text(report, encoding="utf-8")
     print(report)
 
-    if changed:
-        lines = [f"⚠️ {len(changed)} tracked law(s) got a NEW redaction:"]
-        for doc_id, info, prev in changed:
-            lines.append(f"• {info['title']}: {prev} → {info['latest_redaction']}")
-        notify_telegram("\n".join(lines))
+    for doc_id, info, prev in changed:
+        notify_change(doc_id, info, prev, index.get(doc_id, []))
 
     if not check_only:
         STATE_FILE.write_text(

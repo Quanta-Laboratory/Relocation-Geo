@@ -60,7 +60,7 @@ const esc = (s: unknown) =>
 
 function page(title: string, body: string, status = 200): Response {
   return new Response(
-    `<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>${esc(title)}</title><style>${CSS}</style></head>
 <body><main>${body}</main></body></html>`,
     {
@@ -88,16 +88,16 @@ export async function handleEdits(request: Request, env: EditsEnv): Promise<Resp
     const doc = (p.get("doc") || "").replace(/[^0-9A-Za-z-]/g, "");
     const slugs = (p.get("slugs") || "").replace(/[^a-z0-9,-]/g, "");
     if (!doc || !(await verify(env, ["start", src, doc, slugs], p.get("exp"), p.get("sig"))))
-      return msgPage("Ссылка недействительна", "Ссылка устарела или повреждена.", 403);
+      return msgPage("Invalid link", "The link has expired or is damaged.", 403);
     try {
       await dispatch(env, "draft-edit.yml", { doc_id: doc, slugs, source: src });
     } catch (e) {
-      return msgPage("Не удалось запустить", esc((e as Error).message), 502);
+      return msgPage("Could not start", esc((e as Error).message), 502);
     }
     return msgPage(
-      "✍️ Готовлю правку",
-      `Claude читает документ ${esc(doc)} и ${slugs ? "статьи: " + esc(slugs.replace(/,/g, ", ")) : "готовит черновик новой статьи"}. ` +
-        "Через 3–5 минут в Telegram придёт сообщение с кнопками «Посмотреть», «Опубликовать» и «Отклонить». Эту страницу можно закрыть.",
+      "✍️ Preparing the edit",
+      `Claude is reading document ${esc(doc)} and ${slugs ? "the articles: " + esc(slugs.replace(/,/g, ", ")) : "drafting a new article"}. ` +
+        "In 3–5 minutes a Telegram message will arrive with Review, Publish and Reject buttons. You can close this page.",
     );
   }
 
@@ -105,15 +105,15 @@ export async function handleEdits(request: Request, env: EditsEnv): Promise<Resp
   if (url.pathname === "/api/edits/dismiss") {
     const doc = (p.get("doc") || "").replace(/[^0-9A-Za-z-]/g, "");
     if (!doc || !(await verify(env, ["dismiss", doc], p.get("exp"), p.get("sig"))))
-      return msgPage("Ссылка недействительна", "Ссылка устарела или повреждена.", 403);
+      return msgPage("Invalid link", "The link has expired or is damaged.", 403);
     return page(
-      "Не требует изменений",
-      `<h1>✅ Не требует изменений</h1><p>Документ ${esc(doc)} не меняет статьи сайта. Пометка «Готовится обновление» будет снята, дата проверки снова начнёт обновляться.</p>
-<button class="btn pub" id="go">Подтвердить</button><p id="st"></p>
+      "No change needed",
+      `<h1>✅ No change needed</h1><p>Document ${esc(doc)} does not change any article on the site. The "update in progress" banner will be removed and the checked-date will update again.</p>
+<button class="btn pub" id="go">Confirm</button><p id="st"></p>
 <script>const T=${JSON.stringify({ action: "dismiss", exp: Number(p.get("exp")), sig: p.get("sig") })};
-document.getElementById('go').onclick=async function(){this.disabled=true;const st=document.getElementById('st');st.textContent='Отправляю…';
+document.getElementById('go').onclick=async function(){this.disabled=true;const st=document.getElementById('st');st.textContent='Sending…';
 const r=await fetch('/edits/${doc}/act',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(T)});
-st.textContent=r.ok?'Готово. Подтверждение придёт в Telegram.':'Ошибка: '+((await r.json().catch(()=>({}))).error||r.status);};</script>`,
+st.textContent=r.ok?'Done. Confirmation will arrive in Telegram.':'Error: '+((await r.json().catch(()=>({}))).error||r.status);};</script>`,
     );
   }
 
@@ -152,33 +152,33 @@ st.textContent=r.ok?'Готово. Подтверждение придёт в Te
   }
 
   const ref = p.get("ref") || "";
-  if (!/^[0-9a-f]{40}$/.test(ref)) return msgPage("Ссылка недействительна", "Нет версии правки.", 400);
+  if (!/^[0-9a-f]{40}$/.test(ref)) return msgPage("Invalid link", "No edit version given.", 400);
   const exp = Number(p.get("exp"));
 
   // ---- confirmation page for publish / reject buttons -----------------------
   const doAction = p.get("do");
   if (doAction) {
     if (!["publish", "reject"].includes(doAction) || !(await verify(env, [doAction, doc, ref], p.get("exp"), p.get("sig"))))
-      return msgPage("Ссылка недействительна", "Ссылка устарела или повреждена.", 403);
-    const label = doAction === "publish" ? "✅ Опубликовать правку" : "❌ Отклонить правку";
+      return msgPage("Invalid link", "The link has expired or is damaged.", 403);
+    const label = doAction === "publish" ? "✅ Publish edit" : "❌ Reject edit";
     return page(
       label,
-      `<h1>${label}</h1><p>Документ ${esc(doc)}. ${doAction === "publish" ? "Изменения появятся на сайте через 2–3 минуты." : "Сайт не изменится."}</p>
+      `<h1>${label}</h1><p>Document ${esc(doc)}. ${doAction === "publish" ? "Changes will appear on the site in 2–3 minutes." : "The site will not change."}</p>
 <button class="btn ${doAction === "publish" ? "pub" : "rej"}" id="go">${label}</button><p id="st"></p>
 <script>const T=${JSON.stringify({ action: doAction, ref, exp, sig: p.get("sig") })};
-document.getElementById('go').onclick=async function(){this.disabled=true;const st=document.getElementById('st');st.textContent='Отправляю…';
+document.getElementById('go').onclick=async function(){this.disabled=true;const st=document.getElementById('st');st.textContent='Sending…';
 const r=await fetch(location.pathname.replace(/\\/?$/,'/act'),{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(T)});
-st.textContent=r.ok?'Готово. Подтверждение придёт в Telegram.':'Ошибка: '+((await r.json().catch(()=>({}))).error||r.status);};</script>`,
+st.textContent=r.ok?'Done. Confirmation will arrive in Telegram.':'Error: '+((await r.json().catch(()=>({}))).error||r.status);};</script>`,
     );
   }
 
   // ---- review page ----------------------------------------------------------
   if (!(await verify(env, ["view", doc, ref], p.get("exp"), p.get("sig"))))
-    return msgPage("Ссылка недействительна", "Ссылка устарела или повреждена.", 403);
+    return msgPage("Invalid link", "The link has expired or is damaged.", 403);
   const raw = await fetch(`https://raw.githubusercontent.com/${REPO}/${ref}/.edits/proposal.json`, {
     cf: { cacheTtl: 300 },
   } as RequestInit);
-  if (!raw.ok) return msgPage("Правка не найдена", "Возможно, она уже опубликована или отклонена.", 404);
+  if (!raw.ok) return msgPage("Edit not found", "It may already have been published or rejected.", 404);
   const prop: any = await raw.json();
   const tokens = {
     ref,
@@ -189,21 +189,21 @@ st.textContent=r.ok?'Готово. Подтверждение придёт в Te
   };
   const d = prop.doc || {};
   const body = `
-<header><div class="kicker">Правка статьи · документ ${esc(doc)}${prop.kind === "new" ? " · <b>новая статья</b>" : ""}</div>
-<h1>${esc(d.title_en || "Изменение законодательства")}</h1>
-<p class="reason">${esc(prop.reason_ru)}</p>
-<pre class="summary">${esc(prop.summary_ru)}</pre>
-<p class="links"><a href="${esc(d.link)}" target="_blank" rel="noopener">Документ на matsne ↗</a>${
-    prop.preview_url ? ` · <a href="${esc(prop.preview_url)}" target="_blank" rel="noopener">Страница целиком (предпросмотр) ↗</a>` : ""
+<header><div class="kicker">Article edit · document ${esc(doc)}${prop.kind === "new" ? " · <b>new article</b>" : ""}</div>
+<h1>${esc(d.title_en || "Legal change")}</h1>
+<p class="reason">${esc((prop.reason_en || prop.reason_ru))}</p>
+<pre class="summary">${esc((prop.summary_en || prop.summary_ru))}</pre>
+<p class="links"><a href="${esc(d.link)}" target="_blank" rel="noopener">Document on matsne ↗</a>${
+    prop.preview_url ? ` · <a href="${esc(prop.preview_url)}" target="_blank" rel="noopener">Full page (preview) ↗</a>` : ""
   }</p>
 ${prop.problems?.length ? `<p class="warn">⚠️ ${esc(prop.problems.join("; "))}</p>` : ""}
 </header>
 <div id="files"></div>
-<div class="bar"><button class="btn rej" id="reject">❌ Отклонить</button><button class="btn sec" id="save" hidden>💾 Сохранить мои правки</button><button class="btn pub" id="publish">✅ Опубликовать</button></div>
+<div class="bar"><button class="btn rej" id="reject">❌ Reject</button><button class="btn sec" id="save" hidden>💾 Save my edits</button><button class="btn pub" id="publish">✅ Publish</button></div>
 <p id="st" class="st"></p>
 <script>window.PROP=${JSON.stringify(prop).replace(/</g, "\\u003c")};window.TOK=${JSON.stringify(tokens)};</script>
 <script>${CLIENT}</script>`;
-  return page(`Правка: ${d.title_en || doc}`, body);
+  return page(`Edit: ${d.title_en || doc}`, body);
 }
 
 const CSS = `
@@ -243,30 +243,30 @@ function div(cls,html){const d=document.createElement('div');d.className='para '
 for(const f of P.files){
  const box=document.createElement('section');box.className='file';
  const url='https://relocation.ge/'+f.lang+'/'+f.slug+'/';
- box.innerHTML='<h2>'+(f.new?'🆕 ':'')+esc(f.slug)+' · '+f.lang.toUpperCase()+(f.new?'':' · <a href="'+url+'" target="_blank" rel="noopener">текущая версия ↗</a>')+'</h2>';
+ box.innerHTML='<h2>'+(f.new?'🆕 ':'')+esc(f.slug)+' · '+f.lang.toUpperCase()+(f.new?'':' · <a href="'+url+'" target="_blank" rel="noopener">current version ↗</a>')+'</h2>';
  const ops=lcs(paras(f.before),paras(f.after));let same=0;
- const flush=()=>{if(same){box.appendChild(div('same','… без изменений: '+same+' абз.'));same=0;}};
+ const flush=()=>{if(same){box.appendChild(div('same','… unchanged: '+same+' paragraph(s)'));same=0;}};
  for(let k=0;k<ops.length;k++){const [op,t]=ops[k];
   if(op==='='){same++;continue;}flush();
   if(op==='-'&&ops[k+1]&&ops[k+1][0]==='+'){const [o,n]=words(t,ops[k+1][1]);
-   box.appendChild(div('old','<div class="tag">БЫЛО</div>'+o));box.appendChild(editable(f,ops[k+1][1],n));k++;}
-  else if(op==='-')box.appendChild(div('old','<div class="tag">УДАЛЕНО</div><del>'+esc(t)+'</del>'));
+   box.appendChild(div('old','<div class="tag">BEFORE</div>'+o));box.appendChild(editable(f,ops[k+1][1],n));k++;}
+  else if(op==='-')box.appendChild(div('old','<div class="tag">REMOVED</div><del>'+esc(t)+'</del>'));
   else box.appendChild(editable(f,t,'<ins>'+esc(t)+'</ins>'));}
  flush();files.appendChild(box);}
-function editable(f,text,html){const d=div('new','<button class="edit">✏️ Править</button><div class="tag">СТАНЕТ</div><div class="v">'+html+'</div>');
+function editable(f,text,html){const d=div('new','<button class="edit">✏️ Edit</button><div class="tag">AFTER</div><div class="v">'+html+'</div>');
  d.querySelector('.edit').onclick=function(){if(d.querySelector('textarea'))return;const ta=document.createElement('textarea');ta.value=text;
   d.querySelector('.v').replaceWith(ta);ta.focus();this.remove();
   const rec={path:f.path,find:text,replace:text};edits.push(rec);ta.oninput=()=>{rec.replace=ta.value;document.getElementById('save').hidden=false;};};
  return d;}
-async function act(action,body){st.textContent='Отправляю…';for(const b of document.querySelectorAll('.btn'))b.disabled=true;
+async function act(action,body){st.textContent='Sending…';for(const b of document.querySelectorAll('.btn'))b.disabled=true;
  const r=await fetch(location.pathname.replace(/\\/?$/,'/act'),{method:'POST',headers:{'content-type':'application/json'},
   body:JSON.stringify(Object.assign({action,ref:T.ref,exp:T.exp,sig:T[action]},body||{}))});
  const j=await r.json().catch(()=>({}));
- st.textContent=r.ok?({publish:'✅ Публикую. Подтверждение придёт в Telegram, сайт обновится через 2–3 минуты.',reject:'❌ Правка отклонена.',update:'💾 Сохраняю. Обновлённая правка с новыми кнопками придёт в Telegram через 3–5 минут.'}[action]):'Ошибка: '+(j.error||r.status);
+ st.textContent=r.ok?({publish:'✅ Publishing. Confirmation will arrive in Telegram; the site updates in 2–3 minutes.',reject:'❌ Edit rejected.',update:'💾 Saving. The updated edit with new buttons will arrive in Telegram in 3–5 minutes.'}[action]):'Error: '+(j.error||r.status);
  if(!r.ok)for(const b of document.querySelectorAll('.btn'))b.disabled=false;}
 document.getElementById('publish').onclick=()=>{const ch=edits.filter(e=>e.replace!==e.find);
- if(ch.length){if(confirm('Есть несохранённые правки. Сохранить их перед публикацией?'))return act('update',{changes:ch});}
- if(confirm('Опубликовать изменения на сайте?'))act('publish');};
-document.getElementById('reject').onclick=()=>{if(confirm('Отклонить правку? Сайт не изменится.'))act('reject');};
+ if(ch.length){if(confirm('You have unsaved edits. Save them before publishing?'))return act('update',{changes:ch});}
+ if(confirm('Publish the changes to the site?'))act('publish');};
+document.getElementById('reject').onclick=()=>{if(confirm('Reject this edit? The site will not change.'))act('reject');};
 document.getElementById('save').onclick=()=>{const ch=edits.filter(e=>e.replace!==e.find);if(ch.length)act('update',{changes:ch});};
 })();`;
