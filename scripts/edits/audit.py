@@ -7,7 +7,7 @@ logged (changes_log.md, since 2026-07-07) and report pages that are out of date.
      whether each act is already reflected, makes the page outdated, or doesn't
      apply.
   3. Write a report (scripts/edits/audits/<date>.md) and send Telegram messages
-     with "✍️ Подготовить правку" buttons for every outdated finding.
+     with "✍️ Prepare edit" buttons for every outdated finding.
 
 Does not change any page or the pending-updates banner.
 Env: ANTHROPIC_API_KEY, TELEGRAM_*, AUDIT_SINCE (YYYY-MM-DD, optional).
@@ -87,7 +87,7 @@ CHECK_SYSTEM = """You audit a page of relocation.ge (a factual guide for foreign
 - "not_applicable": the act doesn't affect what the page says.
 Use only the act texts and the page. Be precise and conservative: "outdated" only when you can name the concrete discrepancy.
 
-Return ONLY JSON: {"acts": [{"id": "...", "status": "outdated|reflected|not_applicable", "what_ru": "≤40 words in Russian: the concrete discrepancy (for outdated) or why"}]}"""
+Return ONLY JSON: {"acts": [{"id": "...", "status": "outdated|reflected|not_applicable", "what_en": "≤40 words in English: the concrete discrepancy (for outdated) or why"}]}"""
 
 
 def check_page(slug: str, acts: list[dict]) -> list[dict]:
@@ -162,7 +162,7 @@ def main() -> int:
         state_file.write_text(json.dumps(state, ensure_ascii=False), encoding="utf-8")
 
     if not scores:
-        telegram("⚠️ Аудит не выполнен: Claude API недоступен (лимит расходов или ключ). Отчёт не перезаписан.")
+        telegram("⚠️ Audit not run: Claude API unavailable (spend limit or key). Report not overwritten.")
         return 1
 
     # ---- report -----------------------------------------------------------------
@@ -174,7 +174,7 @@ def main() -> int:
     for slug, fs in findings.items():
         lines.append(f"## {titles.get(slug, slug)} — {SITE}/en/{slug}/")
         for f in fs:
-            lines.append(f"- **{f.get('status')}** — [{f.get('title_en', '')[:160]}]({f.get('link', '')}) ({f.get('published') or f.get('date', '')}): {f.get('what_ru', '')}")
+            lines.append(f"- **{f.get('status')}** — [{f.get('title_en', '')[:160]}]({f.get('link', '')}) ({f.get('published') or f.get('date', '')}): {f.get('what_en') or f.get('what_ru', '')}")
         lines.append("")
     if gaps:
         lines.append("## Topics not covered on the site (candidates for new articles)")
@@ -186,10 +186,10 @@ def main() -> int:
     print(f"Report: {report}")
 
     # ---- Telegram ---------------------------------------------------------------
-    telegram(f"🔍 <b>Аудит статей по изменениям законодательства</b>\n"
-             f"Документов с {docs[0]['date'] if docs else '—'}: {len(docs)} · относятся к сайту: {len(relevant)}\n"
-             f"Проверено страниц: {len(findings)} · <b>устарело: {len(outdated)}</b> · тем без статьи: {len(gaps)}\n"
-             f"Полный отчёт: https://github.com/Quanta-Laboratory/Relocation-Geo/blob/main/scripts/edits/audits/{today}.md")
+    telegram(f"🔍 <b>Article audit against legal changes</b>\n"
+             f"Documents since {docs[0]['date'] if docs else '—'}: {len(docs)} · relevant to the site: {len(relevant)}\n"
+             f"Pages checked: {len(findings)} · <b>outdated: {len(outdated)}</b> · topics without an article: {len(gaps)}\n"
+             f"Full report: https://github.com/Quanta-Laboratory/Relocation-Geo/blob/main/scripts/edits/audits/{today}.md")
     sent = set(state.get("sent", []))
     for slug, f in outdated:
         key = f"{slug}:{f.get('id')}"
@@ -198,15 +198,15 @@ def main() -> int:
         sent.add(key)
         telegram(f"🔴 <b>{html.escape(titles.get(slug, slug))}</b>\n{SITE}/en/{slug}/\n\n"
                  f"📄 {html.escape(f.get('title_en', '')[:250])} ({html.escape(f.get('published') or f.get('date', ''))})\n"
-                 f"⚠️ {html.escape(f.get('what_ru', ''))}",
-                 [[{"text": "✍️ Подготовить правку", "url": start_url(f["id"], [slug])}]])
+                 f"⚠️ {html.escape(f.get('what_en') or f.get('what_ru', ''))}",
+                 [[{"text": "✍️ Prepare edit", "url": start_url(f["id"], [slug])}]])
         time.sleep(1)
     state["sent"] = sorted(sent)
     state_file.write_text(json.dumps(state, ensure_ascii=False), encoding="utf-8")
     if gaps:
-        msg = "✍️ <b>Темы, которых нет на сайте</b> (кандидаты на новые статьи):\n" + "\n".join(
+        msg = "✍️ <b>Topics not covered on the site</b> (candidates for new articles):\n" + "\n".join(
             f"• {html.escape(s['topic'] or d['title_en'][:100])}" for d, s in gaps[:15])
-        telegram(msg, [[{"text": f"✍️ Черновик: {(s['topic'] or d['id'])[:40]}", "url": start_url(d["id"], [])}]
+        telegram(msg, [[{"text": f"✍️ Draft: {(s['topic'] or d['id'])[:40]}", "url": start_url(d["id"], [])}]
                        for d, s in gaps[:8]])
     return 0
 

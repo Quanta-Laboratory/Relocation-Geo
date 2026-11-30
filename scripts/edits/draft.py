@@ -103,8 +103,8 @@ Rules
 
 Return ONLY JSON:
 {"needed": true|false,
- "summary_ru": "2–5 short bullet lines in Russian: what changes on the site",
- "reason_ru": "1–2 sentences in Russian: what the act changes and since when",
+ "summary_en": "2–5 short bullet lines in English: what changes on the site",
+ "reason_en": "1–2 sentences in English: what the act changes and since when",
  "source_name": "English name of the act for the sources list, e.g. 'Government Ordinance No 412 of 20 November 2026 amending Ordinance No 70'",
  "edits": [{"slug": "...", "lang": "en"|"ru", "find": "...", "replace": "..."}]}"""
 
@@ -128,7 +128,7 @@ faq:
 ---
 Body: H2 sections (##), short paragraphs and lists, 400–900 words, practical: who it affects, what changes, from when, what to do.
 
-Return ONLY JSON: {"slug": "kebab-case-slug-georgia", "markdown": "<full file>", "summary_ru": "2–4 bullet lines in Russian", "reason_ru": "1–2 sentences in Russian"}"""
+Return ONLY JSON: {"slug": "kebab-case-slug-georgia", "markdown": "<full file>", "summary_en": "2–4 bullet lines in English", "reason_en": "1–2 sentences in English"}"""
 
 
 def apply_edits(files: dict, edits: list[dict], failed: list | None = None) -> list[str]:
@@ -164,8 +164,8 @@ def main() -> int:
     remote = sh("git", "ls-remote", "--heads", "origin", BRANCH, check=False).strip()
     if remote and remote.split()[0] and len(remote.split()[0]) == 40:
         sha = remote.split()[0]
-        telegram(f"ℹ️ Правка по документу {DOC_ID} уже подготовлена.",
-                 [[{"text": "👀 Посмотреть правку", "url": review_url(DOC_ID, sha)}]])
+        telegram(f"ℹ️ An edit for document {DOC_ID} is already prepared.",
+                 [[{"text": "👀 Review edit", "url": review_url(DOC_ID, sha)}]])
         return 0
 
     meta = doc_meta()
@@ -183,7 +183,7 @@ def main() -> int:
         if path.exists():
             slug, path = f"{slug}-{DOC_ID}", GUIDES / "en" / f"{slug}-{DOC_ID}.md"
         files[(slug, "en")] = {"path": str(path.relative_to(ROOT)), "before": "", "after": out["markdown"].strip() + "\n", "new": True}
-        plan = {"summary_ru": out.get("summary_ru", ""), "reason_ru": out.get("reason_ru", ""), "problems": []}
+        plan = {"summary_en": out.get("summary_en") or out.get("summary_ru", ""), "reason_en": out.get("reason_en") or out.get("reason_ru", ""), "problems": []}
     else:
         pages_text = []
         for slug in SLUGS:
@@ -194,13 +194,13 @@ def main() -> int:
                     files[(slug, lang)] = {"path": str(p.relative_to(ROOT)), "before": t, "after": t, "new": False}
                     pages_text.append(f"=== PAGE slug={slug} lang={lang} ===\n{t}")
         if not files:
-            telegram(f"⚠️ Не нашёл страниц {', '.join(SLUGS)} для правки по документу {DOC_ID}.")
+            telegram(f"⚠️ Pages {', '.join(SLUGS)} not found for the edit on document {DOC_ID}.")
             return 1
         out = extract_json(claude(EDIT_SYSTEM, act_block + "\n\n" + "\n\n".join(pages_text), 8000))
         if not out.get("needed") or not out.get("edits"):
             if pending.remove(DOC_ID) and pending.commit_to_main(f"Resolve pending update for doc {DOC_ID}: no change needed [skip ci]"):
                 pending.deploy()
-            telegram(f"✅ <b>Правка не требуется</b> — документ {DOC_ID}\n{html.escape(out.get('reason_ru', ''))}\n"
+            telegram(f"✅ <b>No edit needed</b> — document {DOC_ID}\n{html.escape(out.get('reason_en') or out.get('reason_ru', ''))}\n"
                      f"🔗 {html.escape(meta['link'])}")
             return 0
         failed: list = []
@@ -220,12 +220,12 @@ def main() -> int:
         for f in files.values():
             if f["after"] != f["before"]:
                 f["after"] = bump_frontmatter(f["after"], source)
-        plan = {"summary_ru": out.get("summary_ru", ""), "reason_ru": out.get("reason_ru", ""), "problems": problems}
+        plan = {"summary_en": out.get("summary_en") or out.get("summary_ru", ""), "reason_en": out.get("reason_en") or out.get("reason_ru", ""), "problems": problems}
 
     changed = {k: v for k, v in files.items() if v["after"] != v["before"]}
     if not changed:
-        telegram(f"⚠️ Не удалось применить правку по документу {DOC_ID}: "
-                 + html.escape("; ".join(plan["problems"]) or "модель не нашла точных фрагментов"))
+        telegram(f"⚠️ Could not apply the edit for document {DOC_ID}: "
+                 + html.escape("; ".join(plan["problems"]) or "the model found no exact passages"))
         return 1
 
     # Write files, build + upload a preview version, record the proposal, commit.
@@ -238,7 +238,7 @@ def main() -> int:
     proposal = {
         "doc": meta, "branch": BRANCH, "created": dt.datetime.utcnow().isoformat(timespec="seconds") + "Z",
         "kind": "new" if new_article else "update",
-        "summary_ru": plan["summary_ru"], "reason_ru": plan["reason_ru"], "problems": plan["problems"],
+        "summary_en": plan["summary_en"], "reason_en": plan["reason_en"], "problems": plan["problems"],
         "preview_url": f"{preview.rstrip('/')}/{first_lang}/{first_slug}/" if preview else "",
         "files": [{"slug": k[0], "lang": k[1], **v} for k, v in changed.items()],
     }
@@ -252,16 +252,16 @@ def main() -> int:
     sh("git", "push", "-u", "origin", BRANCH)
     sha = sh("git", "rev-parse", "HEAD").strip().splitlines()[-1]
     pages = ", ".join(f'<a href="{SITE}/{k[1]}/{k[0]}/">{k[0]} ({k[1]})</a>' for k in changed)
-    msg = ("✍️ <b>Правка готова к проверке</b>" + (" — <b>новая статья</b>" if new_article else "") + "\n\n"
+    msg = ("✍️ <b>Edit ready for review</b>" + (" — <b>new article</b>" if new_article else "") + "\n\n"
            f"📄 {html.escape(meta['title_en'][:300])}\n"
-           f"💡 {html.escape(plan['reason_ru'])}\n\n{html.escape(plan['summary_ru'])}\n\n📚 {pages}")
+           f"💡 {html.escape(plan['reason_en'])}\n\n{html.escape(plan['summary_en'])}\n\n📚 {pages}")
     if plan["problems"]:
-        msg += "\n\n⚠️ Пропущено: " + html.escape("; ".join(plan["problems"]))
-    buttons = [[{"text": "👀 Посмотреть правку", "url": review_url(DOC_ID, sha)}]]
+        msg += "\n\n⚠️ Skipped: " + html.escape("; ".join(plan["problems"]))
+    buttons = [[{"text": "👀 Review edit", "url": review_url(DOC_ID, sha)}]]
     if proposal["preview_url"]:
-        buttons.append([{"text": "🌐 Страница целиком", "url": proposal["preview_url"]}])
-    buttons.append([{"text": "✅ Опубликовать", "url": action_url("publish", DOC_ID, sha)},
-                    {"text": "❌ Отклонить", "url": action_url("reject", DOC_ID, sha)}])
+        buttons.append([{"text": "🌐 Full page", "url": proposal["preview_url"]}])
+    buttons.append([{"text": "✅ Publish", "url": action_url("publish", DOC_ID, sha)},
+                    {"text": "❌ Reject", "url": action_url("reject", DOC_ID, sha)}])
     telegram(msg, buttons)
     print(f"Draft {BRANCH} @ {sha} preview={preview}")
     return 0
@@ -271,5 +271,5 @@ if __name__ == "__main__":
     try:
         sys.exit(main())
     except Exception as exc:  # noqa: BLE001
-        telegram(f"⚠️ Не удалось подготовить правку по документу {DOC_ID}: {html.escape(str(exc)[:300])}")
+        telegram(f"⚠️ Could not prepare the edit for document {DOC_ID}: {html.escape(str(exc)[:300])}")
         raise

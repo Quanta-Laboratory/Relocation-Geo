@@ -136,14 +136,14 @@ def notify_telegram(text: str, buttons: list | None = None) -> None:
 
 
 def translate_title(title: str) -> str | None:
-    """Georgian title -> Russian via Claude (cheap model). None if unavailable."""
+    """Georgian title -> English via Claude (cheap model). None if unavailable."""
     if not title or not os.environ.get("ANTHROPIC_API_KEY"):
         return None
     try:
         sys.path.insert(0, str(ROOT / "scripts/edits"))
         from lib import claude, CHEAP_MODEL  # type: ignore
         out = claude(
-            "Translate the title of a Georgian legal act into Russian. "
+            "Translate the title of a Georgian legal act into English. "
             "Return ONLY the translation, no quotes or preamble.",
             title, max_tokens=400, model=CHEAP_MODEL,
         ).strip()
@@ -173,10 +173,10 @@ def html_escape(s: str) -> str:
 
 
 def notify_change(doc_id: str, info: dict, prev: str, pages: list[dict]) -> None:
-    """One Telegram message per amended law: Russian title, affected site pages and,
+    """One Telegram message per amended law: English title, affected site pages and,
     for guide pages, the same signed 'Prepare edit' button monitor.py uses."""
     title = info.get("title") or doc_id
-    ru = translate_title(title)
+    en = translate_title(title)
     links, slugs = [], []
     for p in pages:
         link, slug = page_link(p)
@@ -184,20 +184,20 @@ def notify_change(doc_id: str, info: dict, prev: str, pages: list[dict]) -> None
         if slug and slug not in slugs:
             slugs.append(slug)
 
-    lines = ["<b>⚠️ Новая редакция закона, на который ссылается сайт</b>", ""]
-    lines.append(f"📄 <b>{html_escape(ru)}</b>" if ru else f"📄 {html_escape(title)}")
-    if ru:
+    lines = ["<b>⚠️ New redaction of a law the site cites</b>", ""]
+    lines.append(f"📄 <b>{html_escape(en)}</b>" if en else f"📄 {html_escape(title)}")
+    if en:
         lines.append(f"<i>{html_escape(title)}</i>")
     lines += [
-        f"📅 Редакция: {prev} → <b>{info['latest_redaction']}</b>",
+        f"📅 Redaction: {prev} → <b>{info['latest_redaction']}</b>",
         f"🔗 https://matsne.gov.ge/ka/document/view/{doc_id}",
         "",
-        "<b>Затронутые страницы:</b>" if links else "Страниц на сайте, ссылающихся на документ, не найдено.",
+        "<b>Affected pages:</b>" if links else "No site pages cite this document.",
         *links,
     ]
     if pages and not slugs:
-        lines += ["", "<i>Это страница-инструмент, а не статья: правка вносится в код "
-                  "(через Claude), кнопка автоправки к ней не применяется.</i>"]
+        lines += ["", "<i>This is a tool page, not an article: it is updated in code "
+                  "(via Claude), so the auto-edit button does not apply.</i>"]
 
     buttons = None
     if slugs and os.environ.get("ANTHROPIC_API_KEY"):
@@ -205,8 +205,8 @@ def notify_change(doc_id: str, info: dict, prev: str, pages: list[dict]) -> None
             sys.path.insert(0, str(ROOT / "scripts/edits"))
             from lib import start_url, dismiss_url  # type: ignore
             buttons = [
-                [{"text": "✍️ Подготовить правку", "url": start_url(doc_id, slugs)}],
-                [{"text": "✅ Не требует изменений", "url": dismiss_url(doc_id)}],
+                [{"text": "✍️ Prepare edit", "url": start_url(doc_id, slugs)}],
+                [{"text": "✅ No change needed", "url": dismiss_url(doc_id)}],
             ]
         except Exception as e:
             print(f"[edit buttons] skipped: {e}", file=sys.stderr)

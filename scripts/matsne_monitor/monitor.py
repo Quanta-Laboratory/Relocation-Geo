@@ -326,10 +326,10 @@ def edit_buttons(doc_id: str, rel: dict) -> list | None:
         return None
     from lib import dismiss_url  # type: ignore
     slugs = rel.get("pages") or []
-    label = "✍️ Подготовить правку" if slugs else "✍️ Черновик новой статьи"
+    label = "✍️ Prepare edit" if slugs else "✍️ Draft new article"
     rows = [[{"text": label, "url": start_url(doc_id, slugs)}]]
     if rel.get("score") == 3 and slugs:
-        rows.append([{"text": "✅ Не требует изменений", "url": dismiss_url(doc_id)}])
+        rows.append([{"text": "✅ No change needed", "url": dismiss_url(doc_id)}])
     return rows
 
 
