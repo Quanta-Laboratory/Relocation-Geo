@@ -21269,3 +21269,300 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7055105
 - **Relevance:** 0 | pages: — | topic: Internal charter amendments to research institute | claude
 
+
+## 2026-11-30 16:01 UTC — doc 7052694
+
+- **Published:** Wed, 25 Nov 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Regulation of the Office of the Mayor of Khoni Municipality
+- **Title (KA):** ხონის მუნიციპალიტეტის მერიის დებულების დამტკიცების შესახებ
+- **Topic (EN):** Regarding the Approval of the Statute of the Mayoralty of Khoni Municipality
+- **Topic (KA):** ხონის მუნიციპალიტეტის მერიის დებულების დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7052694
+- **Relevance:** 0 | pages: — | topic: Municipal administration internal statute | claude
+
+
+## 2026-11-30 16:01 UTC — doc 7053292
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution #25 of the Sachkhere Municipality Assembly dated December 12, 2025, Regarding the Approval of the Sachkhere Municipality 2026 Budget
+- **Title (KA):** ,,საჩხერის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ საჩხერის მუნიციპალიტეტის საკრებულოს 2025 წლის 12 დეკემბრის #25 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 25 of the Sachkhere Municipality Council of December 12, 2025, Regarding the Approval of the 2026 Budget of Sachkhere Municipality
+- **Topic (KA):** ,,საჩხერის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ საჩხერის მუნიციპალიტეტის საკრებულოს 2025 წლის 12 დეკემბრის #25 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7053292
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Sachkhere | claude
+
+
+## 2026-11-30 16:01 UTC — doc 7053446
+
+- **Published:** Tue, 31 Mar 2026 04:00:00 +04
+- **Title (EN):** Decision of the European Court of Human Rights in the case "X v. Georgia"
+- **Title (KA):** ადამიანის უფლებათა ევროპული სასამართლოს გადაწყვეტილება საქმეზე „X საქართველოს წინააღმდეგ“
+- **Topic (EN):** Decision of the European Court of Human Rights in the case "X v. Georgia"
+- **Topic (KA):** ადამიანის უფლებათა ევროპული სასამართლოს გადაწყვეტილება საქმეზე „X საქართველოს წინააღმდეგ“
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7053446
+- **Relevance:** 0 | pages: — | topic: ECHR ruling on individual case | claude
+
+
+## 2026-11-30 16:01 UTC — doc 7054048
+
+- **Published:** Wed, 25 Nov 2026 04:00:00 +04
+- **Title (EN):** On the Naming of the Unnamed Street Located in Dmanisi, Tianeti Municipality, After Vakhtang Betsukeli's First Encounter
+- **Title (KA):** თიანეთის მუნიციპალიტეტის დ.თიანეთში მდებარე უსახელო ქუჩისთვის ვახტანგ ბეწუკელის პირველი შესახვების სახელდების შესახებ
+- **Topic (EN):** On the Naming of the First Lane of Vakhtang Betsukeli for an Unnamed Street Located in Tianeti, Tianeti Municipality
+- **Topic (KA):** თიანეთის მუნიციპალიტეტის დ.თიანეთში მდებარე უსახელო ქუჩისთვის ვახტანგ ბეწუკელის პირველი შესახვების სახელდების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7054048
+- **Relevance:** 0 | pages: — | topic: Municipal street naming in Tianeti | claude
+
+
+## 2026-11-30 16:01 UTC — doc 7054109
+
+- **Published:** Thu, 26 Nov 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Rules for the Care and Keeping of Domestic Animals in the Territory of Dedoplistsitsaro Municipality
+- **Title (KA):** დედოფლისწყაროს მუნიციპალიტეტის ტერიტორიაზე შინაური ბინადარი ცხოველების მოვლა-პატრონობისა და ყოლის წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Rules for the Care and Keeping of Domestic Animals on the Territory of Dedoplistsqaro Municipality
+- **Topic (KA):** დედოფლისწყაროს მუნიციპალიტეტის ტერიტორიაზე შინაური ბინადარი ცხოველების მოვლა-პატრონობისა და ყოლის წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7054109
+- **Relevance:** 0 | pages: — | topic: Municipal animal-care regulations | claude
+
+
+## 2026-11-30 16:01 UTC — doc 7054170
+
+- **Published:** Wed, 25 Nov 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Rules for the Protection, Maintenance, and Restoration of Green Plantings on the Territory of Martvili Municipality
+- **Title (KA):** მარტვილის მუნიციპალიტეტის ტერიტორიაზე მწვანე ნარგავების დაცვის, მოვლისა და აღდგენის წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Procedure for the Protection, Maintenance, and Restoration of Green Plantings within the Territory of Martvili Municipality
+- **Topic (KA):** მარტვილის მუნიციპალიტეტის ტერიტორიაზე მწვანე ნარგავების დაცვის, მოვლისა და აღდგენის წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7054170
+- **Relevance:** 0 | pages: — | topic: Municipal environmental regulation for green spaces | claude
+
+
+## 2026-11-30 16:01 UTC — doc 7054763
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 2/n of January 15, 2023 of the Minister of Internally Displaced Persons from the Occupied Territories of Georgia, Labour, Health and Social Protection "On Approval of the List of Reference Prices for Pharmaceutical Products"
+- **Title (KA):** „ფარმაცევტული პროდუქტის რეფერენტული ფასების ჩამონათვალის დამტკიცების შესახებ“ საქართველოს ოკუპირებული ტერიტორიებიდან დევნილთა, შრომის, ჯანმრთელობისა და სოციალური დაცვის მინისტრის 2023 წლის 15 იანვრის №2/ნ ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding Amendments to Order No. 2/n of January 15, 2023 of the Minister of Internally Displaced Persons from the Occupied Territories of Georgia, Labor, Health and Social Protection on "Approval of the List of Reference Prices for Pharmaceutical Products"
+- **Topic (KA):** „ფარმაცევტული პროდუქტის რეფერენტული ფასების ჩამონათვალის დამტკიცების შესახებ“ საქართველოს ოკუპირებული ტერიტორიებიდან დევნილთა, შრომის, ჯანმრთელობისა და სოციალური დაცვის მინისტრის 2023 წლის 15 იანვრის №2/ნ ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7054763
+- **Relevance:** 0 | pages: — | topic: Pharmaceutical reference pricing list amendments | claude
+
+
+## 2026-11-30 16:02 UTC — doc 7054909
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Order No. 7 of May 22, 2015 of the Chairman of the State Procurement Agency Regarding the Approval of Rules and Conditions for State Procurement of Project Services Through Competitive Bidding
+- **Title (KA):** „კონკურსის მეშვეობით საპროექტო მომსახურების სახელმწიფო შესყიდვის წესისა და პირობების დამტკიცების შესახებ“ სახელმწიფო შესყიდვების სააგენტოს თავმჯდომარის 2015 წლის 22 მაისის №7 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Order No. 7 of May 22, 2015 of the Chairman of the State Procurement Agency Regarding the Approval of the Procedure and Conditions for State Procurement of Project Services through Competition
+- **Topic (KA):** „კონკურსის მეშვეობით საპროექტო მომსახურების სახელმწიფო შესყიდვის წესისა და პირობების დამტკიცების შესახებ“ სახელმწიფო შესყიდვების სააგენტოს თავმჯდომარის 2015 წლის 22 მაისის №7 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7054909
+- **Relevance:** 0 | pages: — | topic: State procurement rules for project services | claude
+
+
+## 2026-11-30 16:02 UTC — doc 7055049
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order №12 of June 14, 2017 of the Chairman of the State Procurement Agency Regarding the Approval of the Rules for Conducting Electronic Tenders
+- **Title (KA):** „ელექტრონული ტენდერის ჩატარების წესის დამტკიცების შესახებ“ სახელმწიფო შესყიდვების სააგენტოს თავმჯდომარის 2017 წლის 14 ივნისის №12 ბრძანებაში ცვლილებების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Order No. 12 of June 14, 2017 of the Chairman of the State Procurement Agency Regarding the Approval of the Rules for Conducting Electronic Tenders
+- **Topic (KA):** „ელექტრონული ტენდერის ჩატარების წესის დამტკიცების შესახებ“ სახელმწიფო შესყიდვების სააგენტოს თავმჯდომარის 2017 წლის 14 ივნისის №12 ბრძანებაში ცვლილებების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7055049
+- **Relevance:** 0 | pages: — | topic: State procurement agency electronic tender procedures | claude
+
+
+## 2026-11-30 16:02 UTC — doc 7055154
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** On amendments to the resolution No. 14 of July 31, 2026 of the Dusheti Municipality Assembly regarding the approval of the rules for incentivizing successful athletes, their coaches, and successful students from the budget of Dusheti Municipality.
+- **Title (KA):** „დუშეთის მუნიციპალიტეტის ბიუჯეტიდან წარმატებული სპორტსმენების, მათი მწვრთნელების და წარმატებული სტუდენტების წახალისების წესების დამტკიცების თაობაზე“ დუშეთის მუნიციპალიტეტის საკრებულოს 2026 წლის 31 ივლისის №14 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to Resolution No. 14 of July 31, 2026 of the Dusheti Municipality Assembly Regarding the Approval of Rules for the Encouragement of Successful Athletes, Their Coaches, and Successful Students from the Budget of Dusheti Municipality
+- **Topic (KA):** „დუშეთის მუნიციპალიტეტის ბიუჯეტიდან წარმატებული სპორტსმენების, მათი მწვრთნელების და წარმატებული სტუდენტების წახალისების წესების დამტკიცების თაობაზე“ დუშეთის მუნიციპალიტეტის საკრებულოს 2026 წლის 31 ივლისის №14 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7055154
+- **Relevance:** 0 | pages: — | topic: Municipal athlete and student incentive scheme | claude
+
+
+## 2026-11-30 16:02 UTC — doc 7055168
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** JSC "First Georgian Auction" Public Announcement Regarding the Appointment of an Auction (Owner: Ramazi Godelashvili N037-26)
+- **Title (KA):** შპს „პირველი ქართული აუქციონის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: რამაზი გოდელაშვილი N037-26)
+- **Topic (EN):** JSC "First Georgian Auction" Public Announcement Regarding the Appointment of an Auction (Owner: Ramazi Godelashvili N037-26)
+- **Topic (KA):** შპს „პირველი ქართული აუქციონის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: რამაზი გოდელაშვილი N037-26)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7055168
+- **Relevance:** 0 | pages: — | topic: Public auction announcement for single property | claude
+
+
+## 2026-11-30 16:02 UTC — doc 7055196
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** Public Announcement by LLC "First Georgian Auction" Regarding the Appointment of an Auction (Owner: Khatuna Bragvadze N036-26)
+- **Title (KA):** შპს „პირველი ქართული აუქციონის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ხათუნა ბრაგვაძე N036-26)
+- **Topic (EN):** Public Announcement of LLC "First Georgian Auction" Regarding the Appointment of an Auction (Owner: Khatuna Bragvadze N036-26)
+- **Topic (KA):** შპს „პირველი ქართული აუქციონის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ხათუნა ბრაგვაძე N036-26)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7055196
+- **Relevance:** 0 | pages: — | topic: Property auction announcement for specific property | claude
+
+
+## 2026-11-30 16:02 UTC — doc 7055222
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** On amending the resolution No. 17 of the Kedi Municipality Council of December 26, 2025 "On approval of the Kedi Municipality local budget for 2026"
+- **Title (KA):** „ქედის მუნიციპალიტეტის 2026 წლის ადგილობრივი ბიუჯეტის დამტკიცების შესახებ“ ქედის მუნიციპალიტეტის საკრებულოს 2025 წლის 26 დეკემბრის №17 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to Resolution No. 17 of December 26, 2025 of the Kedi Municipality Council Concerning the Approval of the Local Budget of Kedi Municipality for 2026
+- **Topic (KA):** „ქედის მუნიციპალიტეტის 2026 წლის ადგილობრივი ბიუჯეტის დამტკიცების შესახებ“ ქედის მუნიციპალიტეტის საკრებულოს 2025 წლის 26 დეკემბრის №17 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7055222
+- **Relevance:** 0 | pages: — | topic: Kedi Municipality budget amendment 2026 | claude
+
+
+## 2026-11-30 16:02 UTC — doc 7055232
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** Regarding amendments to the resolution No. 25 of the Tqibuli Municipality Council dated December 24, 2025 "On approval of the program budget of Tqibuli Municipality for 2026"
+- **Title (KA):** „ტყიბულის მუნიციპალიტეტის 2026 წლის პროგრამული ბიუჯეტის დამტკიცების შესახებ“ ტყიბულის მუნიციპალიტეტის საკრებულოს 2025 წლის 24 დეკემბრის №25 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to Resolution No. 25 of the Tskhinvali Municipality Council dated December 24, 2025 "On the approval of the program budget of Tskhinvali Municipality for 2026"
+- **Topic (KA):** „ტყიბულის მუნიციპალიტეტის 2026 წლის პროგრამული ბიუჯეტის დამტკიცების შესახებ“ ტყიბულის მუნიციპალიტეტის საკრებულოს 2025 წლის 24 დეკემბრის №25 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7055232
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendments for 2026 | claude
+
+
+## 2026-11-30 16:02 UTC — doc 7055238
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Procedure for Implementation of Public Procurement Using Public Procurement Instruments
+- **Title (KA):** შესყიდვის სახელმწიფო შესყიდვის ინსტრუმენტების გამოყენებით განხორციელების წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Procedure for Implementation of Public Procurement Using Public Procurement Instruments
+- **Topic (KA):** შესყიდვის სახელმწიფო შესყიდვის ინსტრუმენტების გამოყენებით განხორციელების წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7055238
+- **Relevance:** 0 | pages: — | topic: Public procurement procedure rules | claude
+
+
+## 2026-11-30 16:02 UTC — doc 7055327
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 29 of the Samegrelo Municipal Assembly of Ambrolauri Municipality dated December 22, 2025, Regarding the Approval of the 2026 Budget of Ambrolauri Municipality
+- **Title (KA):** „ამბროლაურის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ამბროლაურის მუნიციპალიტეტის საკრებულოს 2025 წლის 22 დეკემბრის N29 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 29 of December 22, 2025 of the Ambrolauri Municipality Council Regarding the Approval of the 2026 Budget of Ambrolauri Municipality
+- **Topic (KA):** „ამბროლაურის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ამბროლაურის მუნიციპალიტეტის საკრებულოს 2025 წლის 22 დეკემბრის N29 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7055327
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Ambrolauri | claude
+
+
+## 2026-11-30 16:02 UTC — doc 7055448
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 13 of August 17, 2015 of the Chairman of the State Procurement Agency "On Approval of the Criteria for Simplified Procurement and the Procedure for Conducting Simplified Procurement"
+- **Title (KA):** „გამარტივებული შესყიდვის კრიტერიუმების განსაზღვრისა და გამარტივებული შესყიდვის ჩატარების წესის დამტკიცების თაობაზე“ სახელმწიფო შესყიდვების სააგენტოს თავმჯდომარის 2015 წლის 17 აგვისტოს №13 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Order No. 13 of August 17, 2015 of the Chairman of the State Procurement Agency "On Approval of the Criteria for Simplified Procurement and the Procedure for Conducting Simplified Procurement"
+- **Topic (KA):** „გამარტივებული შესყიდვის კრიტერიუმების განსაზღვრისა და გამარტივებული შესყიდვის ჩატარების წესის დამტკიცების თაობაზე“ სახელმწიფო შესყიდვების სააგენტოს თავმჯდომარის 2015 წლის 17 აგვისტოს №13 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7055448
+- **Relevance:** 0 | pages: — | topic: State procurement procedure amendments | claude
+
+
+## 2026-11-30 16:03 UTC — doc 7055492
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 17 of January 31, 2018 of the Ambrolauri Municipality Council "On the Introduction of a Permit for the Placement of Outdoor Advertising on the Territory of Ambrolauri Municipality, Approval of the Rules for Placement of Outdoor Advertising and the Form of the Permit"
+- **Title (KA):** ,,ამბროლაურის მუნიციპალიტეტის ტერიტორიაზე გარე რეკლამის განთავსების ნებართვის შემოღების, გარე რეკლამის განთავსების წესის და ნებართვის ფორმის დამტკიცების შესახებ’’ ამბროლაურის მუნიციპალიტეტის საკრებულოს 2018 წლის 31 იანვრის N17 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding the Amendment to Resolution No. 17 of January 31, 2018 of the Ambrolauri Municipality Council "On the Introduction of a Permit for the Placement of Outdoor Advertising on the Territory of Ambrolauri Municipality, Approval of the Rules for the Placement of Outdoor Advertising and the Form of the Permit"
+- **Topic (KA):** ,,ამბროლაურის მუნიციპალიტეტის ტერიტორიაზე გარე რეკლამის განთავსების ნებართვის შემოღების, გარე რეკლამის განთავსების წესის და ნებართვის ფორმის დამტკიცების შესახებ’’ ამბროლაურის მუნიციპალიტეტის საკრებულოს 2018 წლის 31 იანვრის N17 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7055492
+- **Relevance:** 0 | pages: — | topic: Municipal outdoor advertising permit rules | claude
+
+
+## 2026-11-30 16:03 UTC — doc 7055597
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Government of Georgia Decree No. 408 of December 31, 2013 Regarding the Approval of the Technical Regulation for the Calculation of Maximum Permissible Emission Norms of Harmful Substances into Atmospheric Air
+- **Title (KA):** „ატმოსფერულ ჰაერში მავნე ნივთიერებათა ზღვრულად დასაშვები გაფრქვევის ნორმების გაანგარიშების ტექნიკური რეგლამენტის დამტკიცების თაობაზე“ საქართველოს მთავრობის 2013 წლის 31 დეკემბრის №408 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Government of Georgia Decree No. 408 of December 31, 2013 Regarding the Approval of the Technical Regulation for the Calculation of Maximum Permissible Emission Norms of Harmful Substances into Atmospheric Air
+- **Topic (KA):** „ატმოსფერულ ჰაერში მავნე ნივთიერებათა ზღვრულად დასაშვები გაფრქვევის ნორმების გაანგარიშების ტექნიკური რეგლამენტის დამტკიცების თაობაზე“ საქართველოს მთავრობის 2013 წლის 31 დეკემბრის №408 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7055597
+- **Relevance:** 0 | pages: — | topic: Air emission standards technical regulation | claude
+
+
+## 2026-11-30 16:03 UTC — doc 7055610
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** Regarding amendments to Resolution No. 170 of the Government of Georgia of April 4, 2022, on the approval of the regulation concerning the determination of the initial auction price and the conduct of an auction in connection with the transfer of the right to provide tourist services on protected territories and the transfer into use of property related to this service in the form established by the Civil Code of Georgia.
+- **Title (KA):** „დაცულ ტერიტორიებზე ტურისტული მომსახურების გაწევის უფლების გადაცემისას და ამ მომსახურებასთან დაკავშირებული ქონების საქართველოს სამოქალაქო კოდექსით განსაზღვრული ფორმით სარგებლობაში გადაცემისას საწყისი სააუქციონო ფასის განსაზღვრისა და აუქციონის ჩატარების შესახებ დებულების დამტკიცების თაობაზე“ საქართველოს მთავრობის 2022 წლის 4 აპრილის №170 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Government of Georgia Decree No. 170 of April 4, 2022 "On Approval of the Regulations Regarding the Determination of the Initial Auction Price and Conduct of an Auction in the Case of Transfer of the Right to Provide Tourist Services in Protected Areas and Transfer of Property Related to Such Services for Use in the Form Established by the Civil Code of Georgia"
+- **Topic (KA):** „დაცულ ტერიტორიებზე ტურისტული მომსახურების გაწევის უფლების გადაცემისას და ამ მომსახურებასთან დაკავშირებული ქონების საქართველოს სამოქალაქო კოდექსით განსაზღვრული ფორმით სარგებლობაში გადაცემისას საწყისი სააუქციონო ფასის განსაზღვრისა და აუქციონის ჩატარების შესახებ დებულების დამტკიცების თაობაზე“ საქართველოს მთავრობის 2022 წლის 4 აპრილის №170 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7055610
+- **Relevance:** 0 | pages: — | topic: Auction procedures for tourist services on protected territories | claude
+
+
+## 2026-11-30 16:03 UTC — doc 7055884
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution No. 20 of December 24, 2025 of the Ninotsminda Municipality Assembly on the Approval of the 2026 Budget of Ninotsminda Municipality
+- **Title (KA):** ,,ნინოწმინდის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ” ნინოწმინდის მუნიციპალიტეტის საკრებულოს 2025 წლის 24 დეკემბრის №20 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 20 of the Ninotsminda Municipality Council of December 24, 2025, Regarding the Approval of the 2026 Budget of Ninotsminda Municipality
+- **Topic (KA):** ,,ნინოწმინდის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ” ნინოწმინდის მუნიციპალიტეტის საკრებულოს 2025 წლის 24 დეკემბრის №20 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7055884
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Ninotsminda | claude
+
+
+## 2026-11-30 16:03 UTC — doc 7055966
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** On the Naming of Geographical Objects Located in the City of Mtskheta
+- **Title (KA):** ქალაქ მცხეთაში მდებარე გეოგრაფიული ობიექტების სახელდების შესახებ
+- **Topic (EN):** Regarding the Naming of Geographical Objects Located in the City of Mtskheta
+- **Topic (KA):** ქალაქ მცხეთაში მდებარე გეოგრაფიული ობიექტების სახელდების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7055966
+- **Relevance:** 0 | pages: — | topic: Municipal geographical naming in Mtskheta | claude
+
+
+## 2026-11-30 16:03 UTC — doc 7056132
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** LLC "Index" Public Announcement Regarding the Appointment of an Auction (Owner: Otari Shalikiani G 1696)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ოთარი შალიკიანი G 1696)
+- **Topic (EN):** LLC "Index" Public Notice on the Designation of an Auction (Owner: Otari Shalikiani G 1696)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ოთარი შალიკიანი G 1696)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7056132
+- **Relevance:** 0 | pages: — | topic: Municipal property auction notice | claude
+
+
+## 2026-11-30 16:03 UTC — doc 7056146
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** LLC "Index" Public Announcement Regarding Auction Assignment (Owner: Sabina Mamedova G 1697)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: საბინა მამედოვა G 1697)
+- **Topic (EN):** Public Announcement by LLC "Index" Regarding the Appointment of an Auction (Owner: Sabina Mamedova G 1697)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: საბინა მამედოვა G 1697)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7056146
+- **Relevance:** 0 | pages: — | topic: Private property auction announcement | claude
+
+
+## 2026-11-30 16:03 UTC — doc 7056177
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** JSC "Index" Public Announcement Regarding Auction Assignment (Owner: Zviad Ghoghoberidze M2160)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ზვიად ღოღობერიძე M2160)
+- **Topic (EN):** JSC "Index" Public Announcement Regarding the Appointment of an Auction (Owner: Zviad Ghoghoberidze M2160)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ზვიად ღოღობერიძე M2160)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7056177
+- **Relevance:** 0 | pages: — | topic: Property auction announcement by private company | claude
+
+
+## 2026-11-30 16:03 UTC — doc 7056192
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** LLC "Index" Public Announcement Regarding Auction Assignment (Owner: Naira Qitoshvili M2180)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ნაირა ქიტოშვილი M2180)
+- **Topic (EN):** Public Announcement by LLC "Index" Regarding the Appointment of an Auction (Owner: Naira Qitoshvili M2180)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ნაირა ქიტოშვილი M2180)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7056192
+- **Relevance:** 0 | pages: — | topic: Municipal property auction announcement | claude
+
+
+## 2026-11-30 16:03 UTC — doc 7056219
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** LLC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Raisa Liparteliani M2181)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: რაისა ლიპარტელიანი M2181)
+- **Topic (EN):** LLC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Raisa Liparteliani M2181)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: რაისა ლიპარტელიანი M2181)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7056219
+- **Relevance:** 0 | pages: — | topic: Property auction announcement | claude
+
