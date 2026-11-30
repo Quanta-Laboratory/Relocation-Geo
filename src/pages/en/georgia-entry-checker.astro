@@ -106,30 +106,30 @@ const description =
     .tool__field { display: grid; gap: 6px; }
     /* Author display:grid above overrides the UA [hidden] rule, so restore it. */
     .tool__field[hidden] { display: none; }
-    .tool__field label, .tool__label { font-weight: 700; font-size: 17px; }
-    .tool__hint { font-size: 14px; color: var(--grey-1); }
+    .tool__field label, .tool__label { font-weight: 700; font-size:calc(17px * var(--fs)); }
+    .tool__hint { font-size:calc(14px * var(--fs)); color: var(--grey-1); }
     .seg-group { display: inline-flex; border: 1px solid var(--grey-2); width: fit-content; }
-    .seg { font: inherit; font-size: 16px; padding: 10px 26px; background: var(--grey-3); color: var(--black); border: 0; cursor: pointer; }
+    .seg { font: inherit; font-size:calc(16px * var(--fs)); padding: 10px 26px; background: var(--grey-3); color: var(--black); border: 0; cursor: pointer; }
     .seg + .seg { border-inline-start: 1px solid var(--grey-2); }
     .seg.is-active { background: var(--blue); color: #fff; }
     .seg:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
     html[data-theme='dark'] .seg { color: #e9ebed; }
     html[data-theme='dark'] .seg.is-active { color: #fff; }
     .tool select {
-      font: inherit; font-size: 17px; padding: 10px 12px; background: var(--grey-3);
+      font: inherit; font-size:calc(17px * var(--fs)); padding: 10px 12px; background: var(--grey-3);
       color: var(--black); border: 1px solid var(--grey-2); border-radius: 0; width: 100%;
     }
     .tool select:focus { outline: 3px solid var(--yellow); outline-offset: 1px; }
     html[data-theme='dark'] .tool select { color: #e9ebed; }
     .tool-result { margin: 8px 0 30px; max-width: 40em; }
     .tool-result__card { border: 1px solid var(--grey-4); border-top: 4px solid var(--blue); background: var(--grey-3); padding: 18px 20px; }
-    .tool-result__verdict { font-size: 22px; font-weight: 800; line-height: 1.2; margin: 0 0 6px; }
-    .tool-result__stay { font-family: var(--font-mono); font-size: 14px; color: var(--grey-1); text-transform: uppercase; letter-spacing: .4px; margin: 0 0 12px; }
-    .tool-result h3 { font-size: 16px; margin: 16px 0 6px; }
+    .tool-result__verdict { font-size:calc(22px * var(--fs)); font-weight: 800; line-height: 1.2; margin: 0 0 6px; }
+    .tool-result__stay { font-family: var(--font-mono); font-size:calc(14px * var(--fs)); color: var(--grey-1); text-transform: uppercase; letter-spacing: .4px; margin: 0 0 12px; }
+    .tool-result h3 { font-size:calc(16px * var(--fs)); margin: 16px 0 6px; }
     .tool-result ul { margin: 0; padding-inline-start: 20px; }
-    .tool-result li { margin: 0 0 6px; font-size: 16px; }
-    .tool-result .muted { color: var(--grey-1); font-size: 14px; margin-top: 14px; }
-    .tool-foot { font-size: 15px; color: var(--grey-1); max-width: 40em; }
+    .tool-result li { margin: 0 0 6px; font-size:calc(16px * var(--fs)); }
+    .tool-result .muted { color: var(--grey-1); font-size:calc(14px * var(--fs)); margin-top: 14px; }
+    .tool-foot { font-size:calc(15px * var(--fs)); color: var(--grey-1); max-width: 40em; }
   </style>
 
   <script define:vars={{ visaFreeOneYear, designatedDocCountries, dataAsOf }}>

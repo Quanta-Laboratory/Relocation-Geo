@@ -69,6 +69,13 @@ const allLd = [organizationLd, websiteLd, ...jsonLd];
         }
       })();
     </script>
+    <script is:inline>
+      // Reader's text size (FontSizeToggle), applied before paint.
+      try {
+        var fs = localStorage.getItem('fontScale');
+        if (fs === '1' || fs === '2' || fs === '3') document.documentElement.setAttribute('data-fs', fs);
+      } catch (e) {}
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link

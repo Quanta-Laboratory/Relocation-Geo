@@ -215,33 +215,33 @@ console.log(rule.regime); // "apostille"</code></pre>
     .dl-badge.is-apo { background: var(--blue); }
     .dl-badge.is-leg { background: #b58a00; }
     .dl-basis { margin: 10px 0 4px; font-weight: 600; }
-    .dl-note { margin: 4px 0; color: var(--grey-1); font-size: 15px; }
-    .dl-warn { margin: 6px 0; padding: 8px 12px; background: var(--yellow); color: var(--black); font-size: 15px; max-width: 46em; }
-    .dl-always { margin: 8px 0 0; font-size: 14px; color: var(--grey-1); border-top: 1px solid var(--grey-2); padding-top: 8px; }
+    .dl-note { margin: 4px 0; color: var(--grey-1); font-size:calc(15px * var(--fs)); }
+    .dl-warn { margin: 6px 0; padding: 8px 12px; background: var(--yellow); color: var(--black); font-size:calc(15px * var(--fs)); max-width: 46em; }
+    .dl-always { margin: 8px 0 0; font-size:calc(14px * var(--fs)); color: var(--grey-1); border-top: 1px solid var(--grey-2); padding-top: 8px; }
 
     .dl-section { margin: 34px 0; max-width: 52em; }
     .dl-section h2 { display: flex; align-items: center; gap: 10px; }
-    .dl-section h3 { font-size: 16px; margin: 18px 0 8px; }
+    .dl-section h3 { font-size:calc(16px * var(--fs)); margin: 18px 0 8px; }
     .dot { width: 14px; height: 14px; border-radius: 50%; display: inline-block; flex: none; }
     .dot--none { background: var(--green); }
     .dot--apo { background: var(--blue); }
     .dot--leg { background: #b58a00; }
 
     .dl-tags { list-style: none; padding: 0; margin: 8px 0; display: flex; flex-wrap: wrap; gap: 6px; }
-    .dl-tags li { background: var(--grey-3); border: 1px solid var(--grey-4); padding: 3px 9px; font-size: 15px; }
-    .dl-tags--dense li { font-size: 14px; padding: 2px 8px; }
+    .dl-tags li { background: var(--grey-3); border: 1px solid var(--grey-4); padding: 3px 9px; font-size:calc(15px * var(--fs)); }
+    .dl-tags--dense li { font-size:calc(14px * var(--fs)); padding: 2px 8px; }
     .dl-list { max-width: 52em; padding-inline-start: 20px; }
     .dl-list li { margin: 6px 0; line-height: 1.45; }
 
-    .dl-endpoint { font-family: var(--font-mono); font-size: 16px; }
-    .dl-code { background: var(--black); color: #e7e6e5; padding: 14px 16px; overflow-x: auto; font-family: var(--font-mono); font-size: 13px; line-height: 1.5; }
+    .dl-endpoint { font-family: var(--font-mono); font-size:calc(16px * var(--fs)); }
+    .dl-code { background: var(--black); color: #e7e6e5; padding: 14px 16px; overflow-x: auto; font-family: var(--font-mono); font-size:calc(13px * var(--fs)); line-height: 1.5; }
     .dl-code code { font-family: inherit; }
-    .dl-hint { color: var(--grey-1); font-size: 15px; max-width: 46em; }
-    .dl-hint code { font-family: var(--font-mono); font-size: 13px; }
+    .dl-hint { color: var(--grey-1); font-size:calc(15px * var(--fs)); max-width: 46em; }
+    .dl-hint code { font-family: var(--font-mono); font-size:calc(13px * var(--fs)); }
 
     .sources { max-width: 52em; }
     .sources ul { margin: 8px 0 0; padding-inline-start: 20px; }
-    .tool-foot { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--grey-2); color: var(--grey-1); font-size: 15px; max-width: 52em; }
+    .tool-foot { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--grey-2); color: var(--grey-1); font-size:calc(15px * var(--fs)); max-width: 52em; }
     html[data-theme='dark'] #dl-country { background: #1b1b1b; color: #fff; }
   </style>
 </BaseLayout>
