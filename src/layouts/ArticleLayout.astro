@@ -74,7 +74,8 @@ const catHref: Record<string, string> = {
 };
 
 const crumbs = [
-  { href: `/${lang}/`, label: t.home },
+  // Only /en/ has a home page so far; other languages link there until their hubs exist.
+  { href: '/en/', label: t.home },
   { href: catHref[d.category], label: catLabels[d.category] },
   ...(parentEntry
     ? [{ href: `/${lang}/${d.parent}`, label: parentEntry.data.title }]

@@ -33,7 +33,7 @@ tags:
 
 A **Family Reunification Residence Permit** is granted to the **family members of a Georgian citizen** or of a **foreign national holding a residence permit in Georgia**, allowing them to live together in the country on the basis of family unity. It is the residence status available to a spouse, children and other qualifying family members who do not have their own independent basis for obtaining a residence permit.
 ## Who is eligible
-The permit is available to the **family members** of a **Georgian citizen** or of a **foreign national holding a valid Georgian residence permit or permanent residence permit** (the "sponsor" or main permit holder). The sponsor may hold, for example, a **[Work Residence Permit](/en/work-residence-permit-georgia)**, an **[Investment Residence Permit](/en/investment-residence-permit-georgia)**, a **[Study Residence Permit](/en/study-residence-permit-georgia)**, or another type of Georgian residence permit.
+The permit is available to the **family members** of a **Georgian citizen** or of a **foreign national holding a valid Georgian residence permit or permanent residence permit** (the "sponsor" or main permit holder). The sponsor may hold, for example, a **[Work Residence Permit](/en/work-residence-permit-georgia)**, an **[Investment Residence Permit](/en/investment-residence-permit-georgia)**, a **[Study Residence Permit](/en/student-visa-and-residence-georgia)**, or another type of Georgian residence permit.
 
 
 **A. Family members of a foreigner or a stateless person with status in Georgia.** 

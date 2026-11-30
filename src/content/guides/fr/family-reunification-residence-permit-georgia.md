@@ -32,7 +32,7 @@ tags:
 
 Un **permis de séjour pour regroupement familial** est accordé aux **membres de la famille d'un citoyen géorgien** ou d'un **ressortissant étranger détenant un permis de séjour en Géorgie**, leur permettant de vivre ensemble dans le pays sur la base de l'unité familiale. C'est le statut de séjour dont peuvent bénéficier un conjoint, les enfants et d'autres membres de la famille admissibles qui n'ont pas leur propre base indépendante pour obtenir un permis de séjour.
 ## Qui est éligible
-Le permis est accessible aux **membres de la famille** d'un **citoyen géorgien** ou d'un **ressortissant étranger détenant un permis de séjour géorgien valide ou un permis de séjour permanent** (le « parrain » ou titulaire principal du permis). Le parrain peut détenir, par exemple, un **[permis de séjour de travail](/en/work-residence-permit-georgia)**, un **[permis de séjour d'investissement](/en/investment-residence-permit-georgia)**, un **[permis de séjour d'études](/en/study-residence-permit-georgia)** ou un autre type de permis de séjour géorgien.
+Le permis est accessible aux **membres de la famille** d'un **citoyen géorgien** ou d'un **ressortissant étranger détenant un permis de séjour géorgien valide ou un permis de séjour permanent** (le « parrain » ou titulaire principal du permis). Le parrain peut détenir, par exemple, un **[permis de séjour de travail](/en/work-residence-permit-georgia)**, un **[permis de séjour d'investissement](/en/investment-residence-permit-georgia)**, un **[permis de séjour d'études](/en/student-visa-and-residence-georgia)** ou un autre type de permis de séjour géorgien.
 
 
 **A. Membres de la famille d'un étranger ou d'un apatride ayant un statut en Géorgie.**

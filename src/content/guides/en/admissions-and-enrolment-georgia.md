@@ -71,7 +71,7 @@ Always review the specific admission requirements published by your chosen unive
 
 Most Georgian universities have an autumn intake, while many also offer a spring intake. Application deadlines vary between institutions, so it is advisable to apply well in advance.
 
-Once you have been admitted, you should arrange your lawful entry and stay in Georgia through the [Student Visa and Residence Guide](https://relocation.ge/en/student-visa-and-residence-georgia/) and ensure that you comply with the applicable health insurance requirements for entering and studying in Georgia. Further information is available in our [Health Insurance in Georgia for Foreigners](https://relocation.ge/en/health-insurance-in-georgia/) guide.
+Once you have been admitted, you should arrange your lawful entry and stay in Georgia through the [Student Visa and Residence Guide](https://relocation.ge/en/student-visa-and-residence-georgia/) and ensure that you comply with the applicable health insurance requirements for entering and studying in Georgia. Further information is available in our [Health Insurance in Georgia for Foreigners](https://relocation.ge/en/health-insurance-in-georgia-for-foreigners/) guide.
 
 ## A note on changing requirements
 
