@@ -27,6 +27,7 @@ import classifier from "../src/data/activity-classifier.json";
 import { runScheduled } from "./scheduler";
 import { handleChat } from "./assistant";
 import { handleEdits } from "./edits";
+import { handleNotFound } from "./not-found";
 
 export interface Env {
   ASSETS: Fetcher;
@@ -215,7 +216,13 @@ export default {
       h.set("x-robots-tag", "noindex, nofollow");
       return new Response(res.body, { status: res.status, headers: h });
     }
-    return env.ASSETS.fetch(request);
+    const res = await env.ASSETS.fetch(request);
+    if (res.status === 404) {
+      // No empty 404s: send the visitor to the closest existing page (worker/not-found.ts).
+      const moved = await handleNotFound(request, env.ASSETS);
+      if (moved) return moved;
+    }
+    return res;
   },
 
   // Cloudflare Cron Trigger (wrangler.jsonc → triggers.crons): starts GitHub
