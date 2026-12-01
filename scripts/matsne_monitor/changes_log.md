@@ -21566,3 +21566,14 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7056219
 - **Relevance:** 0 | pages: — | topic: Property auction announcement | claude
 
+
+## 2026-12-01 06:31 UTC — doc 7057990
+
+- **Published:** Mon, 30 Nov 2026 04:00:00 +04
+- **Title (EN):** On the accession to and entry into force of the Agreement on the conservation and sustainable use of marine biological diversity of areas beyond the limits of national jurisdiction, concluded within the framework of the United Nations Convention on the Law of the Sea.
+- **Title (KA):** „გაერთიანებული ერების ორგანიზაციის „საზღვაო სამართლის შესახებ“ კონვენციის ფარგლებში დადებულ „ეროვნული იურისდიქციის ფარგლებს მიღმა არსებული არეალების საზღვაო ბიოლოგიური მრავალფეროვნების შენარჩუნებისა და მდგრადი გამოყენების შესახებ“ შეთანხმებასთან შეერთებისა და ძალაში შესვლის თაობაზე
+- **Topic (EN):** Regarding the accession to and entry into force of the Agreement on the Conservation and Sustainable Use of Marine Biological Diversity of Areas Beyond National Jurisdiction, concluded within the framework of the United Nations Convention on the Law of the Sea.
+- **Topic (KA):** „გაერთიანებული ერების ორგანიზაციის „საზღვაო სამართლის შესახებ“ კონვენციის ფარგლებში დადებულ „ეროვნული იურისდიქციის ფარგლებს მიღმა არსებული არეალების საზღვაო ბიოლოგიური მრავალფეროვნების შენარჩუნებისა და მდგრადი გამოყენების შესახებ“ შეთანხმებასთან შეერთებისა და ძალაში შესვლის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7057990
+- **Relevance:** 0 | pages: — | topic: UN marine biodiversity agreement ratification | claude
+
