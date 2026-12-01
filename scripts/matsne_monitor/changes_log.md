@@ -21577,3 +21577,14 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7057990
 - **Relevance:** 0 | pages: — | topic: UN marine biodiversity agreement ratification | claude
 
+
+## 2026-12-01 08:01 UTC — doc 7057589
+
+- **Published:** Mon, 30 Nov 2026 04:00:00 +04
+- **Title (EN):** Public Notice by LLC "Consulting Groups" Regarding the Appointment of an Auction (Owner: Ana Mumladze No. 4163)
+- **Title (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ანა მუმლაძე №4163)
+- **Topic (EN):** Public Notice by LLC "Consulting Group" Regarding the Appointment of an Auction (Owner: Ana Mumladze No. 4163)
+- **Topic (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ანა მუმლაძე №4163)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7057589
+- **Relevance:** 0 | pages: — | topic: Private property auction notice | claude
+
