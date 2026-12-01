@@ -21588,3 +21588,344 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7057589
 - **Relevance:** 0 | pages: — | topic: Private property auction notice | claude
 
+
+## 2026-12-01 16:01 UTC — doc 7049818
+
+- **Published:** Mon, 30 Nov 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 2-422 of April 12, 2021 of the Minister of Environment Protection and Agriculture of Georgia "On Approval of the Forms of Veterinary (Health) Certificates to be Used During Export of Products Subject to Veterinary Control"
+- **Title (KA):** „ვეტერინარულ კონტროლს დაქვემდებარებული პროდუქტების ექსპორტის დროს გამოსაყენებელი ვეტერინარული (ჯანმრთელობის) სერტიფიკატის ფორმების დამტკიცების შესახებ“ საქართველოს გარემოს დაცვისა და სოფლის მეურნეობის მინისტრის 2021 წლის 12 აპრილის №2-422 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order No. 2-422 of April 12, 2021 of the Minister of Environment Protection and Agriculture of Georgia "On Approval of the Forms of Veterinary (Health) Certificates to be Used During Export of Products Subject to Veterinary Control"
+- **Topic (KA):** „ვეტერინარულ კონტროლს დაქვემდებარებული პროდუქტების ექსპორტის დროს გამოსაყენებელი ვეტერინარული (ჯანმრთელობის) სერტიფიკატის ფორმების დამტკიცების შესახებ“ საქართველოს გარემოს დაცვისა და სოფლის მეურნეობის მინისტრის 2021 წლის 12 აპრილის №2-422 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7049818
+- **Relevance:** 0 | pages: — | topic: Veterinary export certificates for animal products | claude
+
+
+## 2026-12-01 16:01 UTC — doc 7050749
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to the Decision No. 15 of July 19, 2022 of the Sakrebulo (Representative Body) of Batumi Municipality "On the Approval of Temporary Supportive Measures and Compensatory Measures Defined by the Law of Georgia 'Code of Spatial Planning, Architectural and Construction Activities of Georgia' and the Rules of Activity of the Consultative Council Provided for by This Law, Applied on the Territory of Batumi Municipality"
+- **Title (KA):** „ქალაქ ბათუმის მუნიციპალიტეტის ტერიტორიაზე საქართველოს კანონით „საქართველოს სივრცის დაგეგმარების, არქიტექტურული და სამშენებლო საქმიანობის კოდექსი“ განსაზღვრული დროებითი ხელშემწყობი ღონისძიებისა და საკომპენსაციო ღონისძიების გამოყენების და ამ კანონით გათვალისწინებული სათათბირო საბჭოს საქმიანობის წესის დამტკიცების შესახებ“ ქალაქ ბათუმის მუნიციპალიტეტის საკრებულოს 2022 წლის 19 ივლისის №15 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to Resolution No. 15 of July 19, 2022 of the Sakrebulo (Municipal Assembly) of Batumi Municipality "On the approval of the procedure for the application of temporary supporting measures and compensatory measures defined by the Law of Georgia 'Code of Spatial Planning, Architectural and Construction Activities of Georgia' and the activities of the advisory council provided for by this law" on the territory of Batumi Municipality.
+- **Topic (KA):** „ქალაქ ბათუმის მუნიციპალიტეტის ტერიტორიაზე საქართველოს კანონით „საქართველოს სივრცის დაგეგმარების, არქიტექტურული და სამშენებლო საქმიანობის კოდექსი“ განსაზღვრული დროებითი ხელშემწყობი ღონისძიებისა და საკომპენსაციო ღონისძიების გამოყენების და ამ კანონით გათვალისწინებული სათათბირო საბჭოს საქმიანობის წესის დამტკიცების შესახებ“ ქალაქ ბათუმის მუნიციპალიტეტის საკრებულოს 2022 წლის 19 ივლისის №15 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7050749
+- **Relevance:** 0 | pages: — | topic: Municipal construction and spatial planning rules | claude
+
+
+## 2026-12-01 16:01 UTC — doc 7050756
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to Resolution No. 15 of February 27, 2025 of the Sakrebulo (Representative Body) of Batumi Municipality concerning the approval of a detailed development plan for a planning unit located on land parcels in the city of Batumi, on Noneshvili Street No. 1; No. 1a; No. 1z; No. 1g; adjacent to No. 1; and on certain territories represented in the planning unit (cadastral codes 05.30.01.006, 05.30.01.007, 05.30.01.216, 05.30.01.008, 05.30.01.013, 05.30.01.215, 05.30.01.005, 05.30.01.011, 05.30.01.012, 05.30.01.214 and three unregistered land parcels) represented in the planning unit.
+- **Title (KA):** „ქალაქ ბათუმში, ნონეშვილის ქ. №1; №1ა-ში; №1ზ-ში; №1გ-ში; №1-ს მიმდებარედ და გარკვეულ ტერიტორიებზე წარმოდგენილ გეგმარებით ერთეულზე მდებარე მიწის ნაკვეთებზე (ს/კ 05.30.01.006, 05.30.01.007, 05.30.01.216, 05.30.01.008, 05.30.01.013, 05.30.01.215, 05.30.01.005, 05.30.01.011, 05.30.01.012, 05.30.01.214 და სამი დაურეგისტრირებელი მიწის ნაკვეთი) წარმოდგენილ გეგმარებით ერთეულზე განაშენიანების დეტალური გეგმის დამტკიცების შესახებ’’ ქალაქ ბათუმის მუნიციპალიტეტის საკრებულოს 2025 წლის 27 თებერვლის №15 დადგენილებაში ცვლილებების შეტანის თაობაზე
+- **Topic (EN):** "On amendments to Resolution No. 15 of February 27, 2025 of the Batumi Municipality Council regarding the approval of a detailed development plan for the planning unit presented on land plots located in Batumi city, at 1, 1a, 1z, 1g Noneshvili Street and in the adjacent areas and on certain territories (cadastral codes 05.30.01.006, 05.30.01.007, 05.30.01.216, 05.30.01.008, 05.30.01.013, 05.30.01.215, 05.30.01.005, 05.30.01.011, 05.30.01.012, 05.30.01.214 and three unregistered land plots) for the presented planning unit"
+- **Topic (KA):** „ქალაქ ბათუმში, ნონეშვილის ქ. №1; №1ა-ში; №1ზ-ში; №1გ-ში; №1-ს მიმდებარედ და გარკვეულ ტერიტორიებზე წარმოდგენილ გეგმარებით ერთეულზე მდებარე მიწის ნაკვეთებზე (ს/კ 05.30.01.006, 05.30.01.007, 05.30.01.216, 05.30.01.008, 05.30.01.013, 05.30.01.215, 05.30.01.005, 05.30.01.011, 05.30.01.012, 05.30.01.214 და სამი დაურეგისტრირებელი მიწის ნაკვეთი) წარმოდგენილ გეგმარებით ერთეულზე განაშენიანების დეტალური გეგმის დამტკიცების შესახებ’’ ქალაქ ბათუმის მუნიციპალიტეტის საკრებულოს 2025 წლის 27 თებერვლის №15 დადგენილებაში ცვლილებების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7050756
+- **Relevance:** 0 | pages: — | topic: Municipal land-use planning amendment in Batumi | claude
+
+
+## 2026-12-01 16:01 UTC — doc 7050860
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** On the Determination of Motor Vehicle Parking Spaces within the Territory of Batumi Municipality and the Approval of Rules for Motor Vehicle Parking
+- **Title (KA):** ქალაქ ბათუმის მუნიციპალიტეტის ტერიტორიაზე ავტოსატრანსპორტო საშუალების პარკირების ადგილების განსაზღვრისა და ავტოსატრანსპორტო საშუალების პარკირების წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Determination of Motor Vehicle Parking Spaces within the Territory of Batumi Municipality and Approval of Motor Vehicle Parking Rules
+- **Topic (KA):** ქალაქ ბათუმის მუნიციპალიტეტის ტერიტორიაზე ავტოსატრანსპორტო საშუალების პარკირების ადგილების განსაზღვრისა და ავტოსატრანსპორტო საშუალების პარკირების წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7050860
+- **Relevance:** 0 | pages: — | topic: Batumi municipal parking regulation | claude
+
+
+## 2026-12-01 16:02 UTC — doc 7054887
+
+- **Published:** Thu, 19 Nov 2026 04:00:00 +04
+- **Title (EN):** The National Communications Commission of Georgia - regarding the modification of Private Radio Broadcasting License No. B48 of the Association "Athinata" (a legal entity of public law)
+- **Title (KA):** საქართველოს კომუნიკაციების ეროვნული კომისია - ააიპ „ასოციაცია ათინათის“ კერძო რადიომაუწყებლობის №B48 ლიცენზიის მოდიფიცირების შესახებ
+- **Topic (EN):** National Communications Commission of Georgia - Modification of Private Radio Broadcasting License No. B48 of Private Association "Association Atinatis"
+- **Topic (KA):** საქართველოს კომუნიკაციების ეროვნული კომისია - ააიპ „ასოციაცია ათინათის“ კერძო რადიომაუწყებლობის №B48 ლიცენზიის მოდიფიცირების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7054887
+- **Relevance:** 0 | pages: — | topic: Radio broadcasting licence modification | claude
+
+
+## 2026-12-01 16:02 UTC — doc 7054965
+
+- **Published:** Thu, 26 Nov 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution No. 22 of August 31, 2018 of the National Regulatory Commission of Energy and Water Supply of Georgia "On Approval of Natural Gas Network Rules"
+- **Title (KA):** „ბუნებრივი გაზის ქსელის წესების დამტკიცების შესახებ“ საქართველოს ენერგეტიკისა და წყალმომარაგების მარეგულირებელი ეროვნული კომისიის 2018 წლის 31 აგვისტოს №22 დადგენილებაში ცვლილების შეტანის თაობაზე“
+- **Topic (EN):** On Amendments to the Decision No. 22 of August 31, 2018 of the National Regulatory Commission of Energy and Water Supply of Georgia "On Approval of Natural Gas Network Rules"
+- **Topic (KA):** „ბუნებრივი გაზის ქსელის წესების დამტკიცების შესახებ“ საქართველოს ენერგეტიკისა და წყალმომარაგების მარეგულირებელი ეროვნული კომისიის 2018 წლის 31 აგვისტოს №22 დადგენილებაში ცვლილების შეტანის თაობაზე“
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7054965
+- **Relevance:** 0 | pages: — | topic: Natural gas network regulations amendment | claude
+
+
+## 2026-12-01 16:02 UTC — doc 7055256
+
+- **Published:** Thu, 26 Nov 2026 04:00:00 +04
+- **Title (EN):** "On the Approval of the Rules for Determining the Criteria and Status of a Large Natural Gas Consumer"
+- **Title (KA):** „ბუნებრივი გაზის მსხვილი მომხმარებლის კრიტერიუმებისა და სტატუსის განსაზღვრის წესის დამტკიცების შესახებ”
+- **Topic (EN):** On the Approval of the Procedure for Determining the Criteria and Status of a Large Consumer of Natural Gas
+- **Topic (KA):** „ბუნებრივი გაზის მსხვილი მომხმარებლის კრიტერიუმებისა და სტატუსის განსაზღვრის წესის დამტკიცების შესახებ”
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7055256
+- **Relevance:** 0 | pages: — | topic: Natural gas consumer classification rules | claude
+
+
+## 2026-12-01 16:02 UTC — doc 7056049
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** On the Naming of Unnamed Geographical Objects Located in the Village of Tsikhedztiri, Part of the Tsikhedztiri Administrative Unit in Mtskheta Municipality
+- **Title (KA):** მცხეთის მუნიციპალიტეტის ციხისძირის ადმინისტრაციულ ერთეულში შემავალ სოფელ ციხისძირში მდებარე სახელწოდების არმქონე გეოგრაფიული ობიექტების სახელდების შესახებ
+- **Topic (EN):** Regarding the Naming of Unnamed Geographical Objects Located in the Village of Tsikhedztiri Included in the Tsikhedztiri Administrative Unit of Mtskheta Municipality
+- **Topic (KA):** მცხეთის მუნიციპალიტეტის ციხისძირის ადმინისტრაციულ ერთეულში შემავალ სოფელ ციხისძირში მდებარე სახელწოდების არმქონე გეოგრაფიული ობიექტების სახელდების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7056049
+- **Relevance:** 0 | pages: — | topic: Municipal naming of geographical objects | claude
+
+
+## 2026-12-01 16:02 UTC — doc 7056102
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** On the Naming of Unnamed Geographical Objects Located in the Village of Mukhrани, Which is Part of the Mukhrани Administrative Unit in Mtskheta Municipality
+- **Title (KA):** მცხეთის მუნიციპალიტეტის მუხრანის ადმინისტრაციულ ერთეულში შემავალ სოფელ მუხრანში მდებარე სახელწოდების არმქონე გეოგრაფიული ობიექტების სახელდების შესახებ
+- **Topic (EN):** On the Naming of Unnamed Geographical Objects Located in the Village of Mukhroni Included in the Mukhroni Administrative Unit of Mtskheta Municipality
+- **Topic (KA):** მცხეთის მუნიციპალიტეტის მუხრანის ადმინისტრაციულ ერთეულში შემავალ სოფელ მუხრანში მდებარე სახელწოდების არმქონე გეოგრაფიული ობიექტების სახელდების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7056102
+- **Relevance:** 0 | pages: — | topic: Municipal geographical naming in Mtskheta | claude
+
+
+## 2026-12-01 16:02 UTC — doc 7056279
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Methodology for the Compilation of Medium-Term Action Plans
+- **Title (KA):** საშუალოვადიანი სამოქმედო გეგმების შედგენის მეთოდოლოგიის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Methodology for the Development of Medium-Term Action Plans
+- **Topic (KA):** საშუალოვადიანი სამოქმედო გეგმების შედგენის მეთოდოლოგიის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7056279
+- **Relevance:** 0 | pages: — | topic: Internal methodology for government planning | claude
+
+
+## 2026-12-01 16:02 UTC — doc 7056729
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** Regarding amendments to Resolution No. 53 of December 19, 2025 of the Sakrebulo (Representative Body) of Batumi Municipality "On the Approval of the 2026 Budget of Batumi Municipality"
+- **Title (KA):** „ქალაქ ბათუმის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ქალაქ ბათუმის მუნიციპალიტეტის საკრებულოს 2025 წლის 19 დეკემბრის №53 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 53 of December 19, 2025 of the Sakrebulo (Representative Body) of the Municipality of Batumi City Regarding the Approval of the 2026 Budget of the Municipality of Batumi City
+- **Topic (KA):** „ქალაქ ბათუმის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ქალაქ ბათუმის მუნიციპალიტეტის საკრებულოს 2025 წლის 19 დეკემბრის №53 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7056729
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendments for Batumi 2026 | claude
+
+
+## 2026-12-01 16:02 UTC — doc 7056772
+
+- **Published:** Fri, 19 Jun 2026 04:00:00 +04
+- **Title (EN):** Agreement between the Government of Georgia and the Government of the Republic of Tajikistan on the Establishment of a Joint Intergovernmental Commission for Economic Cooperation
+- **Title (KA):** „საქართველოს მთავრობასა და ტაჯიკეთის რესპუბლიკის მთავრობას შორის ეკონომიკური თანამშრომლობის ერთობლივი მთავრობათაშორისი კომისიის დაფუძნების შესახებ“ შეთანხმება
+- **Topic (EN):** Agreement between the Government of Georgia and the Government of the Republic of Tajikistan on the Establishment of a Joint Intergovernmental Commission on Economic Cooperation
+- **Topic (KA):** „საქართველოს მთავრობასა და ტაჯიკეთის რესპუბლიკის მთავრობას შორის ეკონომიკური თანამშრომლობის ერთობლივი მთავრობათაშორისი კომისიის დაფუძნების შესახებ“ შეთანხმება
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7056772
+- **Relevance:** 0 | pages: — | topic: Bilateral intergovernmental commission on economic cooperation | claude
+
+
+## 2026-12-01 16:02 UTC — doc 7057182
+
+- **Published:** Mon, 30 Nov 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Order No. 22 of the Minister of Defence of Georgia dated April 5, 2017 "On Approval of Military Uniform Clothing and Rules for Its Wear"
+- **Title (KA):** „სამხედრო ფორმის ტანსაცმელი და მისი ტარების წესის დამტკიცების შესახებ“ საქართველოს თავდაცვის მინისტრის 2017 წლის 5 აპრილის №22 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order No. 22 of April 5, 2017 of the Minister of Defence of Georgia Regarding the Approval of Military Uniform Clothing and the Rules of its Wearing
+- **Topic (KA):** „სამხედრო ფორმის ტანსაცმელი და მისი ტარების წესის დამტკიცების შესახებ“ საქართველოს თავდაცვის მინისტრის 2017 წლის 5 აპრილის №22 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7057182
+- **Relevance:** 0 | pages: — | topic: Military uniform regulations and dress code | claude
+
+
+## 2026-12-01 16:02 UTC — doc 7057252
+
+- **Published:** Mon, 16 Nov 2026 04:00:00 +04
+- **Title (EN):** Decision No. 2/28647-24 of the Civil Cases Panel of the Tbilisi City Court regarding the cancellation of the declaration and registration of the debtor as bankrupt
+- **Title (KA):** თბილისის საქალაქო სასამართლოს სამოქალაქო საქმეთა კოლეგიის განჩინება №2/28647-24 მოვალის გაკოტრებულად გამოცხადების და რეგისტრაციის გაუქმების შესახებ
+- **Topic (EN):** Decision No. 2/28647-24 of the Civil Cases Panel of Tbilisi City Court on the Annulment of the Declaration of Insolvency and Deregistration of the Debtor
+- **Topic (KA):** თბილისის საქალაქო სასამართლოს სამოქალაქო საქმეთა კოლეგიის განჩინება №2/28647-24 მოვალის გაკოტრებულად გამოცხადების და რეგისტრაციის გაუქმების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7057252
+- **Relevance:** 0 | pages: — | topic: Court decision on bankruptcy cancellation | claude
+
+
+## 2026-12-01 16:03 UTC — doc 7057363
+
+- **Published:** Mon, 30 Nov 2026 04:00:00 +04
+- **Title (EN):** On the Approval of "Technical Regulation – Concerning Extraction Solvents Used in Food and Food Ingredients"
+- **Title (KA):** „ტექნიკური რეგლამენტის − სურსათსა და სურსათის ინგრედიენტებში გამოყენებული ექსტრაქციული გამხსნელების შესახებ“ დამტკიცების თაობაზე
+- **Topic (EN):** Regarding the Approval of "Technical Regulation on Extraction Solvents Used in Food and Food Ingredients"
+- **Topic (KA):** „ტექნიკური რეგლამენტის − სურსათსა და სურსათის ინგრედიენტებში გამოყენებული ექსტრაქციული გამხსნელების შესახებ“ დამტკიცების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7057363
+- **Relevance:** 0 | pages: — | topic: Food safety: extraction solvents regulation | claude
+
+
+## 2026-12-01 16:03 UTC — doc 7057381
+
+- **Published:** Mon, 30 Nov 2026 04:00:00 +04
+- **Title (EN):** Regarding the Approval of the "Technical Regulation on Wheat Flour Bread"
+- **Title (KA):** „ტექნიკური რეგლამენტის − ხორბლის ფქვილის პურის შესახებ“ დამტკიცების თაობაზე
+- **Topic (EN):** Regarding the Approval of "Technical Regulation on Wheat Flour Bread"
+- **Topic (KA):** „ტექნიკური რეგლამენტის − ხორბლის ფქვილის პურის შესახებ“ დამტკიცების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7057381
+- **Relevance:** 0 | pages: — | topic: Wheat flour bread technical standards | claude
+
+
+## 2026-12-01 16:03 UTC — doc 7057430
+
+- **Published:** Mon, 30 Nov 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution of the Government of Georgia No. 278 of August 26, 2024 Regarding the Approval of the Program for the Promotion of Agricultural Production on Land Plots Provided with Irrigation
+- **Title (KA):** „ირიგაციით უზრუნველყოფილ მიწის ნაკვეთებზე სოფლის მეურნეობის პროდუქციის წარმოების ხელშეწყობის პროგრამის დამტკიცების შესახებ“ საქართველოს მთავრობის 2024 წლის 26 აგვისტოს №278 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding Amendments to the Government of Georgia Resolution No. 278 of August 26, 2024 "On the Approval of the Program for Promoting the Production of Agricultural Products on Irrigated Land Plots"
+- **Topic (KA):** „ირიგაციით უზრუნველყოფილ მიწის ნაკვეთებზე სოფლის მეურნეობის პროდუქციის წარმოების ხელშეწყობის პროგრამის დამტკიცების შესახებ“ საქართველოს მთავრობის 2024 წლის 26 აგვისტოს №278 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7057430
+- **Relevance:** 0 | pages: — | topic: Agricultural subsidy program for irrigated land | claude
+
+
+## 2026-12-01 16:03 UTC — doc 7057443
+
+- **Published:** Mon, 30 Nov 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Government of Georgia Decree No. 301 of July 1, 2016 "On the Approval of a Technical Regulation Regarding the Provision of Information to Consumers About Food"
+- **Title (KA):** „ტექნიკური რეგლამენტის − მომხმარებლისათვის სურსათის შესახებ ინფორმაციის მიწოდების თაობაზე დამტკიცების შესახებ“ საქართველოს მთავრობის 2016 წლის 1 ივლისის №301 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Government of Georgia Decree No. 301 of July 1, 2016 "On Approval of a Technical Regulation – On the Provision of Information to Consumers about Food"
+- **Topic (KA):** „ტექნიკური რეგლამენტის − მომხმარებლისათვის სურსათის შესახებ ინფორმაციის მიწოდების თაობაზე დამტკიცების შესახებ“ საქართველოს მთავრობის 2016 წლის 1 ივლისის №301 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7057443
+- **Relevance:** 0 | pages: — | topic: Food labelling and consumer information requirements | claude
+
+
+## 2026-12-01 16:03 UTC — doc 7057609
+
+- **Published:** Thu, 26 Nov 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution No. 12 of May 3, 2018 of the Government of the Autonomous Republic of Adjara Concerning the Establishment of the Public Law Legal Entity – Adjara Museum and Approval of Its Charter
+- **Title (KA):** „საჯარო სამართლის იურიდიული პირის – აჭარის მუზეუმის დაფუძნებისა და დებულების დამტკიცების შესახებ“ აჭარის ავტონომიური რესპუბლიკის მთავრობის 2018 წლის 3 მაისის №12 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Resolution No. 12 of May 3, 2018 of the Government of the Autonomous Republic of Adjara Concerning the Establishment of the Public Law Legal Entity – Adjara Museum and the Approval of its Charter
+- **Topic (KA):** „საჯარო სამართლის იურიდიული პირის – აჭარის მუზეუმის დაფუძნებისა და დებულების დამტკიცების შესახებ“ აჭარის ავტონომიური რესპუბლიკის მთავრობის 2018 წლის 3 მაისის №12 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7057609
+- **Relevance:** 0 | pages: — | topic: Municipal museum governance amendment | claude
+
+
+## 2026-12-01 16:03 UTC — doc 7057685
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 125 of June 26, 2015 of the Tetritskaro Municipality Council Regarding the Approval of the Application of Pecuniary Sanctions Provided for in the Administrative Offenses Code of Georgia for Administrative Offenses Within the Territory of Tetritskaro Municipality and the Approval of the Form of an Administrative Offense Report, the Procedure for Its Preparation, Use, and Record-Keeping and Reporting
+- **Title (KA):** „თეთრიწყაროს მუნიციპალიტეტის ტერიტორიაზე ადმინისტრაციულ სამართალდარღვევებზე საქართველოს ადმინისტრაციულ სამართალდარღვევათა კოდექსით გათვალისწინებული საჯარიმო სანქციების გამოყენებისა და ადმინისტრაციულ სამართალდარღვევათა ოქმის ფორმის, მისი წარმოების, გამოყენების, აღრიცხვა-ანგარიშგების წესის დამტკიცების შესახებ“ თეთრიწყაროს მუნიციპალიტეტის საკრებულოს 2015 წლის 26 ივნისის №125 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to Resolution No. 125 of the Tetritskaro Municipality Council of June 26, 2015 "On the Application of Penalty Sanctions Provided for by the Administrative Violations Code of Georgia for Administrative Violations in the Territory of Tetritskaro Municipality and the Approval of the Form of an Administrative Violations Report, the Procedure for Its Preparation, Use, and Record-keeping and Reporting"
+- **Topic (KA):** „თეთრიწყაროს მუნიციპალიტეტის ტერიტორიაზე ადმინისტრაციულ სამართალდარღვევებზე საქართველოს ადმინისტრაციულ სამართალდარღვევათა კოდექსით გათვალისწინებული საჯარიმო სანქციების გამოყენებისა და ადმინისტრაციულ სამართალდარღვევათა ოქმის ფორმის, მისი წარმოების, გამოყენების, აღრიცხვა-ანგარიშგების წესის დამტკიცების შესახებ“ თეთრიწყაროს მუნიციპალიტეტის საკრებულოს 2015 წლის 26 ივნისის №125 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7057685
+- **Relevance:** 0 | pages: — | topic: Municipal administrative penalties in Tetritskaro | claude
+
+
+## 2026-12-01 16:03 UTC — doc 7057766
+
+- **Published:** Fri, 20 Nov 2026 04:00:00 +04
+- **Title (EN):** On the assignment of the name of Omarი Meshveliani, a fighter killed in the Abkhazian War, to Zakaria Maisuradze III Lane, Zakaria Maisuradze Exit, and the adjacent unnamed street in the Gldani district of Tbilisi
+- **Title (KA):** ქალაქ თბილისში, გლდანის რაიონში, ზაქარია მაისურაძის III შესახვევისთვის, ზაქარია მაისურაძის გასასვლელისთვის და მასთან მდებარე უსახელო ქუჩისთვის აფხაზეთის ომში დაღუპული მებრძოლის ომარ მეშველიანის სახელის მინიჭების შესახებ
+- **Topic (EN):** Regarding the Assignment of the Name of Otar Meshveliani, a Warrior Killed in the War in Abkhazia, to Zakaria Maisurадze III Lane, Zakaria Maisurадze Exit, and the Adjacent Unnamed Street in the Gldani District of the City of Tbilisi
+- **Topic (KA):** ქალაქ თბილისში, გლდანის რაიონში, ზაქარია მაისურაძის III შესახვევისთვის, ზაქარია მაისურაძის გასასვლელისთვის და მასთან მდებარე უსახელო ქუჩისთვის აფხაზეთის ომში დაღუპული მებრძოლის ომარ მეშველიანის სახელის მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7057766
+- **Relevance:** 0 | pages: — | topic: Street naming in Tbilisi municipal district | claude
+
+
+## 2026-12-01 16:03 UTC — doc 7057789
+
+- **Published:** Fri, 20 Nov 2026 04:00:00 +04
+- **Title (EN):** Regarding the assignment of the name of Tengiz Tsertsvadze, Doctor of Medical Sciences and Professor, to a section of Varlam Tofuria Street in the Vake District of Tbilisi
+- **Title (KA):** ქალაქ თბილისში, ვაკის რაიონში, ვარლამ თოფურიას ქუჩის მონაკვეთისთვის მედიცინის მეცნიერებათა დოქტორის, პროფესორის თენგიზ ცერცვაძის სახელის მინიჭების შესახებ
+- **Topic (EN):** Regarding the Assignment of the Name of Tengiz Tsertsvadze, Doctor of Medical Sciences and Professor, to the Section of Varlam Tofuria Street in the Vake District of Tbilisi
+- **Topic (KA):** ქალაქ თბილისში, ვაკის რაიონში, ვარლამ თოფურიას ქუჩის მონაკვეთისთვის მედიცინის მეცნიერებათა დოქტორის, პროფესორის თენგიზ ცერცვაძის სახელის მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7057789
+- **Relevance:** 0 | pages: — | topic: Street naming in Tbilisi | claude
+
+
+## 2026-12-01 16:03 UTC — doc 7057808
+
+- **Published:** Fri, 20 Nov 2026 04:00:00 +04
+- **Title (EN):** On the Assignment of the Name of the Actor Kartlos Kasradze to the Unnamed Street Located on Zurab Gorgiladze Street in the Mtatskminda District of Tbilisi
+- **Title (KA):** ქალაქ თბილისში, მთაწმინდის რაიონში, ზურაბ გორგილაძის ქუჩასთან მდებარე უსახელო ქუჩისთვის მსახიობის ქართლოს კასრაძის სახელის მინიჭების შესახებ
+- **Topic (EN):** On the Assignment of the Name of Actor Kartlos Kasradze to an Unnamed Street Located on Zurab Gorgiladze Street in the Mtatskminda District of Tbilisi
+- **Topic (KA):** ქალაქ თბილისში, მთაწმინდის რაიონში, ზურაბ გორგილაძის ქუჩასთან მდებარე უსახელო ქუჩისთვის მსახიობის ქართლოს კასრაძის სახელის მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7057808
+- **Relevance:** 0 | pages: — | topic: Municipal street naming in Tbilisi | claude
+
+
+## 2026-12-01 16:04 UTC — doc 7057831
+
+- **Published:** Fri, 20 Nov 2026 04:00:00 +04
+- **Title (EN):** On the Assignment of the Name "Gоcha Tsqitishvili Lane I" to the Unnamed Alley Located in Tbilisi, Gldani District, Near Gocha Tsqitishvili Street
+- **Title (KA):** ქალაქ თბილისში, გლდანის რაიონში, გოჩა ცქიტიშვილის ქუჩასთან არსებული უსახელო ჩიხისთვის გოჩა ცქიტიშვილის I ჩიხის სახელის მინიჭების შესახებ
+- **Topic (EN):** On the Assignment of the Name "Gоcha Tsqitishvili I Lane" to the Unnamed Lane Located in the Gldani District of Tbilisi, Adjacent to Gocha Tsqitishvili Street
+- **Topic (KA):** ქალაქ თბილისში, გლდანის რაიონში, გოჩა ცქიტიშვილის ქუჩასთან არსებული უსახელო ჩიხისთვის გოჩა ცქიტიშვილის I ჩიხის სახელის მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7057831
+- **Relevance:** 0 | pages: — | topic: Municipal street naming in Tbilisi | claude
+
+
+## 2026-12-01 16:04 UTC — doc 7057852
+
+- **Published:** Fri, 20 Nov 2026 04:00:00 +04
+- **Title (EN):** Regarding the assignment of names to Gela Chedia I, II, and III alleyways for the section of Ivan Kacharava Street in the Gldani district of Tbilisi and two unnamed dead-end streets located at Gela Chedia Street
+- **Title (KA):** ქალაქ თბილისში, გლდანის რაიონში, ივანე კაჭარავას ქუჩის მონაკვეთისთვის და გელა ჭედიას ქუჩასთან არსებული ორი უსახელო ჩიხისთვის გელა ჭედიას I, II და III ჩიხის სახელის მინიჭების შესახებ
+- **Topic (EN):** Regarding the assignment of names to Gela Chedia I, II, and III alleyways for the section of Ivan Kacharava Street in the Gldani District of Tbilisi and two unnamed dead-end streets located at Gela Chedia Street
+- **Topic (KA):** ქალაქ თბილისში, გლდანის რაიონში, ივანე კაჭარავას ქუჩის მონაკვეთისთვის და გელა ჭედიას ქუჩასთან არსებული ორი უსახელო ჩიხისთვის გელა ჭედიას I, II და III ჩიხის სახელის მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7057852
+- **Relevance:** 0 | pages: — | topic: Street naming in Tbilisi Gldani district | claude
+
+
+## 2026-12-01 16:04 UTC — doc 7057892
+
+- **Published:** Fri, 20 Nov 2026 04:00:00 +04
+- **Title (EN):** Regarding the Assignment of the Name "Nikortsminds Lane I" to an Unnamed Alley Located at Nikortsminds Street in the Samgori District of Tbilisi, in the Patara Lilo Settlement
+- **Title (KA):** ქალაქ თბილისში, სამგორის რაიონში, პატარა ლილოს დასახლებაში, ნიკორწმინდის ქუჩასთან არსებული უსახელო ჩიხისთვის ნიკორწმინდის I ჩიხის სახელის მინიჭების შესახებ
+- **Topic (EN):** Regarding the assignment of the name "Nikortsminds I Alley" to the unnamed alley located on Nikortsminds Street in the Samgori District of Tbilisi, in the Patara Lilo settlement.
+- **Topic (KA):** ქალაქ თბილისში, სამგორის რაიონში, პატარა ლილოს დასახლებაში, ნიკორწმინდის ქუჩასთან არსებული უსახელო ჩიხისთვის ნიკორწმინდის I ჩიხის სახელის მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7057892
+- **Relevance:** 0 | pages: — | topic: Municipal street naming in Tbilisi | claude
+
+
+## 2026-12-01 16:04 UTC — doc 7057909
+
+- **Published:** Fri, 20 Nov 2026 04:00:00 +04
+- **Title (EN):** Regarding the assignment of the name "Tamari Chavchavadze I Lane" to an unnamed alley located in Mtatskminda District of Tbilisi, next to Tamari Chavchavadze Street
+- **Title (KA):** ქალაქ თბილისში, მთაწმინდის რაიონში, თამარ ჭავჭავაძის ქუჩასთან არსებული უსახელო ჩიხისთვის თამარ ჭავჭავაძის I ჩიხის სახელის მინიჭების შესახებ
+- **Topic (EN):** On the Assignment of the Name "Tamari Chavchavadze I Lane" to an Unnamed Alley Located on Tamari Chavchavadze Street in the Mtatskminda District of Tbilisi
+- **Topic (KA):** ქალაქ თბილისში, მთაწმინდის რაიონში, თამარ ჭავჭავაძის ქუჩასთან არსებული უსახელო ჩიხისთვის თამარ ჭავჭავაძის I ჩიხის სახელის მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7057909
+- **Relevance:** 0 | pages: — | topic: Street naming in Tbilisi municipal district | claude
+
+
+## 2026-12-01 16:04 UTC — doc 7057932
+
+- **Published:** Fri, 20 Nov 2026 04:00:00 +04
+- **Title (EN):** Regarding the assignment of the name "Shua Mindvris I Exit" to the unnamed exit located on Shua Mindvris Street in the Agaraki settlement, Vake district, Tbilisi.
+- **Title (KA):** ქალაქ თბილისში, ვაკის რაიონში, აგარაკის დასახლებაში, შუა მინდვრის ქუჩასთან არსებული უსახელო გასასვლელისთვის შუა მინდვრის I გასასვლელის სახელის მინიჭების შესახებ
+- **Topic (EN):** Regarding the Assignment of the Name "Shuamindvri I Exit" to the Unnamed Exit Located on Shuamindvri Street in the Agaraki Settlement, Vake District, Tbilisi
+- **Topic (KA):** ქალაქ თბილისში, ვაკის რაიონში, აგარაკის დასახლებაში, შუა მინდვრის ქუჩასთან არსებული უსახელო გასასვლელისთვის შუა მინდვრის I გასასვლელის სახელის მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7057932
+- **Relevance:** 0 | pages: — | topic: Municipal street exit naming in Tbilisi | claude
+
+
+## 2026-12-01 16:04 UTC — doc 7057949
+
+- **Published:** Fri, 20 Nov 2026 04:00:00 +04
+- **Title (EN):** Regarding the Correction of the Expansion Area of the First Turn of Shavnabadze Street in Tabakhmela, Mtakvari District, Tbilisi
+- **Title (KA):** ქალაქ თბილისში, მთაწმინდის რაიონში, ტაბახმელაში, შავნაბადას ქუჩის I შესახვევის გავრცელების არეალის კორექტირების შესახებ
+- **Topic (EN):** Regarding the Correction of the Expansion Area of the First Bend of Shavnabadze Street in the Tabakhmela District of Mtatsmnida in Tbilisi
+- **Topic (KA):** ქალაქ თბილისში, მთაწმინდის რაიონში, ტაბახმელაში, შავნაბადას ქუჩის I შესახვევის გავრცელების არეალის კორექტირების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7057949
+- **Relevance:** 0 | pages: — | topic: Municipal street expansion in Tbilisi | claude
+
+
+## 2026-12-01 16:04 UTC — doc 7057972
+
+- **Published:** Fri, 20 Nov 2026 04:00:00 +04
+- **Title (EN):** On the Assignment of the Name "Principauri I Exit" to the Section of Principauri Street in the Krtsanisi District of Tbilisi City
+- **Title (KA):** ქალაქ თბილისში, კრწანისის რაიონში, წინანაურის ქუჩის მონაკვეთისთვის წინანაურის I გასასვლელის სახელის მინიჭების შესახებ
+- **Topic (EN):** Regarding the Assignment of the Name "Preceding Exit I" to the Section of Preceding Street in the Krtsanisi District of Tbilisi
+- **Topic (KA):** ქალაქ თბილისში, კრწანისის რაიონში, წინანაურის ქუჩის მონაკვეთისთვის წინანაურის I გასასვლელის სახელის მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7057972
+- **Relevance:** 0 | pages: — | topic: Street naming in Tbilisi district | claude
+
+
+## 2026-12-01 16:04 UTC — doc 7058509
+
+- **Published:** Tue, 01 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 20 of December 26, 2025 of the Sakrebulo of Chkhorotsqu Municipality on the Approval of the Local Budget of Chkhorotsqu Municipality for 2026
+- **Title (KA):** „ჩხოროწყუს მუნიციპალიტეტის 2026 წლის ადგილობრივი ბიუჯეტის დამტკიცების შესახებ“ ჩხოროწყუს მუნიციპალიტეტის საკრებულოს 2025 წლის 26 დეკემბრის №20 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 20 of December 26, 2025 of the Sakrebulo of Chkhorotsqu Municipality Regarding the Approval of the Local Budget of Chkhorotsqu Municipality for 2026
+- **Topic (KA):** „ჩხოროწყუს მუნიციპალიტეტის 2026 წლის ადგილობრივი ბიუჯეტის დამტკიცების შესახებ“ ჩხოროწყუს მუნიციპალიტეტის საკრებულოს 2025 წლის 26 დეკემბრის №20 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7058509
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Chkhorotsqu | claude
+
