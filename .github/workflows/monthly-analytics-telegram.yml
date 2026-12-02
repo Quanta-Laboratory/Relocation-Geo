@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       month:
-        description: 'Month to report (YYYY-MM); empty = previous month'
+        description: 'Month to report (YYYY-MM), "all" = every month in one table; empty = previous month'
         type: string
         default: ''
 

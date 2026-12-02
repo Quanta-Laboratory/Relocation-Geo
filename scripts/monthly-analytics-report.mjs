@@ -10,7 +10,8 @@
 // Same secrets and zero-dependency approach as scripts/ga4-telegram-report.mjs:
 //   GA4_PROPERTY_ID, GA_SERVICE_ACCOUNT_JSON, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
 // Optional:
-//   REPORT_MONTH   YYYY-MM to report on (default: previous calendar month, UTC)
+//   REPORT_MONTH   YYYY-MM to report on (default: previous calendar month, UTC);
+//                  "all" = compact table of every month with data (GA4 + GSC)
 //   GSC_SITE_URL   default "sc-domain:relocation.ge"
 //   DRY_RUN=1      print the messages instead of sending them
 
@@ -47,7 +48,8 @@ export function previousMonth(now = new Date()) {
   return shiftMonth(now.toISOString().slice(0, 7), -1);
 }
 
-const target = process.env.REPORT_MONTH?.trim() || previousMonth();
+const HISTORY = process.env.REPORT_MONTH?.trim() === 'all';
+const target = HISTORY ? previousMonth() : (process.env.REPORT_MONTH?.trim() || previousMonth());
 if (!/^\d{4}-\d{2}$/.test(target)) { console.error(`Bad REPORT_MONTH: ${target}`); process.exit(1); }
 const cur = monthRange(target);
 const prev = monthRange(shiftMonth(target, -1));
@@ -263,7 +265,77 @@ async function send(text) {
   if (!res.ok) throw new Error(`Telegram send failed: ${res.status} ${await res.text()}`);
 }
 
+// --- History: every month with data, compact -------------------------------------
+const pad = (v, n) => String(v).padStart(n);
+const k = (n) => { n = Number(n || 0); return n >= 10000 ? `${(n / 1000).toFixed(0)}k` : n >= 1000 ? `${(n / 1000).toFixed(1)}k` : String(Math.round(n)); };
+const ymLabel = (ym) => `${MONTHS_SHORT[Number(ym.slice(5, 7)) - 1]} ${ym.slice(2, 4)}`;
+
+async function runHistory(token) {
+  const today = new Date().toISOString().slice(0, 10);
+  const thisMonth = today.slice(0, 7);
+  const [ga] = await ga4Batch(token, [{
+    dateRanges: [{ startDate: '2015-08-14', endDate: 'yesterday' }],
+    dimensions: [{ name: 'yearMonth' }],
+    metrics: ['sessions', 'activeUsers', 'newUsers', 'screenPageViews', 'engagementRate', 'averageSessionDuration']
+      .map((name) => ({ name })),
+    orderBys: [{ dimension: { dimensionName: 'yearMonth' } }],
+    limit: 200,
+  }]);
+  const gaRows = (ga?.rows || []).map((r) => {
+    const v = r.metricValues.map((x) => Number(x.value));
+    return { ym: r.dimensionValues[0].value.replace(/^(\d{4})(\d{2})$/, '$1-$2'),
+      sessions: v[0], users: v[1], newUsers: v[2], views: v[3], eng: v[4], dur: v[5] };
+  }).filter((r) => r.sessions > 0);
+
+  let gscRows = [];
+  try {
+    const start = new Date(); start.setUTCMonth(start.getUTCMonth() - 16, 1);
+    const byDate = await gsc(token, { startDate: start.toISOString().slice(0, 10), endDate: today, dimensions: ['date'], rowLimit: 600 });
+    const acc = {};
+    for (const r of byDate) {
+      const ym = r.keys[0].slice(0, 7);
+      acc[ym] ??= { ym, clicks: 0, impressions: 0, posW: 0 };
+      acc[ym].clicks += r.clicks; acc[ym].impressions += r.impressions; acc[ym].posW += r.position * r.impressions;
+    }
+    gscRows = Object.values(acc).sort((a, b) => a.ym.localeCompare(b.ym))
+      .map((r) => ({ ...r, ctr: r.impressions ? r.clicks / r.impressions : 0, pos: r.impressions ? r.posW / r.impressions : 0 }));
+  } catch (err) {
+    console.error('Search Console history failed:', err.message);
+  }
+
+  const mark = (ym) => (ym === thisMonth ? '*' : ' ');
+  let m = `📊 <b>relocation.ge — по месяцам</b>\n`;
+  m += `\n<b>Посещаемость</b> (GA4)\n<pre>`;
+  m += `Мес     Сесс  Польз  Нов  Просм\n`;
+  m += gaRows.map((r) => `${ymLabel(r.ym)}${mark(r.ym)}${pad(k(r.sessions), 5)}${pad(k(r.users), 7)}${pad(k(r.newUsers), 5)}${pad(k(r.views), 7)}`).join('\n');
+  m += `</pre>\n<b>Вовлечённость</b> (GA4)\n<pre>`;
+  m += `Мес     Вовл  Время  Стр/с\n`;
+  m += gaRows.map((r) => `${ymLabel(r.ym)}${mark(r.ym)}${pad((r.eng * 100).toFixed(0) + '%', 5)}${pad(dur(r.dur), 7)}${pad(r.sessions ? (r.views / r.sessions).toFixed(1) : '—', 7)}`).join('\n');
+  m += `</pre>\n`;
+  if (gscRows.length) {
+    m += `<b>Поиск Google</b> (Search Console)\n<pre>`;
+    m += `Мес    Клики Показы  CTR   Поз\n`;
+    m += gscRows.map((r) => `${ymLabel(r.ym)}${mark(r.ym)}${pad(k(r.clicks), 5)}${pad(k(r.impressions), 7)}${pad((r.ctr * 100).toFixed(1) + '%', 6)}${pad(r.pos.toFixed(1), 6)}`).join('\n');
+    m += `</pre>\n`;
+  }
+  m += `<i>* текущий месяц — неполный. Вовл. — доля вовлечённых сессий, Время — средняя сессия, Стр/с — просмотров на сессию.</i>`;
+  return m.slice(0, 4090);
+}
+
 // --- Main -----------------------------------------------------------------------
+if (HISTORY) {
+  try {
+    const msg = await runHistory(await getAccessToken());
+    console.log(msg);
+    await send(msg);
+    console.log('History report sent.');
+  } catch (err) {
+    console.error(err);
+    process.exit(1);
+  }
+  process.exit(0);
+}
+
 try {
   console.log(`Monthly report for ${cur.ym} (${cur.start}..${cur.end}), compared with ${prev.ym}.`);
   const token = await getAccessToken();
