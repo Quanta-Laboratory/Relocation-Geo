@@ -109,7 +109,7 @@ input{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8p
 
 function page(title: string, body: string, status = 200, extra: Record<string, string> = {}) {
   return new Response(
-    `<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>${esc(title)}</title><style>${BASE_CSS}</style></head><body>${body}</body></html>`,
     { status, headers: { ...HEADERS, ...extra } },
   );
@@ -118,12 +118,12 @@ function page(title: string, body: string, status = 200, extra: Record<string, s
 function loginPage(msg = "", email = "", step: "email" | "code" = "email") {
   const form = step === "email"
     ? `<form method="post" action="/admin/login"><label>Email<br><input name="email" type="email" required autofocus value="${esc(email)}"></label>
-       <p><button>Получить код</button></p></form>`
+       <p><button>Send code</button></p></form>`
     : `<form method="post" action="/admin/verify"><input type="hidden" name="email" value="${esc(email)}">
-       <label>Код из письма<br><input name="code" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required autofocus autocomplete="one-time-code"></label>
-       <p><button>Войти</button> <a href="/admin/login" class="muted">другой email</a></p></form>`;
-  return page("Вход — relocation.ge", `<main style="max-width:380px;margin:12vh auto;padding:0 16px">
-    <div class="card"><h1 style="font-size:20px;margin:0 0 12px">Аналитика relocation.ge</h1>
+       <label>Code from the email<br><input name="code" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required autofocus autocomplete="one-time-code"></label>
+       <p><button>Sign in</button> <a href="/admin/login" class="muted">use another email</a></p></form>`;
+  return page("Sign in — relocation.ge", `<main style="max-width:380px;margin:12vh auto;padding:0 16px">
+    <div class="card"><h1 style="font-size:20px;margin:0 0 12px">relocation.ge analytics</h1>
     ${msg ? `<p>${msg}</p>` : ""}${form}</div></main>`);
 }
 
@@ -134,8 +134,8 @@ async function sendCode(env: AdminEnv, email: string, code: string) {
     body: JSON.stringify({
       from: env.ADMIN_MAIL_FROM || "relocation.ge <noreply@smallbusiness.ge>",
       to: [email],
-      subject: `Код входа: ${code}`,
-      text: `Код для входа в аналитику relocation.ge: ${code}\n\nДействует 5–10 минут. Если вы не запрашивали код, просто проигнорируйте письмо.`,
+      subject: `Your sign-in code: ${code}`,
+      text: `Your code for relocation.ge analytics: ${code}\n\nIt is valid for 5–10 minutes. If you did not request it, ignore this email.`,
     }),
   });
   if (!r.ok) throw new Error(`Resend ${r.status}: ${(await r.text()).slice(0, 200)}`);
@@ -303,29 +303,29 @@ export async function handleAdmin(request: Request, env: AdminEnv): Promise<Resp
   if (!p.startsWith("/admin")) return null;
 
   if (p === "/admin/login" && request.method === "POST") {
-    if (await limited(env, request, "login")) return loginPage("Слишком много попыток. Подождите минуту.");
+    if (await limited(env, request, "login")) return loginPage("Too many attempts. Please wait a minute.");
     const email = String((await request.formData()).get("email") || "").trim().toLowerCase();
     if (allowed(env).includes(email)) {
       try {
         await sendCode(env, email, await otp(env, email, Math.floor(Date.now() / 1000 / OTP_WINDOW)));
       } catch (e) {
         console.error("admin code email failed", e);
-        return loginPage("Не удалось отправить письмо. Попробуйте позже.", email);
+        return loginPage("Could not send the email. Please try again later.", email);
       }
     }
     // Same answer for any address — don't reveal which emails have access.
-    return loginPage(`Если у <b>${esc(email)}</b> есть доступ, код уже в почте.`, email, "code");
+    return loginPage(`If <b>${esc(email)}</b> has access, a code is on its way.`, email, "code");
   }
 
   if (p === "/admin/verify" && request.method === "POST") {
-    if (await limited(env, request, "verify")) return loginPage("Слишком много попыток. Подождите минуту.");
+    if (await limited(env, request, "verify")) return loginPage("Too many attempts. Please wait a minute.");
     const f = await request.formData();
     const email = String(f.get("email") || "").trim().toLowerCase();
     const code = String(f.get("code") || "").trim();
     const w = Math.floor(Date.now() / 1000 / OTP_WINDOW);
     const ok = allowed(env).includes(email) && /^\d{6}$/.test(code) &&
       (same(code, await otp(env, email, w)) || same(code, await otp(env, email, w - 1)));
-    if (!ok) return loginPage("Неверный или устаревший код.", email, "code");
+    if (!ok) return loginPage("Wrong or expired code.", email, "code");
     return new Response(null, {
       status: 303,
       headers: {
@@ -367,9 +367,9 @@ export async function handleAdmin(request: Request, env: AdminEnv): Promise<Resp
 
   if (p === "/admin" || p === "/admin/login" || p === "/admin/analytics") {
     if (p !== "/admin/analytics") return Response.redirect(`${url.origin}/admin/analytics`, 303);
-    return page("Аналитика — relocation.ge", dashboardHtml(email));
+    return page("Analytics — relocation.ge", dashboardHtml(email));
   }
-  return page("Не найдено", `<p style="padding:24px">Не найдено. <a href="/admin/analytics">К аналитике</a></p>`, 404);
+  return page("Not found", `<p style="padding:24px">Not found. <a href="/admin/analytics">Back to analytics</a></p>`, 404);
 }
 
 // ---------------------------------------------------------------- dashboard
@@ -394,59 +394,59 @@ th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right}th{co
 td:first-child,th:first-child{text-align:left;max-width:360px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .scroll{overflow-x:auto}.note{font-size:13px;color:var(--muted)}
 </style>
-<header><h1>Аналитика relocation.ge</h1>
+<header><h1>relocation.ge analytics</h1>
 <div class="row"><span class="muted" style="font-size:13px">${esc(email)}</span>
-<form method="post" action="/admin/logout" style="margin:0"><button class="ghost">Выйти</button></form></div></header>
+<form method="post" action="/admin/logout" style="margin:0"><button class="ghost">Sign out</button></form></div></header>
 <main>
-<div class="row seg" id="periods" role="group" aria-label="Период">
- <button data-p="7d">7 дней</button><button data-p="28d">28 дней</button><button data-p="90d">90 дней</button>
- <button data-p="month">Этот месяц</button><button data-p="prev_month">Прошлый месяц</button>
+<div class="row seg" id="periods" role="group" aria-label="Period">
+ <button data-p="7d">7 days</button><button data-p="28d">28 days</button><button data-p="90d">90 days</button>
+ <button data-p="month">This month</button><button data-p="prev_month">Last month</button>
 </div>
 <p class="note" id="range"></p>
 <div id="err" class="card" style="display:none"></div>
 <div class="tiles" id="tiles"></div>
 <div class="grid2">
- <div class="card"><b>Сессии по дням</b><div class="chart" id="c-sessions"></div></div>
- <div class="card"><b>Клики из Google по дням</b><div class="chart" id="c-clicks"></div></div>
+ <div class="card"><b>Sessions per day</b><div class="chart" id="c-sessions"></div></div>
+ <div class="card"><b>Google clicks per day</b><div class="chart" id="c-clicks"></div></div>
 </div>
-<h2>По месяцам</h2><div class="card scroll" id="months"></div>
+<h2>By month</h2><div class="card scroll" id="months"></div>
 <div class="grid2">
- <div><h2>Запросы в Google</h2><div class="card scroll" id="queries"></div></div>
- <div><h2>Быстрый рост: позиции 5–20</h2><div class="card scroll" id="wins"></div></div>
-</div>
-<div class="grid2">
- <div><h2>Страницы (просмотры)</h2><div class="card scroll" id="pages"></div></div>
- <div><h2>Страницы в поиске</h2><div class="card scroll" id="spages"></div></div>
+ <div><h2>Google search queries</h2><div class="card scroll" id="queries"></div></div>
+ <div><h2>Quick wins: positions 5–20</h2><div class="card scroll" id="wins"></div></div>
 </div>
 <div class="grid2">
- <div><h2>Каналы</h2><div class="card scroll" id="channels"></div></div>
- <div><h2>Страны</h2><div class="card scroll" id="countries"></div></div>
+ <div><h2>Pages (views)</h2><div class="card scroll" id="pages"></div></div>
+ <div><h2>Pages in Google search</h2><div class="card scroll" id="spages"></div></div>
+</div>
+<div class="grid2">
+ <div><h2>Channels</h2><div class="card scroll" id="channels"></div></div>
+ <div><h2>Countries</h2><div class="card scroll" id="countries"></div></div>
 </div>
 <p class="note" id="gen"></p>
 </main>
 <script>
 const $ = (id) => document.getElementById(id);
-const nf = new Intl.NumberFormat('ru-RU');
+const nf = new Intl.NumberFormat('en-US');
 const n = (v) => v == null ? '—' : nf.format(Math.round(v));
 const pct = (v) => v == null ? '—' : (v * 100).toFixed(1) + '%';
 const dur = (s) => { s = Math.round(s || 0); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
 const e = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-const MON = ['янв','фев','мар','апр','май','июн','июл','авг','сен','окт','ноя','дек'];
-const fmtDay = (d) => +d.slice(8) + ' ' + MON[+d.slice(5, 7) - 1];
+const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const fmtDay = (d) => MON[+d.slice(5, 7) - 1] + ' ' + +d.slice(8);
 const fmtMonth = (ym) => MON[+ym.slice(5, 7) - 1] + ' ' + ym.slice(0, 4);
 
 function delta(cur, prev, invert) {
   if (cur == null || !prev) return '<span class="muted">—</span>';
   const d = (cur - prev) / prev * 100;
-  if (Math.abs(d) < 0.5) return '<span class="muted">без изменений</span>';
+  if (Math.abs(d) < 0.5) return '<span class="muted">no change</span>';
   const good = invert ? d < 0 : d > 0;
-  return '<span class="' + (good ? 'up' : 'down') + '">' + (d > 0 ? '▲' : '▼') + ' ' + Math.abs(d).toFixed(0) + '%</span> <span class="muted">к прошлому периоду</span>';
+  return '<span class="' + (good ? 'up' : 'down') + '">' + (d > 0 ? '▲' : '▼') + ' ' + Math.abs(d).toFixed(0) + '%</span> <span class="muted">vs previous</span>';
 }
 function tile(label, value, d) { return '<div class="tile"><div class="l">' + label + '</div><div class="v">' + value + '</div><div class="d">' + d + '</div></div>'; }
 
 function lineChart(el, rows, key, label) {
   const pts = rows.filter((r) => r[key] != null);
-  if (!pts.length) { el.innerHTML = '<p class="note">Нет данных</p>'; return; }
+  if (!pts.length) { el.innerHTML = '<p class="note">No data</p>'; return; }
   const W = 560, H = 200, L = 40, R = 12, T = 12, B = 26;
   const max = Math.max(1, ...pts.map((r) => r[key]));
   const step = Math.pow(10, Math.floor(Math.log10(max))); const top = Math.ceil(max / step) * step;
@@ -477,38 +477,38 @@ function lineChart(el, rows, key, label) {
 
 function table(el, head, rows) {
   el.innerHTML = rows.length ? '<table><thead><tr>' + head.map((h) => '<th>' + h + '</th>').join('') + '</tr></thead><tbody>' +
-    rows.map((r) => '<tr>' + r.map((c) => '<td>' + c + '</td>').join('') + '</tr>').join('') + '</tbody></table>' : '<p class="note">Нет данных</p>';
+    rows.map((r) => '<tr>' + r.map((c) => '<td>' + c + '</td>').join('') + '</tr>').join('') + '</tbody></table>' : '<p class="note">No data</p>';
 }
 
 async function load(period) {
   document.querySelectorAll('#periods button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.p === period)));
-  $('range').textContent = 'Загрузка…'; $('err').style.display = 'none';
+  $('range').textContent = 'Loading…'; $('err').style.display = 'none';
   const r = await fetch('/admin/api/data?period=' + period, { credentials: 'same-origin' });
   if (r.status === 401) { location.href = '/admin/login'; return; }
   const d = await r.json();
-  if (!r.ok) { $('err').style.display = 'block'; $('err').textContent = 'Ошибка: ' + (d.error || r.status); $('range').textContent = ''; return; }
-  $('range').textContent = d.range.start + ' — ' + d.range.end + ' · сравнение с ' + d.prevRange.start + ' — ' + d.prevRange.end;
+  if (!r.ok) { $('err').style.display = 'block'; $('err').textContent = 'Error: ' + (d.error || r.status); $('range').textContent = ''; return; }
+  $('range').textContent = d.range.start + ' — ' + d.range.end + ' · compared with ' + d.prevRange.start + ' — ' + d.prevRange.end;
   const c = d.ga.cur, p = d.ga.prev, s = d.search.cur || {}, sp = d.search.prev || {};
   $('tiles').innerHTML =
-    tile('Сессии', n(c.sessions), delta(c.sessions, p.sessions)) +
-    tile('Пользователи', n(c.activeUsers), delta(c.activeUsers, p.activeUsers)) +
-    tile('Просмотры', n(c.screenPageViews), delta(c.screenPageViews, p.screenPageViews)) +
-    tile('Вовлечённость', pct(c.engagementRate), delta(c.engagementRate, p.engagementRate)) +
-    tile('Средняя сессия', dur(c.averageSessionDuration), delta(c.averageSessionDuration, p.averageSessionDuration)) +
-    tile('Клики из Google', n(s.clicks), delta(s.clicks, sp.clicks)) +
-    tile('Показы в Google', n(s.impressions), delta(s.impressions, sp.impressions)) +
-    tile('Позиция в Google', s.position ? s.position.toFixed(1) : '—', delta(s.position, sp.position, true));
-  lineChart($('c-sessions'), d.days, 'sessions', 'Сессии по дням');
-  lineChart($('c-clicks'), d.days, 'clicks', 'Клики из Google по дням');
-  table($('months'), ['Месяц', 'Сессии', 'Польз.', 'Новые', 'Просм.', 'Вовл.', 'Время', 'Клики', 'Показы', 'Поз.'],
+    tile('Sessions', n(c.sessions), delta(c.sessions, p.sessions)) +
+    tile('Users', n(c.activeUsers), delta(c.activeUsers, p.activeUsers)) +
+    tile('Page views', n(c.screenPageViews), delta(c.screenPageViews, p.screenPageViews)) +
+    tile('Engagement rate', pct(c.engagementRate), delta(c.engagementRate, p.engagementRate)) +
+    tile('Avg. session', dur(c.averageSessionDuration), delta(c.averageSessionDuration, p.averageSessionDuration)) +
+    tile('Google clicks', n(s.clicks), delta(s.clicks, sp.clicks)) +
+    tile('Google impressions', n(s.impressions), delta(s.impressions, sp.impressions)) +
+    tile('Avg. Google position', s.position ? s.position.toFixed(1) : '—', delta(s.position, sp.position, true));
+  lineChart($('c-sessions'), d.days, 'sessions', 'Sessions per day');
+  lineChart($('c-clicks'), d.days, 'clicks', 'Google clicks per day');
+  table($('months'), ['Month', 'Sessions', 'Users', 'New', 'Views', 'Engaged', 'Avg. time', 'Clicks', 'Impr.', 'Pos.'],
     d.months.slice().reverse().map((m) => [fmtMonth(m.ym), n(m.sessions), n(m.users), n(m.newUsers), n(m.views), pct(m.engagement), dur(m.duration), n(m.clicks), n(m.impressions), m.position ? m.position.toFixed(1) : '—']));
-  table($('queries'), ['Запрос', 'Клики', 'Показы', 'CTR', 'Поз.'], d.queries.map((q) => [e(q.q), n(q.clicks), n(q.impressions), pct(q.ctr), q.position.toFixed(1)]));
-  table($('wins'), ['Запрос', 'Показы', 'CTR', 'Поз.'], d.wins.map((q) => [e(q.q), n(q.impressions), pct(q.ctr), q.position.toFixed(1)]));
-  table($('pages'), ['Страница', 'Просмотры'], d.topPages.map((x) => [e(x.name), n(x.value)]));
-  table($('spages'), ['Страница', 'Клики', 'Показы', 'Поз.'], d.searchPages.map((x) => [e(x.page), n(x.clicks), n(x.impressions), x.position.toFixed(1)]));
-  table($('channels'), ['Канал', 'Сессии'], d.channels.map((x) => [e(x.name), n(x.value)]));
-  table($('countries'), ['Страна', 'Сессии'], d.countries.map((x) => [e(x.name), n(x.value)]));
-  $('gen').textContent = 'Данные: Google Analytics 4 и Search Console, обновляются раз в час.' + (d.search.lastDay && d.search.lastDay < d.range.end ? ' Search Console пока отдаёт данные по ' + d.search.lastDay + ' (задержка 2–3 дня).' : '');
+  table($('queries'), ['Query', 'Clicks', 'Impr.', 'CTR', 'Pos.'], d.queries.map((q) => [e(q.q), n(q.clicks), n(q.impressions), pct(q.ctr), q.position.toFixed(1)]));
+  table($('wins'), ['Query', 'Impr.', 'CTR', 'Pos.'], d.wins.map((q) => [e(q.q), n(q.impressions), pct(q.ctr), q.position.toFixed(1)]));
+  table($('pages'), ['Page', 'Views'], d.topPages.map((x) => [e(x.name), n(x.value)]));
+  table($('spages'), ['Page', 'Clicks', 'Impr.', 'Pos.'], d.searchPages.map((x) => [e(x.page), n(x.clicks), n(x.impressions), x.position.toFixed(1)]));
+  table($('channels'), ['Channel', 'Sessions'], d.channels.map((x) => [e(x.name), n(x.value)]));
+  table($('countries'), ['Country', 'Sessions'], d.countries.map((x) => [e(x.name), n(x.value)]));
+  $('gen').textContent = 'Data: Google Analytics 4 and Search Console, refreshed hourly.' + (d.search.lastDay && d.search.lastDay < d.range.end ? ' Search Console data runs to ' + d.search.lastDay + ' (2–3 day delay).' : '');
   history.replaceState(null, '', '?period=' + period);
 }
 document.querySelectorAll('#periods button').forEach((b) => b.addEventListener('click', () => load(b.dataset.p)));
