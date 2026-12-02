@@ -12,6 +12,10 @@ on:
         description: 'Send only the Search Console message (skip GA4)'
         type: boolean
         default: false
+      monthly:
+        description: 'Send the MONTHLY report for this month instead (YYYY-MM, e.g. 2026-11); empty = daily report'
+        type: string
+        default: ''
 
 permissions:
   contents: read
@@ -64,4 +68,10 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GSC_ONLY: ${{ github.event.inputs.gsc_only == 'true' && '1' || '0' }}
-        run: node scripts/ga4-telegram-report.mjs
+          REPORT_MONTH: ${{ github.event.inputs.monthly }}
+        run: |
+          if [ -n "$REPORT_MONTH" ]; then
+            node scripts/monthly-analytics-report.mjs
+          else
+            node scripts/ga4-telegram-report.mjs
+          fi
