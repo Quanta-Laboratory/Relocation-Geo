@@ -21929,3 +21929,58 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7058509
 - **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Chkhorotsqu | claude
 
+
+## 2026-12-02 08:01 UTC — doc 7046327
+
+- **Published:** Mon, 30 Nov 2026 04:00:00 +04
+- **Title (EN):** On the Approval of State Symbols of Significance for the Information Technologies, Environmental Protection and Agroservices Agency
+- **Title (KA):** სსიპ - ინფორმაციული ტექნოლოგიების, გარემოსდაცვითი და აგროსერვისების სააგენტოს სახელმწიფო მნიშვნელობის სიმბოლოების დამტკიცების შესახებ
+- **Topic (EN):** ISIT - On the Approval of State Symbols of Significance for the Information Technologies, Environmental Protection and Agroservices Agency
+- **Topic (KA):** სსიპ - ინფორმაციული ტექნოლოგიების, გარემოსდაცვითი და აგროსერვისების სააგენტოს სახელმწიფო მნიშვნელობის სიმბოლოების დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7046327
+- **Relevance:** 0 | pages: — | topic: Internal state agency symbolism | claude
+
+
+## 2026-12-02 08:01 UTC — doc 7058220
+
+- **Published:** Tue, 01 Dec 2026 04:00:00 +04
+- **Title (EN):** LLC "First Georgian Auction" Public Announcement Regarding the Designation of an Auction (Owner: Giorgi Shashurashvili N034-26)
+- **Title (KA):** შპს „პირველი ქართული აუქციონის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: გიორგი შაშურაშვილი N034-26)
+- **Topic (EN):** LLC "First Georgian Auction" Public Notice Regarding the Appointment of an Auction (Owner: Giorgi Shashurashvili N034-26)
+- **Topic (KA):** შპს „პირველი ქართული აუქციონის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: გიორგი შაშურაშვილი N034-26)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7058220
+- **Relevance:** 0 | pages: — | topic: Municipal property auction notice | claude
+
+
+## 2026-12-02 08:01 UTC — doc 7058246
+
+- **Published:** Tue, 01 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amending Order No. 132 of December 27, 2023 of the Minister of Defence of Georgia on the Approval of the Procedure for Implementation of Certain Issues Related to Leave Connected with the Health Status of an Employee of the System of the Ministry of Defence of Georgia
+- **Title (KA):** „საქართველოს თავდაცვის სამინისტროს სისტემის მოსამსახურის ჯანმრთელობის მდგომარეობის გამო შვებულებასთან დაკავშირებული ზოგიერთი საკითხის განხორციელების წესის დამტკიცების თაობაზე“ საქართველოს თავდაცვის მინისტრის 2023 წლის 27 დეკემბრის №132 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** Regarding Amendments to the Order №132 of December 27, 2023 of the Minister of Defence of Georgia on the Approval of the Procedure for Implementation of Certain Issues Related to Leave in Connection with the Health Status of an Employee of the System of the Ministry of Defence of Georgia
+- **Topic (KA):** „საქართველოს თავდაცვის სამინისტროს სისტემის მოსამსახურის ჯანმრთელობის მდგომარეობის გამო შვებულებასთან დაკავშირებული ზოგიერთი საკითხის განხორციელების წესის დამტკიცების თაობაზე“ საქართველოს თავდაცვის მინისტრის 2023 წლის 27 დეკემბრის №132 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7058246
+- **Relevance:** 0 | pages: — | topic: Ministry of Defence employee health leave procedures | claude
+
+
+## 2026-12-02 08:01 UTC — doc 7058288
+
+- **Published:** Mon, 30 Nov 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 31 of the Martvili Municipality Assembly dated December 26, 2025 Regarding the Approval of the Martvili Municipality 2026 Budget
+- **Title (KA):** ,,მარტვილის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ მარტვილის მუნიციპალიტეტის საკრებულოს 2025 წლის 26 დეკემბრის №31 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 31 of the Martvili Municipality Assembly of December 26, 2025 "On Approval of the Martvili Municipality 2026 Budget"
+- **Topic (KA):** ,,მარტვილის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ მარტვილის მუნიციპალიტეტის საკრებულოს 2025 წლის 26 დეკემბრის №31 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7058288
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Martvili | claude
+
+
+## 2026-12-02 08:01 UTC — doc 7058821
+
+- **Published:** Tue, 01 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Naming of Unnamed Streets in the Village of Shakriani, Qvarlian Municipality, Using Arabic Numerals
+- **Title (KA):** ყვარლის მუნიციპალიტეტის სოფელ შაქრიანში სახელწოდების არმქონე ქუჩების არაბული ციფრების გამოყენებით სახელდების შესახებ
+- **Topic (EN):** On the Naming of Unnamed Streets in the Village of Shakriani, Qvarlismu Municipality, Using Arabic Numerals
+- **Topic (KA):** ყვარლის მუნიციპალიტეტის სოფელ შაქრიანში სახელწოდების არმქონე ქუჩების არაბული ციფრების გამოყენებით სახელდების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7058821
+- **Relevance:** 0 | pages: — | topic: Municipal street naming in Qvarlian | claude
+
