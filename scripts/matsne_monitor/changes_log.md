@@ -21984,3 +21984,91 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7058821
 - **Relevance:** 0 | pages: — | topic: Municipal street naming in Qvarlian | claude
 
+
+## 2026-12-02 16:01 UTC — doc 7057351
+
+- **Published:** Mon, 30 Nov 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the "Technical Regulation Concerning Foodstuffs and Food Ingredients Processed by Ionizing (Ionizing) Radiation"
+- **Title (KA):** „ტექნიკური რეგლამენტის − მაიონებელი (მაიონიზებელი) გამოსხივებით დამუშავებული სურსათისა და სურსათის ინგრედიენტების შესახებ“ დამტკიცების თაობაზე
+- **Topic (EN):** On the Approval of "Technical Regulation on Foodstuffs and Food Ingredients Treated with Ionizing (Ionized) Radiation"
+- **Topic (KA):** „ტექნიკური რეგლამენტის − მაიონებელი (მაიონიზებელი) გამოსხივებით დამუშავებული სურსათისა და სურსათის ინგრედიენტების შესახებ“ დამტკიცების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7057351
+- **Relevance:** 0 | pages: — | topic: Food safety regulation for irradiated products | claude
+
+
+## 2026-12-02 16:01 UTC — doc 7057408
+
+- **Published:** Mon, 30 Nov 2026 04:00:00 +04
+- **Title (EN):** On the Approval of "Technical Regulation Concerning Furs"
+- **Title (KA):** „ტექნიკური რეგლამენტის − ძეხვეული ნაწარმის შესახებ“ დამტკიცების თაობაზე
+- **Topic (EN):** On the Approval of "Technical Regulation on Leather Products"
+- **Topic (KA):** „ტექნიკური რეგლამენტის − ძეხვეული ნაწარმის შესახებ“ დამტკიცების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7057408
+- **Relevance:** 0 | pages: — | topic: Technical regulations for furs and leather products | claude
+
+
+## 2026-12-02 16:01 UTC — doc 7058401
+
+- **Published:** Tue, 01 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Approval of Rules for the Care and Keeping of Domestic Animals on the Territory of Gurjaani Municipality
+- **Title (KA):** გურჯაანის მუნიციპალიტეტის ტერიტორიაზე შინაური ბინადარი ცხოველების მოვლა-პატრონობისა და ყოლის წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Rules for the Care and Keeping of Domestic Animals in the Territory of Gurjaani Municipality
+- **Topic (KA):** გურჯაანის მუნიციპალიტეტის ტერიტორიაზე შინაური ბინადარი ცხოველების მოვლა-პატრონობისა და ყოლის წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7058401
+- **Relevance:** 0 | pages: — | topic: Municipal animal-care rules for Gurjaani | claude
+
+
+## 2026-12-02 16:01 UTC — doc 7058571
+
+- **Published:** Tue, 01 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Notice by LLC "Consulting Groups" Regarding the Designation of an Auction (Owner: Alexander Narsia No. 4165)
+- **Title (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ალექსანდრე ნარსია №4165)
+- **Topic (EN):** LLC "Consulting Groups" Public Notice Regarding the Appointment of an Auction (Owner: Alexander Narsia No. 4165)
+- **Topic (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ალექსანდრე ნარსია №4165)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7058571
+- **Relevance:** 0 | pages: — | topic: Real estate auction notice for specific property | claude
+
+
+## 2026-12-02 16:01 UTC — doc 7058793
+
+- **Published:** Tue, 01 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Naming of an Unnamed Street in the Village of Grem, Quareli Municipality
+- **Title (KA):** ყვარლის მუნიციპალიტეტის სოფელ გრემში სახელწოდების არმქონე ქუჩის სახელდების შესახებ
+- **Topic (EN):** On the Naming of a Nameless Street in the Village of Grem, Quareli Municipality
+- **Topic (KA):** ყვარლის მუნიციპალიტეტის სოფელ გრემში სახელწოდების არმქონე ქუჩის სახელდების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7058793
+- **Relevance:** 0 | pages: — | topic: Municipal street naming in Quareli | claude
+
+
+## 2026-12-02 16:01 UTC — doc 7059202
+
+- **Published:** Wed, 02 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Rules for the Care and Keeping of Domestic Animals on the Territory of Akhmet Municipality
+- **Title (KA):** ახმეტის მუნიციპალიტეტის ტერიტორიაზე შინაური ბინადარი ცხოველების მოვლა-პატრონობისა და ყოლის წესის დამტკიცების შესახებ
+- **Topic (EN):** Regarding the Approval of Rules for the Care and Keeping of Domestic Animals on the Territory of Akhmet Municipality
+- **Topic (KA):** ახმეტის მუნიციპალიტეტის ტერიტორიაზე შინაური ბინადარი ცხოველების მოვლა-პატრონობისა და ყოლის წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7059202
+- **Relevance:** 0 | pages: — | topic: Municipal animal-keeping rules | claude
+
+
+## 2026-12-02 16:01 UTC — doc 7059208
+
+- **Published:** Wed, 02 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendment to the Resolution №44 of September 1, 2014 of the Akhmeta Municipality Council Regarding the Approval of the Regulations of the Website of Akhmeta Municipality
+- **Title (KA):** „ახმეტის მუნიციპალიტეტის ვებგვერდის დებულების დამტკიცების შესახებ“ ახმეტის მუნიციპალიტეტის საკრებულოს 2014 წლის 1 სექტემბრის №44 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Decision No. 44 of the Akhmet Municipality Council of September 1, 2014 Regarding the Approval of the Regulations of the Website of Akhmet Municipality
+- **Topic (KA):** „ახმეტის მუნიციპალიტეტის ვებგვერდის დებულების დამტკიცების შესახებ“ ახმეტის მუნიციპალიტეტის საკრებულოს 2014 წლის 1 სექტემბრის №44 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7059208
+- **Relevance:** 0 | pages: — | topic: Municipal website regulations amendment | claude
+
+
+## 2026-12-02 16:02 UTC — doc 7059280
+
+- **Published:** Wed, 02 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the introduction of amendments to Resolution No. 25 of the Terjiola Municipality Council of December 24, 2025 "On the approval of the 2026 budget of Terjiola Municipality"
+- **Title (KA):** „თერჯოლის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ თერჯოლის მუნიციპალიტეტის საკრებულოს 2025 წლის 24 დეკემბრის №25 დადგენილებაში ცვლილებების შეტანის თაობაზე
+- **Topic (EN):** On amendments to the decision No. 25 of the Terjola Municipality Council of December 24, 2025 "On approval of the 2026 budget of Terjola Municipality"
+- **Topic (KA):** „თერჯოლის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ თერჯოლის მუნიციპალიტეტის საკრებულოს 2025 წლის 24 დეკემბრის №25 დადგენილებაში ცვლილებების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7059280
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Terjiola | claude
+
