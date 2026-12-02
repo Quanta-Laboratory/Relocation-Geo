@@ -132,7 +132,7 @@ async function sendCode(env: AdminEnv, email: string, code: string) {
     method: "POST",
     headers: { authorization: `Bearer ${env.RESEND_API_KEY}`, "content-type": "application/json" },
     body: JSON.stringify({
-      from: env.ADMIN_MAIL_FROM || "relocation.ge <noreply@smallbusiness.ge>",
+      from: env.ADMIN_MAIL_FROM || "relocation.ge <noreply@relocation.ge>",
       to: [email],
       subject: `Your sign-in code: ${code}`,
       text: `Your code for relocation.ge analytics: ${code}\n\nIt is valid for 5–10 minutes. If you did not request it, ignore this email.`,
