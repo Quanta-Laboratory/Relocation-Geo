@@ -22083,3 +22083,179 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7059251
 - **Relevance:** 0 | pages: — | topic: Property auction announcement by private company | claude
 
+
+## 2026-12-03 16:01 UTC — doc 7058331
+
+- **Published:** Wed, 02 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to the Order №996 of the Minister of Finance of Georgia dated December 31, 2010 "On the Administration of Taxes"
+- **Title (KA):** „გადასახადების ადმინისტრირების შესახებ“ საქართველოს ფინანსთა მინისტრის 2010 წლის 31 დეკემბრის №996 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order No. 996 of the Minister of Finance of Georgia dated December 31, 2010 "On the Administration of Taxes"
+- **Topic (KA):** „გადასახადების ადმინისტრირების შესახებ“ საქართველოს ფინანსთა მინისტრის 2010 წლის 31 დეკემბრის №996 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7058331
+- **Relevance:** 1 | pages: — | topic: Internal tax administration procedures and agency operations | claude
+
+
+## 2026-12-03 16:01 UTC — doc 7058767
+
+- **Published:** Tue, 01 Dec 2026 04:00:00 +04
+- **Title (EN):** Resolution No. G-89 of the Kvareli Municipality Council. Regarding the naming of intersections and dead-ends of Durji Street in the city of Kvareli. 8926335001
+- **Title (KA):** ყვარლის მუნიციპალიტეტის საკრებულოს განკარგულება №გ-89. 8926335001 ქ. ყვარელში დურუჯის ქუჩის შესახვევების და ჩიხების სახელდების შესახებ
+- **Topic (EN):** Decree No. G-89 of the Kvareli Municipality Council. Regarding the naming of branches and dead-ends of Durji Street in the city of Kvarel.
+- **Topic (KA):** ყვარლის მუნიციპალიტეტის საკრებულოს განკარგულება №გ-89. 8926335001 ქ. ყვარელში დურუჯის ქუჩის შესახვევების და ჩიხების სახელდების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7058767
+- **Relevance:** 0 | pages: — | topic: Municipal street naming in Kvareli | claude
+
+
+## 2026-12-03 16:01 UTC — doc 7058958
+
+- **Published:** Thu, 03 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order №101 of December 27, 2024 of the Minister of Defense of Georgia Concerning Approval of the Rules and Procedures for Professional Advancement of Military Personnel
+- **Title (KA):** „სამხედრო მოსამსახურეთა წოდებრივი დაწინაურების წესისა და პროცედურების დამტკიცების შესახებ“ საქართველოს თავდაცვის მინისტრის 2024 წლის 27 დეკემბრის №101 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order №101 of December 27, 2024 of the Minister of Defense of Georgia Regarding the Approval of the Rules and Procedures for Professional Advancement of Military Personnel
+- **Topic (KA):** „სამხედრო მოსამსახურეთა წოდებრივი დაწინაურების წესისა და პროცედურების დამტკიცების შესახებ“ საქართველოს თავდაცვის მინისტრის 2024 წლის 27 დეკემბრის №101 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7058958
+- **Relevance:** 0 | pages: — | topic: Military personnel professional advancement rules | claude
+
+
+## 2026-12-03 16:01 UTC — doc 7059226
+
+- **Published:** Wed, 02 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Announcement by LLC "Index" Regarding the Appointment of an Auction (Owner: Elene Filauri M2182)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ელენე ფილაური M2182)
+- **Topic (EN):** Public Announcement by LLC "Index" Regarding the Appointment of an Auction (Owner: Elene Filauri M2182)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ელენე ფილაური M2182)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7059226
+- **Relevance:** 0 | pages: — | topic: Municipal property auction announcement | claude
+
+
+## 2026-12-03 16:01 UTC — doc 7059371
+
+- **Published:** Wed, 02 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 257 of August 29, 2019 of the Minister of Finance of Georgia Regarding the Approval of Instructions on the Movement and Processing of Goods in the Customs Territory of Georgia
+- **Title (KA):** „საქართველოს საბაჟო ტერიტორიაზე საქონლის გადაადგილებისა და გაფორმების შესახებ ინსტრუქციების დამტკიცების თაობაზე“ საქართველოს ფინანსთა მინისტრის 2019 წლის 29 აგვისტოს N257 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Order No. 257 of August 29, 2019 of the Minister of Finance of Georgia on the Approval of Instructions Regarding the Movement and Clearance of Goods in the Customs Territory of Georgia
+- **Topic (KA):** „საქართველოს საბაჟო ტერიტორიაზე საქონლის გადაადგილებისა და გაფორმების შესახებ ინსტრუქციების დამტკიცების თაობაზე“ საქართველოს ფინანსთა მინისტრის 2019 წლის 29 აგვისტოს N257 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7059371
+- **Relevance:** 1 | pages: — | topic: Customs procedures for goods movement and clearance | claude
+
+
+## 2026-12-03 16:02 UTC — doc 7059421
+
+- **Published:** Wed, 02 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Notice of LLC "Consulting Groups" Regarding the Appointment of an Auction (Owner: Mayavala Gelashvili No. 4164)
+- **Title (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: მაყვალა გელაშვილი №4164)
+- **Topic (EN):** LLC "Consulting Groups" Public Notice Regarding the Appointment of an Auction (Owner: Mayavala Gelashvili No. 4164)
+- **Topic (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: მაყვალა გელაშვილი №4164)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7059421
+- **Relevance:** 0 | pages: — | topic: Private property auction notice | claude
+
+
+## 2026-12-03 16:02 UTC — doc 7059444
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** On the Naming of an Unnamed Street Located in the Village of Baga in the Administrative Unit of Bazaleti of Dushetis Municipality
+- **Title (KA):** დუშეთის მუნიციპალიტეტის ბაზალეთის ადმინისტრაციული ერთეულის სოფელ ბაგაში მდებარე უსახელო ქუჩის სახელდების შესახებ
+- **Topic (EN):** Regarding the Naming of an Unnamed Street Located in the Village of Baga in the Administrative Unit of Bazaleti of the Municipality of Dusheti
+- **Topic (KA):** დუშეთის მუნიციპალიტეტის ბაზალეთის ადმინისტრაციული ერთეულის სოფელ ბაგაში მდებარე უსახელო ქუჩის სახელდების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7059444
+- **Relevance:** 0 | pages: — | topic: Municipal street naming in rural village | claude
+
+
+## 2026-12-03 16:02 UTC — doc 7059470
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** On the Naming of the Unnamed Alley on 9th Street Located in the Village of Aragvisspiri, Administrative Unit of Chonqadze, Municipality of Dushetia
+- **Title (KA):** დუშეთის მუნიციპალიტეტის ჭონქაძის ადმინისტრაციული ერთეულის სოფელ არაგვისპირში მდებარე მე-9 ქუჩის უსახელო ჩიხის სახელდების შესახებ
+- **Topic (EN):** On the Naming of the Unnamed Alley of 9th Street Located in the Village of Aragvispiri of the Chonkadze Administrative Unit of Dusheti Municipality
+- **Topic (KA):** დუშეთის მუნიციპალიტეტის ჭონქაძის ადმინისტრაციული ერთეულის სოფელ არაგვისპირში მდებარე მე-9 ქუჩის უსახელო ჩიხის სახელდების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7059470
+- **Relevance:** 0 | pages: — | topic: Municipal street naming in rural Georgia | claude
+
+
+## 2026-12-03 16:02 UTC — doc 7059493
+
+- **Published:** Fri, 27 Nov 2026 04:00:00 +04
+- **Title (EN):** On the Naming of an Unnamed Street Located in the Village of Chanadirtqari of the Administrative Unit of Bazaleti of Dusheti Municipality
+- **Title (KA):** დუშეთის მუნიციპალიტეტის ბაზალეთის ადმინისტრაციული ერთეულის სოფელ ჩანადირთკარში მდებარე უსახელო ქუჩის სახელდების შესახებ
+- **Topic (EN):** Regarding the Naming of an Unnamed Street Located in the Village of Chanadirtqari of the Administrative Unit of Bazaleti of Dusheti Municipality
+- **Topic (KA):** დუშეთის მუნიციპალიტეტის ბაზალეთის ადმინისტრაციული ერთეულის სოფელ ჩანადირთკარში მდებარე უსახელო ქუჩის სახელდების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7059493
+- **Relevance:** 0 | pages: — | topic: Municipal street naming in rural village | claude
+
+
+## 2026-12-03 16:02 UTC — doc 7059554
+
+- **Published:** Wed, 02 Dec 2026 04:00:00 +04
+- **Title (EN):** On amendments to the order №303 of May 23, 2011 of the Minister of Finance of Georgia regarding the approval of the regulation of the public legal entity – the Revenue Service
+- **Title (KA):** „საჯარო სამართლის იურიდიული პირის – შემოსავლების სამსახურის დებულების დამტკიცების შესახებ“ საქართველოს ფინანსთა მინისტრის 2011 წლის 23 მაისის №303 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order №303 of May 23, 2011 of the Minister of Finance of Georgia Regarding the Approval of the Statute of the Revenue Service, a Public Law Legal Entity
+- **Topic (KA):** „საჯარო სამართლის იურიდიული პირის – შემოსავლების სამსახურის დებულების დამტკიცების შესახებ“ საქართველოს ფინანსთა მინისტრის 2011 წლის 23 მაისის №303 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7059554
+- **Relevance:** 1 | pages: — | topic: Revenue Service internal statute amendments | claude
+
+
+## 2026-12-03 16:02 UTC — doc 7059609
+
+- **Published:** Wed, 02 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution N471 of December 26, 2025 of the Tetritskaro Municipality Council Regarding the Approval of the 2026 Budget of Tetritskaro Municipality
+- **Title (KA):** „თეთრიწყაროს მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ თეთრიწყაროს მუნიციპალიტეტის საკრებულოს 2025 წლის 26 დეკემბრის N471 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** Regarding Amendments to Resolution No. 471 of December 26, 2025 of the Tetritskaro Municipality Council on the Approval of the 2026 Budget of Tetritskaro Municipality
+- **Topic (KA):** „თეთრიწყაროს მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ თეთრიწყაროს მუნიციპალიტეტის საკრებულოს 2025 წლის 26 დეკემბრის N471 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7059609
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Tetritskaro | claude
+
+
+## 2026-12-03 16:02 UTC — doc 7059756
+
+- **Published:** Wed, 02 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Government of Georgia Resolution No. 378 of July 26, 2021 Regarding the Approval of the Technical Regulation − Management Plan for Protected Areas of Javakheti and the Poaching Prevention Reserve
+- **Title (KA):** „ტექნიკური რეგლამენტის − ჯავახეთის დაცული ტერიტორიებისა და თეთრობის აღკვეთილის მენეჯმენტის გეგმის დამტკიცების თაობაზე“ საქართველოს მთავრობის 2021 წლის 26 ივლისის №378 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Government of Georgia Decree No. 378 of July 26, 2021 Regarding the Approval of a Technical Regulation and Management Plan for Protected Areas of Javakheti and the Poaching Prevention Reserve
+- **Topic (KA):** „ტექნიკური რეგლამენტის − ჯავახეთის დაცული ტერიტორიებისა და თეთრობის აღკვეთილის მენეჯმენტის გეგმის დამტკიცების თაობაზე“ საქართველოს მთავრობის 2021 წლის 26 ივლისის №378 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7059756
+- **Relevance:** 0 | pages: — | topic: Protected area management plan amendments | claude
+
+
+## 2026-12-03 16:02 UTC — doc 7059781
+
+- **Published:** Wed, 02 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Action Plan for 2027-2028 of the Unified State Language Program (Strategy) for 2021-2030, Approved by the Decree №629 of the Government of Georgia dated December 30, 2021
+- **Title (KA):** საქართველოს მთავრობის 2021 წლის 30 დეკემბრის №629 დადგენილებით დამტკიცებული 2021 − 2030 წლების სახელმწიფო ენის ერთიანი პროგრამის (სტრატეგიის) 2027-2028 წლების სამოქმედო გეგმის დამტკიცების თაობაზე
+- **Topic (EN):** On the Approval of the Action Plan for 2027-2028 of the Unified State Language Program (Strategy) for 2021-2030, Approved by Resolution No. 629 of the Government of Georgia of December 30, 2021
+- **Topic (KA):** საქართველოს მთავრობის 2021 წლის 30 დეკემბრის №629 დადგენილებით დამტკიცებული 2021 − 2030 წლების სახელმწიფო ენის ერთიანი პროგრამის (სტრატეგიის) 2027-2028 წლების სამოქმედო გეგმის დამტკიცების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7059781
+- **Relevance:** 1 | pages: — | topic: Georgian language programme action plan 2027-2028 | claude
+
+
+## 2026-12-03 16:02 UTC — doc 7059888
+
+- **Published:** Thu, 03 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to the Order No. 1 of the Minister of Defence of Georgia dated January 15, 2018 on the Approval of Conditions for Remuneration of Employees of the Ministry of Defence of Georgia, Social Protection, and Material Security
+- **Title (KA):** „საქართველოს თავდაცვის სამინისტროს მოსამსახურეთა შრომის ანაზღაურების, სოციალური დაცვისა და მატერიალური უზრუნველყოფის პირობების დამტკიცების შესახებ“ საქართველოს თავდაცვის მინისტრის 2018 წლის 15 იანვრის №1 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order No. 1 of January 15, 2018 of the Minister of Defence of Georgia "On Approval of the Conditions for Remuneration of Employees of the Ministry of Defence of Georgia, Social Protection and Material Security"
+- **Topic (KA):** „საქართველოს თავდაცვის სამინისტროს მოსამსახურეთა შრომის ანაზღაურების, სოციალური დაცვისა და მატერიალური უზრუნველყოფის პირობების დამტკიცების შესახებ“ საქართველოს თავდაცვის მინისტრის 2018 წლის 15 იანვრის №1 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7059888
+- **Relevance:** 0 | pages: — | topic: Ministry of Defence internal salary rules | claude
+
+
+## 2026-12-03 16:02 UTC — doc 7060162
+
+- **Published:** Thu, 03 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 2-333 of June 13, 2025 of the Minister of Environment Protection and Agriculture of Georgia "On Approval of the Statute of the National Agency for Mineral Resources, a Legal Entity of Public Law"
+- **Title (KA):** „საჯარო სამართლის იურიდიული პირის – მინერალური რესურსების ეროვნული სააგენტოს დებულების დამტკიცების შესახებ“ საქართველოს გარემოს დაცვისა და სოფლის მეურნეობის მინისტრის 2025 წლის 13 ივნისის №2-333 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Order No. 2-333 of June 13, 2025 of the Minister of Environment Protection and Agriculture of Georgia "On Approval of the Regulations of the National Agency for Mineral Resources, a Legal Entity of Public Law"
+- **Topic (KA):** „საჯარო სამართლის იურიდიული პირის – მინერალური რესურსების ეროვნული სააგენტოს დებულების დამტკიცების შესახებ“ საქართველოს გარემოს დაცვისა და სოფლის მეურნეობის მინისტრის 2025 წლის 13 ივნისის №2-333 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7060162
+- **Relevance:** 0 | pages: — | topic: Internal statute amendments for mineral resources agency | claude
+
+
+## 2026-12-03 16:03 UTC — doc 7060275
+
+- **Published:** Thu, 03 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 189/04 of October 21, 2020 of the President of the National Bank of Georgia "On Approval of the Rules for Studying the Structure of Ownership and Control of a Client by an Accountable Person and for Identification and Verification of the Beneficial Owner"
+- **Title (KA):** „ანგარიშვალდებული პირის მიერ კლიენტის მფლობელობისა და კონტროლის სტრუქტურის შესწავლის და ბენეფიციარი მესაკუთრის იდენტიფიკაციისა და ვერიფიკაციის წესის დამტკიცების თაობაზე“ საქართველოს ეროვნული ბანკის პრეზიდენტის 2020 წლის 21 ოქტომბრის №189/04 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** Regarding amendments to the Order No. 189/04 of October 21, 2020 of the President of the National Bank of Georgia "On approval of the procedure for the accountable person to study the structure of the client's ownership and control and to identify and verify the beneficial owner"
+- **Topic (KA):** „ანგარიშვალდებული პირის მიერ კლიენტის მფლობელობისა და კონტროლის სტრუქტურის შესწავლის და ბენეფიციარი მესაკუთრის იდენტიფიკაციისა და ვერიფიკაციის წესის დამტკიცების თაობაზე“ საქართველოს ეროვნული ბანკის პრეზიდენტის 2020 წლის 21 ოქტომბრის №189/04 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7060275
+- **Relevance:** 2 | pages: banking-in-georgia,nbg-high-risk-jurisdictions-georgia | topic: NBG beneficial-owner identification rules for banks | claude
+
