@@ -17,6 +17,8 @@ const {
   jsonLd = [],
   translations = [],
   languageLabel = 'Language',
+  // 'page' on /<lang>/ask/: the page renders the full-screen chat itself.
+  assistant = 'widget',
 } = Astro.props;
 
 const siteUrl = Astro.site ? String(Astro.site) : 'https://relocation.ge';
@@ -124,7 +126,7 @@ const allLd = [organizationLd, websiteLd, ...jsonLd];
     <Footer />
     {/* Support widget temporarily disabled — re-enable by uncommenting. */}
     {/* <SupportChat /> */}
-    <AssistantChat lang={lang} />
+    {assistant !== 'page' && <AssistantChat lang={lang} />}
     <ConsentBanner />
   </body>
 </html>

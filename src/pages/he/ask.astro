@@ -1,0 +1,23 @@
+---
+// Full-screen AI assistant (hybrid with the floating widget: same conversation).
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import AssistantChat from '../../components/AssistantChat.astro';
+const translations = [{"code": "en", "native": "English", "href": "/en/ask/", "active": false}, {"code": "ru", "native": "Русский", "href": "/ru/ask/", "active": false}, {"code": "uk", "native": "Українська", "href": "/uk/ask/", "active": false}, {"code": "ka", "native": "ქართული", "href": "/ka/ask/", "active": false}, {"code": "de", "native": "Deutsch", "href": "/de/ask/", "active": false}, {"code": "fr", "native": "Français", "href": "/fr/ask/", "active": false}, {"code": "he", "native": "עברית", "href": "/he/ask/", "active": true}];
+---
+<BaseLayout title={"עוזר AI למעבר לגאורגיה"} description={"עוזר AI חינמי למעבר לגאורגיה: ויזות, היתרי שהייה, הזכות לעבוד, מיסים, רישום עוסק ובנקים. תשובות מתוך המדריכים של relocation.ge, עם מקורות."} lang="he" dir="rtl" translations={translations} assistant="page">
+  <main id="main" class="ask-page">
+    <div class="ask-intro">
+      <h1>שאלו את ה-AI על מעבר לגאורגיה</h1>
+      <p>ויזות, שהייה, עבודה, מיסים, עוסק ובנקים — תשובות מהמדריכים שלנו, עם מקורות.</p>
+    </div>
+    <AssistantChat lang="he" mode="page" />
+  </main>
+</BaseLayout>
+
+<style>
+  .ask-page { padding: 16px 0 24px; }
+  .ask-intro { max-width: 860px; margin: 0 auto 12px; padding: 0 16px; }
+  .ask-intro h1 { font-size: calc(26px * var(--fs, 1)); margin: 0 0 4px; }
+  .ask-intro p { margin: 0; color: var(--grey-1, #505a5f); font-size: calc(16px * var(--fs, 1)); }
+  @media (max-width: 520px) { .ask-intro h1 { font-size: calc(21px * var(--fs, 1)); } .ask-intro p { display: none; } }
+</style>

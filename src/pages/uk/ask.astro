@@ -1,0 +1,23 @@
+---
+// Full-screen AI assistant (hybrid with the floating widget: same conversation).
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import AssistantChat from '../../components/AssistantChat.astro';
+const translations = [{"code": "en", "native": "English", "href": "/en/ask/", "active": false}, {"code": "ru", "native": "Русский", "href": "/ru/ask/", "active": false}, {"code": "uk", "native": "Українська", "href": "/uk/ask/", "active": true}, {"code": "ka", "native": "ქართული", "href": "/ka/ask/", "active": false}, {"code": "de", "native": "Deutsch", "href": "/de/ask/", "active": false}, {"code": "fr", "native": "Français", "href": "/fr/ask/", "active": false}, {"code": "he", "native": "עברית", "href": "/he/ask/", "active": false}];
+---
+<BaseLayout title={"AI-помічник з переїзду до Грузії"} description={"Безкоштовний AI-помічник з переїзду до Грузії: візи, посвідка на проживання, право на роботу, податки, реєстрація ФОП і банки. Відповіді за матеріалами relocation.ge з джерелами."} lang="uk" dir="ltr" translations={translations} assistant="page">
+  <main id="main" class="ask-page">
+    <div class="ask-intro">
+      <h1>Запитайте AI про переїзд до Грузії</h1>
+      <p>Візи, посвідка, робота, податки, ФОП і банки — відповіді за матеріалами сайту з джерелами.</p>
+    </div>
+    <AssistantChat lang="uk" mode="page" />
+  </main>
+</BaseLayout>
+
+<style>
+  .ask-page { padding: 16px 0 24px; }
+  .ask-intro { max-width: 860px; margin: 0 auto 12px; padding: 0 16px; }
+  .ask-intro h1 { font-size: calc(26px * var(--fs, 1)); margin: 0 0 4px; }
+  .ask-intro p { margin: 0; color: var(--grey-1, #505a5f); font-size: calc(16px * var(--fs, 1)); }
+  @media (max-width: 520px) { .ask-intro h1 { font-size: calc(21px * var(--fs, 1)); } .ask-intro p { display: none; } }
+</style>
