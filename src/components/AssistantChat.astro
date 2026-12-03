@@ -18,7 +18,8 @@ const T: Record<string, Record<string, string>> = {
   en: {
     launch: 'Ask AI', title: 'Relocation.ge assistant',
     hello: "Hi! Ask me about visas, residence permits, the right to work, taxes, IE registration or banking in Georgia. I answer from this site's guides, with links to the sources.",
-    placeholder: 'Type your question…', send: 'Send', thinking: 'Looking through the guides…',
+    exLabel: 'The more details, the more precise the answer. For example:', example: 'I\'m a Russian citizen and have lived in Tbilisi for 8 months. I work remotely for a company in Germany and get paid in euros. Do I need to register as an Individual Entrepreneur, what tax will I pay, and do I become a Georgian tax resident?', exUse: 'Use as a template',
+    placeholder: 'Type your question…', send: 'Send', thinking: 'Reading the legislation and preparing an answer',
     human: 'Talk to a person', humanHint: 'Our team can help with this:',
     sources: 'Sources', error: 'Something went wrong. Please try again or contact us directly.',
     limited: 'Too many messages — please wait a minute.', close: 'Close', reset: 'New chat',
@@ -28,7 +29,8 @@ const T: Record<string, Record<string, string>> = {
   ru: {
     launch: 'Спросить AI', title: 'Ассистент Relocation.ge',
     hello: 'Здравствуйте! Спросите о визах, ВНЖ, праве на работу, налогах, регистрации ИП или банках в Грузии. Отвечаю по материалам сайта со ссылками на источники.',
-    placeholder: 'Ваш вопрос…', send: 'Отправить', thinking: 'Ищу в материалах сайта…',
+    exLabel: 'Чем подробнее вопрос, тем точнее ответ. Например:', example: 'Я гражданин России, живу в Тбилиси 8 месяцев. Работаю удалённо на компанию из Германии, получаю оплату в евро. Нужно ли мне регистрировать ИП, какой налог я буду платить и становлюсь ли я налоговым резидентом Грузии?', exUse: 'Взять за основу',
+    placeholder: 'Ваш вопрос…', send: 'Отправить', thinking: 'Читаю законодательство и готовлю ответ',
     human: 'Связаться с человеком', humanHint: 'С этим поможет наша команда:',
     sources: 'Источники', error: 'Что-то пошло не так. Попробуйте ещё раз или напишите нам напрямую.',
     limited: 'Слишком много сообщений — подождите минуту.', close: 'Закрыть', reset: 'Новый чат',
@@ -38,7 +40,8 @@ const T: Record<string, Record<string, string>> = {
   uk: {
     launch: 'Запитати AI', title: 'Асистент Relocation.ge',
     hello: 'Вітаю! Запитайте про візи, посвідку на проживання, право на роботу, податки, реєстрацію ФОП (IE) чи банки в Грузії. Відповідаю за матеріалами сайту з посиланнями на джерела.',
-    placeholder: 'Ваше питання…', send: 'Надіслати', thinking: 'Шукаю в матеріалах сайту…',
+    exLabel: 'Що детальніше питання, то точніша відповідь. Наприклад:', example: 'Я громадянин України, живу в Тбілісі 8 місяців. Працюю віддалено на компанію з Німеччини, отримую оплату в євро. Чи потрібно мені реєструвати ФОП (IE), який податок я платитиму і чи стаю я податковим резидентом Грузії?', exUse: 'Взяти за основу',
+    placeholder: 'Ваше питання…', send: 'Надіслати', thinking: 'Читаю законодавство і готую відповідь',
     human: 'Звʼязатися з людиною', humanHint: 'З цим допоможе наша команда:',
     sources: 'Джерела', error: 'Щось пішло не так. Спробуйте ще раз або напишіть нам напряму.',
     limited: 'Забагато повідомлень — зачекайте хвилину.', close: 'Закрити', reset: 'Новий чат',
@@ -48,7 +51,8 @@ const T: Record<string, Record<string, string>> = {
   ka: {
     launch: 'ჰკითხეთ AI-ს', title: 'Relocation.ge ასისტენტი',
     hello: 'გამარჯობა! მკითხეთ ვიზების, ბინადრობის ნებართვის, მუშაობის უფლების, გადასახადების, ინდმეწარმის რეგისტრაციის ან ბანკების შესახებ. ვპასუხობ საიტის მასალებით, წყაროების ბმულებით.',
-    placeholder: 'თქვენი კითხვა…', send: 'გაგზავნა', thinking: 'ვეძებ საიტის მასალებში…',
+    exLabel: 'რაც უფრო დეტალურია კითხვა, მით უფრო ზუსტია პასუხი. მაგალითად:', example: 'უცხოელი ვარ და თბილისში 8 თვეა ვცხოვრობ. დისტანციურად ვმუშაობ გერმანულ კომპანიაში და ხელფასს ევროში ვიღებ. მჭირდება თუ არა ინდმეწარმედ რეგისტრაცია, რა გადასახადს გადავიხდი და ვხდები თუ არა საქართველოს საგადასახადო რეზიდენტი?', exUse: 'შაბლონად გამოყენება',
+    placeholder: 'თქვენი კითხვა…', send: 'გაგზავნა', thinking: 'ვკითხულობ კანონმდებლობას და ვამზადებ პასუხს',
     human: 'დაუკავშირდით ადამიანს', humanHint: 'ამაში ჩვენი გუნდი დაგეხმარებათ:',
     sources: 'წყაროები', error: 'რაღაც შეცდომა მოხდა. სცადეთ ხელახლა ან მოგვწერეთ პირდაპირ.',
     limited: 'ძალიან ბევრი შეტყობინება — დაელოდეთ ერთ წუთს.', close: 'დახურვა', reset: 'ახალი ჩატი',
@@ -58,7 +62,8 @@ const T: Record<string, Record<string, string>> = {
   de: {
     launch: 'KI fragen', title: 'Relocation.ge-Assistent',
     hello: 'Hallo! Fragen Sie mich zu Visa, Aufenthaltstiteln, Arbeitserlaubnis, Steuern, Einzelunternehmer-Registrierung oder Banken in Georgien. Ich antworte aus den Leitfäden dieser Website, mit Quellenlinks.',
-    placeholder: 'Ihre Frage…', send: 'Senden', thinking: 'Ich durchsuche die Leitfäden…',
+    exLabel: 'Je genauer die Frage, desto präziser die Antwort. Zum Beispiel:', example: 'Ich bin deutscher Staatsbürger und lebe seit 8 Monaten in Tiflis. Ich arbeite remote für eine Firma in Deutschland und werde in Euro bezahlt. Muss ich mich als Einzelunternehmer registrieren, welche Steuer zahle ich und werde ich in Georgien steuerlich ansässig?', exUse: 'Als Vorlage nutzen',
+    placeholder: 'Ihre Frage…', send: 'Senden', thinking: 'Ich lese die Gesetzgebung und bereite eine Antwort vor',
     human: 'Mit einem Menschen sprechen', humanHint: 'Dabei hilft Ihnen unser Team:',
     sources: 'Quellen', error: 'Etwas ist schiefgelaufen. Bitte erneut versuchen oder uns direkt schreiben.',
     limited: 'Zu viele Nachrichten — bitte eine Minute warten.', close: 'Schließen', reset: 'Neuer Chat',
@@ -68,7 +73,8 @@ const T: Record<string, Record<string, string>> = {
   fr: {
     launch: 'Demander à l’IA', title: 'Assistant Relocation.ge',
     hello: "Bonjour ! Posez-moi vos questions sur les visas, les titres de séjour, le droit de travailler, les impôts, l'enregistrement d'entrepreneur individuel ou les banques en Géorgie. Je réponds à partir des guides du site, avec les sources.",
-    placeholder: 'Votre question…', send: 'Envoyer', thinking: 'Je consulte les guides…',
+    exLabel: 'Plus la question est détaillée, plus la réponse est précise. Par exemple :', example: 'Je suis citoyen français et je vis à Tbilissi depuis 8 mois. Je travaille à distance pour une entreprise allemande et je suis payé en euros. Dois-je m\'enregistrer comme entrepreneur individuel, quel impôt vais-je payer et deviens-je résident fiscal en Géorgie ?', exUse: 'Utiliser comme modèle',
+    placeholder: 'Votre question…', send: 'Envoyer', thinking: 'Je lis la législation et prépare une réponse',
     human: 'Parler à une personne', humanHint: 'Notre équipe peut vous aider :',
     sources: 'Sources', error: 'Une erreur est survenue. Réessayez ou écrivez-nous directement.',
     limited: 'Trop de messages — patientez une minute.', close: 'Fermer', reset: 'Nouveau chat',
@@ -78,7 +84,8 @@ const T: Record<string, Record<string, string>> = {
   he: {
     launch: 'שאלו את ה-AI', title: 'העוזר של Relocation.ge',
     hello: 'שלום! שאלו אותי על ויזות, היתרי שהייה, הזכות לעבוד, מיסים, רישום עוסק או בנקים בגאורגיה. אני עונה מתוך המדריכים באתר, עם קישורים למקורות.',
-    placeholder: 'השאלה שלכם…', send: 'שליחה', thinking: 'מחפש במדריכים…',
+    exLabel: 'ככל שהשאלה מפורטת יותר, התשובה מדויקת יותר. לדוגמה:', example: 'אני אזרח ישראלי וגר בטביליסי כבר 8 חודשים. אני עובד מרחוק עבור חברה מגרמניה ומקבל תשלום ביורו. האם עליי לרשום עוסק (IE), איזה מס אשלם והאם אני הופך לתושב מס בגאורגיה?', exUse: 'להשתמש כתבנית',
+    placeholder: 'השאלה שלכם…', send: 'שליחה', thinking: 'קורא את החקיקה ומכין תשובה',
     human: 'דברו עם אדם', humanHint: 'הצוות שלנו יכול לעזור בזה:',
     sources: 'מקורות', error: 'משהו השתבש. נסו שוב או כתבו לנו ישירות.',
     limited: 'יותר מדי הודעות — המתינו דקה.', close: 'סגירה', reset: 'צ׳אט חדש',
@@ -193,6 +200,13 @@ const cfg = { lang: T[lang] ? lang : 'en', t, h, countries: COUNTRIES };
   }
   function suggestions() {
     var box = document.createElement('div'); box.className = 'ra-suggest';
+    // An example of a detailed question, so visitors see what to ask. Tapping it
+    // puts it in the input to edit (it is not sent).
+    var ex = document.createElement('div'); ex.className = 'ra-example';
+    ex.innerHTML = '<p>' + esc(t.exLabel) + '</p><blockquote>' + esc(t.example) + '</blockquote>';
+    var use = document.createElement('button'); use.type = 'button'; use.className = 'ra-link'; use.textContent = t.exUse;
+    use.addEventListener('click', function () { input.value = t.example; autosize(); input.focus(); input.setSelectionRange(input.value.length, input.value.length); });
+    ex.appendChild(use); box.appendChild(ex);
     [t.s1, t.s2, t.s3].forEach(function (q) {
       var b = document.createElement('button'); b.type = 'button'; b.textContent = q;
       b.addEventListener('click', function () { ask(q); });
@@ -232,13 +246,20 @@ const cfg = { lang: T[lang] ? lang : 'en', t, h, countries: COUNTRIES };
     var sug = log.querySelector('.ra-suggest'); if (sug) sug.remove();
     state.messages.push({ role: 'user', content: text }); save();
     var mine = bubble({ role: 'user', content: text });
-    var wait = bubble({ role: 'assistant', content: t.thinking }); wait.classList.add('ra-wait');
+    // Typing dots until the first words arrive; a short status while pages are read.
+    var wait = document.createElement('div'); wait.className = 'ra-msg ra-assistant ra-wait';
+    wait.innerHTML = '<span class="ra-dots" aria-label="' + esc(t.thinking) + '"><i></i><i></i><i></i></span><span class="ra-status"></span>';
+    log.appendChild(wait);
     log.scrollTop = log.scrollHeight;
     track('assistant_message', { count: state.messages.filter(function (m) { return m.role === 'user'; }).length });
-    var reply;
+    var reply, acc = '';
+    function paint() {
+      wait.classList.remove('ra-wait'); wait.innerHTML = md(acc);
+      if (log.scrollHeight - log.scrollTop - log.clientHeight < 120) log.scrollTop = log.scrollHeight;
+    }
     try {
       var res = await fetch('/api/chat', {
-        method: 'POST', headers: { 'content-type': 'application/json' },
+        method: 'POST', headers: { 'content-type': 'application/json', 'accept': 'text/event-stream' },
         body: JSON.stringify({
           lang: cfg.lang, page: location.pathname,
           // Only the AI conversation: no team messages, notices or texts sent to the team.
@@ -246,9 +267,30 @@ const cfg = { lang: T[lang] ? lang : 'en', t, h, countries: COUNTRIES };
             .map(function (m) { return { role: m.role, content: m.content }; }),
         }),
       });
-      var data = await res.json().catch(function () { return {}; });
-      if (res.ok && data.reply) reply = { role: 'assistant', content: data.reply, sources: data.sources || [], handoff: data.handoff || null };
-      else reply = { role: 'assistant', content: res.status === 429 ? t.limited : t.error, error: true };
+      if (res.ok && (res.headers.get('content-type') || '').indexOf('text/event-stream') === 0 && res.body) {
+        var rd = res.body.getReader(), dec = new TextDecoder(), buf = '', fin = null;
+        while (!fin) {
+          var chunk = await rd.read(); if (chunk.done) break;
+          buf += dec.decode(chunk.value, { stream: true });
+          var k;
+          while ((k = buf.indexOf('\n\n')) >= 0) {
+            var block = buf.slice(0, k); buf = buf.slice(k + 2);
+            var ev = (block.match(/^event: (.*)$/m) || [])[1], dl = (block.match(/^data: (.*)$/m) || [])[1];
+            var d = {}; try { d = JSON.parse(dl || '{}'); } catch (e) {}
+            if (ev === 'text') { acc += d.t || ''; paint(); }
+            else if (ev === 'reset') { acc = d.keep || ''; if (acc) paint(); else { wait.classList.add('ra-wait'); wait.innerHTML = '<span class="ra-dots"><i></i><i></i><i></i></span><span class="ra-status"></span>'; } }
+            else if (ev === 'status') { var st = wait.querySelector('.ra-status'); if (st) st.textContent = t.thinking + '…'; }
+            else if (ev === 'done') { fin = d; }
+            else if (ev === 'error') { fin = { error: d.error || 'upstream' }; }
+          }
+        }
+        if (fin && fin.reply) reply = { role: 'assistant', content: fin.reply, sources: fin.sources || [], handoff: fin.handoff || null };
+        else reply = { role: 'assistant', content: t.error, error: true };
+      } else {
+        var data = await res.json().catch(function () { return {}; });
+        if (res.ok && data.reply) reply = { role: 'assistant', content: data.reply, sources: data.sources || [], handoff: data.handoff || null };
+        else reply = { role: 'assistant', content: res.status === 429 ? t.limited : t.error, error: true };
+      }
     } catch (e) { reply = { role: 'assistant', content: t.error, error: true }; }
     wait.remove();
     if (reply.error) { state.messages.pop(); mine.remove(); input.value = text; autosize(); } else { state.messages.push(reply); }
@@ -498,8 +540,17 @@ const cfg = { lang: T[lang] ? lang : 'en', t, h, countries: COUNTRIES };
   .ra-msg ul { margin: 4px 0 6px; padding-inline-start: 20px; }
   .ra-assistant { background: var(--grey-3, #f3f2f1); align-self: flex-start; }
   .ra-user { background: var(--blue, #1d70b8); color: #fff; align-self: flex-end; white-space: pre-wrap; }
-  .ra-wait { opacity: .7; font-style: italic; }
+  .ra-wait { display: inline-flex; align-items: center; gap: 8px; color: var(--grey-1, #505a5f); font-size: 14px; }
+  .ra-dots { display: inline-flex; gap: 4px; padding: 4px 0; }
+  .ra-dots i { width: 7px; height: 7px; border-radius: 50%; background: currentColor; opacity: .35; animation: ra-blink 1.2s infinite ease-in-out; }
+  .ra-dots i:nth-child(2) { animation-delay: .2s; } .ra-dots i:nth-child(3) { animation-delay: .4s; }
+  @keyframes ra-blink { 0%, 80%, 100% { opacity: .25; transform: translateY(0); } 40% { opacity: .9; transform: translateY(-3px); } }
+  @media (prefers-reduced-motion: reduce) { .ra-dots i { animation: none; opacity: .6; } }
   .ra-sources { margin-top: 8px; font-size: 13px; color: var(--grey-1, #505a5f); }
+  .ra-example { background: var(--grey-3, #f3f2f1); border-radius: 10px; padding: 10px 12px; font-size: 14px; align-self: stretch; }
+  .ra-example p { margin: 0 0 6px; color: var(--grey-1, #505a5f); }
+  .ra-example blockquote { margin: 0 0 4px; padding-inline-start: 10px; border-inline-start: 3px solid var(--red, #d4351c); font-style: italic; color: var(--black, #0b0c0c); }
+  html[data-theme="dark"] .ra-example { background: #1b1f22; } html[data-theme="dark"] .ra-example blockquote { color: #e9ebed; }
   .ra-suggest { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
   .ra-suggest button { text-align: start; background: #fff; border: 1px solid var(--blue, #1d70b8); color: var(--blue, #1d70b8);
     border-radius: 999px; padding: 6px 12px; font: 14px/1.3 var(--font-sans, sans-serif); cursor: pointer; }

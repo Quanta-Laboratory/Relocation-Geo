@@ -175,48 +175,136 @@ export async function handleChat(request: Request, env: AssistantEnv): Promise<R
 
   const system = [{ type: "text", text: systemPrompt(cat, lang, page), cache_control: { type: "ephemeral" } }];
   const messages: Msg[] = history.map((m) => ({ role: m.role, content: m.content }));
+  const ctx = { env, origin, lang, known, system, messages };
+
+  // Streaming (the widget asks for it): text appears as Claude writes it, with
+  // status events while pages are being read. Otherwise one JSON reply.
+  if ((request.headers.get("accept") || "").includes("text/event-stream")) {
+    const { readable, writable } = new TransformStream();
+    const w = writable.getWriter();
+    const enc = new TextEncoder();
+    const send = (event: string, data: unknown) => w.write(enc.encode(`event: ${event}\ndata: ${JSON.stringify(data)}\n\n`)).catch(() => {});
+    (async () => {
+      try {
+        const r = await runTurn(ctx, send);
+        if ("error" in r) await send("error", r);
+        else await send("done", r);
+      } catch (e) {
+        console.error("assistant stream failed", e);
+        await record(env, lang, ["error"]);
+        await send("error", { error: "upstream" });
+      } finally {
+        await w.close().catch(() => {});
+      }
+    })();
+    return new Response(readable, { headers: { "content-type": "text/event-stream; charset=utf-8", "cache-control": "no-store", "x-accel-buffering": "no" } });
+  }
+
+  const r = await runTurn(ctx, () => {});
+  if ("error" in r) return json(r, 502);
+  return json(r);
+}
+
+type Emit = (event: string, data: unknown) => unknown;
+type TurnCtx = { env: AssistantEnv; origin: string; lang: string; known: Map<string, any>; system: unknown; messages: Msg[] };
+
+/** One Anthropic call with stream: true. Text deltas go to onText as they arrive. */
+async function streamCall(env: AssistantEnv, body: Record<string, unknown>, onText: (t: string) => void):
+  Promise<{ ok: false; status: number } | { ok: true; blocks: any[]; stop: string; usage: any }> {
+  const res = await fetch(`${(env as any).ASSISTANT_LLM_API || "https://api.anthropic.com"}/v1/messages`, { // override: local tests only
+    method: "POST",
+    headers: { "x-api-key": env.ANTHROPIC_API_KEY!, "anthropic-version": "2023-06-01", "content-type": "application/json" },
+    body: JSON.stringify({ ...body, stream: true }),
+  });
+  if (!res.ok || !res.body) return { ok: false, status: res.status };
+  const blocks: any[] = [];
+  const usage: any = {};
+  let stop = "";
+  const reader = res.body.pipeThrough(new TextDecoderStream()).getReader();
+  let buf = "";
+  for (;;) {
+    const { value, done } = await reader.read();
+    if (done) break;
+    buf += value;
+    let i;
+    while ((i = buf.indexOf("\n\n")) >= 0) {
+      const chunk = buf.slice(0, i); buf = buf.slice(i + 2);
+      const line = chunk.split("\n").find((l) => l.startsWith("data: "));
+      if (!line) continue;
+      let ev: any; try { ev = JSON.parse(line.slice(6)); } catch { continue; }
+      if (ev.type === "message_start") Object.assign(usage, ev.message?.usage || {});
+      else if (ev.type === "content_block_start") blocks[ev.index] = ev.content_block.type === "tool_use" ? { ...ev.content_block, _json: "" } : { ...ev.content_block };
+      else if (ev.type === "content_block_delta") {
+        const b = blocks[ev.index];
+        if (ev.delta.type === "text_delta") { b.text = (b.text || "") + ev.delta.text; onText(ev.delta.text); }
+        else if (ev.delta.type === "input_json_delta") b._json += ev.delta.partial_json;
+      } else if (ev.type === "content_block_stop") {
+        const b = blocks[ev.index];
+        if (b?.type === "tool_use") { try { b.input = b._json ? JSON.parse(b._json) : {}; } catch { b.input = {}; } delete b._json; }
+      } else if (ev.type === "message_delta") {
+        stop = ev.delta?.stop_reason || stop;
+        if (ev.usage) Object.assign(usage, ev.usage);
+      } else if (ev.type === "error") {
+        return { ok: false, status: 529 };
+      }
+    }
+  }
+  return { ok: true, blocks: blocks.filter(Boolean), stop, usage };
+}
+
+/**
+ * The tool loop. Text Claude writes in a round that ends up calling get_page is
+ * a preamble ("let me check…"): it is held back (first ~160 chars) and dropped;
+ * if it was already shown, the widget gets a "reset". Text next to
+ * offer_human_help is the real answer and is kept.
+ */
+async function runTurn(ctx: TurnCtx, emit: Emit): Promise<{ error: string; status?: number } | { reply: string; sources: any[]; handoff: any }> {
+  const { env, origin, lang, known, system, messages } = ctx;
   const sources = new Map<string, string>();
   let handoff: { topic: string } | null = null;
-  let reply = ""; // text kept across rounds (see below)
+  let reply = ""; // text kept across rounds
 
   for (let round = 0; round < MAX_ROUNDS; round++) {
-    const res = await fetch("https://api.anthropic.com/v1/messages", {
-      method: "POST",
-      headers: {
-        "x-api-key": env.ANTHROPIC_API_KEY,
-        "anthropic-version": "2023-06-01",
-        "content-type": "application/json",
-      },
-      body: JSON.stringify({
-        model: MODEL,
-        max_tokens: MAX_TOKENS,
-        system,
-        tools: TOOLS,
-        // Last round: force a text answer from what was already fetched.
-        ...(round === MAX_ROUNDS - 1 ? { tool_choice: { type: "none" } } : {}),
-        messages,
-      }),
-    });
-    if (!res.ok) {
-      console.error(`assistant: Anthropic API ${res.status}`);
-      // Status only (no body): lets us tell a bad key (401) from no credit (400/403) or overload (529).
+    let held = "", shown = false;
+    const onText = (t: string) => {
+      if (shown) { emit("text", { t }); return; }
+      held += t;
+      if (held.length > 160) { shown = true; emit("text", { t: held }); }
+    };
+    const r = await streamCall(env, {
+      model: MODEL,
+      max_tokens: MAX_TOKENS,
+      system,
+      tools: TOOLS,
+      // Last round: force a text answer from what was already fetched.
+      ...(round === MAX_ROUNDS - 1 ? { tool_choice: { type: "none" } } : {}),
+      messages,
+    }, onText);
+    if (!r.ok) {
+      console.error(`assistant: Anthropic API ${r.status}`);
       await record(env, lang, ["error"]);
-      return json({ error: "upstream", status: res.status }, 502);
+      return { error: "upstream", status: r.status };
     }
-    const data: any = await res.json();
-    await recordUsage(env, "assistant", MODEL, data.usage);
-    const blocks: any[] = data.content || [];
-    const text = blocks.filter((b) => b.type === "text").map((b) => b.text).join("");
-    const calls = blocks.filter((b) => b.type === "tool_use");
-    if (data.stop_reason !== "tool_use" || !calls.length) {
+    await recordUsage(env, "assistant", MODEL, r.usage);
+    const text = r.blocks.filter((b) => b.type === "text").map((b) => b.text || "").join("");
+    const calls = r.blocks.filter((b) => b.type === "tool_use");
+    if (r.stop !== "tool_use" || !calls.length) {
+      if (!shown && held) emit("text", { t: held }); // short final answer: flush
       reply += text;
       break;
     }
-    // Text next to get_page calls is a preamble ("let me check…") — drop it.
-    // Text next to offer_human_help is usually the actual answer — keep it.
-    if (calls.some((c) => c.name === "offer_human_help")) reply += text + "\n\n";
+    if (calls.some((c) => c.name === "offer_human_help")) {
+      if (!shown && held) emit("text", { t: held });
+      reply += text + "\n\n";
+      emit("text", { t: "\n\n" });
+    } else if (shown) {
+      emit("reset", { keep: reply }); // a preamble was already on screen
+    }
 
-    messages.push({ role: "assistant", content: blocks });
+    const pages = calls.filter((c) => c.name === "get_page").map((c) => known.get(String(c.input?.slug || ""))?.title).filter(Boolean);
+    if (pages.length) emit("status", { reading: pages });
+
+    messages.push({ role: "assistant", content: r.blocks });
     const results = [];
     for (const c of calls) {
       let out = "";
@@ -226,9 +314,9 @@ export async function handleChat(request: Request, env: AssistantEnv): Promise<R
         if (!meta) {
           out = `No page with slug "${slug}". Use a slug from the catalogue.`;
         } else {
-          const r = await asset(env, origin, `/kb/${slug}.txt`);
-          out = r.ok ? (await r.text()).slice(0, MAX_PAGE_CHARS) : "Page unavailable.";
-          if (r.ok) sources.set(slug, meta.title);
+          const res = await asset(env, origin, `/kb/${slug}.txt`);
+          out = res.ok ? (await res.text()).slice(0, MAX_PAGE_CHARS) : "Page unavailable.";
+          if (res.ok) sources.set(slug, meta.title);
         }
       } else if (c.name === "offer_human_help") {
         handoff = { topic: String(c.input?.topic || "").slice(0, 160) };
@@ -242,13 +330,13 @@ export async function handleChat(request: Request, env: AssistantEnv): Promise<R
   }
 
   reply = reply.trim();
-  if (!reply) { await record(env, lang, ["error"]); return json({ error: "empty" }, 502); }
-  return json({
+  if (!reply) { await record(env, lang, ["error"]); return { error: "empty" }; }
+  return {
     reply,
     sources: [...sources].map(([slug, title]) => {
       const loc = lang === "ru" && known.get(slug)?.ru ? "ru" : "en";
       return { title, url: `https://relocation.ge/${loc}/${slug}/`, slug };
     }),
     handoff,
-  });
+  };
 }
