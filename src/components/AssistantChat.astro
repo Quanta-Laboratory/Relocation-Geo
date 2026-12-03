@@ -18,6 +18,7 @@ const T: Record<string, Record<string, string>> = {
   en: {
     launch: 'Ask AI', title: 'Relocation.ge assistant',
     hello: "Hi! Ask me about visas, residence permits, the right to work, taxes, IE registration or banking in Georgia. I answer from this site's guides, with links to the sources.",
+    barTitle: 'Questions about moving to Georgia?', barSub: 'AI answers in seconds · free · 24/7',
     exLabel: 'The more details, the more precise the answer. For example:', example: 'I\'m a Russian citizen and have lived in Tbilisi for 8 months. I work remotely for a company in Germany and get paid in euros. Do I need to register as an Individual Entrepreneur, what tax will I pay, and do I become a Georgian tax resident?', exUse: 'Use as a template',
     placeholder: 'Type your question…', send: 'Send', thinking: 'Reading the legislation and preparing an answer',
     human: 'Talk to a person', humanHint: 'Our team can help with this:',
@@ -29,6 +30,7 @@ const T: Record<string, Record<string, string>> = {
   ru: {
     launch: 'Спросить AI', title: 'Ассистент Relocation.ge',
     hello: 'Здравствуйте! Спросите о визах, ВНЖ, праве на работу, налогах, регистрации ИП или банках в Грузии. Отвечаю по материалам сайта со ссылками на источники.',
+    barTitle: 'Вопрос о переезде в Грузию?', barSub: 'AI ответит за секунды · бесплатно · 24/7',
     exLabel: 'Чем подробнее вопрос, тем точнее ответ. Например:', example: 'Я гражданин России, живу в Тбилиси 8 месяцев. Работаю удалённо на компанию из Германии, получаю оплату в евро. Нужно ли мне регистрировать ИП, какой налог я буду платить и становлюсь ли я налоговым резидентом Грузии?', exUse: 'Взять за основу',
     placeholder: 'Ваш вопрос…', send: 'Отправить', thinking: 'Читаю законодательство и готовлю ответ',
     human: 'Связаться с человеком', humanHint: 'С этим поможет наша команда:',
@@ -40,6 +42,7 @@ const T: Record<string, Record<string, string>> = {
   uk: {
     launch: 'Запитати AI', title: 'Асистент Relocation.ge',
     hello: 'Вітаю! Запитайте про візи, посвідку на проживання, право на роботу, податки, реєстрацію ФОП (IE) чи банки в Грузії. Відповідаю за матеріалами сайту з посиланнями на джерела.',
+    barTitle: 'Питання про переїзд до Грузії?', barSub: 'AI відповість за секунди · безкоштовно · 24/7',
     exLabel: 'Що детальніше питання, то точніша відповідь. Наприклад:', example: 'Я громадянин України, живу в Тбілісі 8 місяців. Працюю віддалено на компанію з Німеччини, отримую оплату в євро. Чи потрібно мені реєструвати ФОП (IE), який податок я платитиму і чи стаю я податковим резидентом Грузії?', exUse: 'Взяти за основу',
     placeholder: 'Ваше питання…', send: 'Надіслати', thinking: 'Читаю законодавство і готую відповідь',
     human: 'Звʼязатися з людиною', humanHint: 'З цим допоможе наша команда:',
@@ -51,6 +54,7 @@ const T: Record<string, Record<string, string>> = {
   ka: {
     launch: 'ჰკითხეთ AI-ს', title: 'Relocation.ge ასისტენტი',
     hello: 'გამარჯობა! მკითხეთ ვიზების, ბინადრობის ნებართვის, მუშაობის უფლების, გადასახადების, ინდმეწარმის რეგისტრაციის ან ბანკების შესახებ. ვპასუხობ საიტის მასალებით, წყაროების ბმულებით.',
+    barTitle: 'კითხვა საქართველოში გადმოსვლაზე?', barSub: 'AI გიპასუხებთ წამებში · უფასოდ · 24/7',
     exLabel: 'რაც უფრო დეტალურია კითხვა, მით უფრო ზუსტია პასუხი. მაგალითად:', example: 'უცხოელი ვარ და თბილისში 8 თვეა ვცხოვრობ. დისტანციურად ვმუშაობ გერმანულ კომპანიაში და ხელფასს ევროში ვიღებ. მჭირდება თუ არა ინდმეწარმედ რეგისტრაცია, რა გადასახადს გადავიხდი და ვხდები თუ არა საქართველოს საგადასახადო რეზიდენტი?', exUse: 'შაბლონად გამოყენება',
     placeholder: 'თქვენი კითხვა…', send: 'გაგზავნა', thinking: 'ვკითხულობ კანონმდებლობას და ვამზადებ პასუხს',
     human: 'დაუკავშირდით ადამიანს', humanHint: 'ამაში ჩვენი გუნდი დაგეხმარებათ:',
@@ -62,6 +66,7 @@ const T: Record<string, Record<string, string>> = {
   de: {
     launch: 'KI fragen', title: 'Relocation.ge-Assistent',
     hello: 'Hallo! Fragen Sie mich zu Visa, Aufenthaltstiteln, Arbeitserlaubnis, Steuern, Einzelunternehmer-Registrierung oder Banken in Georgien. Ich antworte aus den Leitfäden dieser Website, mit Quellenlinks.',
+    barTitle: 'Fragen zum Umzug nach Georgien?', barSub: 'KI antwortet in Sekunden · kostenlos · 24/7',
     exLabel: 'Je genauer die Frage, desto präziser die Antwort. Zum Beispiel:', example: 'Ich bin deutscher Staatsbürger und lebe seit 8 Monaten in Tiflis. Ich arbeite remote für eine Firma in Deutschland und werde in Euro bezahlt. Muss ich mich als Einzelunternehmer registrieren, welche Steuer zahle ich und werde ich in Georgien steuerlich ansässig?', exUse: 'Als Vorlage nutzen',
     placeholder: 'Ihre Frage…', send: 'Senden', thinking: 'Ich lese die Gesetzgebung und bereite eine Antwort vor',
     human: 'Mit einem Menschen sprechen', humanHint: 'Dabei hilft Ihnen unser Team:',
@@ -73,6 +78,7 @@ const T: Record<string, Record<string, string>> = {
   fr: {
     launch: 'Demander à l’IA', title: 'Assistant Relocation.ge',
     hello: "Bonjour ! Posez-moi vos questions sur les visas, les titres de séjour, le droit de travailler, les impôts, l'enregistrement d'entrepreneur individuel ou les banques en Géorgie. Je réponds à partir des guides du site, avec les sources.",
+    barTitle: 'Une question sur l’installation en Géorgie ?', barSub: 'L’IA répond en quelques secondes · gratuit · 24h/24',
     exLabel: 'Plus la question est détaillée, plus la réponse est précise. Par exemple :', example: 'Je suis citoyen français et je vis à Tbilissi depuis 8 mois. Je travaille à distance pour une entreprise allemande et je suis payé en euros. Dois-je m\'enregistrer comme entrepreneur individuel, quel impôt vais-je payer et deviens-je résident fiscal en Géorgie ?', exUse: 'Utiliser comme modèle',
     placeholder: 'Votre question…', send: 'Envoyer', thinking: 'Je lis la législation et prépare une réponse',
     human: 'Parler à une personne', humanHint: 'Notre équipe peut vous aider :',
@@ -84,6 +90,7 @@ const T: Record<string, Record<string, string>> = {
   he: {
     launch: 'שאלו את ה-AI', title: 'העוזר של Relocation.ge',
     hello: 'שלום! שאלו אותי על ויזות, היתרי שהייה, הזכות לעבוד, מיסים, רישום עוסק או בנקים בגאורגיה. אני עונה מתוך המדריכים באתר, עם קישורים למקורות.',
+    barTitle: 'שאלה על מעבר לגאורגיה?', barSub: 'ה-AI עונה תוך שניות · בחינם · 24/7',
     exLabel: 'ככל שהשאלה מפורטת יותר, התשובה מדויקת יותר. לדוגמה:', example: 'אני אזרח ישראלי וגר בטביליסי כבר 8 חודשים. אני עובד מרחוק עבור חברה מגרמניה ומקבל תשלום ביורו. האם עליי לרשום עוסק (IE), איזה מס אשלם והאם אני הופך לתושב מס בגאורגיה?', exUse: 'להשתמש כתבנית',
     placeholder: 'השאלה שלכם…', send: 'שליחה', thinking: 'קורא את החקיקה ומכין תשובה',
     human: 'דברו עם אדם', humanHint: 'הצוות שלנו יכול לעזור בזה:',
@@ -118,10 +125,14 @@ const cfg = { lang: T[lang] ? lang : 'en', t, h, countries: COUNTRIES };
     </form>
     <p class="ra-note">{t.note}</p>
   </section>
+  <div class="ra-bar" id="ra-bar">
+  <div class="ra-bar-text"><b>{t.barTitle}</b><span>{t.barSub}</span></div>
   <button type="button" class="ra-launch" id="ra-launch" aria-controls="ra-panel" aria-expanded="false">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 2l1.9 5.6L17.5 9.5l-5.6 1.9L10 17l-1.9-5.6L2.5 9.5l5.6-1.9L10 2zm8 10l.95 2.55L21.5 15.5l-2.55.95L18 19l-.95-2.55-2.55-.95 2.55-.95L18 12zM6 16l.7 1.8L8.5 18.5l-1.8.7L6 21l-.7-1.8-1.8-.7 1.8-.7L6 16z"/></svg>
-    <span>{t.launch}</span>
+    <span>{t.launch}</span><span class="ra-arrow" aria-hidden="true">→</span>
   </button>
+  <button type="button" class="ra-bar-x" id="ra-bar-x" aria-label={t.close}>×</button>
+  </div>
 </div>
 
 <script is:inline define:vars={{ cfg }}>
@@ -131,6 +142,11 @@ const cfg = { lang: T[lang] ? lang : 'en', t, h, countries: COUNTRIES };
   var log = document.getElementById('ra-log'), form = document.getElementById('ra-form');
   var input = document.getElementById('ra-input'), send = document.getElementById('ra-send');
   var launch = document.getElementById('ra-launch');
+  // Floating bar: text + "Ask AI" button. × shrinks it to the button for this visit.
+  var bar = document.getElementById('ra-bar');
+  function barMin(on) { bar.classList.toggle('ra-bar-min', on); document.documentElement.classList.toggle('ra-has-bar', !on); }
+  try { barMin(sessionStorage.getItem('ra-bar-min') === '1'); } catch (e) { barMin(false); }
+  document.getElementById('ra-bar-x').addEventListener('click', function () { barMin(true); try { sessionStorage.setItem('ra-bar-min', '1'); } catch (e) {} });
   if (!root || !panel) return;
 
   var TTL = 30 * 24 * 3600 * 1000, MAX_KEPT = 200; // forget after 30 idle days; cap stored size
@@ -524,7 +540,24 @@ const cfg = { lang: T[lang] ? lang : 'en', t, h, countries: COUNTRIES };
   @keyframes ra-pulse { 0% { box-shadow: 0 0 0 0 rgba(212,53,28,.55); } 100% { box-shadow: 0 0 0 16px rgba(212,53,28,0); } }
   @media (prefers-reduced-motion: reduce) { .ra-launch::after { animation: none; } }
   .ra-launch:focus-visible, .ra button:focus-visible, .ra a:focus-visible { outline: 3px solid var(--yellow, #fd0); outline-offset: 2px; }
-  .ra[data-open="true"] .ra-launch { display: none; }
+  .ra[data-open="true"] .ra-launch, .ra[data-open="true"] .ra-bar { display: none; }
+  /* Floating bar (like an app's bottom CTA): title + subtitle on the left, red button on the right. */
+  .ra-bar { display: flex; align-items: center; gap: 14px; width: min(460px, calc(100vw - 40px)); box-sizing: border-box;
+    padding: 12px 12px 12px 20px; border-radius: 16px; background: var(--black, #0b0c0c); color: #fff;
+    box-shadow: 0 10px 30px rgba(11, 12, 12, .35); position: relative; }
+  .ra-bar-text { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+  .ra-bar-text b { font-size: 17px; line-height: 1.25; }
+  .ra-bar-text span { font-size: 13px; color: #b1b4b6; margin-top: 2px; }
+  .ra-bar .ra-launch { margin: 0; flex: none; border-radius: 10px; padding: 13px 16px; background: var(--green, #00703c); box-shadow: 0 2px 0 var(--green-dark, #005a30); }
+  .ra-bar .ra-launch:hover { background: var(--green-dark, #005a30); }
+  .ra-bar .ra-launch::after { display: none; } /* no red pulse in the bar */
+  .ra-arrow { font-size: 18px; line-height: 1; }
+  .ra-bar-x { position: absolute; top: -8px; inset-inline-end: -8px; width: 24px; height: 24px; border-radius: 50%; border: 0;
+    background: #505a5f; color: #fff; font-size: 15px; line-height: 24px; padding: 0; cursor: pointer; }
+  .ra-bar.ra-bar-min { width: auto; padding: 0; background: none; box-shadow: none; }
+  .ra-bar.ra-bar-min .ra-bar-text, .ra-bar.ra-bar-min .ra-bar-x, .ra-bar.ra-bar-min .ra-arrow { display: none; }
+  .ra-bar.ra-bar-min .ra-launch { border-radius: 999px; }
+  html[data-theme="dark"] .ra-bar { background: #1d2023; border: 1px solid #3a3f44; }
   .ra-panel { width: min(400px, calc(100vw - 24px)); height: min(620px, calc(100vh - 40px)); display: flex; flex-direction: column;
     background: #fff; color: var(--black, #0b0c0c); border: 1px solid var(--grey-2, #b1b4b6); border-radius: 12px;
     box-shadow: 0 10px 30px rgba(0,0,0,.25); overflow: hidden; }
@@ -570,6 +603,13 @@ const cfg = { lang: T[lang] ? lang : 'en', t, h, countries: COUNTRIES };
     .ra[data-open="true"] { inset: 0; }
     .ra[data-open="true"] .ra-panel { width: 100vw; height: 100dvh; border-radius: 0; border: 0; }
     .ra-launch { padding: 12px 16px; font-size: 16px; }
+    .ra:not([data-open="true"]) { inset-inline-start: 12px; display: flex; justify-content: flex-end; }
+    .ra-bar:not(.ra-bar-min) { width: 100%; padding: 10px 10px 10px 16px; }
+    .ra-bar-text b { font-size: 16px; } .ra-bar-text span { font-size: 12px; }
+    .ra-bar .ra-launch { padding: 11px 12px; gap: 6px; }
+    .ra-bar:not(.ra-bar-min) .ra-launch svg { display: none; } /* room for the title on phones */
+    .ra-bar { gap: 10px; }
+    html.ra-has-bar body { padding-bottom: 92px; } /* keep the footer readable above the bar */
   }
   .ra-hbar[hidden] { display: none; }
   .ra-hbar { display: flex; align-items: center; gap: 10px; padding: 6px 14px; border-top: 1px solid var(--grey-4, #e7e6e5); font-size: 14px; }
