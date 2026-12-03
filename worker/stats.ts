@@ -18,10 +18,11 @@ const SCHEMA = [
   "CREATE TABLE IF NOT EXISTS assistant_daily (day TEXT NOT NULL, lang TEXT NOT NULL, event TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, lang, event))",
   "CREATE TABLE IF NOT EXISTS assistant_pages (day TEXT NOT NULL, page TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, page))",
 ];
-let ready: Promise<unknown> | null = null;
-function ensure(db: D1Database) {
-  ready ??= db.batch(SCHEMA.map((s) => db.prepare(s))).catch((e: unknown) => { ready = null; throw e; });
-  return ready;
+// Only a boolean survives between requests: Workers forbid awaiting a promise
+// created by an earlier request.
+let schemaReady = false;
+async function ensure(db: D1Database) {
+  if (!schemaReady) { await db.batch(SCHEMA.map((s) => db.prepare(s))); schemaReady = true; }
 }
 
 const today = () => new Date().toISOString().slice(0, 10);

@@ -65,14 +65,15 @@ const SCHEMA = [
      id INTEGER PRIMARY KEY AUTOINCREMENT, ticket TEXT NOT NULL, from_op INTEGER NOT NULL, text TEXT NOT NULL, at INTEGER NOT NULL)`,
   "CREATE INDEX IF NOT EXISTS support_messages_ticket ON support_messages (ticket, id)",
 ];
-let ready: Promise<unknown> | null = null;
-function db(env: SupportEnv): D1Database {
+// Only a boolean survives between requests: Workers forbid awaiting a promise
+// created by an earlier request.
+let schemaReady = false;
+async function ensure(env: SupportEnv): Promise<D1Database> {
   if (!env.STATS) throw new Error("D1 binding STATS missing");
   const d = env.STATS;
-  ready ??= d.batch(SCHEMA.map((s) => d.prepare(s))).catch((e: unknown) => { ready = null; throw e; });
+  if (!schemaReady) { await d.batch(SCHEMA.map((s) => d.prepare(s))); schemaReady = true; }
   return d;
 }
-async function ensure(env: SupportEnv) { db(env); await ready; return env.STATS!; }
 
 async function getConfig(env: SupportEnv, key: string): Promise<string | null> {
   const d = await ensure(env);
