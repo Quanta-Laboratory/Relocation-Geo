@@ -6,8 +6,10 @@
 // GA4 events (sent only if gtag is loaded, i.e. after analytics consent):
 //   assistant_open, assistant_message {count}, assistant_handoff {channel, trigger},
 //   generate_lead {method} — mark generate_lead as a key event in GA4.
-// The conversation lives in sessionStorage for the tab only; nothing is stored
-// server-side.
+// The conversation is kept in the visitor's browser (localStorage) so it survives
+// new tabs and later visits; it is cleared after 30 days without activity or with
+// "New chat". Whether the panel is open is per tab (sessionStorage). Nothing is
+// stored server-side.
 const { lang = 'en' } = Astro.props;
 
 const TELEGRAM = 'https://t.me/mono_ge';
@@ -117,16 +119,32 @@ const cfg = { lang: T[lang] ? lang : 'en', t, TELEGRAM, WHATSAPP };
 
 <script is:inline define:vars={{ cfg }}>
 (function () {
-  var t = cfg.t, KEY = 'ra-chat-v1';
+  var t = cfg.t, KEY = 'ra-chat-v2';
   var root = document.querySelector('.ra'), panel = document.getElementById('ra-panel');
   var log = document.getElementById('ra-log'), form = document.getElementById('ra-form');
   var input = document.getElementById('ra-input'), send = document.getElementById('ra-send');
   var launch = document.getElementById('ra-launch');
   if (!root || !panel) return;
 
+  var TTL = 30 * 24 * 3600 * 1000, MAX_KEPT = 200; // forget after 30 idle days; cap stored size
   var state = { open: false, messages: [], opened: false };
-  try { var saved = JSON.parse(sessionStorage.getItem(KEY) || 'null'); if (saved && Array.isArray(saved.messages)) state = saved; } catch (e) {}
-  function save() { try { sessionStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+  try {
+    var saved = JSON.parse(localStorage.getItem(KEY) || 'null');
+    var old = JSON.parse(sessionStorage.getItem('ra-chat-v1') || 'null'); // pre-localStorage chats
+    if (!saved && old && Array.isArray(old.messages)) saved = { messages: old.messages, opened: old.opened, at: Date.now() };
+    if (saved && Array.isArray(saved.messages) && Date.now() - (saved.at || 0) < TTL) {
+      state.messages = saved.messages; state.opened = !!saved.opened;
+    } else if (saved) { localStorage.removeItem(KEY); }
+    state.open = sessionStorage.getItem('ra-open') === '1';
+  } catch (e) {}
+  function save() {
+    try {
+      if (state.messages.length > MAX_KEPT) state.messages = state.messages.slice(-MAX_KEPT);
+      localStorage.setItem(KEY, JSON.stringify({ messages: state.messages, opened: state.opened, at: Date.now() }));
+      sessionStorage.setItem('ra-open', state.open ? '1' : '0');
+      sessionStorage.removeItem('ra-chat-v1');
+    } catch (e) {}
+  }
   function track(name, params) { try { if (typeof window.gtag === 'function') window.gtag('event', name, params || {}); } catch (e) {} }
 
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
