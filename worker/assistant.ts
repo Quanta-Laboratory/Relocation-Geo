@@ -26,7 +26,8 @@ export interface AssistantEnv extends StatsEnv {
 }
 
 const MODEL = "claude-sonnet-4-6";
-const MAX_TOKENS = 1000;
+// Russian/Georgian text uses ~3× more tokens per word than English: 1000 cut long answers mid-word.
+const MAX_TOKENS = 2500;
 const MAX_ROUNDS = 4; // tool round-trips per user turn
 const MAX_HISTORY = 12; // messages kept from the client
 const MAX_MSG_CHARS = 2000;
@@ -77,6 +78,7 @@ GROUNDING — the most important rule
 STYLE
 - Reply in ${LANG_NAMES[lang] ?? "the visitor's language"} unless the visitor writes in another language — then use theirs.
 - Be concise: a direct answer first, then the key conditions as a short list. No more than ~180 words unless asked for detail.
+- Questions with several parts: answer each part in 2–3 sentences (≤ ~300 words in total), then offer to go into detail on any part. Never leave a sentence unfinished.
 - Plain markdown only: **bold**, lists, links. No headings, no tables.
 - You are an information assistant, not a lawyer. Don't add boilerplate disclaimers to every answer; mention once, briefly, when a question depends on someone's personal circumstances.
 
@@ -206,6 +208,15 @@ export async function handleChat(request: Request, env: AssistantEnv): Promise<R
 }
 
 type Emit = (event: string, data: unknown) => unknown;
+
+/** Trim text cut off by max_tokens back to the last full sentence or list item. */
+export function cutToSentence(text: string): string {
+  let end = -1;
+  for (const m of text.matchAll(/[.!?…»)](?=\s|$)/g)) end = Math.max(end, (m.index ?? 0) + 1);
+  end = Math.max(end, text.lastIndexOf("\n")); // end of the last complete line / list item
+  const cut = end > text.length * 0.3 ? text.slice(0, end) : text;
+  return cut.trimEnd() + " …";
+}
 type TurnCtx = { env: AssistantEnv; origin: string; lang: string; known: Map<string, any>; system: unknown; messages: Msg[] };
 
 /** One Anthropic call with stream: true. Text deltas go to onText as they arrive. */
@@ -290,7 +301,9 @@ async function runTurn(ctx: TurnCtx, emit: Emit): Promise<{ error: string; statu
     const calls = r.blocks.filter((b) => b.type === "tool_use");
     if (r.stop !== "tool_use" || !calls.length) {
       if (!shown && held) emit("text", { t: held }); // short final answer: flush
-      reply += text;
+      // Hit the length limit: end at the last complete sentence instead of mid-word
+      // (the widget re-renders the final reply from the "done" event).
+      reply += r.stop === "max_tokens" ? cutToSentence(text) : text;
       break;
     }
     if (calls.some((c) => c.name === "offer_human_help")) {
