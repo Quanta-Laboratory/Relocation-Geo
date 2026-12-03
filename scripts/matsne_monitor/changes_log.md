@@ -22072,3 +22072,14 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7059280
 - **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Terjiola | claude
 
+
+## 2026-12-03 08:01 UTC — doc 7059251
+
+- **Published:** Wed, 02 Dec 2026 04:00:00 +04
+- **Title (EN):** Limited Liability Company "Indeksi" Public Announcement Regarding the Designation of an Auction (Owner: Eduard Khvedelidze M2183)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ედუარდ ხვედელიძე M2183)
+- **Topic (EN):** Public Announcement by LLC "Index" Regarding the Appointment of an Auction (Owner: Eduard Khvedelidze M2183)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ედუარდ ხვედელიძე M2183)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7059251
+- **Relevance:** 0 | pages: — | topic: Property auction announcement by private company | claude
+
