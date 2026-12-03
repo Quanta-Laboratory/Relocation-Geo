@@ -24,8 +24,9 @@
  *   POST /api/support/telegram              ← Telegram webhook (secret header)
  *   GET/POST /admin/support                 → setup page (admin session)
  *
- * Setup: Worker secret SUPPORT_BOT_TOKEN; then /admin/support picks the group
- * and registers the webhook. The group id lives in D1 (support_config).
+ * Setup: Worker secret SUPPORT_BOT_TOKEN; /admin/support registers the webhook
+ * and shows a code; sending `/connect <code>` in the group connects it. The
+ * group id lives in D1 (support_config).
  * Storage: D1 (binding STATS, same database as the usage counters). Tickets and
  * messages are kept so the conversation can continue; contacts are only what the
  * visitor typed in the form.
@@ -169,8 +170,7 @@ export async function handleSupport(request: Request, env: SupportEnv, url: URL,
     if (p === "/api/support/telegram") return await webhook(request, env);
 
     if (p === "/api/support/status") {
-      let configured = !!env.SUPPORT_BOT_TOKEN && !!(await getConfig(env, "chat_id"));
-      if (!configured && env.SUPPORT_BOT_TOKEN) configured = await autoConnect(env, url.origin);
+      const configured = !!env.SUPPORT_BOT_TOKEN && !!(await getConfig(env, "chat_id"));
       return json({ configured, open: isWorkingTime(new Date(), env), country: request.headers.get("cf-ipcountry") || null,
         hours: { from: HOURS.from, to: HOURS.to, days: HOURS.days, tz: HOURS.tz } });
     }
@@ -286,6 +286,7 @@ async function webhook(request: Request, env: SupportEnv): Promise<Response> {
   if (!same(got, await webhookSecret(env))) return new Response("forbidden", { status: 403 });
   const update = (await request.json().catch(() => null)) as any;
   const m = update?.message;
+  if (m && /^\/connect(@\w+)?(\s|$)/.test(String(m.text || ""))) { await connectCommand(env, m); return new Response("ok"); }
   const chatId = await getConfig(env, "chat_id");
   if (!m || !chatId || String(m.chat?.id) !== chatId || !m.message_thread_id || m.from?.is_bot) return new Response("ok");
   const d = await ensure(env);
@@ -311,102 +312,86 @@ async function webhook(request: Request, env: SupportEnv): Promise<Response> {
   return new Response("ok");
 }
 
-// ------------------------------------------------------------------ automatic setup
+// ------------------------------------------------------------------ connecting the group
 /**
- * Connect the support group without the admin page: when the bot token is set
- * but no group is connected, look at the bot's recent updates (at most once a
- * minute) and connect automatically if there is exactly one supergroup with
- * Topics on where the bot is an admin allowed to manage topics.
+ * The group is connected by a command sent in it: `/connect 123456`, where the
+ * code is shown on /admin/support (changes every hour, so only an admin can
+ * connect a group). This works through the webhook, so it does not depend on
+ * the bot having seen earlier messages (getUpdates only keeps 24 h and misses
+ * messages sent before the bot became an admin).
  */
-async function autoConnect(env: SupportEnv, origin: string): Promise<boolean> {
-  const last = Number(await getConfig(env, "last_scan")) || 0;
-  if (Date.now() - last < 60_000) return false;
-  await setConfig(env, "last_scan", String(Date.now()));
-  try {
-    const me = await tg(env, "getMe", {});
-    await tg(env, "deleteWebhook", {});
-    const ups = ((await tg(env, "getUpdates", { allowed_updates: ["message", "my_chat_member"], limit: 100 })) || []) as any[];
-    const groups = new Map<string, any>();
-    for (const u of ups) {
-      const c = u.message?.chat || u.my_chat_member?.chat;
-      if (c?.type === "supergroup" && c.is_forum) groups.set(String(c.id), c);
-    }
-    const ok: string[] = [];
-    for (const id of groups.keys()) {
-      const m = await tg(env, "getChatMember", { chat_id: id, user_id: me.id }).catch(() => null);
-      if (m && (m.status === "creator" || (m.status === "administrator" && m.can_manage_topics))) ok.push(id);
-    }
-    await setConfig(env, "scan_result", JSON.stringify({ at: new Date().toISOString(), forums: [...groups.keys()], usable: ok }));
-    if (ok.length !== 1) return false;
-    await tg(env, "setWebhook", { url: `${origin}/api/support/telegram`, secret_token: await webhookSecret(env), allowed_updates: ["message"] });
-    await setConfig(env, "chat_id", ok[0]);
-    await tg(env, "sendMessage", { chat_id: ok[0], text: "✅ relocation.ge support is connected. New requests from the site widget will open topics here." }).catch(() => {});
-    return true;
-  } catch (e) {
-    await setConfig(env, "scan_result", JSON.stringify({ at: new Date().toISOString(), error: (e as Error).message })).catch(() => {});
-    return false;
+async function connectCode(env: SupportEnv, hourOffset = 0) {
+  const hour = Math.floor(Date.now() / 3600e3) + hourOffset;
+  const h = await crypto.subtle.digest("SHA-256", enc.encode(`relocation-support-connect:${await webhookSecret(env)}:${hour}`));
+  const n = new DataView(h).getUint32(0) % 1_000_000;
+  return String(n).padStart(6, "0");
+}
+
+async function reply(env: SupportEnv, m: any, text: string) {
+  await tg(env, "sendMessage", { chat_id: m.chat.id, ...(m.message_thread_id ? { message_thread_id: m.message_thread_id } : {}),
+    reply_to_message_id: m.message_id, text }).catch(() => {});
+}
+
+async function connectCommand(env: SupportEnv, m: any) {
+  const code = String(m.text).trim().split(/\s+/)[1] || "";
+  const ok = /^\d{6}$/.test(code) && (same(code, await connectCode(env)) || same(code, await connectCode(env, -1)));
+  if (!ok) return reply(env, m, "⚠️ Wrong or expired code. Open relocation.ge/admin/support for the current one.");
+  const c = m.chat;
+  if (c.type !== "supergroup" || !c.is_forum) return reply(env, m, "⚠️ Turn on Topics in the group settings, then send the command again.");
+  const me = await tg(env, "getMe", {});
+  const mem = await tg(env, "getChatMember", { chat_id: c.id, user_id: me.id }).catch(() => null);
+  if (!mem || !(mem.status === "creator" || (mem.status === "administrator" && mem.can_manage_topics))) {
+    return reply(env, m, "⚠️ Make the bot an administrator with the “Manage topics” right, then send the command again.");
   }
+  await setConfig(env, "chat_id", String(c.id));
+  await reply(env, m, "✅ relocation.ge support is connected. New requests from the site widget will open topics in this group.");
+}
+
+/** Register the webhook (idempotent). */
+async function ensureWebhook(env: SupportEnv, origin: string) {
+  await tg(env, "setWebhook", { url: `${origin}/api/support/telegram`, secret_token: await webhookSecret(env), allowed_updates: ["message"] });
 }
 
 // ------------------------------------------------------------------ admin setup page
 export async function supportAdmin(request: Request, env: SupportEnv, origin: string): Promise<{ title: string; body: string }> {
-  const msgs: string[] = [];
-  const url = new URL(request.url);
   if (!env.SUPPORT_BOT_TOKEN) {
     return { title: "Support setup", body: `<h1>Support setup</h1><div class="card"><p>The Worker secret <code>SUPPORT_BOT_TOKEN</code> is not set.</p>
 <p>Cloudflare → Workers &amp; Pages → <b>relocation1v</b> → Settings → Variables and Secrets → Add → type <b>Secret</b>, name <code>SUPPORT_BOT_TOKEN</code>, value = the token from @BotFather. Then reload this page.</p></div>` };
   }
-  const me = await tg(env, "getMe", {}).catch((e: Error) => { msgs.push(html(e.message)); return null; });
-
-  if (request.method === "POST") {
-    const form = await request.formData();
-    const chat = String(form.get("chat_id") || "");
-    if (/^-100\d{5,20}$/.test(chat)) {
-      try {
-        await tg(env, "setWebhook", { url: `${origin}/api/support/telegram`, secret_token: await webhookSecret(env),
-          allowed_updates: ["message"], drop_pending_updates: true });
-        await setConfig(env, "chat_id", chat);
-        await tg(env, "sendMessage", { chat_id: chat, text: "✅ relocation.ge support is connected. New requests from the site widget will open topics here." });
-        msgs.push("✅ Connected. A test message was sent to the group.");
-      } catch (e) { msgs.push("⚠️ " + html((e as Error).message)); }
-    }
+  const msgs: string[] = [];
+  if (request.method === "POST" && String((await request.formData()).get("action")) === "disconnect") {
+    await (await ensure(env)).prepare("DELETE FROM support_config WHERE key = 'chat_id'").run();
+    msgs.push("Group disconnected.");
   }
-
+  const me = await tg(env, "getMe", {}).catch((e: Error) => { msgs.push("⚠️ Bot token: " + html(e.message)); return null; });
+  if (me) await ensureWebhook(env, origin).catch((e: Error) => msgs.push("⚠️ Webhook: " + html(e.message)));
+  const hook = me ? await tg(env, "getWebhookInfo", {}).catch(() => null) : null;
   const current = await getConfig(env, "chat_id");
-  let candidates: { id: string; title: string; forum: boolean }[] = [];
-  if (url.searchParams.has("find") || !current) {
-    // getUpdates only works without a webhook; it is set again when a group is chosen.
-    await tg(env, "deleteWebhook", {}).catch(() => {});
-    const ups = ((await tg(env, "getUpdates", { allowed_updates: ["message", "my_chat_member"], limit: 100 }).catch(() => [])) || []) as any[];
-    const seen = new Map<string, { id: string; title: string; forum: boolean }>();
-    for (const u of ups) {
-      const c = u.message?.chat || u.my_chat_member?.chat;
-      if (c && (c.type === "supergroup" || c.type === "group")) seen.set(String(c.id), { id: String(c.id), title: c.title || String(c.id), forum: !!c.is_forum });
-    }
-    candidates = [...seen.values()];
-    if (current) { // put the webhook back if we only looked
-      await tg(env, "setWebhook", { url: `${origin}/api/support/telegram`, secret_token: await webhookSecret(env), allowed_updates: ["message"] }).catch(() => {});
-    }
-  }
-  const hook = await tg(env, "getWebhookInfo", {}).catch(() => null);
+  let title = current;
+  if (current && me) { const c = await tg(env, "getChat", { chat_id: current }).catch(() => null); if (c?.title) title = `${c.title} (${current})`; }
+  const code = await connectCode(env);
+  const user = me ? "@" + html(me.username) : "the bot";
 
-  const list = candidates.length ? candidates.map((c) => `<form method="post" action="/admin/support" class="row" style="margin:8px 0">
-<input type="hidden" name="chat_id" value="${html(c.id)}"><b>${html(c.title)}</b> <span class="muted">${html(c.id)}${c.forum ? " · topics on" : " · ⚠️ topics OFF"}</span>
-<button ${c.forum && c.id.startsWith("-100") ? "" : "disabled"}>Use this group</button></form>`).join("")
-    : `<p class="muted">No groups found. Add the bot to the group as an admin, enable Topics, write any message in the group, then press “Find groups”.</p>`;
+  const connect = `<h2>${current ? "Connect another group" : "Connect the support group"}</h2>
+<div class="card"><ol>
+<li>Telegram group settings → turn on <b>Topics</b>.</li>
+<li>Add ${user} to the group as an <b>administrator</b> with the <b>Manage topics</b> right.</li>
+<li>Send this message in the group (any topic):<br><code style="font-size:20px;user-select:all">/connect${me ? "@" + html(me.username) : ""} ${code}</code></li>
+<li>The bot replies “✅ connected” — then reload this page.</li>
+</ol><p class="muted">The code changes every hour.</p></div>`;
 
   return {
     title: "Support setup",
     body: `<h1>Support setup</h1>
-${msgs.map((m) => `<div class="card">${m}</div>`).join("")}
+${msgs.map((x) => `<div class="card">${x}</div>`).join("")}
 <div class="card">
 <p>Bot: <b>${me ? "@" + html(me.username) : "—"}</b></p>
-<p>Support group: <b>${current ? html(current) : "not connected"}</b></p>
-<p>Webhook: ${hook?.url ? "✅ " + html(hook.url) : "❌ not set"}${hook?.last_error_message ? ` · last error: ${html(hook.last_error_message)}` : ""}</p>
+<p>Support group: <b>${current ? "✅ " + html(title || "") : "not connected"}</b></p>
+<p>Webhook: ${hook?.url ? "✅ set" : "❌ not set"}${hook?.last_error_message ? ` · last error: ${html(hook.last_error_message)}` : ""}</p>
 <p>Working hours: Mon–Fri ${HOURS.from}:00–${HOURS.to}:00 (${HOURS.tz}) · now: <b>${isWorkingTime(new Date(), env) ? "open — live chat" : "closed — contact form"}</b></p>
+${current ? `<form method="post"><input type="hidden" name="action" value="disconnect"><button class="ghost">Disconnect group</button></form>` : ""}
 </div>
-<h2>Choose the support group</h2>
-<div class="card">${list}<p><a href="/admin/support?find=1">Find groups</a></p></div>
+${connect}
 <p><a href="/admin/analytics">← Analytics</a></p>`,
   };
 }
