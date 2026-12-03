@@ -8,7 +8,10 @@
 // new tabs and later visits; it is cleared after 30 days without activity or with
 // "New chat". Whether the panel is open is per tab (sessionStorage). Nothing is
 // stored server-side.
+import H from '../i18n/assistant-human.json';
 const { lang = 'en' } = Astro.props;
+// ISO region + dial code for the WhatsApp country picker (all countries; names come from Intl.DisplayNames).
+const COUNTRIES = 'AC247,AD376,AE971,AF93,AG1,AI1,AL355,AM374,AO244,AR54,AS1,AT43,AU61,AW297,AX358,AZ994,BA387,BB1,BD880,BE32,BF226,BG359,BH973,BI257,BJ229,BL590,BM1,BN673,BO591,BQ599,BR55,BS1,BT975,BW267,BY375,BZ501,CA1,CC61,CD243,CF236,CG242,CH41,CI225,CK682,CL56,CM237,CN86,CO57,CR506,CU53,CV238,CW599,CX61,CY357,CZ420,DE49,DJ253,DK45,DM1,DO1,DZ213,EC593,EE372,EG20,EH212,ER291,ES34,ET251,FI358,FJ679,FK500,FM691,FO298,FR33,GA241,GB44,GD1,GE995,GF594,GG44,GH233,GI350,GL299,GM220,GN224,GP590,GQ240,GR30,GT502,GU1,GW245,GY592,HK852,HN504,HR385,HT509,HU36,ID62,IE353,IL972,IM44,IN91,IO246,IQ964,IR98,IS354,IT39,JE44,JM1,JO962,JP81,KE254,KG996,KH855,KI686,KM269,KN1,KP850,KR82,KW965,KY1,KZ7,LA856,LB961,LC1,LI423,LK94,LR231,LS266,LT370,LU352,LV371,LY218,MA212,MC377,MD373,ME382,MF590,MG261,MH692,MK389,ML223,MM95,MN976,MO853,MP1,MQ596,MR222,MS1,MT356,MU230,MV960,MW265,MX52,MY60,MZ258,NA264,NC687,NE227,NF672,NG234,NI505,NL31,NO47,NP977,NR674,NU683,NZ64,OM968,PA507,PE51,PF689,PG675,PH63,PK92,PL48,PM508,PR1,PS970,PT351,PW680,PY595,QA974,RE262,RO40,RS381,RU7,RW250,SA966,SB677,SC248,SD249,SE46,SG65,SH290,SI386,SJ47,SK421,SL232,SM378,SN221,SO252,SR597,SS211,ST239,SV503,SX1,SY963,SZ268,TA290,TC1,TD235,TG228,TH66,TJ992,TK690,TL670,TM993,TN216,TO676,TR90,TT1,TV688,TW886,TZ255,UA380,UG256,US1,UY598,UZ998,VA39,VC1,VE58,VG1,VI1,VN84,VU678,WF681,WS685,XK383,YE967,YT262,ZA27,ZM260,ZW263';
 
 
 const T: Record<string, Record<string, string>> = {
@@ -84,7 +87,8 @@ const T: Record<string, Record<string, string>> = {
   },
 };
 const t = T[lang] ?? T.en;
-const cfg = { lang: T[lang] ? lang : 'en', t };
+const h = (H as Record<string, Record<string, string>>)[lang] ?? H.en;
+const cfg = { lang: T[lang] ? lang : 'en', t, h, countries: COUNTRIES };
 ---
 <div class="ra" data-open="false" hidden>
   <section class="ra-panel" id="ra-panel" role="dialog" aria-label={t.title} hidden>
@@ -96,6 +100,11 @@ const cfg = { lang: T[lang] ? lang : 'en', t };
       </div>
     </header>
     <div class="ra-log" id="ra-log" aria-live="polite"></div>
+    <div class="ra-hbar" id="ra-hbar" hidden>
+      <span class="ra-hstate" id="ra-hstate" hidden><span class="ra-dot" aria-hidden="true"></span>{h.connected}</span>
+      <button type="button" class="ra-link" id="ra-human">{h.talk}</button>
+      <button type="button" class="ra-link" id="ra-back" hidden>{h.back}</button>
+    </div>
     <form class="ra-form" id="ra-form">
       <textarea id="ra-input" rows="1" maxlength="1500" placeholder={t.placeholder} aria-label={t.placeholder}></textarea>
       <button type="submit" id="ra-send">{t.send}</button>
@@ -118,20 +127,20 @@ const cfg = { lang: T[lang] ? lang : 'en', t };
   if (!root || !panel) return;
 
   var TTL = 30 * 24 * 3600 * 1000, MAX_KEPT = 200; // forget after 30 idle days; cap stored size
-  var state = { open: false, messages: [], opened: false };
+  var state = { open: false, messages: [], opened: false, human: null };
   try {
     var saved = JSON.parse(localStorage.getItem(KEY) || 'null');
     var old = JSON.parse(sessionStorage.getItem('ra-chat-v1') || 'null'); // pre-localStorage chats
     if (!saved && old && Array.isArray(old.messages)) saved = { messages: old.messages, opened: old.opened, at: Date.now() };
     if (saved && Array.isArray(saved.messages) && Date.now() - (saved.at || 0) < TTL) {
-      state.messages = saved.messages; state.opened = !!saved.opened;
+      state.messages = saved.messages; state.opened = !!saved.opened; state.human = saved.human || null;
     } else if (saved) { localStorage.removeItem(KEY); }
     state.open = sessionStorage.getItem('ra-open') === '1';
   } catch (e) {}
   function save() {
     try {
       if (state.messages.length > MAX_KEPT) state.messages = state.messages.slice(-MAX_KEPT);
-      localStorage.setItem(KEY, JSON.stringify({ messages: state.messages, opened: state.opened, at: Date.now() }));
+      localStorage.setItem(KEY, JSON.stringify({ messages: state.messages, opened: state.opened, human: state.human, at: Date.now() }));
       sessionStorage.setItem('ra-open', state.open ? '1' : '0');
       sessionStorage.removeItem('ra-chat-v1');
     } catch (e) {}
@@ -162,13 +171,23 @@ const cfg = { lang: T[lang] ? lang : 'en', t };
 
   function bubble(m) {
     var el = document.createElement('div');
-    el.className = 'ra-msg ra-' + m.role;
-    if (m.role === 'user') el.textContent = m.content; else el.innerHTML = md(m.content);
+    if (m.role === 'note' && m.form && m.done && !m.content) return el; // submitted form: nothing left to show
+    el.className = 'ra-msg ra-' + m.role + (m.form && !m.done ? ' ra-hasform' : '');
+    if (m.role === 'user' || m.role === 'note') el.textContent = m.content;
+    else if (m.role === 'agent') { el.innerHTML = '<div class="ra-who">' + esc(cfg.h.agent) + '</div>' + md(m.content); }
+    else el.innerHTML = md(m.content);
     if (m.sources && m.sources.length) {
       var s = document.createElement('div'); s.className = 'ra-sources';
       s.innerHTML = '<span>' + esc(t.sources) + ':</span> ' + m.sources.map(function (x) { return '<a href="' + esc(x.url) + '">' + esc(x.title) + '</a>'; }).join(' · ');
       el.appendChild(s);
     }
+    if (m.handoff && !(state.human && state.human.active)) {
+      var hb = document.createElement('button'); hb.type = 'button'; hb.className = 'ra-handoff-btn';
+      hb.textContent = cfg.h.handoffBtn;
+      hb.addEventListener('click', function () { startHuman('suggested'); });
+      el.appendChild(hb);
+    }
+    if (m.form === 'contact' && !m.done) el.appendChild(contactForm(m));
     log.appendChild(el);
     return el;
   }
@@ -187,13 +206,18 @@ const cfg = { lang: T[lang] ? lang : 'en', t };
     if (!state.messages.length) suggestions();
     state.messages.forEach(bubble);
     log.scrollTop = log.scrollHeight;
+    humanBar();
   }
   function setOpen(open) {
     state.open = open; save();
     panel.hidden = !open; root.setAttribute('data-open', String(open));
     launch.setAttribute('aria-expanded', String(open));
     if (open) {
+      launch.classList.remove('ra-unread');
+      // Hide 'Talk to a person' until the Telegram support group is connected.
+      status().then(function (st) { hbar.hidden = !st.configured && !(state.human && state.human.id); });
       render(); setTimeout(function () { input.focus(); }, 50);
+      if (state.human && state.human.id && state.human.mode !== 'ended') poll();
       if (!state.opened) { state.opened = true; save(); }
       track('assistant_open');
     }
@@ -203,6 +227,7 @@ const cfg = { lang: T[lang] ? lang : 'en', t };
   async function ask(text) {
     text = String(text || '').trim();
     if (!text || busy) return;
+    if (state.human && state.human.active && state.human.mode === 'live') return sendHuman(text);
     busy = true; send.disabled = true; input.value = ''; autosize();
     var sug = log.querySelector('.ra-suggest'); if (sug) sug.remove();
     state.messages.push({ role: 'user', content: text }); save();
@@ -216,11 +241,13 @@ const cfg = { lang: T[lang] ? lang : 'en', t };
         method: 'POST', headers: { 'content-type': 'application/json' },
         body: JSON.stringify({
           lang: cfg.lang, page: location.pathname,
-          messages: state.messages.map(function (m) { return { role: m.role, content: m.content }; }),
+          // Only the AI conversation: no team messages, notices or texts sent to the team.
+          messages: state.messages.filter(function (m) { return (m.role === 'user' || m.role === 'assistant') && !m.h && !m.error; })
+            .map(function (m) { return { role: m.role, content: m.content }; }),
         }),
       });
       var data = await res.json().catch(function () { return {}; });
-      if (res.ok && data.reply) reply = { role: 'assistant', content: data.reply, sources: data.sources || [] };
+      if (res.ok && data.reply) reply = { role: 'assistant', content: data.reply, sources: data.sources || [], handoff: data.handoff || null };
       else reply = { role: 'assistant', content: res.status === 429 ? t.limited : t.error, error: true };
     } catch (e) { reply = { role: 'assistant', content: t.error, error: true }; }
     wait.remove();
@@ -240,8 +267,175 @@ const cfg = { lang: T[lang] ? lang : 'en', t };
     setOpen(!state.open);
   });
   document.getElementById('ra-close').addEventListener('click', function () { setOpen(false); });
-  document.getElementById('ra-reset').addEventListener('click', function () { state.messages = []; save(); render(); input.focus(); });
+  document.getElementById('ra-reset').addEventListener('click', function () { if (state.human && state.human.active) endHuman(true); state.human = null; state.messages = []; save(); render(); input.focus(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && state.open) setOpen(false); });
+
+
+  // ---------------------------------------------------------------- talk to a person
+  // A hand-off opens a topic in the team's Telegram support group (worker/support.ts).
+  // Working hours: live chat in this widget (polling for replies).
+  // Otherwise: a contact form (email + optional Telegram or WhatsApp).
+  var hbar = document.getElementById('ra-hbar'), hstate = document.getElementById('ra-hstate');
+  var hbtn = document.getElementById('ra-human'), hback = document.getElementById('ra-back');
+  var pollTimer = null, statusP = null, waitTimer = null;
+  function status() {
+    statusP = statusP || fetch('/api/support/status').then(function (r) { return r.json(); }).catch(function () { return { configured: false }; });
+    return statusP;
+  }
+  function note(text, extra) { var sug = log.querySelector('.ra-suggest'); if (sug) sug.remove(); var m = Object.assign({ role: 'note', content: text }, extra || {}); state.messages.push(m); save(); bubble(m); log.scrollTop = log.scrollHeight; return m; }
+  function humanBar() {
+    var live = !!(state.human && state.human.active && state.human.mode === 'live');
+    hstate.hidden = !live; hback.hidden = !live; hbtn.hidden = live;
+    root.classList.toggle('ra-is-human', live);
+    input.placeholder = live ? cfg.h.connected + '…' : t.placeholder;
+  }
+  function transcript() {
+    return state.messages.filter(function (m) { return (m.role === 'user' || m.role === 'assistant') && !m.h && !m.error; })
+      .slice(-30).map(function (m) { return { role: m.role, content: m.content }; });
+  }
+  async function startHuman(trigger) {
+    if (state.human && state.human.active) { input.focus(); return; }
+    if (state.human && state.human.mode === 'offline') { note(cfg.h.thanks); return; } // request already sent
+    var s = await status();
+    if (!s.configured) { note(cfg.h.unavailable); return; }
+    track('assistant_handoff', { trigger: trigger || 'link', mode: s.open ? 'live' : 'offline' });
+    if (!s.open) { var f = note('', { form: 'contact', kind: 'start' }); return; }
+    hbtn.disabled = true;
+    try {
+      var r = await fetch('/api/support/start', { method: 'POST', headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ lang: cfg.lang, page: location.pathname, transcript: transcript() }) });
+      var d = await r.json();
+      if (!r.ok) throw new Error(d.error || r.status);
+      if (d.mode !== 'live') { note('', { form: 'contact', kind: 'start' }); return; }
+      state.human = { id: d.id, token: d.token, mode: 'live', active: true, last: 0, since: Date.now(), answered: false };
+      save(); note(cfg.h.connecting); humanBar(); poll(); armWaiting(); input.focus();
+    } catch (e) { note(cfg.h.unavailable); }
+    finally { hbtn.disabled = false; }
+  }
+  async function sendHuman(text) {
+    var m = { role: 'user', content: text, h: 1 };
+    state.messages.push(m); save(); bubble(m); input.value = ''; autosize(); log.scrollTop = log.scrollHeight;
+    try {
+      var r = await fetch('/api/support/send', { method: 'POST', headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ id: state.human.id, token: state.human.token, text: text }) });
+      if (!r.ok) throw new Error(r.status);
+    } catch (e) { note(t.error); }
+  }
+  function endHuman(silent) {
+    if (!state.human) return;
+    var hm = state.human;
+    fetch('/api/support/end', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ id: hm.id, token: hm.token }) }).catch(function () {});
+    hm.active = false; hm.mode = 'ended'; save(); humanBar();
+    if (!silent) note(cfg.h.ended);
+  }
+  async function poll() {
+    clearTimeout(pollTimer);
+    var hm = state.human; if (!hm || !hm.id) return;
+    try {
+      var r = await fetch('/api/support/poll?id=' + encodeURIComponent(hm.id) + '&token=' + encodeURIComponent(hm.token) + '&after=' + (hm.last || 0));
+      if (r.status === 404) { state.human = null; save(); humanBar(); return; }
+      var d = await r.json();
+      (d.messages || []).forEach(function (x) {
+        hm.last = Math.max(hm.last || 0, x.id);
+        if (x.text === '__closed__') { hm.active = false; hm.mode = 'ended'; note(cfg.h.closed); return; }
+        hm.answered = true;
+        if (!hm.active || hm.mode !== 'live') { hm.active = true; hm.mode = 'live'; } // reply to an offline request: continue live
+        var m = { role: 'agent', content: x.text }; state.messages.push(m); bubble(m);
+        if (!state.open) launch.classList.add('ra-unread');
+      });
+      save(); humanBar(); log.scrollTop = log.scrollHeight;
+    } catch (e) {}
+    // Fast while the chat is open and live; slow otherwise (to show replies to offline requests).
+    var live = hm.active && hm.mode === 'live';
+    pollTimer = setTimeout(poll, state.open ? (live ? 3000 : 20000) : (live ? 15000 : 60000));
+  }
+  function armWaiting() {
+    clearTimeout(waitTimer);
+    waitTimer = setTimeout(function () {
+      var hm = state.human;
+      if (hm && hm.active && !hm.answered && !hm.askedContact) { hm.askedContact = true; note(cfg.h.waiting, { form: 'contact', kind: 'later' }); }
+    }, Math.max(0, 180000 - (Date.now() - ((state.human && state.human.since) || Date.now()))));
+  }
+
+  // Contact form: email (required) + optional Telegram username or WhatsApp number.
+  var COUNTRY = cfg.countries.split(',').map(function (x) { return { iso: x.slice(0, 2), code: x.slice(2) }; });
+  function flag(iso) { return String.fromCodePoint.apply(null, iso.split('').map(function (c) { return 0x1f1e6 + c.charCodeAt(0) - 65; })); }
+  function contactForm(m) {
+    var names = null; try { names = new Intl.DisplayNames([cfg.lang, 'en'], { type: 'region' }); } catch (e) {}
+    var list = COUNTRY.map(function (c) { var n = c.iso; try { n = names ? names.of(c.iso) : c.iso; } catch (e) {} return { iso: c.iso, code: c.code, name: n }; })
+      .sort(function (a, b) { return a.name.localeCompare(b.name, cfg.lang); });
+    var f = document.createElement('form'); f.className = 'ra-cform'; f.noValidate = true;
+    var uid = 'ra' + Math.random().toString(36).slice(2, 7);
+    f.innerHTML =
+      (m.kind === 'start' ? '<p class="ra-ctitle">' + esc(cfg.h.offTitle) + '</p><p>' + esc(cfg.h.offText) + '</p>' : '') +
+      '<label for="' + uid + 'e">' + esc(cfg.h.email) + '</label><input id="' + uid + 'e" name="email" type="email" autocomplete="email" required>' +
+      '<fieldset><legend>' + esc(cfg.h.via) + '</legend><div class="ra-seg">' +
+      '<label><input type="radio" name="via" value="" checked> ' + esc(cfg.h.none) + '</label>' +
+      '<label><input type="radio" name="via" value="tg"> Telegram</label>' +
+      '<label><input type="radio" name="via" value="wa"> WhatsApp</label></div></fieldset>' +
+      '<div class="ra-vtg" hidden><label for="' + uid + 't">' + esc(cfg.h.tgUser) + '</label><input id="' + uid + 't" name="tg" autocomplete="off" placeholder="' + esc(cfg.h.tgPh) + '"></div>' +
+      '<div class="ra-vwa" hidden><div class="ra-wa-row"><div><label for="' + uid + 'c">' + esc(cfg.h.waCountry) + '</label><select id="' + uid + 'c" name="cc"></select></div>' +
+      '<div><label for="' + uid + 'n">' + esc(cfg.h.waNumber) + '</label><input id="' + uid + 'n" name="num" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="' + esc(cfg.h.waPh) + '"></div></div></div>' +
+      (m.kind === 'start' ? '<label for="' + uid + 'm">' + esc(cfg.h.note) + '</label><textarea id="' + uid + 'm" name="note" rows="2" maxlength="1500"></textarea>' : '') +
+      '<p class="ra-cerr" role="alert" hidden></p><div class="ra-cbtns"><button type="submit">' + esc(cfg.h.submit) + '</button></div>';
+    var sel = f.querySelector('select');
+    list.forEach(function (c) { var o = document.createElement('option'); o.value = c.iso; o.textContent = flag(c.iso) + ' ' + c.name + ' +' + c.code; sel.appendChild(o); });
+    status().then(function (s) {
+      var guess = (s && s.country && COUNTRY.some(function (c) { return c.iso === s.country; })) ? s.country : ({ ka: 'GE', ru: 'RU', uk: 'UA', de: 'DE', fr: 'FR', he: 'IL' })[cfg.lang] || 'GE';
+      sel.value = guess;
+    });
+    f.addEventListener('input', function () { f.querySelector('.ra-cerr').hidden = true; });
+    f.addEventListener('change', function () {
+      var v = (f.querySelector('input[name=via]:checked') || {}).value;
+      f.querySelector('.ra-vtg').hidden = v !== 'tg'; f.querySelector('.ra-vwa').hidden = v !== 'wa';
+    });
+    f.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      var err = f.querySelector('.ra-cerr'), btn = f.querySelector('button[type=submit]');
+      function fail(msg) { err.textContent = msg; err.hidden = false; }
+      err.hidden = true;
+      var email = f.email.value.trim(), via = (f.querySelector('input[name=via]:checked') || {}).value, contact = { email: email };
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return fail(cfg.h.badEmail);
+      if (via === 'tg') { var u = f.tg.value.trim(); if (!/^@?[A-Za-z][A-Za-z0-9_]{4,31}$/.test(u)) return fail(cfg.h.badTg); contact.tg = u; }
+      if (via === 'wa') {
+        var c = COUNTRY.filter(function (x) { return x.iso === sel.value; })[0], num = f.num.value.replace(/\D/g, '').replace(/^0+/, '');
+        if (!c || num.length < 4 || (c.code + num).length > 15) return fail(cfg.h.badWa);
+        contact.wa = '+' + c.code + num;
+      }
+      btn.disabled = true;
+      try {
+        var r, d;
+        if (m.kind === 'later' && state.human) {
+          r = await fetch('/api/support/contact', { method: 'POST', headers: { 'content-type': 'application/json' },
+            body: JSON.stringify(Object.assign({ id: state.human.id, token: state.human.token }, contact)) });
+        } else {
+          r = await fetch('/api/support/start', { method: 'POST', headers: { 'content-type': 'application/json' },
+            body: JSON.stringify({ lang: cfg.lang, page: location.pathname, transcript: transcript(), contact: contact, note: f.note ? f.note.value : '' }) });
+        }
+        d = await r.json().catch(function () { return {}; });
+        if (!r.ok) {
+          if (d.error === 'invalid_email') return fail(cfg.h.badEmail);
+          if (d.error === 'invalid_tg') return fail(cfg.h.badTg);
+          if (d.error === 'invalid_wa') return fail(cfg.h.badWa);
+          throw new Error(d.error || r.status);
+        }
+        m.done = true;
+        if (m.kind !== 'later') {
+          state.human = { id: d.id, token: d.token, mode: d.mode, active: d.mode === 'live', last: 0, since: Date.now(), answered: false };
+        }
+        track('generate_lead', { method: via || 'email', lead_source: 'assistant_' + (m.kind === 'later' ? 'live' : 'offline') });
+        save(); var card = f.parentNode; f.remove();
+        if (card) { if (!m.content) card.remove(); else card.classList.remove('ra-hasform'); }
+        note(m.kind === 'later' ? cfg.h.contactSaved : cfg.h.thanks);
+        humanBar(); poll();
+      } catch (e2) { fail(cfg.h.unavailable); }
+      finally { btn.disabled = false; }
+    });
+    return f;
+  }
+  hbtn.addEventListener('click', function () { startHuman('link'); });
+  hback.addEventListener('click', function () { endHuman(false); });
+  if (state.human && state.human.id && state.human.mode !== 'ended') { poll(); if (state.human.active) armWaiting(); }
 
   // Keep the launcher above the cookie banner while that banner is shown,
   // so it never covers the Accept / Decline buttons.
@@ -326,5 +520,32 @@ const cfg = { lang: T[lang] ? lang : 'en', t };
     .ra[data-open="true"] .ra-panel { width: 100vw; height: 100dvh; border-radius: 0; border: 0; }
     .ra-launch { padding: 12px 16px; font-size: 16px; }
   }
+  .ra-hbar[hidden] { display: none; }
+  .ra-hbar { display: flex; align-items: center; gap: 10px; padding: 6px 14px; border-top: 1px solid var(--grey-4, #e7e6e5); font-size: 14px; }
+  .ra-link { background: none; border: 0; padding: 4px 0; color: var(--blue, #1d70b8); font: inherit; font-weight: 600; text-decoration: underline; cursor: pointer; }
+  .ra-link[hidden], .ra-hstate[hidden] { display: none; }
+  #ra-back { margin-inline-start: auto; }
+  .ra-hstate { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--green, #00703c); }
+  .ra-dot { width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+  .ra-msg.ra-agent { align-self: flex-start; background: #e8f1fb; border-inline-start: 3px solid var(--blue, #1d70b8); }
+  .ra-who { font-size: 12px; font-weight: 700; color: var(--blue, #1d70b8); margin-bottom: 2px; }
+  .ra-msg.ra-note { align-self: stretch; background: none; color: var(--grey-1, #505a5f); font-size: 14px; text-align: center; padding: 2px 6px; }
+  .ra-msg.ra-note.ra-hasform { background: var(--grey-3, #f3f2f1); border-radius: 10px; padding: 12px; text-align: start; font-size: 15px; color: var(--black, #0b0c0c); }
+  html[data-theme="dark"] .ra-msg.ra-note.ra-hasform { background: #1b1f22; color: #e9ebed; }
+  .ra-handoff-btn { display: block; margin-top: 10px; background: var(--red, #d4351c); color: #fff; border: 0; border-radius: 999px; padding: 8px 14px; font: 600 14px/1.2 var(--font-sans, sans-serif); cursor: pointer; }
+  .ra-cform { display: grid; gap: 6px; margin-top: 6px; text-align: start; color: var(--black, #0b0c0c); }
+  .ra-cform p { margin: 0; } .ra-ctitle { font-weight: 700; }
+  .ra-cform label { font-size: 13px; font-weight: 600; }
+  .ra-cform input:not([type=radio]), .ra-cform select, .ra-cform textarea { width: 100%; box-sizing: border-box; padding: 8px 10px; border: 1px solid var(--grey-2, #b1b4b6); border-radius: 6px; font: 15px/1.3 var(--font-sans, sans-serif); background: #fff; color: inherit; }
+  .ra-cform fieldset { border: 0; margin: 4px 0 0; padding: 0; } .ra-cform legend { font-size: 13px; font-weight: 600; padding: 0; margin-bottom: 4px; }
+  .ra-seg { display: flex; flex-wrap: wrap; gap: 6px 14px; } .ra-seg label { font-weight: 400; font-size: 14px; display: inline-flex; align-items: center; gap: 4px; }
+  .ra-wa-row { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 8px; }
+  .ra-cerr { color: var(--red, #d4351c); font-size: 13px; font-weight: 600; }
+  .ra-cbtns button { background: var(--green, #00703c); color: #fff; border: 0; border-radius: 6px; padding: 9px 16px; font: 600 15px/1 var(--font-sans, sans-serif); cursor: pointer; }
+  .ra-cbtns button:disabled { opacity: .6; }
+  .ra-launch.ra-unread::before { content: ""; position: absolute; top: -3px; inset-inline-end: -3px; width: 14px; height: 14px; border-radius: 50%; background: #ffdd00; border: 2px solid #fff; }
+  html[data-theme="dark"] .ra-msg.ra-agent { background: #1d2b3a; color: #e9ebed; }
+  html[data-theme="dark"] .ra-cform { color: #e9ebed; }
+  html[data-theme="dark"] .ra-cform input:not([type=radio]), html[data-theme="dark"] .ra-cform select, html[data-theme="dark"] .ra-cform textarea { background: #0e1113; color: #e9ebed; border-color: #505a5f; }
   @media print { .ra { display: none; } }
 </style>

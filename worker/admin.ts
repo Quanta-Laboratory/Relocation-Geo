@@ -17,8 +17,9 @@
  */
 
 import { assistantStats, type StatsEnv } from "./stats";
+import { supportAdmin, type SupportEnv } from "./support";
 
-export interface AdminEnv extends StatsEnv {
+export interface AdminEnv extends StatsEnv, SupportEnv {
   ANTHROPIC_API_KEY?: string;
   ADMIN_SECRET?: string;
   ADMIN_EMAILS?: string;
@@ -374,6 +375,11 @@ export async function handleAdmin(request: Request, env: AdminEnv): Promise<Resp
     }
   }
 
+  if (p === "/admin/support") {
+    const r = await supportAdmin(request, env, url.origin).catch((e: Error) => ({ title: "Support setup", body: `<h1>Support setup</h1><div class="card">⚠️ ${esc(e.message)}</div>` }));
+    return page(`${r.title} — relocation.ge`, `<main style="max-width:760px;margin:0 auto;padding:24px 16px">${r.body}</main>`);
+  }
+
   if (p === "/admin" || p === "/admin/login" || p === "/admin/analytics") {
     if (p !== "/admin/analytics") return Response.redirect(`${url.origin}/admin/analytics`, 303);
     return page("Analytics — relocation.ge", dashboardHtml(email));
@@ -404,7 +410,7 @@ td:first-child,th:first-child{text-align:left;max-width:360px;overflow:hidden;te
 .scroll{overflow-x:auto}.note{font-size:13px;color:var(--muted)}
 </style>
 <header><h1>relocation.ge analytics</h1>
-<div class="row"><span class="muted" style="font-size:13px">${esc(email)}</span>
+<div class="row"><a href="/admin/support" style="font-size:13px">Support setup</a><span class="muted" style="font-size:13px">${esc(email)}</span>
 <form method="post" action="/admin/logout" style="margin:0"><button class="ghost">Sign out</button></form></div></header>
 <main>
 <div class="row seg" id="periods" role="group" aria-label="Period">
@@ -508,6 +514,7 @@ function renderAssistant(a) {
     tile('Chats started', n(c.chat || 0), delta(c.chat || 0, p.chat || 0)) +
     tile('Questions asked', n(c.message || 0), delta(c.message || 0, p.message || 0)) +
     tile('Questions per chat', per(c) == null ? '—' : per(c).toFixed(1), delta(per(c), per(p))) +
+    tile('Talk to a person', n(c.handoff || 0), n(c.lead || 0) + ' contacts left') +
     tile('Errors', n(c.error || 0), delta(c.error || 0, p.error || 0, true)) +
     tile('Today so far (UTC)', n((a.today || {}).message || 0) + ' <span style="font-size:14px;font-weight:400">questions</span>', n((a.today || {}).chat || 0) + ' chats · ' + n((a.today || {}).open || 0) + ' opens');
   lineChart($('c-ai'), a.days, 'message', 'Questions per day');

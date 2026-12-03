@@ -4,7 +4,7 @@
  * IPs, cookies or ids — so no consent is needed and the numbers are complete,
  * unlike GA4 events which only arrive from visitors who accepted cookies.
  *
- *   assistant_daily(day, lang, event, n)   event: open | chat | message | error
+ *   assistant_daily(day, lang, event, n)   event: open | chat | message | error | handoff | lead
  *   assistant_pages(day, page, n)          page where a new chat started
  */
 
@@ -12,7 +12,7 @@ export interface StatsEnv {
   STATS?: D1Database;
 }
 
-export type AssistantEvent = "open" | "chat" | "message" | "error";
+export type AssistantEvent = "open" | "chat" | "message" | "error" | "handoff" | "lead";
 
 const SCHEMA = [
   "CREATE TABLE IF NOT EXISTS assistant_daily (day TEXT NOT NULL, lang TEXT NOT NULL, event TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, lang, event))",
