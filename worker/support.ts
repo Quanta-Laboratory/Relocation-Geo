@@ -32,13 +32,14 @@
  * visitor typed in the form.
  */
 
-import { record, type StatsEnv } from "./stats";
+import { record, recordUsage, type StatsEnv } from "./stats";
 
 export interface SupportEnv extends StatsEnv {
   SUPPORT_BOT_TOKEN?: string;
   /** Local testing only: Telegram API base URL and forced "open"/"closed" hours. */
   SUPPORT_TG_API?: string;
   SUPPORT_HOURS?: string;
+  SUPPORT_LLM_API?: string;
   ANTHROPIC_API_KEY?: string;
   ADMIN_SECRET?: string;
   CHAT_LIMITER?: { limit(o: { key: string }): Promise<{ success: boolean }> };
@@ -145,6 +146,18 @@ async function tg(env: SupportEnv, method: string, body: Record<string, unknown>
   return j.result;
 }
 
+/** Upload a text file into a topic. */
+async function sendFile(env: SupportEnv, chatId: string, topicId: number, name: string, text: string, caption: string) {
+  const fd = new FormData();
+  fd.append("chat_id", chatId);
+  fd.append("message_thread_id", String(topicId));
+  fd.append("caption", caption);
+  fd.append("document", new Blob([text], { type: "text/plain;charset=utf-8" }), name);
+  const r = await fetch(`${env.SUPPORT_TG_API || "https://api.telegram.org"}/bot${env.SUPPORT_BOT_TOKEN}/sendDocument`, { method: "POST", body: fd });
+  const j = (await r.json().catch(() => ({}))) as { ok?: boolean; description?: string };
+  if (!j.ok) throw new Error(`Telegram sendDocument: ${j.description || r.status}`);
+}
+
 /** Send long text to a topic, split at Telegram's 4096-char limit. */
 async function post(env: SupportEnv, chatId: string, topicId: number, text: string) {
   for (let i = 0; i < text.length; i += 3900) {
@@ -192,7 +205,7 @@ export async function handleSupport(request: Request, env: SupportEnv, url: URL,
       if (!success) return json({ error: "rate_limited" }, 429);
     }
     let body: any;
-    try { body = JSON.parse((await request.text()).slice(0, 40000)); } catch { return json({ error: "bad_request" }, 400); }
+    try { body = JSON.parse((await request.text()).slice(0, 200000)); } catch { return json({ error: "bad_request" }, 400); }
 
     const chatId = await getConfig(env, "chat_id");
     if (!env.SUPPORT_BOT_TOKEN || !chatId) return json({ error: "unavailable" }, 503);
@@ -263,21 +276,74 @@ async function start(env: SupportEnv, chatId: string, body: any, langs: Record<s
   await d.prepare("INSERT INTO support_tickets (id, token, created, lang, page, mode, chat_id, topic_id, email, tg, wa) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11)")
     .bind(id, token, Date.now(), lang, page, mode, chatId, topic.message_thread_id, contact?.email ?? null, contact?.tg ?? null, contact?.wa ?? null).run();
 
+  const summary = (transcript.length || note) ? await summarize(env, transcript, note, lang) : null;
   const head = [
     mode === "live" ? "💬 <b>Live chat request</b> — the visitor is waiting in the widget. Reply in this topic." :
       "📩 <b>Request outside working hours</b> — contact the visitor, or reply here (they will see it when they reopen the widget).",
     `🌐 https://relocation.ge${html(page)} · ${lang.toUpperCase()}`,
     ...(contact ? contactLines(contact) : []),
     ...(note ? [`📝 ${html(note)}`] : []),
+    ...(summary ? ["", "🧾 <b>Summary</b>", summary] : []),
     "", "Commands: /close — end the chat.",
   ].join("\n");
   await post(env, chatId, topic.message_thread_id, head);
   if (transcript.length) {
-    const text = transcript.map((m: any) => `${m.role === "user" ? "👤" : "🤖"} ${html(m.content.slice(0, 1500))}`).join("\n\n");
-    await post(env, chatId, topic.message_thread_id, `<b>Conversation with the AI assistant:</b>\n\n${text}`);
+    // Full conversation as one text file, so the topic stays short.
+    const when = new Date(Date.now() + HOURS.utcOffset * 3600e3).toISOString().slice(0, 16).replace("T", " ");
+    const text = [`relocation.ge — conversation with the AI assistant`, `Page: https://relocation.ge${page}`, `Language: ${lang}`, `Time: ${when} (Tbilisi)`, "",
+      ...transcript.map((m: any) => `${m.role === "user" ? "VISITOR" : "AI ASSISTANT"}:\n${m.content}\n`)].join("\n");
+    await sendFile(env, chatId, topic.message_thread_id, `conversation-${id}.txt`, text, `💬 Full conversation with the AI assistant (${transcript.length} messages)`)
+      .catch(async () => { // fall back to a plain message if the upload fails
+        const short = transcript.slice(-6).map((m: any) => `${m.role === "user" ? "👤" : "🤖"} ${html(m.content.slice(0, 500))}`).join("\n\n");
+        await post(env, chatId, topic.message_thread_id, `<b>Last messages with the AI assistant:</b>\n\n${short}`);
+      });
   }
   await record(env, lang, contact ? ["handoff", "lead"] : ["handoff"]);
   return json({ id, token, mode });
+}
+
+// ------------------------------------------------------------------ summary
+/**
+ * A short English brief for the specialist who takes the chat, so they don't
+ * have to read the whole AI conversation. Haiku, ~2 s; on any failure the topic
+ * simply has no summary (the full conversation is still posted).
+ */
+async function summarize(env: SupportEnv, transcript: { role: string; content: string }[], note: string, lang: string): Promise<string | null> {
+  if (!env.ANTHROPIC_API_KEY) return null;
+  const convo = transcript.map((m) => `${m.role === "user" ? "VISITOR" : "AI ASSISTANT"}: ${m.content.slice(0, 2000)}`).join("\n\n");
+  const prompt = `A visitor of relocation.ge (relocation to Georgia: visas, residence permits, IE registration, taxes, banking) asked to talk to a person. Write a brief for the specialist who will take over.
+
+Visitor's language: ${lang}
+${note ? `Visitor's note: ${note}\n` : ""}
+Conversation with the AI assistant:
+${convo || "(none)"}
+
+Write in English, plain text, no markdown, max ~90 words, exactly these lines (omit a line if unknown):
+Need: <what the visitor wants, one sentence>
+Situation: <facts they gave: citizenship, where they are, status in Georgia, business, dates, amounts>
+Already answered by AI: <key points the AI told them, one short sentence>
+Open questions: <what still needs a human answer>
+Suggested next step: <one concrete action for the specialist>
+Do not invent facts.`;
+  try {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 9000);
+    const r = await fetch(`${env.SUPPORT_LLM_API || "https://api.anthropic.com"}/v1/messages`, {
+      method: "POST", signal: ctrl.signal,
+      headers: { "x-api-key": env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" },
+      body: JSON.stringify({ model: "claude-haiku-4-5-20251001", max_tokens: 400, messages: [{ role: "user", content: prompt }] }),
+    });
+    clearTimeout(timer);
+    if (!r.ok) return null;
+    const j = (await r.json()) as { content?: { type: string; text?: string }[]; usage?: any };
+    await recordUsage(env, "support-summary", "claude-haiku-4-5-20251001", j.usage);
+    const text = (j.content || []).filter((b) => b.type === "text").map((b) => b.text).join("").trim();
+    if (!text) return null;
+    // Bold the field labels.
+    return html(text.slice(0, 1500)).replace(/^(Need|Situation|Already answered by AI|Open questions|Suggested next step):/gm, "<b>$1:</b>");
+  } catch {
+    return null;
+  }
 }
 
 // ------------------------------------------------------------------ webhook

@@ -426,6 +426,13 @@ td:first-child,th:first-child{text-align:left;max-width:360px;overflow:hidden;te
  <div class="card"><b>Questions per day</b><div class="chart" id="c-ai"></div></div>
  <div class="card"><b>By language</b><div class="scroll" id="ai-langs"></div></div>
 </div>
+<h2>Claude API cost</h2>
+<div class="tiles" id="cost-tiles"></div>
+<div class="grid2">
+ <div class="card"><b>Cost per day, USD</b><div class="chart" id="c-cost"></div></div>
+ <div class="card"><b>By feature</b><div class="scroll" id="cost-features"></div></div>
+</div>
+<p class="note" id="cost-note"></p>
 <div class="grid2">
  <div><h2>Pages where chats start</h2><div class="card scroll" id="ai-pages"></div></div>
  <div><h2>About these numbers</h2><div class="card note" id="ai-note"></div></div>
@@ -469,15 +476,15 @@ function delta(cur, prev, invert) {
 }
 function tile(label, value, d) { return '<div class="tile"><div class="l">' + label + '</div><div class="v">' + value + '</div><div class="d">' + d + '</div></div>'; }
 
-function lineChart(el, rows, key, label) {
+function lineChart(el, rows, key, label, money) {
   const pts = rows.filter((r) => r[key] != null);
   if (!pts.length) { el.innerHTML = '<p class="note">No data</p>'; return; }
-  const W = 560, H = 200, L = 40, R = 12, T = 12, B = 26;
-  const max = Math.max(1, ...pts.map((r) => r[key]));
+  const W = 560, H = 200, L = money ? 56 : 40, R = 12, T = 12, B = 26;
+  const max = Math.max(money ? 0.01 : 1, ...pts.map((r) => r[key]));
   const step = Math.pow(10, Math.floor(Math.log10(max))); const top = Math.ceil(max / step) * step;
   const x = (i) => L + (pts.length === 1 ? (W - L - R) / 2 : i * (W - L - R) / (pts.length - 1));
   const y = (v) => T + (H - T - B) * (1 - v / top);
-  const grid = [0, top / 2, top].map((v) => '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + y(v) + '" y2="' + y(v) + '" stroke="var(--line)"/><text x="' + (L - 6) + '" y="' + (y(v) + 4) + '" text-anchor="end" font-size="11" fill="var(--muted)">' + n(v) + '</text>').join('');
+  const grid = [0, top / 2, top].map((v) => '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + y(v) + '" y2="' + y(v) + '" stroke="var(--line)"/><text x="' + (L - 6) + '" y="' + (y(v) + 4) + '" text-anchor="end" font-size="11" fill="var(--muted)">' + (money ? usd(v) : v % 1 ? v.toFixed(1) : n(v)) + '</text>').join('');
   const ticks = [0, Math.floor((pts.length - 1) / 2), pts.length - 1].filter((v, i, a) => a.indexOf(v) === i)
     .map((i) => '<text x="' + x(i) + '" y="' + (H - 6) + '" text-anchor="' + (i === 0 ? 'start' : i === pts.length - 1 ? 'end' : 'middle') + '" font-size="11" fill="var(--muted)">' + fmtDay(pts[i].date) + '</text>').join('');
   const d = pts.map((r, i) => (i ? 'L' : 'M') + x(i).toFixed(1) + ' ' + y(r[key]).toFixed(1)).join('');
@@ -493,7 +500,7 @@ function lineChart(el, rows, key, label) {
     const r = pts[i];
     cross.setAttribute('x1', x(i)); cross.setAttribute('x2', x(i)); cross.style.display = '';
     dot.setAttribute('cx', x(i)); dot.setAttribute('cy', y(r[key])); dot.style.display = '';
-    tip.innerHTML = fmtDay(r.date) + ': <b>' + n(r[key]) + '</b>'; tip.style.display = 'block';
+    tip.innerHTML = fmtDay(r.date) + ': <b>' + (money ? usd(r[key]) : n(r[key])) + '</b>'; tip.style.display = 'block';
     const left = x(i) / W * rect.width; tip.style.left = Math.min(rect.width - tip.offsetWidth, Math.max(0, left - tip.offsetWidth / 2)) + 'px'; tip.style.top = '0px';
   };
   svg.addEventListener('pointermove', move);
@@ -520,9 +527,32 @@ function renderAssistant(a) {
   lineChart($('c-ai'), a.days, 'message', 'Questions per day');
   table($('ai-langs'), ['Language', 'Chats', 'Questions'], a.langs.map((x) => [e(x.lang.toUpperCase()), n(x.chats), n(x.messages)]));
   table($('ai-pages'), ['Page', 'Chats'], a.pages.map((x) => [e(x.page), n(x.n)]));
+  renderCost(a, c);
   const g = a.ga || {};
   $('ai-note').innerHTML = 'Counted on the server for every visitor, without cookies or message text. Counting started on 3 Dec 2026, so earlier periods show zeros.<br><br>' +
     'Google Analytics for the same period (only visitors who accepted cookies): opens <b>' + n(g.assistant_open || 0) + '</b>, questions <b>' + n(g.assistant_message || 0) + '</b>.';
+}
+
+function usd(x) { return x == null ? '—' : '$' + (x >= 100 ? x.toFixed(0) : x >= 1 ? x.toFixed(2) : x.toFixed(3)); }
+function renderCost(a, c) {
+  const k = a.cost || { usd: 0, prevUsd: 0, todayUsd: 0, todayCalls: 0, rows: [] };
+  const assistantUsd = k.rows.filter((r) => r.feature === 'assistant').reduce((x, r) => x + r.usd, 0);
+  const perQ = c.message ? assistantUsd / c.message : null;
+  // Average over the days actually counted (counting started on 3 Dec 2026).
+  const daysN = Math.max(1, (a.days || []).filter((d) => d.date >= '2026-12-03').length);
+  $('cost-tiles').innerHTML =
+    tile('Total for period', usd(k.usd), delta(k.usd, k.prevUsd, true)) +
+    tile('AI assistant', usd(assistantUsd), perQ == null ? '—' : usd(perQ) + ' per question') +
+    tile('Average per day', usd(k.usd / daysN), '≈ ' + usd(k.usd / daysN * 30) + ' / month') +
+    tile('Today so far (UTC)', usd(k.todayUsd), n(k.todayCalls) + ' API calls');
+  lineChart($('c-cost'), a.days, 'usd', 'Cost per day, USD', true);
+  const names = { 'assistant': 'AI assistant (chat)', 'support-summary': 'Hand-off summaries', 'guide-finder': 'Guide finder' };
+  table($('cost-features'), ['Feature', 'Model', 'Calls', 'Tokens in / out', 'Cost'],
+    k.rows.map((r) => [e(names[r.feature] || r.feature), e(r.model.replace(/-[0-9]{8}$/, '')), n(r.calls),
+      n(r.input + r.cache_write + r.cache_read) + ' / ' + n(r.output), usd(r.usd)]));
+  $('cost-note').innerHTML = 'Estimated from the token counts the API returns × Anthropic list prices (prompt caching included). ' +
+    'Only calls made by the website are counted — not the GitHub Actions scripts (law monitor, article edits). ' +
+    'The exact bill is in the Claude Console → Usage / Cost. Counting started on 3 Dec 2026.';
 }
 
 async function load(period) {
