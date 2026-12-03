@@ -9,7 +9,8 @@
 // "New chat". Whether the panel is open is per tab (sessionStorage). Nothing is
 // stored server-side.
 import H from '../i18n/assistant-human.json';
-const { lang = 'en' } = Astro.props;
+// mode "page": the full-screen chat at /<lang>/ask/ (no launcher, always open).
+const { lang = 'en', mode = 'widget' } = Astro.props;
 // ISO region + dial code for the WhatsApp country picker (all countries; names come from Intl.DisplayNames).
 const COUNTRIES = 'AC247,AD376,AE971,AF93,AG1,AI1,AL355,AM374,AO244,AR54,AS1,AT43,AU61,AW297,AX358,AZ994,BA387,BB1,BD880,BE32,BF226,BG359,BH973,BI257,BJ229,BL590,BM1,BN673,BO591,BQ599,BR55,BS1,BT975,BW267,BY375,BZ501,CA1,CC61,CD243,CF236,CG242,CH41,CI225,CK682,CL56,CM237,CN86,CO57,CR506,CU53,CV238,CW599,CX61,CY357,CZ420,DE49,DJ253,DK45,DM1,DO1,DZ213,EC593,EE372,EG20,EH212,ER291,ES34,ET251,FI358,FJ679,FK500,FM691,FO298,FR33,GA241,GB44,GD1,GE995,GF594,GG44,GH233,GI350,GL299,GM220,GN224,GP590,GQ240,GR30,GT502,GU1,GW245,GY592,HK852,HN504,HR385,HT509,HU36,ID62,IE353,IL972,IM44,IN91,IO246,IQ964,IR98,IS354,IT39,JE44,JM1,JO962,JP81,KE254,KG996,KH855,KI686,KM269,KN1,KP850,KR82,KW965,KY1,KZ7,LA856,LB961,LC1,LI423,LK94,LR231,LS266,LT370,LU352,LV371,LY218,MA212,MC377,MD373,ME382,MF590,MG261,MH692,MK389,ML223,MM95,MN976,MO853,MP1,MQ596,MR222,MS1,MT356,MU230,MV960,MW265,MX52,MY60,MZ258,NA264,NC687,NE227,NF672,NG234,NI505,NL31,NO47,NP977,NR674,NU683,NZ64,OM968,PA507,PE51,PF689,PG675,PH63,PK92,PL48,PM508,PR1,PS970,PT351,PW680,PY595,QA974,RE262,RO40,RS381,RU7,RW250,SA966,SB677,SC248,SD249,SE46,SG65,SH290,SI386,SJ47,SK421,SL232,SM378,SN221,SO252,SR597,SS211,ST239,SV503,SX1,SY963,SZ268,TA290,TC1,TD235,TG228,TH66,TJ992,TK690,TL670,TM993,TN216,TO676,TR90,TT1,TV688,TW886,TZ255,UA380,UG256,US1,UY598,UZ998,VA39,VC1,VE58,VG1,VI1,VN84,VU678,WF681,WS685,XK383,YE967,YT262,ZA27,ZM260,ZW263';
 
@@ -18,6 +19,7 @@ const T: Record<string, Record<string, string>> = {
   en: {
     launch: 'Ask AI', title: 'Relocation.ge assistant',
     hello: "Hi! Ask me about visas, residence permits, the right to work, taxes, IE registration or banking in Georgia. I answer from this site's guides, with links to the sources.",
+    expand: 'Open full screen',
     barTitle: 'Got a question about Georgia?', barSub: 'AI answers in seconds · free · 24/7',
     exLabel: 'The more details, the more precise the answer. For example:', example: 'I\'m a Russian citizen and have lived in Tbilisi for 8 months. I work remotely for a company in Germany and get paid in euros. Do I need to register as an Individual Entrepreneur, what tax will I pay, and do I become a Georgian tax resident?', exUse: 'Use as a template',
     placeholder: 'Type your question…', send: 'Send', thinking: 'Reading the legislation and preparing an answer',
@@ -30,6 +32,7 @@ const T: Record<string, Record<string, string>> = {
   ru: {
     launch: 'Спросить AI', title: 'Ассистент Relocation.ge',
     hello: 'Здравствуйте! Спросите о визах, ВНЖ, праве на работу, налогах, регистрации ИП или банках в Грузии. Отвечаю по материалам сайта со ссылками на источники.',
+    expand: 'Открыть на весь экран',
     barTitle: 'Есть вопрос о Грузии?', barSub: 'AI ответит за секунды · бесплатно · 24/7',
     exLabel: 'Чем подробнее вопрос, тем точнее ответ. Например:', example: 'Я гражданин России, живу в Тбилиси 8 месяцев. Работаю удалённо на компанию из Германии, получаю оплату в евро. Нужно ли мне регистрировать ИП, какой налог я буду платить и становлюсь ли я налоговым резидентом Грузии?', exUse: 'Взять за основу',
     placeholder: 'Ваш вопрос…', send: 'Отправить', thinking: 'Читаю законодательство и готовлю ответ',
@@ -42,6 +45,7 @@ const T: Record<string, Record<string, string>> = {
   uk: {
     launch: 'Запитати AI', title: 'Асистент Relocation.ge',
     hello: 'Вітаю! Запитайте про візи, посвідку на проживання, право на роботу, податки, реєстрацію ФОП (IE) чи банки в Грузії. Відповідаю за матеріалами сайту з посиланнями на джерела.',
+    expand: 'Відкрити на весь екран',
     barTitle: 'Є питання про Грузію?', barSub: 'AI відповість за секунди · безкоштовно · 24/7',
     exLabel: 'Що детальніше питання, то точніша відповідь. Наприклад:', example: 'Я громадянин України, живу в Тбілісі 8 місяців. Працюю віддалено на компанію з Німеччини, отримую оплату в євро. Чи потрібно мені реєструвати ФОП (IE), який податок я платитиму і чи стаю я податковим резидентом Грузії?', exUse: 'Взяти за основу',
     placeholder: 'Ваше питання…', send: 'Надіслати', thinking: 'Читаю законодавство і готую відповідь',
@@ -54,6 +58,7 @@ const T: Record<string, Record<string, string>> = {
   ka: {
     launch: 'ჰკითხეთ AI-ს', title: 'Relocation.ge ასისტენტი',
     hello: 'გამარჯობა! მკითხეთ ვიზების, ბინადრობის ნებართვის, მუშაობის უფლების, გადასახადების, ინდმეწარმის რეგისტრაციის ან ბანკების შესახებ. ვპასუხობ საიტის მასალებით, წყაროების ბმულებით.',
+    expand: 'სრულ ეკრანზე გახსნა',
     barTitle: 'გაქვთ კითხვა საქართველოზე?', barSub: 'AI გიპასუხებთ წამებში · უფასოდ · 24/7',
     exLabel: 'რაც უფრო დეტალურია კითხვა, მით უფრო ზუსტია პასუხი. მაგალითად:', example: 'უცხოელი ვარ და თბილისში 8 თვეა ვცხოვრობ. დისტანციურად ვმუშაობ გერმანულ კომპანიაში და ხელფასს ევროში ვიღებ. მჭირდება თუ არა ინდმეწარმედ რეგისტრაცია, რა გადასახადს გადავიხდი და ვხდები თუ არა საქართველოს საგადასახადო რეზიდენტი?', exUse: 'შაბლონად გამოყენება',
     placeholder: 'თქვენი კითხვა…', send: 'გაგზავნა', thinking: 'ვკითხულობ კანონმდებლობას და ვამზადებ პასუხს',
@@ -66,6 +71,7 @@ const T: Record<string, Record<string, string>> = {
   de: {
     launch: 'KI fragen', title: 'Relocation.ge-Assistent',
     hello: 'Hallo! Fragen Sie mich zu Visa, Aufenthaltstiteln, Arbeitserlaubnis, Steuern, Einzelunternehmer-Registrierung oder Banken in Georgien. Ich antworte aus den Leitfäden dieser Website, mit Quellenlinks.',
+    expand: 'Im Vollbild öffnen',
     barTitle: 'Eine Frage zu Georgien?', barSub: 'KI antwortet in Sekunden · kostenlos · 24/7',
     exLabel: 'Je genauer die Frage, desto präziser die Antwort. Zum Beispiel:', example: 'Ich bin deutscher Staatsbürger und lebe seit 8 Monaten in Tiflis. Ich arbeite remote für eine Firma in Deutschland und werde in Euro bezahlt. Muss ich mich als Einzelunternehmer registrieren, welche Steuer zahle ich und werde ich in Georgien steuerlich ansässig?', exUse: 'Als Vorlage nutzen',
     placeholder: 'Ihre Frage…', send: 'Senden', thinking: 'Ich lese die Gesetzgebung und bereite eine Antwort vor',
@@ -78,6 +84,7 @@ const T: Record<string, Record<string, string>> = {
   fr: {
     launch: 'Demander à l’IA', title: 'Assistant Relocation.ge',
     hello: "Bonjour ! Posez-moi vos questions sur les visas, les titres de séjour, le droit de travailler, les impôts, l'enregistrement d'entrepreneur individuel ou les banques en Géorgie. Je réponds à partir des guides du site, avec les sources.",
+    expand: 'Ouvrir en plein écran',
     barTitle: 'Une question sur la Géorgie ?', barSub: 'L’IA répond en quelques secondes · gratuit · 24h/24',
     exLabel: 'Plus la question est détaillée, plus la réponse est précise. Par exemple :', example: 'Je suis citoyen français et je vis à Tbilissi depuis 8 mois. Je travaille à distance pour une entreprise allemande et je suis payé en euros. Dois-je m\'enregistrer comme entrepreneur individuel, quel impôt vais-je payer et deviens-je résident fiscal en Géorgie ?', exUse: 'Utiliser comme modèle',
     placeholder: 'Votre question…', send: 'Envoyer', thinking: 'Je lis la législation et prépare une réponse',
@@ -90,6 +97,7 @@ const T: Record<string, Record<string, string>> = {
   he: {
     launch: 'שאלו את ה-AI', title: 'העוזר של Relocation.ge',
     hello: 'שלום! שאלו אותי על ויזות, היתרי שהייה, הזכות לעבוד, מיסים, רישום עוסק או בנקים בגאורגיה. אני עונה מתוך המדריכים באתר, עם קישורים למקורות.',
+    expand: 'פתיחה במסך מלא',
     barTitle: 'יש לכם שאלה על גאורגיה?', barSub: 'ה-AI עונה תוך שניות · בחינם · 24/7',
     exLabel: 'ככל שהשאלה מפורטת יותר, התשובה מדויקת יותר. לדוגמה:', example: 'אני אזרח ישראלי וגר בטביליסי כבר 8 חודשים. אני עובד מרחוק עבור חברה מגרמניה ומקבל תשלום ביורו. האם עליי לרשום עוסק (IE), איזה מס אשלם והאם אני הופך לתושב מס בגאורגיה?', exUse: 'להשתמש כתבנית',
     placeholder: 'השאלה שלכם…', send: 'שליחה', thinking: 'קורא את החקיקה ומכין תשובה',
@@ -102,15 +110,17 @@ const T: Record<string, Record<string, string>> = {
 };
 const t = T[lang] ?? T.en;
 const h = (H as Record<string, Record<string, string>>)[lang] ?? H.en;
-const cfg = { lang: T[lang] ? lang : 'en', t, h, countries: COUNTRIES };
+const cfg = { lang: T[lang] ? lang : 'en', t, h, countries: COUNTRIES, mode };
+const askHref = `/${T[lang] ? lang : 'en'}/ask/`;
 ---
-<div class="ra" data-open="false" hidden>
+<div class={mode === "page" ? "ra ra-page" : "ra"} data-open="false" hidden>
   <section class="ra-panel" id="ra-panel" role="dialog" aria-label={t.title} hidden>
     <header class="ra-head">
       <strong>{t.title}</strong>
       <div class="ra-head-actions">
+        {mode !== "page" && <a class="ra-icon" id="ra-expand" href={askHref} title={t.expand} aria-label={t.expand}>⤢</a>}
         <button type="button" class="ra-icon" id="ra-reset" title={t.reset} aria-label={t.reset}>↺</button>
-        <button type="button" class="ra-icon" id="ra-close" title={t.close} aria-label={t.close}>✕</button>
+        {mode !== "page" && <button type="button" class="ra-icon" id="ra-close" title={t.close} aria-label={t.close}>✕</button>}
       </div>
     </header>
     <div class="ra-log" id="ra-log" aria-live="polite"></div>
@@ -125,7 +135,7 @@ const cfg = { lang: T[lang] ? lang : 'en', t, h, countries: COUNTRIES };
     </form>
     <p class="ra-note">{t.note}</p>
   </section>
-  <div class="ra-bar" id="ra-bar">
+  <div class="ra-bar" id="ra-bar" hidden={mode === "page"}>
   <div class="ra-bar-text"><b>{t.barTitle}</b></div>
   <button type="button" class="ra-launch" id="ra-launch" aria-controls="ra-panel" aria-expanded="false">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 2l1.9 5.6L17.5 9.5l-5.6 1.9L10 17l-1.9-5.6L2.5 9.5l5.6-1.9L10 2zm8 10l.95 2.55L21.5 15.5l-2.55.95L18 19l-.95-2.55-2.55-.95 2.55-.95L18 12zM6 16l.7 1.8L8.5 18.5l-1.8.7L6 21l-.7-1.8-1.8-.7 1.8-.7L6 16z"/></svg>
@@ -141,12 +151,18 @@ const cfg = { lang: T[lang] ? lang : 'en', t, h, countries: COUNTRIES };
   var root = document.querySelector('.ra'), panel = document.getElementById('ra-panel');
   var log = document.getElementById('ra-log'), form = document.getElementById('ra-form');
   var input = document.getElementById('ra-input'), send = document.getElementById('ra-send');
+  var PAGE = cfg.mode === 'page';
+  // The page the visitor asks about: on /ask/ it is the article they came from (?from=).
+  var CTX = location.pathname;
+  if (PAGE) { var fr = new URLSearchParams(location.search).get('from'); CTX = fr && /^\/[a-z]{2}\/[\w\-\/]*$/.test(fr) ? fr : location.pathname; }
   var launch = document.getElementById('ra-launch');
-  // Floating bar: text + "Ask AI" button. × shrinks it to the button for this visit.
+  // Floating bar: text + "Ask AI" button. × shrinks it to the button on this page only;
+  // after a reload or on the next page the full bar is back.
   var bar = document.getElementById('ra-bar');
-  function barMin(on) { bar.classList.toggle('ra-bar-min', on); document.documentElement.classList.toggle('ra-has-bar', !on); }
-  try { barMin(sessionStorage.getItem('ra-bar-min') === '1'); } catch (e) { barMin(false); }
-  document.getElementById('ra-bar-x').addEventListener('click', function () { barMin(true); try { sessionStorage.setItem('ra-bar-min', '1'); } catch (e) {} });
+  function barMin(on) { bar.classList.toggle('ra-bar-min', on); document.documentElement.classList.toggle('ra-has-bar', !on && cfg.mode !== 'page'); }
+  barMin(false);
+  try { sessionStorage.removeItem('ra-bar-min'); } catch (e) {} // clear the old per-visit flag
+  document.getElementById('ra-bar-x').addEventListener('click', function () { barMin(true); });
   if (!root || !panel) return;
 
   var TTL = 30 * 24 * 3600 * 1000, MAX_KEPT = 200; // forget after 30 idle days; cap stored size
@@ -164,7 +180,7 @@ const cfg = { lang: T[lang] ? lang : 'en', t, h, countries: COUNTRIES };
     try {
       if (state.messages.length > MAX_KEPT) state.messages = state.messages.slice(-MAX_KEPT);
       localStorage.setItem(KEY, JSON.stringify({ messages: state.messages, opened: state.opened, human: state.human, at: Date.now() }));
-      sessionStorage.setItem('ra-open', state.open ? '1' : '0');
+      if (!PAGE) sessionStorage.setItem('ra-open', state.open ? '1' : '0'); // the /ask/ page must not pop the widget open elsewhere
       sessionStorage.removeItem('ra-chat-v1');
     } catch (e) {}
   }
@@ -277,7 +293,7 @@ const cfg = { lang: T[lang] ? lang : 'en', t, h, countries: COUNTRIES };
       var res = await fetch('/api/chat', {
         method: 'POST', headers: { 'content-type': 'application/json', 'accept': 'text/event-stream' },
         body: JSON.stringify({
-          lang: cfg.lang, page: location.pathname,
+          lang: cfg.lang, page: CTX,
           // Only the AI conversation: no team messages, notices or texts sent to the team.
           messages: state.messages.filter(function (m) { return (m.role === 'user' || m.role === 'assistant') && !m.h && !m.error; })
             .map(function (m) { return { role: m.role, content: m.content }; }),
@@ -324,7 +340,10 @@ const cfg = { lang: T[lang] ? lang : 'en', t, h, countries: COUNTRIES };
     if (!state.open) { try { navigator.sendBeacon('/api/chat/event', JSON.stringify({ event: 'open', lang: cfg.lang })); } catch (e) {} }
     setOpen(!state.open);
   });
-  document.getElementById('ra-close').addEventListener('click', function () { setOpen(false); });
+  var closeBtn = document.getElementById('ra-close'); if (closeBtn) closeBtn.addEventListener('click', function () { setOpen(false); });
+  // ⤢ opens the same conversation (shared history) on the full-screen page, keeping the article as context.
+  var expandBtn = document.getElementById('ra-expand');
+  if (expandBtn) expandBtn.addEventListener('click', function () { try { sessionStorage.setItem('ra-open', '0'); } catch (e) {} expandBtn.href = expandBtn.getAttribute('href').split('?')[0] + '?from=' + encodeURIComponent(location.pathname); });
   document.getElementById('ra-reset').addEventListener('click', function () { if (state.human && state.human.active) endHuman(true); state.human = null; state.messages = []; save(); render(); input.focus(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && state.open) setOpen(false); });
 
@@ -361,7 +380,7 @@ const cfg = { lang: T[lang] ? lang : 'en', t, h, countries: COUNTRIES };
     hbtn.disabled = true;
     try {
       var r = await fetch('/api/support/start', { method: 'POST', headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ lang: cfg.lang, page: location.pathname, transcript: transcript() }) });
+        body: JSON.stringify({ lang: cfg.lang, page: CTX, transcript: transcript() }) });
       var d = await r.json();
       if (!r.ok) throw new Error(d.error || r.status);
       if (d.mode !== 'live') { note('', { form: 'contact', kind: 'start' }); return; }
@@ -468,7 +487,7 @@ const cfg = { lang: T[lang] ? lang : 'en', t, h, countries: COUNTRIES };
             body: JSON.stringify(Object.assign({ id: state.human.id, token: state.human.token }, contact)) });
         } else {
           r = await fetch('/api/support/start', { method: 'POST', headers: { 'content-type': 'application/json' },
-            body: JSON.stringify({ lang: cfg.lang, page: location.pathname, transcript: transcript(), contact: contact, note: f.note ? f.note.value : '' }) });
+            body: JSON.stringify({ lang: cfg.lang, page: CTX, transcript: transcript(), contact: contact, note: f.note ? f.note.value : '' }) });
         }
         d = await r.json().catch(function () { return {}; });
         if (!r.ok) {
@@ -513,7 +532,7 @@ const cfg = { lang: T[lang] ? lang : 'en', t, h, countries: COUNTRIES };
   else watchBanner();
 
   // Show the widget only when the assistant is configured (cached per tab).
-  function reveal() { root.hidden = false; if (state.open) setOpen(true); }
+  function reveal() { root.hidden = false; if (PAGE || state.open) setOpen(true); }
   var avail = null; try { avail = sessionStorage.getItem('ra-available'); } catch (e) {}
   if (avail === '1') reveal();
   else if (avail !== '0') {
@@ -565,6 +584,7 @@ const cfg = { lang: T[lang] ? lang : 'en', t, h, countries: COUNTRIES };
   .ra-head { display: flex; align-items: center; justify-content: space-between; padding: 12px 14px;
     background: var(--navy, #12436d); color: #fff; }
   .ra-head-actions { display: flex; gap: 4px; }
+  a.ra-icon { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
   .ra-icon { background: transparent; border: 0; color: #fff; font-size: 18px; width: 32px; height: 32px; border-radius: 6px; cursor: pointer; }
   .ra-icon:hover { background: rgba(255,255,255,.15); }
   .ra-log { flex: 1; overflow-y: auto; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
@@ -638,5 +658,17 @@ const cfg = { lang: T[lang] ? lang : 'en', t, h, countries: COUNTRIES };
   html[data-theme="dark"] .ra-msg.ra-agent { background: #1d2b3a; color: #e9ebed; }
   html[data-theme="dark"] .ra-cform { color: #e9ebed; }
   html[data-theme="dark"] .ra-cform input:not([type=radio]), html[data-theme="dark"] .ra-cform select, html[data-theme="dark"] .ra-cform textarea { background: #0e1113; color: #e9ebed; border-color: #505a5f; }
+  /* Full-screen page (/ask/): the chat sits in the page like Claude / ChatGPT. */
+  .ra.ra-page { position: static; inset: auto; z-index: auto; max-width: 860px; margin: 0 auto; padding: 0 12px; }
+  .ra.ra-page .ra-panel { position: static; width: 100%; height: calc(100dvh - 150px); min-height: 460px; border-radius: 14px; box-shadow: none; }
+  .ra.ra-page .ra-head { position: static; }
+  .ra.ra-page .ra-msg { max-width: 100%; font-size: 17px; }
+  .ra.ra-page .ra-msg.ra-user { max-width: 80%; }
+  .ra.ra-page .ra-log { padding: 20px clamp(12px, 4vw, 40px); }
+  @media (max-width: 520px) {
+    .ra.ra-page { padding: 0; }
+    .ra.ra-page[data-open="true"] { position: static; inset: auto; }
+    .ra.ra-page .ra-panel, .ra.ra-page[data-open="true"] .ra-panel { width: 100%; height: calc(100dvh - 120px); border-radius: 0; border-inline: 0; }
+  }
   @media print { .ra { display: none; } }
 </style>
