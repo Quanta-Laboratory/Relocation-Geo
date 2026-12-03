@@ -25,9 +25,10 @@
  */
 import classifier from "../src/data/activity-classifier.json";
 import { runScheduled } from "./scheduler";
-import { handleChat } from "./assistant";
+import { handleChat, LANG_NAMES } from "./assistant";
 import { handleEdits } from "./edits";
 import { handleAdmin, type AdminEnv } from "./admin";
+import { handleChatEvent } from "./stats";
 import { handleNotFound } from "./not-found";
 
 export interface Env extends AdminEnv {
@@ -206,6 +207,7 @@ export default {
     const url = new URL(request.url);
     if (url.pathname === "/api/match") return handleMatch(request, env);
     if (url.pathname === "/api/chat") return handleChat(request, env);
+    if (url.pathname === "/api/chat/event") return handleChatEvent(request, env, LANG_NAMES);
     if (url.pathname === "/admin" || url.pathname.startsWith("/admin/")) {
       const r = await handleAdmin(request, env);
       if (r) return r;

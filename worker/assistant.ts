@@ -10,12 +10,15 @@
  * The widget has no messenger hand-off: the assistant only answers from the
  * site's pages and does not offer to connect visitors with the team.
  *
- * Privacy: conversations are not logged or stored server-side.
+ * Privacy: conversations are not logged or stored server-side; only anonymous
+ * daily counts (questions, new chats, errors per language) go to D1 — see stats.ts.
  * Abuse: per-IP rate limit (CHAT_LIMITER binding) + hard caps on input size,
  * history length, tool rounds and output tokens.
  */
 
-export interface AssistantEnv {
+import { record, type StatsEnv } from "./stats";
+
+export interface AssistantEnv extends StatsEnv {
   ASSETS: Fetcher;
   ANTHROPIC_API_KEY?: string;
   CHAT_LIMITER?: { limit(o: { key: string }): Promise<{ success: boolean }> };
@@ -28,7 +31,7 @@ const MAX_HISTORY = 12; // messages kept from the client
 const MAX_MSG_CHARS = 2000;
 const MAX_PAGE_CHARS = 32000;
 
-const LANG_NAMES: Record<string, string> = {
+export const LANG_NAMES: Record<string, string> = {
   en: "English", ru: "Russian", uk: "Ukrainian", ka: "Georgian",
   de: "German", fr: "French", he: "Hebrew",
 };
@@ -142,6 +145,10 @@ export async function handleChat(request: Request, env: AssistantEnv): Promise<R
   if (!history) return json({ error: "bad_request" }, 400);
   const lang = typeof body?.lang === "string" && LANG_NAMES[body.lang] ? body.lang : "en";
   const page = typeof body?.page === "string" ? body.page.slice(0, 200) : "";
+  // Anonymous daily counters (worker/stats.ts): every question, and a new chat
+  // when this is the visitor's first message.
+  const userTurns = (Array.isArray(body?.messages) ? body.messages : []).filter((m: any) => m?.role === "user").length;
+  await record(env, lang, userTurns <= 1 ? ["message", "chat"] : ["message"], page);
 
   const origin = new URL(request.url).origin;
   const catRes = await asset(env, origin, "/kb/index.json");
@@ -175,6 +182,7 @@ export async function handleChat(request: Request, env: AssistantEnv): Promise<R
     if (!res.ok) {
       console.error(`assistant: Anthropic API ${res.status}`);
       // Status only (no body): lets us tell a bad key (401) from no credit (400/403) or overload (529).
+      await record(env, lang, ["error"]);
       return json({ error: "upstream", status: res.status }, 502);
     }
     const data: any = await res.json();
@@ -210,7 +218,7 @@ export async function handleChat(request: Request, env: AssistantEnv): Promise<R
   }
 
   reply = reply.trim();
-  if (!reply) return json({ error: "empty" }, 502);
+  if (!reply) { await record(env, lang, ["error"]); return json({ error: "empty" }, 502); }
   return json({
     reply,
     sources: [...sources].map(([slug, title]) => {
