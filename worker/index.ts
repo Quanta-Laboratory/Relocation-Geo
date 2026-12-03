@@ -28,7 +28,7 @@ import { runScheduled } from "./scheduler";
 import { handleChat, LANG_NAMES } from "./assistant";
 import { handleEdits } from "./edits";
 import { handleAdmin, type AdminEnv } from "./admin";
-import { handleChatEvent } from "./stats";
+import { handleChatEvent, recordUsage } from "./stats";
 import { handleSupport, type SupportEnv } from "./support";
 import { handleNotFound } from "./not-found";
 
@@ -175,7 +175,8 @@ async function handleMatch(request: Request, env: Env): Promise<Response> {
 
   let parsed: unknown = null;
   try {
-    const data = (await upstream.json()) as { content?: { type: string; text?: string }[] };
+    const data = (await upstream.json()) as { content?: { type: string; text?: string }[]; usage?: any };
+    await recordUsage(env, "guide-finder", MODEL, data.usage);
     const text = (data.content ?? [])
       .filter((b) => b.type === "text")
       .map((b) => b.text ?? "")

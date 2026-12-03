@@ -32,7 +32,7 @@
  * visitor typed in the form.
  */
 
-import { record, type StatsEnv } from "./stats";
+import { record, recordUsage, type StatsEnv } from "./stats";
 
 export interface SupportEnv extends StatsEnv {
   SUPPORT_BOT_TOKEN?: string;
@@ -335,7 +335,8 @@ Do not invent facts.`;
     });
     clearTimeout(timer);
     if (!r.ok) return null;
-    const j = (await r.json()) as { content?: { type: string; text?: string }[] };
+    const j = (await r.json()) as { content?: { type: string; text?: string }[]; usage?: any };
+    await recordUsage(env, "support-summary", "claude-haiku-4-5-20251001", j.usage);
     const text = (j.content || []).filter((b) => b.type === "text").map((b) => b.text).join("").trim();
     if (!text) return null;
     // Bold the field labels.

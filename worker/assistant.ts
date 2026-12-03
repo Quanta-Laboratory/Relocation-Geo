@@ -17,7 +17,7 @@
  * history length, tool rounds and output tokens.
  */
 
-import { record, type StatsEnv } from "./stats";
+import { record, recordUsage, type StatsEnv } from "./stats";
 
 export interface AssistantEnv extends StatsEnv {
   ASSETS: Fetcher;
@@ -204,6 +204,7 @@ export async function handleChat(request: Request, env: AssistantEnv): Promise<R
       return json({ error: "upstream", status: res.status }, 502);
     }
     const data: any = await res.json();
+    await recordUsage(env, "assistant", MODEL, data.usage);
     const blocks: any[] = data.content || [];
     const text = blocks.filter((b) => b.type === "text").map((b) => b.text).join("");
     const calls = blocks.filter((b) => b.type === "tool_use");
