@@ -168,7 +168,8 @@ export async function handleSupport(request: Request, env: SupportEnv, url: URL,
     if (p === "/api/support/telegram") return await webhook(request, env);
 
     if (p === "/api/support/status") {
-      const configured = !!env.SUPPORT_BOT_TOKEN && !!(await getConfig(env, "chat_id"));
+      let configured = !!env.SUPPORT_BOT_TOKEN && !!(await getConfig(env, "chat_id"));
+      if (!configured && env.SUPPORT_BOT_TOKEN) configured = await autoConnect(env, url.origin);
       return json({ configured, open: isWorkingTime(new Date(), env), country: request.headers.get("cf-ipcountry") || null,
         hours: { from: HOURS.from, to: HOURS.to, days: HOURS.days, tz: HOURS.tz } });
     }
@@ -307,6 +308,43 @@ async function webhook(request: Request, env: SupportEnv): Promise<Response> {
   await d.prepare("INSERT INTO support_messages (ticket, from_op, text, at) VALUES (?1, 1, ?2, ?3)").bind(t.id, text.slice(0, 4000), Date.now()).run();
   if (t.status === "closed") await d.prepare("UPDATE support_tickets SET status = 'open' WHERE id = ?1").bind(t.id).run();
   return new Response("ok");
+}
+
+// ------------------------------------------------------------------ automatic setup
+/**
+ * Connect the support group without the admin page: when the bot token is set
+ * but no group is connected, look at the bot's recent updates (at most once a
+ * minute) and connect automatically if there is exactly one supergroup with
+ * Topics on where the bot is an admin allowed to manage topics.
+ */
+async function autoConnect(env: SupportEnv, origin: string): Promise<boolean> {
+  const last = Number(await getConfig(env, "last_scan")) || 0;
+  if (Date.now() - last < 60_000) return false;
+  await setConfig(env, "last_scan", String(Date.now()));
+  try {
+    const me = await tg(env, "getMe", {});
+    await tg(env, "deleteWebhook", {});
+    const ups = ((await tg(env, "getUpdates", { allowed_updates: ["message", "my_chat_member"], limit: 100 })) || []) as any[];
+    const groups = new Map<string, any>();
+    for (const u of ups) {
+      const c = u.message?.chat || u.my_chat_member?.chat;
+      if (c?.type === "supergroup" && c.is_forum) groups.set(String(c.id), c);
+    }
+    const ok: string[] = [];
+    for (const id of groups.keys()) {
+      const m = await tg(env, "getChatMember", { chat_id: id, user_id: me.id }).catch(() => null);
+      if (m && (m.status === "creator" || (m.status === "administrator" && m.can_manage_topics))) ok.push(id);
+    }
+    await setConfig(env, "scan_result", JSON.stringify({ at: new Date().toISOString(), forums: [...groups.keys()], usable: ok }));
+    if (ok.length !== 1) return false;
+    await tg(env, "setWebhook", { url: `${origin}/api/support/telegram`, secret_token: await webhookSecret(env), allowed_updates: ["message"] });
+    await setConfig(env, "chat_id", ok[0]);
+    await tg(env, "sendMessage", { chat_id: ok[0], text: "✅ relocation.ge support is connected. New requests from the site widget will open topics here." }).catch(() => {});
+    return true;
+  } catch (e) {
+    await setConfig(env, "scan_result", JSON.stringify({ at: new Date().toISOString(), error: (e as Error).message })).catch(() => {});
+    return false;
+  }
 }
 
 // ------------------------------------------------------------------ admin setup page
