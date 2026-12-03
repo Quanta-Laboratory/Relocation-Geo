@@ -35,3 +35,6 @@ Relocat/
 Untitled*.md
 Untitled*.canvas
 /en/
+
+# Local wrangler secrets
+.dev.vars

@@ -29,6 +29,7 @@ import { handleChat, LANG_NAMES } from "./assistant";
 import { handleEdits } from "./edits";
 import { handleAdmin, type AdminEnv } from "./admin";
 import { handleChatEvent } from "./stats";
+import { handleSupport, type SupportEnv } from "./support";
 import { handleNotFound } from "./not-found";
 
 export interface Env extends AdminEnv {
@@ -208,6 +209,7 @@ export default {
     if (url.pathname === "/api/match") return handleMatch(request, env);
     if (url.pathname === "/api/chat") return handleChat(request, env);
     if (url.pathname === "/api/chat/event") return handleChatEvent(request, env, LANG_NAMES);
+    if (url.pathname.startsWith("/api/support/")) return handleSupport(request, env, url, LANG_NAMES);
     if (url.pathname === "/admin" || url.pathname.startsWith("/admin/")) {
       const r = await handleAdmin(request, env);
       if (r) return r;
