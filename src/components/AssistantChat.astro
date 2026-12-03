@@ -234,7 +234,11 @@ const cfg = { lang: T[lang] ? lang : 'en', t };
   input.addEventListener('input', autosize);
   input.addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); ask(input.value); } });
   form.addEventListener('submit', function (e) { e.preventDefault(); ask(input.value); });
-  launch.addEventListener('click', function () { setOpen(!state.open); });
+  launch.addEventListener('click', function () {
+    // Anonymous daily counter (worker/stats.ts): no cookies, ids or text. Only real clicks count.
+    if (!state.open) { try { navigator.sendBeacon('/api/chat/event', JSON.stringify({ event: 'open', lang: cfg.lang })); } catch (e) {} }
+    setOpen(!state.open);
+  });
   document.getElementById('ra-close').addEventListener('click', function () { setOpen(false); });
   document.getElementById('ra-reset').addEventListener('click', function () { state.messages = []; save(); render(); input.focus(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && state.open) setOpen(false); });

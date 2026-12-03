@@ -16,7 +16,9 @@
  * optional ADMIN_EMAILS (comma list, default dev@quanta.ge), ADMIN_MAIL_FROM, GSC_SITE_URL.
  */
 
-export interface AdminEnv {
+import { assistantStats, type StatsEnv } from "./stats";
+
+export interface AdminEnv extends StatsEnv {
   ANTHROPIC_API_KEY?: string;
   ADMIN_SECRET?: string;
   ADMIN_EMAILS?: string;
@@ -237,7 +239,13 @@ async function collect(env: AdminEnv, period: string) {
     top("pagePath", "screenPageViews", 10),
     top("sessionDefaultChannelGroup", "sessions", 8),
   ]);
-  const gaP2 = ga(env, token, [top("country", "sessions", 8), top("landingPage", "sessions", 10)]);
+  const gaP2 = ga(env, token, [top("country", "sessions", 8), top("landingPage", "sessions", 10),
+    // Assistant widget events (only from visitors who accepted analytics cookies).
+    { dateRanges: range, dimensions: [{ name: "eventName" }], metrics: [{ name: "eventCount" }],
+      dimensionFilter: { filter: { fieldName: "eventName", inListFilter: { values: ["assistant_open", "assistant_message"] } } } },
+  ]);
+  // Complete, consent-free counters from D1 (worker/stats.ts).
+  const aiP = assistantStats(env, cur.start, cur.end, prev.start, prev.end).catch((e) => { console.error("assistant stats failed", e); return null; });
 
   const sixteen = new Date(); sixteen.setUTCMonth(sixteen.getUTCMonth() - 16, 1);
   const gscP = Promise.all([
@@ -250,7 +258,7 @@ async function collect(env: AdminEnv, period: string) {
     gsc(env, token, { startDate: cur.start, endDate: cur.end, dimensions: ["query"], rowLimit: 1000 }),
   ]).catch((e) => { console.error("GSC failed", e); return null; });
 
-  const [[totals, daily, monthly, pages, channels], [countries, landing], g] = await Promise.all([gaP, gaP2, gscP]);
+  const [[totals, daily, monthly, pages, channels], [countries, landing, aiEvents], g, ai] = await Promise.all([gaP, gaP2, gscP, aiP]);
 
   const tot: Record<string, Record<string, number>> = { cur: {}, prev: {} };
   for (const r of totals?.rows || []) {
@@ -288,6 +296,7 @@ async function collect(env: AdminEnv, period: string) {
     search: { cur: totalOf(g?.[0]), prev: totalOf(g?.[1]), lastDay: gscLastDay },
     days, months,
     topPages: list(pages), channels: list(channels), countries: list(countries), landing: list(landing),
+    assistant: ai && { ...ai, ga: Object.fromEntries(list(aiEvents).map((x) => [x.name, x.value])) },
     queries: (g?.[4] || []).map((r) => ({ q: r.keys![0], clicks: r.clicks, impressions: r.impressions, ctr: r.ctr, position: r.position })),
     searchPages: (g?.[5] || []).map((r) => ({ page: r.keys![0].replace(/^https?:\/\/[^/]+/, ""), clicks: r.clicks, impressions: r.impressions, position: r.position })),
     wins: (g?.[6] || []).filter((r) => r.position >= 5 && r.position <= 20).sort((a, b) => b.impressions - a.impressions).slice(0, 10)
@@ -351,7 +360,7 @@ export async function handleAdmin(request: Request, env: AdminEnv): Promise<Resp
 
   if (p === "/admin/api/data") {
     const period = ["7d", "28d", "90d", "month", "prev_month"].includes(url.searchParams.get("period") || "") ? url.searchParams.get("period")! : "28d";
-    const cacheKey = new Request(`https://relocation.ge/__admin-cache/v1/${period}/${new Date().toISOString().slice(0, 13)}`);
+    const cacheKey = new Request(`https://relocation.ge/__admin-cache/v2/${period}/${new Date().toISOString().slice(0, 13)}`);
     const cache = (caches as unknown as { default: Cache }).default;
     const hit = url.searchParams.has("fresh") ? null : await cache.match(cacheKey);
     if (hit) return new Response(hit.body, { headers: { "content-type": "application/json", "cache-control": "no-store" } });
@@ -405,6 +414,16 @@ td:first-child,th:first-child{text-align:left;max-width:360px;overflow:hidden;te
 <p class="note" id="range"></p>
 <div id="err" class="card" style="display:none"></div>
 <div class="tiles" id="tiles"></div>
+<h2>AI assistant</h2>
+<div class="tiles" id="ai-tiles"></div>
+<div class="grid2">
+ <div class="card"><b>Questions per day</b><div class="chart" id="c-ai"></div></div>
+ <div class="card"><b>By language</b><div class="scroll" id="ai-langs"></div></div>
+</div>
+<div class="grid2">
+ <div><h2>Pages where chats start</h2><div class="card scroll" id="ai-pages"></div></div>
+ <div><h2>About these numbers</h2><div class="card note" id="ai-note"></div></div>
+</div>
 <div class="grid2">
  <div class="card"><b>Sessions per day</b><div class="chart" id="c-sessions"></div></div>
  <div class="card"><b>Google clicks per day</b><div class="chart" id="c-clicks"></div></div>
@@ -480,6 +499,25 @@ function table(el, head, rows) {
     rows.map((r) => '<tr>' + r.map((c) => '<td>' + c + '</td>').join('') + '</tr>').join('') + '</tbody></table>' : '<p class="note">No data</p>';
 }
 
+function renderAssistant(a) {
+  if (!a) { $('ai-tiles').innerHTML = '<p class="note">Assistant statistics are not available (D1 binding STATS missing).</p>'; ['c-ai','ai-langs','ai-pages','ai-note'].forEach((id) => $(id).innerHTML = ''); return; }
+  const c = a.cur || {}, p = a.prev || {};
+  const per = (x) => x.chat ? (x.message || 0) / x.chat : null;
+  $('ai-tiles').innerHTML =
+    tile('Widget opens', n(c.open || 0), delta(c.open || 0, p.open || 0)) +
+    tile('Chats started', n(c.chat || 0), delta(c.chat || 0, p.chat || 0)) +
+    tile('Questions asked', n(c.message || 0), delta(c.message || 0, p.message || 0)) +
+    tile('Questions per chat', per(c) == null ? '—' : per(c).toFixed(1), delta(per(c), per(p))) +
+    tile('Errors', n(c.error || 0), delta(c.error || 0, p.error || 0, true)) +
+    tile('Today so far (UTC)', n((a.today || {}).message || 0) + ' <span style="font-size:14px;font-weight:400">questions</span>', n((a.today || {}).chat || 0) + ' chats · ' + n((a.today || {}).open || 0) + ' opens');
+  lineChart($('c-ai'), a.days, 'message', 'Questions per day');
+  table($('ai-langs'), ['Language', 'Chats', 'Questions'], a.langs.map((x) => [e(x.lang.toUpperCase()), n(x.chats), n(x.messages)]));
+  table($('ai-pages'), ['Page', 'Chats'], a.pages.map((x) => [e(x.page), n(x.n)]));
+  const g = a.ga || {};
+  $('ai-note').innerHTML = 'Counted on the server for every visitor, without cookies or message text. Counting started on 3 Dec 2026, so earlier periods show zeros.<br><br>' +
+    'Google Analytics for the same period (only visitors who accepted cookies): opens <b>' + n(g.assistant_open || 0) + '</b>, questions <b>' + n(g.assistant_message || 0) + '</b>.';
+}
+
 async function load(period) {
   document.querySelectorAll('#periods button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.p === period)));
   $('range').textContent = 'Loading…'; $('err').style.display = 'none';
@@ -498,6 +536,7 @@ async function load(period) {
     tile('Google clicks', n(s.clicks), delta(s.clicks, sp.clicks)) +
     tile('Google impressions', n(s.impressions), delta(s.impressions, sp.impressions)) +
     tile('Avg. Google position', s.position ? s.position.toFixed(1) : '—', delta(s.position, sp.position, true));
+  renderAssistant(d.assistant);
   lineChart($('c-sessions'), d.days, 'sessions', 'Sessions per day');
   lineChart($('c-clicks'), d.days, 'clicks', 'Google clicks per day');
   table($('months'), ['Month', 'Sessions', 'Users', 'New', 'Views', 'Engaged', 'Avg. time', 'Clicks', 'Impr.', 'Pos.'],
