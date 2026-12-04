@@ -22259,3 +22259,58 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7060275
 - **Relevance:** 2 | pages: banking-in-georgia,nbg-high-risk-jurisdictions-georgia | topic: NBG beneficial-owner identification rules for banks | claude
 
+
+## 2026-12-04 08:01 UTC — doc 7060011
+
+- **Published:** Thu, 03 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Announcement by LLC "Index" Regarding the Appointment of an Auction (Owner: Salome Kvetnadze G 1698)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: სალომე კვეტენაძე G 1698)
+- **Topic (EN):** Limited Liability Company "Indeksi" Public Announcement Regarding the Appointment of an Auction (Owner: Salome Kvetenidze G 1698)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: სალომე კვეტენაძე G 1698)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7060011
+- **Relevance:** 0 | pages: — | topic: Property auction announcement for specific property | claude
+
+
+## 2026-12-04 08:01 UTC — doc 7060025
+
+- **Published:** Thu, 03 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Announcement by LLC "Index" Regarding the Appointment of an Auction (Owner: Natalia Gogava G 1699)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ნატალია გოგავა G 1699)
+- **Topic (EN):** JSC "INDEX" Public Announcement Regarding the Designation of an Auction (Owner: Natalia Gogava G 1699)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ნატალია გოგავა G 1699)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7060025
+- **Relevance:** 0 | pages: — | topic: Property auction announcement for specific owner | claude
+
+
+## 2026-12-04 08:01 UTC — doc 7060107
+
+- **Published:** Thu, 03 Dec 2026 04:00:00 +04
+- **Title (EN):** JSC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Kakaber Jafaridze M2185)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: კახაბერ ჯაფარიძე M2185)
+- **Topic (EN):** LLC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Kakaber Jafaridze M2185)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: კახაბერ ჯაფარიძე M2185)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7060107
+- **Relevance:** 0 | pages: — | topic: Property auction announcement by private owner | claude
+
+
+## 2026-12-04 08:01 UTC — doc 7060500
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 01-588 of June 27, 2025 of the Minister of Foreign Affairs of Georgia Regarding the Approval of the Regulations of the Internal Audit Department of the Ministry of Foreign Affairs of Georgia
+- **Title (KA):** „საქართველოს საგარეო საქმეთა სამინისტროს შიდა აუდიტის დეპარტამენტის დებულების დამტკიცების თაობაზე“ საქართველოს საგარეო საქმეთა მინისტრის 2025 წლის 27 ივნისის №01-588 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order No. 01-588 of June 27, 2025 of the Minister of Foreign Affairs of Georgia on the Approval of the Regulations of the Internal Audit Department of the Ministry of Foreign Affairs of Georgia
+- **Topic (KA):** „საქართველოს საგარეო საქმეთა სამინისტროს შიდა აუდიტის დეპარტამენტის დებულების დამტკიცების თაობაზე“ საქართველოს საგარეო საქმეთა მინისტრის 2025 წლის 27 ივნისის №01-588 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7060500
+- **Relevance:** 1 | pages: — | topic: Internal audit department regulations at Foreign Ministry | claude
+
+
+## 2026-12-04 08:01 UTC — doc 7060590
+
+- **Published:** Thu, 03 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution of the Government of Georgia No. 201 of April 22, 2016 "On Approval of the Program for Support of Acquiring Education Abroad"
+- **Title (KA):** „საზღვარგარეთ განათლების მიღების ხელშეწყობის პროგრამის დამტკიცების შესახებ“ საქართველოს მთავრობის 2016 წლის 22 აპრილის №201 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Resolution No. 201 of the Government of Georgia of April 22, 2016 Regarding the Approval of the Program for Supporting the Acquisition of Education Abroad
+- **Topic (KA):** „საზღვარგარეთ განათლების მიღების ხელშეწყობის პროგრამის დამტკიცების შესახებ“ საქართველოს მთავრობის 2016 წლის 22 აპრილის №201 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7060590
+- **Relevance:** 1 | pages: — | topic: Government scholarship programme for study abroad | claude
+
