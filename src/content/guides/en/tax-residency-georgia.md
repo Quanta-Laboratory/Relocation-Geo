@@ -32,7 +32,9 @@ faq:
     a: It can. Many countries also use a day count or a 'centre of vital interests' test, so it is possible to be treated as resident in two places for the same year. Where Georgia has a double-tax treaty with the other country, the treaty's tie-breaker rules decide which country has the primary right to tax — which is one reason the residency certificate and the treaty network matter together. This is general information, not personal tax advice.
 ---
 
-Tax residency is the hinge on which an individual's Georgian tax position turns. It decides **what income Georgia can tax** — because Georgia taxes individuals on a territorial basis — and it is the key that unlocks **Georgia's double-tax treaties**. Georgia sets residency primarily by a simple, mechanical day count, with a separate route for high-net-worth individuals who want the status without living in the country. 
+Tax residency is the hinge on which an individual's Georgian tax position turns. Georgia determines individual tax residency primarily based on physical presence. Under Article 34 of the Tax Code, an individual generally becomes a Georgian tax resident by spending at least 183 qualifying days in Georgia within any continuous 12-month period ending in the relevant tax year.
+
+Georgia also offers a High-Net-Worth Individual (HNWI) route, allowing eligible individuals to obtain tax residency without meeting the 183-day requirement, subject to specific financial and Georgian-connection requirements.
 
 ## The basic rule: 183 days
 
@@ -40,7 +42,9 @@ Under **Article 34 of the Tax Code of Georgia**, a natural person is a **Georgia
 
 Two features of that wording matter in practice. First, the test is a **rolling 12-month window**, not the calendar year — you count back over any continuous twelve months that ends inside the tax year, so a stay that straddles New Year can still tip you over the line. Second, once the count is met, the status applies to the **whole tax year**, not only to the days you were present.
 
-A person who does **not** meet the day count (and does not use the HNWI route below) is treated as a **non-resident** for that year.
+Tax residency is determined separately for each tax year. Days already used to establish Georgian tax residency in a previous tax year cannot be counted again when determining residency in a subsequent tax year.
+
+Individuals who do not meet the 183-day requirement and do not qualify under another ground established by Article 34 of the Tax Code are considered non-residents.
 
 ## How the days are counted
 
