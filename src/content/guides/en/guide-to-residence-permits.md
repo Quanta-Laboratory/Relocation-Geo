@@ -3,8 +3,8 @@ title: Guide to Residence Permits in Georgia
 category: immigration
 lang: en
 summary: Georgia offers several residence permits depending on the purpose of stay — work, IT, investment, study, family and more. Each has its own legal basis, conditions and validity.
-reviewed: 2026-06-12
-checked: 2026-08-15
+reviewed: 2026-08-31
+checked: 2026-12-04
 order: 2
 sources:
   - name: Law of Georgia on the Legal Status of Aliens and Stateless Persons
@@ -58,3 +58,5 @@ Eight further types exist: Family Reunification, Study, Indefinite, Permanent, F
 | Stateless Person | Recognised stateless status in Georgia | Temporary |
 | [Permanent](https://relocation.ge/en/permanent-residence-permit-georgia/) | Close relative of a citizen OR 10 years legal residence | Permanent |
 | [Indefinite](https://relocation.ge/en/indefinite-residence-permit-georgia/) | 5 years investment permit + Year-5 turnover ≥ USD 120,000 | Indefinite |
+
+Foreign documents used in any of these applications may need an apostille, consular legalization, or nothing beyond a notarized Georgian translation, depending on the issuing country. Check yours with the [document legalization tool for Georgia](/en/georgia-document-legalization).

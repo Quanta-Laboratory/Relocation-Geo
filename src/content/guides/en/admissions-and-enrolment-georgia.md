@@ -5,8 +5,8 @@ parent: studying-in-georgia
 lang: en
 notice: 'From 1 September 2026 Georgia splits the student visa by age: adult students and researchers use the D3 visa, while <strong>minor students</strong> — and their accompanying parents and minor siblings — use the new <a href="/en/d6-visa-georgia">D6 visa</a>. Check which one applies to you.'
 summary: Applying to a Georgian university as an international student means choosing an authorised institution and accredited programme, having your prior qualification recognised by the NCEQE, and preparing apostilled or legalised documents with certified translations. English-taught programmes set their own language requirements.
-reviewed: 2026-06-27
-checked: 2026-08-15
+reviewed: 2026-08-31
+checked: 2026-12-04
 sources:
   - name: National Center for Educational Quality Enhancement (NCEQE)
     url: https://eqe.ge/en
@@ -71,7 +71,7 @@ Always review the specific admission requirements published by your chosen unive
 
 Most Georgian universities have an autumn intake, while many also offer a spring intake. Application deadlines vary between institutions, so it is advisable to apply well in advance.
 
-Once you have been admitted, you should arrange your lawful entry and stay in Georgia through the [Student Visa and Residence Guide](https://relocation.ge/en/student-visa-and-residence-georgia/) and ensure that you comply with the applicable health insurance requirements for entering and studying in Georgia. Further information is available in our [Health Insurance in Georgia for Foreigners](https://relocation.ge/en/health-insurance-in-georgia/) guide.
+Once you have been admitted, you should arrange your lawful entry and stay in Georgia through the [Student Visa and Residence Guide](https://relocation.ge/en/student-visa-and-residence-georgia/) and ensure that you comply with the applicable health insurance requirements for entering and studying in Georgia. Further information is available in our [Health Insurance in Georgia for Foreigners](https://relocation.ge/en/health-insurance-in-georgia-for-foreigners/) guide.
 
 ## A note on changing requirements
 

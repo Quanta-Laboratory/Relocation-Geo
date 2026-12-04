@@ -7,6 +7,7 @@ import Footer from '../components/Footer.astro';
 import Analytics from '../components/Analytics.astro';
 import AiReferral from '../components/AiReferral.astro';
 import ConsentBanner from '../components/ConsentBanner.astro';
+import AssistantChat from '../components/AssistantChat.astro';
 
 const {
   title,
@@ -16,6 +17,8 @@ const {
   jsonLd = [],
   translations = [],
   languageLabel = 'Language',
+  // 'page' on /<lang>/ask/: the page renders the full-screen chat itself.
+  assistant = 'widget',
 } = Astro.props;
 
 const siteUrl = Astro.site ? String(Astro.site) : 'https://relocation.ge';
@@ -68,6 +71,13 @@ const allLd = [organizationLd, websiteLd, ...jsonLd];
         }
       })();
     </script>
+    <script is:inline>
+      // Reader's text size (FontSizeToggle), applied before paint.
+      try {
+        var fs = localStorage.getItem('fontScale');
+        if (fs === '1' || fs === '2' || fs === '3') document.documentElement.setAttribute('data-fs', fs);
+      } catch (e) {}
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -116,6 +126,7 @@ const allLd = [organizationLd, websiteLd, ...jsonLd];
     <Footer />
     {/* Support widget temporarily disabled — re-enable by uncommenting. */}
     {/* <SupportChat /> */}
+    {assistant !== 'page' && <AssistantChat lang={lang} />}
     <ConsentBanner />
   </body>
 </html>

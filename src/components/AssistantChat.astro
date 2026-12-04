@@ -1,0 +1,674 @@
+---
+// Site assistant widget: a floating "Ask AI" button that opens a chat
+// answered by /api/chat (worker/assistant.ts) from relocation.ge's own guides.
+//
+// GA4 events (sent only if gtag is loaded, i.e. after analytics consent):
+//   assistant_open, assistant_message {count}.
+// The conversation is kept in the visitor's browser (localStorage) so it survives
+// new tabs and later visits; it is cleared after 30 days without activity or with
+// "New chat". Whether the panel is open is per tab (sessionStorage). Nothing is
+// stored server-side.
+import H from '../i18n/assistant-human.json';
+// mode "page": the full-screen chat at /<lang>/ask/ (no launcher, always open).
+const { lang = 'en', mode = 'widget' } = Astro.props;
+// ISO region + dial code for the WhatsApp country picker (all countries; names come from Intl.DisplayNames).
+const COUNTRIES = 'AC247,AD376,AE971,AF93,AG1,AI1,AL355,AM374,AO244,AR54,AS1,AT43,AU61,AW297,AX358,AZ994,BA387,BB1,BD880,BE32,BF226,BG359,BH973,BI257,BJ229,BL590,BM1,BN673,BO591,BQ599,BR55,BS1,BT975,BW267,BY375,BZ501,CA1,CC61,CD243,CF236,CG242,CH41,CI225,CK682,CL56,CM237,CN86,CO57,CR506,CU53,CV238,CW599,CX61,CY357,CZ420,DE49,DJ253,DK45,DM1,DO1,DZ213,EC593,EE372,EG20,EH212,ER291,ES34,ET251,FI358,FJ679,FK500,FM691,FO298,FR33,GA241,GB44,GD1,GE995,GF594,GG44,GH233,GI350,GL299,GM220,GN224,GP590,GQ240,GR30,GT502,GU1,GW245,GY592,HK852,HN504,HR385,HT509,HU36,ID62,IE353,IL972,IM44,IN91,IO246,IQ964,IR98,IS354,IT39,JE44,JM1,JO962,JP81,KE254,KG996,KH855,KI686,KM269,KN1,KP850,KR82,KW965,KY1,KZ7,LA856,LB961,LC1,LI423,LK94,LR231,LS266,LT370,LU352,LV371,LY218,MA212,MC377,MD373,ME382,MF590,MG261,MH692,MK389,ML223,MM95,MN976,MO853,MP1,MQ596,MR222,MS1,MT356,MU230,MV960,MW265,MX52,MY60,MZ258,NA264,NC687,NE227,NF672,NG234,NI505,NL31,NO47,NP977,NR674,NU683,NZ64,OM968,PA507,PE51,PF689,PG675,PH63,PK92,PL48,PM508,PR1,PS970,PT351,PW680,PY595,QA974,RE262,RO40,RS381,RU7,RW250,SA966,SB677,SC248,SD249,SE46,SG65,SH290,SI386,SJ47,SK421,SL232,SM378,SN221,SO252,SR597,SS211,ST239,SV503,SX1,SY963,SZ268,TA290,TC1,TD235,TG228,TH66,TJ992,TK690,TL670,TM993,TN216,TO676,TR90,TT1,TV688,TW886,TZ255,UA380,UG256,US1,UY598,UZ998,VA39,VC1,VE58,VG1,VI1,VN84,VU678,WF681,WS685,XK383,YE967,YT262,ZA27,ZM260,ZW263';
+
+
+const T: Record<string, Record<string, string>> = {
+  en: {
+    launch: 'Ask AI', title: 'Relocation.ge assistant',
+    hello: "Hi! Ask me about visas, residence permits, the right to work, taxes, IE registration or banking in Georgia. I answer from this site's guides, with links to the sources.",
+    expand: 'Open full screen',
+    barTitle: 'Got a question about Georgia?', barSub: 'AI answers in seconds · free · 24/7',
+    exLabel: 'The more details, the more precise the answer. For example:', example: 'I\'m a Russian citizen and have lived in Tbilisi for 8 months. I work remotely for a company in Germany and get paid in euros. Do I need to register as an Individual Entrepreneur, what tax will I pay, and do I become a Georgian tax resident?', exUse: 'Use as a template',
+    placeholder: 'Type your question…', send: 'Send', thinking: 'Reading the legislation and preparing an answer',
+    human: 'Talk to a person', humanHint: 'Our team can help with this:',
+    sources: 'Sources', error: 'Something went wrong. Please try again or contact us directly.',
+    limited: 'Too many messages — please wait a minute.', close: 'Close', reset: 'New chat',
+    note: 'Information from relocation.ge, not legal advice.', prefill: 'Hello! I came from relocation.ge.',
+    s1: 'How long can I stay without a visa?', s2: 'How do I register as an IE remotely?', s3: 'Do I need a permit to work?',
+  },
+  ru: {
+    launch: 'Спросить AI', title: 'Ассистент Relocation.ge',
+    hello: 'Здравствуйте! Спросите о визах, ВНЖ, праве на работу, налогах, регистрации ИП или банках в Грузии. Отвечаю по материалам сайта со ссылками на источники.',
+    expand: 'Открыть на весь экран',
+    barTitle: 'Есть вопрос о Грузии?', barSub: 'AI ответит за секунды · бесплатно · 24/7',
+    exLabel: 'Чем подробнее вопрос, тем точнее ответ. Например:', example: 'Я гражданин России, живу в Тбилиси 8 месяцев. Работаю удалённо на компанию из Германии, получаю оплату в евро. Нужно ли мне регистрировать ИП, какой налог я буду платить и становлюсь ли я налоговым резидентом Грузии?', exUse: 'Взять за основу',
+    placeholder: 'Ваш вопрос…', send: 'Отправить', thinking: 'Читаю законодательство и готовлю ответ',
+    human: 'Связаться с человеком', humanHint: 'С этим поможет наша команда:',
+    sources: 'Источники', error: 'Что-то пошло не так. Попробуйте ещё раз или напишите нам напрямую.',
+    limited: 'Слишком много сообщений — подождите минуту.', close: 'Закрыть', reset: 'Новый чат',
+    note: 'Информация с relocation.ge, не юридическая консультация.', prefill: 'Здравствуйте! Я с сайта relocation.ge.',
+    s1: 'Сколько можно находиться в Грузии без визы?', s2: 'Как зарегистрировать ИП удалённо?', s3: 'Нужно ли разрешение на работу?',
+  },
+  uk: {
+    launch: 'Запитати AI', title: 'Асистент Relocation.ge',
+    hello: 'Вітаю! Запитайте про візи, посвідку на проживання, право на роботу, податки, реєстрацію ФОП (IE) чи банки в Грузії. Відповідаю за матеріалами сайту з посиланнями на джерела.',
+    expand: 'Відкрити на весь екран',
+    barTitle: 'Є питання про Грузію?', barSub: 'AI відповість за секунди · безкоштовно · 24/7',
+    exLabel: 'Що детальніше питання, то точніша відповідь. Наприклад:', example: 'Я громадянин України, живу в Тбілісі 8 місяців. Працюю віддалено на компанію з Німеччини, отримую оплату в євро. Чи потрібно мені реєструвати ФОП (IE), який податок я платитиму і чи стаю я податковим резидентом Грузії?', exUse: 'Взяти за основу',
+    placeholder: 'Ваше питання…', send: 'Надіслати', thinking: 'Читаю законодавство і готую відповідь',
+    human: 'Звʼязатися з людиною', humanHint: 'З цим допоможе наша команда:',
+    sources: 'Джерела', error: 'Щось пішло не так. Спробуйте ще раз або напишіть нам напряму.',
+    limited: 'Забагато повідомлень — зачекайте хвилину.', close: 'Закрити', reset: 'Новий чат',
+    note: 'Інформація з relocation.ge, не юридична консультація.', prefill: 'Вітаю! Я з сайту relocation.ge.',
+    s1: 'Скільки можна перебувати в Грузії без візи?', s2: 'Як зареєструвати IE дистанційно?', s3: 'Чи потрібен дозвіл на роботу?',
+  },
+  ka: {
+    launch: 'ჰკითხეთ AI-ს', title: 'Relocation.ge ასისტენტი',
+    hello: 'გამარჯობა! მკითხეთ ვიზების, ბინადრობის ნებართვის, მუშაობის უფლების, გადასახადების, ინდმეწარმის რეგისტრაციის ან ბანკების შესახებ. ვპასუხობ საიტის მასალებით, წყაროების ბმულებით.',
+    expand: 'სრულ ეკრანზე გახსნა',
+    barTitle: 'გაქვთ კითხვა საქართველოზე?', barSub: 'AI გიპასუხებთ წამებში · უფასოდ · 24/7',
+    exLabel: 'რაც უფრო დეტალურია კითხვა, მით უფრო ზუსტია პასუხი. მაგალითად:', example: 'უცხოელი ვარ და თბილისში 8 თვეა ვცხოვრობ. დისტანციურად ვმუშაობ გერმანულ კომპანიაში და ხელფასს ევროში ვიღებ. მჭირდება თუ არა ინდმეწარმედ რეგისტრაცია, რა გადასახადს გადავიხდი და ვხდები თუ არა საქართველოს საგადასახადო რეზიდენტი?', exUse: 'შაბლონად გამოყენება',
+    placeholder: 'თქვენი კითხვა…', send: 'გაგზავნა', thinking: 'ვკითხულობ კანონმდებლობას და ვამზადებ პასუხს',
+    human: 'დაუკავშირდით ადამიანს', humanHint: 'ამაში ჩვენი გუნდი დაგეხმარებათ:',
+    sources: 'წყაროები', error: 'რაღაც შეცდომა მოხდა. სცადეთ ხელახლა ან მოგვწერეთ პირდაპირ.',
+    limited: 'ძალიან ბევრი შეტყობინება — დაელოდეთ ერთ წუთს.', close: 'დახურვა', reset: 'ახალი ჩატი',
+    note: 'ინფორმაცია relocation.ge-დან, არა იურიდიული კონსულტაცია.', prefill: 'გამარჯობა! relocation.ge-დან ვარ.',
+    s1: 'რამდენ ხანს შემიძლია ვიყო ვიზის გარეშე?', s2: 'როგორ დავრეგისტრირდე ინდმეწარმედ დისტანციურად?', s3: 'მჭირდება თუ არა მუშაობის ნებართვა?',
+  },
+  de: {
+    launch: 'KI fragen', title: 'Relocation.ge-Assistent',
+    hello: 'Hallo! Fragen Sie mich zu Visa, Aufenthaltstiteln, Arbeitserlaubnis, Steuern, Einzelunternehmer-Registrierung oder Banken in Georgien. Ich antworte aus den Leitfäden dieser Website, mit Quellenlinks.',
+    expand: 'Im Vollbild öffnen',
+    barTitle: 'Eine Frage zu Georgien?', barSub: 'KI antwortet in Sekunden · kostenlos · 24/7',
+    exLabel: 'Je genauer die Frage, desto präziser die Antwort. Zum Beispiel:', example: 'Ich bin deutscher Staatsbürger und lebe seit 8 Monaten in Tiflis. Ich arbeite remote für eine Firma in Deutschland und werde in Euro bezahlt. Muss ich mich als Einzelunternehmer registrieren, welche Steuer zahle ich und werde ich in Georgien steuerlich ansässig?', exUse: 'Als Vorlage nutzen',
+    placeholder: 'Ihre Frage…', send: 'Senden', thinking: 'Ich lese die Gesetzgebung und bereite eine Antwort vor',
+    human: 'Mit einem Menschen sprechen', humanHint: 'Dabei hilft Ihnen unser Team:',
+    sources: 'Quellen', error: 'Etwas ist schiefgelaufen. Bitte erneut versuchen oder uns direkt schreiben.',
+    limited: 'Zu viele Nachrichten — bitte eine Minute warten.', close: 'Schließen', reset: 'Neuer Chat',
+    note: 'Informationen von relocation.ge, keine Rechtsberatung.', prefill: 'Hallo! Ich komme von relocation.ge.',
+    s1: 'Wie lange darf ich ohne Visum bleiben?', s2: 'Wie registriere ich mich aus der Ferne als Einzelunternehmer?', s3: 'Brauche ich eine Arbeitserlaubnis?',
+  },
+  fr: {
+    launch: 'Demander à l’IA', title: 'Assistant Relocation.ge',
+    hello: "Bonjour ! Posez-moi vos questions sur les visas, les titres de séjour, le droit de travailler, les impôts, l'enregistrement d'entrepreneur individuel ou les banques en Géorgie. Je réponds à partir des guides du site, avec les sources.",
+    expand: 'Ouvrir en plein écran',
+    barTitle: 'Une question sur la Géorgie ?', barSub: 'L’IA répond en quelques secondes · gratuit · 24h/24',
+    exLabel: 'Plus la question est détaillée, plus la réponse est précise. Par exemple :', example: 'Je suis citoyen français et je vis à Tbilissi depuis 8 mois. Je travaille à distance pour une entreprise allemande et je suis payé en euros. Dois-je m\'enregistrer comme entrepreneur individuel, quel impôt vais-je payer et deviens-je résident fiscal en Géorgie ?', exUse: 'Utiliser comme modèle',
+    placeholder: 'Votre question…', send: 'Envoyer', thinking: 'Je lis la législation et prépare une réponse',
+    human: 'Parler à une personne', humanHint: 'Notre équipe peut vous aider :',
+    sources: 'Sources', error: 'Une erreur est survenue. Réessayez ou écrivez-nous directement.',
+    limited: 'Trop de messages — patientez une minute.', close: 'Fermer', reset: 'Nouveau chat',
+    note: "Informations de relocation.ge, pas un conseil juridique.", prefill: 'Bonjour ! Je viens de relocation.ge.',
+    s1: 'Combien de temps puis-je rester sans visa ?', s2: "Comment s'enregistrer comme entrepreneur individuel à distance ?", s3: 'Faut-il un permis pour travailler ?',
+  },
+  he: {
+    launch: 'שאלו את ה-AI', title: 'העוזר של Relocation.ge',
+    hello: 'שלום! שאלו אותי על ויזות, היתרי שהייה, הזכות לעבוד, מיסים, רישום עוסק או בנקים בגאורגיה. אני עונה מתוך המדריכים באתר, עם קישורים למקורות.',
+    expand: 'פתיחה במסך מלא',
+    barTitle: 'יש לכם שאלה על גאורגיה?', barSub: 'ה-AI עונה תוך שניות · בחינם · 24/7',
+    exLabel: 'ככל שהשאלה מפורטת יותר, התשובה מדויקת יותר. לדוגמה:', example: 'אני אזרח ישראלי וגר בטביליסי כבר 8 חודשים. אני עובד מרחוק עבור חברה מגרמניה ומקבל תשלום ביורו. האם עליי לרשום עוסק (IE), איזה מס אשלם והאם אני הופך לתושב מס בגאורגיה?', exUse: 'להשתמש כתבנית',
+    placeholder: 'השאלה שלכם…', send: 'שליחה', thinking: 'קורא את החקיקה ומכין תשובה',
+    human: 'דברו עם אדם', humanHint: 'הצוות שלנו יכול לעזור בזה:',
+    sources: 'מקורות', error: 'משהו השתבש. נסו שוב או כתבו לנו ישירות.',
+    limited: 'יותר מדי הודעות — המתינו דקה.', close: 'סגירה', reset: 'צ׳אט חדש',
+    note: 'מידע מ-relocation.ge, לא ייעוץ משפטי.', prefill: 'שלום! הגעתי מ-relocation.ge.',
+    s1: 'כמה זמן אפשר לשהות בלי ויזה?', s2: 'איך נרשמים כעוסק מרחוק?', s3: 'האם צריך היתר עבודה?',
+  },
+};
+const t = T[lang] ?? T.en;
+const h = (H as Record<string, Record<string, string>>)[lang] ?? H.en;
+const cfg = { lang: T[lang] ? lang : 'en', t, h, countries: COUNTRIES, mode };
+const askHref = `/${T[lang] ? lang : 'en'}/ask/`;
+---
+<div class={mode === "page" ? "ra ra-page" : "ra"} data-open="false" hidden>
+  <section class="ra-panel" id="ra-panel" role="dialog" aria-label={t.title} hidden>
+    <header class="ra-head">
+      <strong>{t.title}</strong>
+      <div class="ra-head-actions">
+        {mode !== "page" && <a class="ra-icon" id="ra-expand" href={askHref} title={t.expand} aria-label={t.expand}>⤢</a>}
+        <button type="button" class="ra-icon" id="ra-reset" title={t.reset} aria-label={t.reset}>↺</button>
+        {mode !== "page" && <button type="button" class="ra-icon" id="ra-close" title={t.close} aria-label={t.close}>✕</button>}
+      </div>
+    </header>
+    <div class="ra-log" id="ra-log" aria-live="polite"></div>
+    <div class="ra-hbar" id="ra-hbar" hidden>
+      <span class="ra-hstate" id="ra-hstate" hidden><span class="ra-dot" aria-hidden="true"></span>{h.connected}</span>
+      <button type="button" class="ra-link" id="ra-human">{h.talk}</button>
+      <button type="button" class="ra-link" id="ra-back" hidden>{h.back}</button>
+    </div>
+    <form class="ra-form" id="ra-form">
+      <textarea id="ra-input" rows="1" maxlength="1500" placeholder={t.placeholder} aria-label={t.placeholder}></textarea>
+      <button type="submit" id="ra-send">{t.send}</button>
+    </form>
+    <p class="ra-note">{t.note}</p>
+  </section>
+  <div class="ra-bar" id="ra-bar" hidden={mode === "page"}>
+  <div class="ra-bar-text"><b>{t.barTitle}</b></div>
+  <button type="button" class="ra-launch" id="ra-launch" aria-controls="ra-panel" aria-expanded="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 2l1.9 5.6L17.5 9.5l-5.6 1.9L10 17l-1.9-5.6L2.5 9.5l5.6-1.9L10 2zm8 10l.95 2.55L21.5 15.5l-2.55.95L18 19l-.95-2.55-2.55-.95 2.55-.95L18 12zM6 16l.7 1.8L8.5 18.5l-1.8.7L6 21l-.7-1.8-1.8-.7 1.8-.7L6 16z"/></svg>
+    <span>{t.launch}</span><span class="ra-arrow" aria-hidden="true">→</span>
+  </button>
+  <button type="button" class="ra-bar-x" id="ra-bar-x" aria-label={t.close}>×</button>
+  </div>
+</div>
+
+<script is:inline define:vars={{ cfg }}>
+(function () {
+  var t = cfg.t, KEY = 'ra-chat-v2';
+  var root = document.querySelector('.ra'), panel = document.getElementById('ra-panel');
+  var log = document.getElementById('ra-log'), form = document.getElementById('ra-form');
+  var input = document.getElementById('ra-input'), send = document.getElementById('ra-send');
+  var PAGE = cfg.mode === 'page';
+  // The page the visitor asks about: on /ask/ it is the article they came from (?from=).
+  var CTX = location.pathname;
+  if (PAGE) { var fr = new URLSearchParams(location.search).get('from'); CTX = fr && /^\/[a-z]{2}\/[\w\-\/]*$/.test(fr) ? fr : location.pathname; }
+  var launch = document.getElementById('ra-launch');
+  // Floating bar: text + "Ask AI" button. × shrinks it to the button on this page only;
+  // after a reload or on the next page the full bar is back.
+  var bar = document.getElementById('ra-bar');
+  function barMin(on) { bar.classList.toggle('ra-bar-min', on); document.documentElement.classList.toggle('ra-has-bar', !on && cfg.mode !== 'page'); }
+  barMin(false);
+  try { sessionStorage.removeItem('ra-bar-min'); } catch (e) {} // clear the old per-visit flag
+  document.getElementById('ra-bar-x').addEventListener('click', function () { barMin(true); });
+  if (!root || !panel) return;
+
+  var TTL = 30 * 24 * 3600 * 1000, MAX_KEPT = 200; // forget after 30 idle days; cap stored size
+  var state = { open: false, messages: [], opened: false, human: null };
+  try {
+    var saved = JSON.parse(localStorage.getItem(KEY) || 'null');
+    var old = JSON.parse(sessionStorage.getItem('ra-chat-v1') || 'null'); // pre-localStorage chats
+    if (!saved && old && Array.isArray(old.messages)) saved = { messages: old.messages, opened: old.opened, at: Date.now() };
+    if (saved && Array.isArray(saved.messages) && Date.now() - (saved.at || 0) < TTL) {
+      state.messages = saved.messages; state.opened = !!saved.opened; state.human = saved.human || null;
+    } else if (saved) { localStorage.removeItem(KEY); }
+    state.open = sessionStorage.getItem('ra-open') === '1';
+  } catch (e) {}
+  function save() {
+    try {
+      if (state.messages.length > MAX_KEPT) state.messages = state.messages.slice(-MAX_KEPT);
+      localStorage.setItem(KEY, JSON.stringify({ messages: state.messages, opened: state.opened, human: state.human, at: Date.now() }));
+      if (!PAGE) sessionStorage.setItem('ra-open', state.open ? '1' : '0'); // the /ask/ page must not pop the widget open elsewhere
+      sessionStorage.removeItem('ra-chat-v1');
+    } catch (e) {}
+  }
+  function track(name, params) { try { if (typeof window.gtag === 'function') window.gtag('event', name, params || {}); } catch (e) {} }
+
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function inline(s) {
+    return esc(s)
+      .replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g, function (_, txt, url) {
+        var own = /^https:\/\/relocation\.ge\//.test(url);
+        return '<a href="' + url + '"' + (own ? '' : ' target="_blank" rel="noopener"') + '>' + txt + '</a>';
+      })
+      .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  }
+  function md(text) {
+    var out = [], list = null;
+    String(text).split('\n').forEach(function (line) {
+      var m = line.match(/^\s*(?:[-*•]|\d+[.)])\s+(.*)$/);
+      if (m) { if (!list) { list = []; } list.push('<li>' + inline(m[1]) + '</li>'); return; }
+      if (list) { out.push('<ul>' + list.join('') + '</ul>'); list = null; }
+      if (/^\s*([-*_])\1{2,}\s*$/.test(line)) return; // horizontal rule
+      if (line.trim()) out.push('<p>' + inline(line.replace(/^#+\s*/, '')) + '</p>');
+    });
+    if (list) out.push('<ul>' + list.join('') + '</ul>');
+    return out.join('');
+  }
+
+  function bubble(m) {
+    var el = document.createElement('div');
+    if (m.role === 'note' && m.form && m.done && !m.content) return el; // submitted form: nothing left to show
+    el.className = 'ra-msg ra-' + m.role + (m.form && !m.done ? ' ra-hasform' : '');
+    if (m.role === 'user' || m.role === 'note') el.textContent = m.content;
+    else if (m.role === 'agent') { el.innerHTML = '<div class="ra-who">' + esc(cfg.h.agent) + '</div>' + md(m.content); }
+    else el.innerHTML = md(m.content);
+    if (m.sources && m.sources.length) {
+      var s = document.createElement('div'); s.className = 'ra-sources';
+      s.innerHTML = '<span>' + esc(t.sources) + ':</span> ' + m.sources.map(function (x) { return '<a href="' + esc(x.url) + '">' + esc(x.title) + '</a>'; }).join(' · ');
+      el.appendChild(s);
+    }
+    if (m.handoff && !(state.human && state.human.active)) {
+      var hb = document.createElement('button'); hb.type = 'button'; hb.className = 'ra-handoff-btn';
+      hb.textContent = cfg.h.handoffBtn;
+      hb.addEventListener('click', function () { startHuman('suggested'); });
+      el.appendChild(hb);
+    }
+    if (m.form === 'contact' && !m.done) el.appendChild(contactForm(m));
+    log.appendChild(el);
+    return el;
+  }
+  function suggestions() {
+    var box = document.createElement('div'); box.className = 'ra-suggest';
+    // An example of a detailed question, so visitors see what to ask. Tapping it
+    // puts it in the input to edit (it is not sent).
+    var ex = document.createElement('div'); ex.className = 'ra-example';
+    ex.innerHTML = '<p>' + esc(t.exLabel) + '</p><blockquote>' + esc(t.example) + '</blockquote>';
+    var use = document.createElement('button'); use.type = 'button'; use.className = 'ra-link'; use.textContent = t.exUse;
+    use.addEventListener('click', function () { input.value = t.example; autosize(); input.focus(); input.setSelectionRange(input.value.length, input.value.length); });
+    ex.appendChild(use); box.appendChild(ex);
+    [t.s1, t.s2, t.s3].forEach(function (q) {
+      var b = document.createElement('button'); b.type = 'button'; b.textContent = q;
+      b.addEventListener('click', function () { ask(q); });
+      box.appendChild(b);
+    });
+    log.appendChild(box);
+  }
+  function render() {
+    log.innerHTML = '';
+    bubble({ role: 'assistant', content: t.hello });
+    if (!state.messages.length) suggestions();
+    state.messages.forEach(bubble);
+    log.scrollTop = log.scrollHeight;
+    humanBar();
+  }
+  function setOpen(open) {
+    state.open = open; save();
+    panel.hidden = !open; root.setAttribute('data-open', String(open));
+    launch.setAttribute('aria-expanded', String(open));
+    if (open) {
+      launch.classList.remove('ra-unread');
+      // Hide 'Talk to a person' until the Telegram support group is connected.
+      status().then(function (st) { hbar.hidden = !st.configured && !(state.human && state.human.id); });
+      render(); setTimeout(function () { input.focus(); }, 50);
+      if (state.human && state.human.id && state.human.mode !== 'ended') poll();
+      if (!state.opened) { state.opened = true; save(); }
+      track('assistant_open');
+    }
+  }
+
+  var busy = false;
+  async function ask(text) {
+    text = String(text || '').trim();
+    if (!text || busy) return;
+    if (state.human && state.human.active && state.human.mode === 'live') return sendHuman(text);
+    busy = true; send.disabled = true; input.value = ''; autosize();
+    var sug = log.querySelector('.ra-suggest'); if (sug) sug.remove();
+    state.messages.push({ role: 'user', content: text }); save();
+    var mine = bubble({ role: 'user', content: text });
+    // Typing dots until the first words arrive; a short status while pages are read.
+    var wait = document.createElement('div'); wait.className = 'ra-msg ra-assistant ra-wait';
+    wait.innerHTML = '<span class="ra-dots" aria-label="' + esc(t.thinking) + '"><i></i><i></i><i></i></span><span class="ra-status"></span>';
+    log.appendChild(wait);
+    log.scrollTop = log.scrollHeight;
+    track('assistant_message', { count: state.messages.filter(function (m) { return m.role === 'user'; }).length });
+    var reply, acc = '';
+    function paint() {
+      wait.classList.remove('ra-wait'); wait.innerHTML = md(acc);
+      if (log.scrollHeight - log.scrollTop - log.clientHeight < 120) log.scrollTop = log.scrollHeight;
+    }
+    try {
+      var res = await fetch('/api/chat', {
+        method: 'POST', headers: { 'content-type': 'application/json', 'accept': 'text/event-stream' },
+        body: JSON.stringify({
+          lang: cfg.lang, page: CTX,
+          // Only the AI conversation: no team messages, notices or texts sent to the team.
+          messages: state.messages.filter(function (m) { return (m.role === 'user' || m.role === 'assistant') && !m.h && !m.error; })
+            .map(function (m) { return { role: m.role, content: m.content }; }),
+        }),
+      });
+      if (res.ok && (res.headers.get('content-type') || '').indexOf('text/event-stream') === 0 && res.body) {
+        var rd = res.body.getReader(), dec = new TextDecoder(), buf = '', fin = null;
+        while (!fin) {
+          var chunk = await rd.read(); if (chunk.done) break;
+          buf += dec.decode(chunk.value, { stream: true });
+          var k;
+          while ((k = buf.indexOf('\n\n')) >= 0) {
+            var block = buf.slice(0, k); buf = buf.slice(k + 2);
+            var ev = (block.match(/^event: (.*)$/m) || [])[1], dl = (block.match(/^data: (.*)$/m) || [])[1];
+            var d = {}; try { d = JSON.parse(dl || '{}'); } catch (e) {}
+            if (ev === 'text') { acc += d.t || ''; paint(); }
+            else if (ev === 'reset') { acc = d.keep || ''; if (acc) paint(); else { wait.classList.add('ra-wait'); wait.innerHTML = '<span class="ra-dots"><i></i><i></i><i></i></span><span class="ra-status"></span>'; } }
+            else if (ev === 'status') { var st = wait.querySelector('.ra-status'); if (st) st.textContent = t.thinking + '…'; }
+            else if (ev === 'done') { fin = d; }
+            else if (ev === 'error') { fin = { error: d.error || 'upstream' }; }
+          }
+        }
+        if (fin && fin.reply) reply = { role: 'assistant', content: fin.reply, sources: fin.sources || [], handoff: fin.handoff || null };
+        else reply = { role: 'assistant', content: t.error, error: true };
+      } else {
+        var data = await res.json().catch(function () { return {}; });
+        if (res.ok && data.reply) reply = { role: 'assistant', content: data.reply, sources: data.sources || [], handoff: data.handoff || null };
+        else reply = { role: 'assistant', content: res.status === 429 ? t.limited : t.error, error: true };
+      }
+    } catch (e) { reply = { role: 'assistant', content: t.error, error: true }; }
+    wait.remove();
+    if (reply.error) { state.messages.pop(); mine.remove(); input.value = text; autosize(); } else { state.messages.push(reply); }
+    save(); bubble(reply);
+    log.scrollTop = log.scrollHeight;
+    busy = false; send.disabled = false; input.focus();
+  }
+
+  function autosize() { input.style.height = 'auto'; input.style.height = Math.min(input.scrollHeight, 140) + 'px'; }
+  input.addEventListener('input', autosize);
+  input.addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); ask(input.value); } });
+  form.addEventListener('submit', function (e) { e.preventDefault(); ask(input.value); });
+  launch.addEventListener('click', function () {
+    // Anonymous daily counter (worker/stats.ts): no cookies, ids or text. Only real clicks count.
+    if (!state.open) { try { navigator.sendBeacon('/api/chat/event', JSON.stringify({ event: 'open', lang: cfg.lang })); } catch (e) {} }
+    setOpen(!state.open);
+  });
+  var closeBtn = document.getElementById('ra-close'); if (closeBtn) closeBtn.addEventListener('click', function () { setOpen(false); });
+  // ⤢ opens the same conversation (shared history) on the full-screen page, keeping the article as context.
+  var expandBtn = document.getElementById('ra-expand');
+  if (expandBtn) expandBtn.addEventListener('click', function () { try { sessionStorage.setItem('ra-open', '0'); } catch (e) {} expandBtn.href = expandBtn.getAttribute('href').split('?')[0] + '?from=' + encodeURIComponent(location.pathname); });
+  document.getElementById('ra-reset').addEventListener('click', function () { if (state.human && state.human.active) endHuman(true); state.human = null; state.messages = []; save(); render(); input.focus(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && state.open) setOpen(false); });
+
+
+  // ---------------------------------------------------------------- talk to a person
+  // A hand-off opens a topic in the team's Telegram support group (worker/support.ts).
+  // Working hours: live chat in this widget (polling for replies).
+  // Otherwise: a contact form (email + optional Telegram or WhatsApp).
+  var hbar = document.getElementById('ra-hbar'), hstate = document.getElementById('ra-hstate');
+  var hbtn = document.getElementById('ra-human'), hback = document.getElementById('ra-back');
+  var pollTimer = null, statusP = null, waitTimer = null;
+  function status() {
+    statusP = statusP || fetch('/api/support/status').then(function (r) { return r.json(); }).catch(function () { return { configured: false }; });
+    return statusP;
+  }
+  function note(text, extra) { var sug = log.querySelector('.ra-suggest'); if (sug) sug.remove(); var m = Object.assign({ role: 'note', content: text }, extra || {}); state.messages.push(m); save(); bubble(m); log.scrollTop = log.scrollHeight; return m; }
+  function humanBar() {
+    var live = !!(state.human && state.human.active && state.human.mode === 'live');
+    hstate.hidden = !live; hback.hidden = !live; hbtn.hidden = live;
+    root.classList.toggle('ra-is-human', live);
+    input.placeholder = live ? cfg.h.connected + '…' : t.placeholder;
+  }
+  function transcript() {
+    return state.messages.filter(function (m) { return (m.role === 'user' || m.role === 'assistant') && !m.h && !m.error; })
+      .slice(-30).map(function (m) { return { role: m.role, content: m.content }; });
+  }
+  async function startHuman(trigger) {
+    if (state.human && state.human.active) { input.focus(); return; }
+    if (state.human && state.human.mode === 'offline') { note(cfg.h.thanks); return; } // request already sent
+    var s = await status();
+    if (!s.configured) { note(cfg.h.unavailable); return; }
+    track('assistant_handoff', { trigger: trigger || 'link', mode: s.open ? 'live' : 'offline' });
+    if (!s.open) { var f = note('', { form: 'contact', kind: 'start' }); return; }
+    hbtn.disabled = true;
+    try {
+      var r = await fetch('/api/support/start', { method: 'POST', headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ lang: cfg.lang, page: CTX, transcript: transcript() }) });
+      var d = await r.json();
+      if (!r.ok) throw new Error(d.error || r.status);
+      if (d.mode !== 'live') { note('', { form: 'contact', kind: 'start' }); return; }
+      state.human = { id: d.id, token: d.token, mode: 'live', active: true, last: 0, since: Date.now(), answered: false };
+      save(); note(cfg.h.connecting); humanBar(); poll(); armWaiting(); input.focus();
+    } catch (e) { note(cfg.h.unavailable); }
+    finally { hbtn.disabled = false; }
+  }
+  async function sendHuman(text) {
+    var m = { role: 'user', content: text, h: 1 };
+    state.messages.push(m); save(); bubble(m); input.value = ''; autosize(); log.scrollTop = log.scrollHeight;
+    try {
+      var r = await fetch('/api/support/send', { method: 'POST', headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ id: state.human.id, token: state.human.token, text: text }) });
+      if (!r.ok) throw new Error(r.status);
+    } catch (e) { note(t.error); }
+  }
+  function endHuman(silent) {
+    if (!state.human) return;
+    var hm = state.human;
+    fetch('/api/support/end', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ id: hm.id, token: hm.token }) }).catch(function () {});
+    hm.active = false; hm.mode = 'ended'; save(); humanBar();
+    if (!silent) note(cfg.h.ended);
+  }
+  async function poll() {
+    clearTimeout(pollTimer);
+    var hm = state.human; if (!hm || !hm.id) return;
+    try {
+      var r = await fetch('/api/support/poll?id=' + encodeURIComponent(hm.id) + '&token=' + encodeURIComponent(hm.token) + '&after=' + (hm.last || 0));
+      if (r.status === 404) { state.human = null; save(); humanBar(); return; }
+      var d = await r.json();
+      (d.messages || []).forEach(function (x) {
+        hm.last = Math.max(hm.last || 0, x.id);
+        if (x.text === '__closed__') { hm.active = false; hm.mode = 'ended'; note(cfg.h.closed); return; }
+        hm.answered = true;
+        if (!hm.active || hm.mode !== 'live') { hm.active = true; hm.mode = 'live'; } // reply to an offline request: continue live
+        var m = { role: 'agent', content: x.text }; state.messages.push(m); bubble(m);
+        if (!state.open) launch.classList.add('ra-unread');
+      });
+      save(); humanBar(); log.scrollTop = log.scrollHeight;
+    } catch (e) {}
+    // Fast while the chat is open and live; slow otherwise (to show replies to offline requests).
+    var live = hm.active && hm.mode === 'live';
+    pollTimer = setTimeout(poll, state.open ? (live ? 3000 : 20000) : (live ? 15000 : 60000));
+  }
+  function armWaiting() {
+    clearTimeout(waitTimer);
+    waitTimer = setTimeout(function () {
+      var hm = state.human;
+      if (hm && hm.active && !hm.answered && !hm.askedContact) { hm.askedContact = true; note(cfg.h.waiting, { form: 'contact', kind: 'later' }); }
+    }, Math.max(0, 180000 - (Date.now() - ((state.human && state.human.since) || Date.now()))));
+  }
+
+  // Contact form: email (required) + optional Telegram username or WhatsApp number.
+  var COUNTRY = cfg.countries.split(',').map(function (x) { return { iso: x.slice(0, 2), code: x.slice(2) }; });
+  function flag(iso) { return String.fromCodePoint.apply(null, iso.split('').map(function (c) { return 0x1f1e6 + c.charCodeAt(0) - 65; })); }
+  function contactForm(m) {
+    var names = null; try { names = new Intl.DisplayNames([cfg.lang, 'en'], { type: 'region' }); } catch (e) {}
+    var list = COUNTRY.map(function (c) { var n = c.iso; try { n = names ? names.of(c.iso) : c.iso; } catch (e) {} return { iso: c.iso, code: c.code, name: n }; })
+      .sort(function (a, b) { return a.name.localeCompare(b.name, cfg.lang); });
+    var f = document.createElement('form'); f.className = 'ra-cform'; f.noValidate = true;
+    var uid = 'ra' + Math.random().toString(36).slice(2, 7);
+    f.innerHTML =
+      (m.kind === 'start' ? '<p class="ra-ctitle">' + esc(cfg.h.offTitle) + '</p><p>' + esc(cfg.h.offText) + '</p>' : '') +
+      '<label for="' + uid + 'e">' + esc(cfg.h.email) + '</label><input id="' + uid + 'e" name="email" type="email" autocomplete="email" required>' +
+      '<fieldset><legend>' + esc(cfg.h.via) + '</legend><div class="ra-seg">' +
+      '<label><input type="radio" name="via" value="" checked> ' + esc(cfg.h.none) + '</label>' +
+      '<label><input type="radio" name="via" value="tg"> Telegram</label>' +
+      '<label><input type="radio" name="via" value="wa"> WhatsApp</label></div></fieldset>' +
+      '<div class="ra-vtg" hidden><label for="' + uid + 't">' + esc(cfg.h.tgUser) + '</label><input id="' + uid + 't" name="tg" autocomplete="off" placeholder="' + esc(cfg.h.tgPh) + '"></div>' +
+      '<div class="ra-vwa" hidden><div class="ra-wa-row"><div><label for="' + uid + 'c">' + esc(cfg.h.waCountry) + '</label><select id="' + uid + 'c" name="cc"></select></div>' +
+      '<div><label for="' + uid + 'n">' + esc(cfg.h.waNumber) + '</label><input id="' + uid + 'n" name="num" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="' + esc(cfg.h.waPh) + '"></div></div></div>' +
+      (m.kind === 'start' ? '<label for="' + uid + 'm">' + esc(cfg.h.note) + '</label><textarea id="' + uid + 'm" name="note" rows="2" maxlength="1500"></textarea>' : '') +
+      '<p class="ra-cerr" role="alert" hidden></p><div class="ra-cbtns"><button type="submit">' + esc(cfg.h.submit) + '</button></div>';
+    var sel = f.querySelector('select');
+    list.forEach(function (c) { var o = document.createElement('option'); o.value = c.iso; o.textContent = flag(c.iso) + ' ' + c.name + ' +' + c.code; sel.appendChild(o); });
+    status().then(function (s) {
+      var guess = (s && s.country && COUNTRY.some(function (c) { return c.iso === s.country; })) ? s.country : ({ ka: 'GE', ru: 'RU', uk: 'UA', de: 'DE', fr: 'FR', he: 'IL' })[cfg.lang] || 'GE';
+      sel.value = guess;
+    });
+    f.addEventListener('input', function () { f.querySelector('.ra-cerr').hidden = true; });
+    f.addEventListener('change', function () {
+      var v = (f.querySelector('input[name=via]:checked') || {}).value;
+      f.querySelector('.ra-vtg').hidden = v !== 'tg'; f.querySelector('.ra-vwa').hidden = v !== 'wa';
+    });
+    f.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      var err = f.querySelector('.ra-cerr'), btn = f.querySelector('button[type=submit]');
+      function fail(msg) { err.textContent = msg; err.hidden = false; }
+      err.hidden = true;
+      var email = f.email.value.trim(), via = (f.querySelector('input[name=via]:checked') || {}).value, contact = { email: email };
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return fail(cfg.h.badEmail);
+      if (via === 'tg') { var u = f.tg.value.trim(); if (!/^@?[A-Za-z][A-Za-z0-9_]{4,31}$/.test(u)) return fail(cfg.h.badTg); contact.tg = u; }
+      if (via === 'wa') {
+        var c = COUNTRY.filter(function (x) { return x.iso === sel.value; })[0], num = f.num.value.replace(/\D/g, '').replace(/^0+/, '');
+        if (!c || num.length < 4 || (c.code + num).length > 15) return fail(cfg.h.badWa);
+        contact.wa = '+' + c.code + num;
+      }
+      btn.disabled = true;
+      try {
+        var r, d;
+        if (m.kind === 'later' && state.human) {
+          r = await fetch('/api/support/contact', { method: 'POST', headers: { 'content-type': 'application/json' },
+            body: JSON.stringify(Object.assign({ id: state.human.id, token: state.human.token }, contact)) });
+        } else {
+          r = await fetch('/api/support/start', { method: 'POST', headers: { 'content-type': 'application/json' },
+            body: JSON.stringify({ lang: cfg.lang, page: CTX, transcript: transcript(), contact: contact, note: f.note ? f.note.value : '' }) });
+        }
+        d = await r.json().catch(function () { return {}; });
+        if (!r.ok) {
+          if (d.error === 'invalid_email') return fail(cfg.h.badEmail);
+          if (d.error === 'invalid_tg') return fail(cfg.h.badTg);
+          if (d.error === 'invalid_wa') return fail(cfg.h.badWa);
+          throw new Error(d.error || r.status);
+        }
+        m.done = true;
+        if (m.kind !== 'later') {
+          state.human = { id: d.id, token: d.token, mode: d.mode, active: d.mode === 'live', last: 0, since: Date.now(), answered: false };
+        }
+        track('generate_lead', { method: via || 'email', lead_source: 'assistant_' + (m.kind === 'later' ? 'live' : 'offline') });
+        save(); var card = f.parentNode; f.remove();
+        if (card) { if (!m.content) card.remove(); else card.classList.remove('ra-hasform'); }
+        note(m.kind === 'later' ? cfg.h.contactSaved : cfg.h.thanks);
+        humanBar(); poll();
+      } catch (e2) { fail(cfg.h.unavailable); }
+      finally { btn.disabled = false; }
+    });
+    return f;
+  }
+  hbtn.addEventListener('click', function () { startHuman('link'); });
+  hback.addEventListener('click', function () { endHuman(false); });
+  if (state.human && state.human.id && state.human.mode !== 'ended') { poll(); if (state.human.active) armWaiting(); }
+
+  // Keep the launcher above the cookie banner while that banner is shown,
+  // so it never covers the Accept / Decline buttons.
+  // The banner is rendered after this widget, so wait for the DOM.
+  function watchBanner() {
+    var banner = document.getElementById('consent-banner');
+    if (!banner) return;
+    function place() {
+      var h = banner.hidden ? 0 : banner.getBoundingClientRect().height;
+      root.style.bottom = h ? (Math.ceil(h) + 12) + 'px' : '';
+    }
+    new MutationObserver(place).observe(banner, { attributes: true, attributeFilter: ['hidden'] });
+    window.addEventListener('resize', place);
+    place();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', watchBanner);
+  else watchBanner();
+
+  // Show the widget only when the assistant is configured (cached per tab).
+  function reveal() { root.hidden = false; if (PAGE || state.open) setOpen(true); }
+  var avail = null; try { avail = sessionStorage.getItem('ra-available'); } catch (e) {}
+  if (avail === '1') reveal();
+  else if (avail !== '0') {
+    fetch('/api/chat').then(function (r) { return r.json(); }).then(function (d) {
+      try { sessionStorage.setItem('ra-available', d && d.available ? '1' : '0'); } catch (e) {}
+      if (d && d.available) reveal();
+    }).catch(function () {});
+  }
+})();
+</script>
+
+<style is:global>
+  /* global: messages are created by JS, so Astro's scoped attributes would not match. All classes are ra-prefixed. */
+  .ra[hidden] { display: none; }
+  .ra { position: fixed; inset-inline-end: 20px; bottom: 20px; z-index: 900; font-size: 16px; line-height: 1.45; }
+  .ra-launch { display: flex; align-items: center; gap: 8px; padding: 12px 18px; border: 0; border-radius: 999px;
+    background: var(--red, #d4351c); color: #fff; font: 700 17px/1 var(--font-sans, sans-serif); cursor: pointer;
+    box-shadow: 0 4px 16px rgba(212,53,28,.45); margin-inline-start: auto; position: relative; }
+  .ra-launch svg { width: 22px; height: 22px; }
+  .ra-launch:hover { background: #aa2a16; }
+  /* Draw attention: a soft red ring pulses three times after load, then stops. */
+  .ra-launch::after { content: ""; position: absolute; inset: 0; border-radius: inherit;
+    box-shadow: 0 0 0 0 rgba(212,53,28,.55); animation: ra-pulse 1.8s ease-out 1.5s 3; pointer-events: none; }
+  @keyframes ra-pulse { 0% { box-shadow: 0 0 0 0 rgba(212,53,28,.55); } 100% { box-shadow: 0 0 0 16px rgba(212,53,28,0); } }
+  @media (prefers-reduced-motion: reduce) { .ra-launch::after { animation: none; } }
+  .ra-launch:focus-visible, .ra button:focus-visible, .ra a:focus-visible { outline: 3px solid var(--yellow, #fd0); outline-offset: 2px; }
+  .ra[data-open="true"] .ra-launch, .ra[data-open="true"] .ra-bar { display: none; }
+  /* Floating bar (like an app's bottom CTA): title + subtitle on the left, red button on the right. */
+  .ra-bar { display: flex; align-items: center; gap: 14px; width: min(460px, calc(100vw - 40px)); box-sizing: border-box;
+    padding: 12px 12px 12px 20px; border-radius: 16px; background: var(--black, #0b0c0c); color: #fff;
+    box-shadow: 0 10px 30px rgba(11, 12, 12, .35); position: relative; }
+  .ra-bar-text { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+  .ra-bar-text b { font-size: 17px; line-height: 1.25; }
+  .ra-bar-text span { font-size: 13px; color: #b1b4b6; margin-top: 2px; }
+  .ra-bar .ra-launch { margin: 0; flex: none; border-radius: 10px; padding: 13px 16px; background: var(--green, #00703c); box-shadow: 0 2px 0 var(--green-dark, #005a30); }
+  .ra-bar .ra-launch:hover { background: var(--green-dark, #005a30); }
+  .ra-bar .ra-launch::after { display: none; } /* no red pulse in the bar */
+  .ra-arrow { font-size: 18px; line-height: 1; }
+  .ra-bar-x { position: absolute; top: -8px; inset-inline-end: -8px; width: 24px; height: 24px; border-radius: 50%; border: 0;
+    background: #505a5f; color: #fff; font-size: 15px; line-height: 24px; padding: 0; cursor: pointer; }
+  .ra-bar.ra-bar-min { width: auto; padding: 0; background: none; box-shadow: none; }
+  .ra-bar.ra-bar-min .ra-bar-text, .ra-bar.ra-bar-min .ra-bar-x, .ra-bar.ra-bar-min .ra-arrow { display: none; }
+  .ra-bar.ra-bar-min .ra-launch { border-radius: 999px; }
+  html[data-theme="dark"] .ra-bar { background: #1d2023; border: 1px solid #3a3f44; }
+  .ra-panel { width: min(400px, calc(100vw - 24px)); height: min(620px, calc(100vh - 40px)); display: flex; flex-direction: column;
+    background: #fff; color: var(--black, #0b0c0c); border: 1px solid var(--grey-2, #b1b4b6); border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.25); overflow: hidden; }
+  .ra-panel[hidden] { display: none; }
+  .ra-head { display: flex; align-items: center; justify-content: space-between; padding: 12px 14px;
+    background: var(--navy, #12436d); color: #fff; }
+  .ra-head-actions { display: flex; gap: 4px; }
+  a.ra-icon { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+  .ra-icon { background: transparent; border: 0; color: #fff; font-size: 18px; width: 32px; height: 32px; border-radius: 6px; cursor: pointer; }
+  .ra-icon:hover { background: rgba(255,255,255,.15); }
+  .ra-log { flex: 1; overflow-y: auto; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+  .ra-msg { max-width: 92%; padding: 10px 12px; border-radius: 10px; word-wrap: break-word; }
+  .ra-msg p { margin: 0 0 6px; } .ra-msg p:last-child { margin-bottom: 0; }
+  .ra-msg ul { margin: 4px 0 6px; padding-inline-start: 20px; }
+  .ra-assistant { background: var(--grey-3, #f3f2f1); align-self: flex-start; }
+  .ra-user { background: var(--blue, #1d70b8); color: #fff; align-self: flex-end; white-space: pre-wrap; }
+  .ra-wait { display: inline-flex; align-items: center; gap: 8px; color: var(--grey-1, #505a5f); font-size: 14px; }
+  .ra-dots { display: inline-flex; gap: 4px; padding: 4px 0; }
+  .ra-dots i { width: 7px; height: 7px; border-radius: 50%; background: currentColor; opacity: .35; animation: ra-blink 1.2s infinite ease-in-out; }
+  .ra-dots i:nth-child(2) { animation-delay: .2s; } .ra-dots i:nth-child(3) { animation-delay: .4s; }
+  @keyframes ra-blink { 0%, 80%, 100% { opacity: .25; transform: translateY(0); } 40% { opacity: .9; transform: translateY(-3px); } }
+  @media (prefers-reduced-motion: reduce) { .ra-dots i { animation: none; opacity: .6; } }
+  .ra-sources { margin-top: 8px; font-size: 13px; color: var(--grey-1, #505a5f); }
+  .ra-example { background: var(--grey-3, #f3f2f1); border-radius: 10px; padding: 10px 12px; font-size: 14px; align-self: stretch; }
+  .ra-example p { margin: 0 0 6px; color: var(--grey-1, #505a5f); }
+  .ra-example blockquote { margin: 0 0 4px; padding-inline-start: 10px; border-inline-start: 3px solid var(--red, #d4351c); font-style: italic; color: var(--black, #0b0c0c); }
+  html[data-theme="dark"] .ra-example { background: #1b1f22; } html[data-theme="dark"] .ra-example blockquote { color: #e9ebed; }
+  .ra-suggest { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+  .ra-suggest button { text-align: start; background: #fff; border: 1px solid var(--blue, #1d70b8); color: var(--blue, #1d70b8);
+    border-radius: 999px; padding: 6px 12px; font: 14px/1.3 var(--font-sans, sans-serif); cursor: pointer; }
+  .ra-suggest button:hover { background: var(--blue, #1d70b8); color: #fff; }
+  .ra-form { display: flex; gap: 8px; padding: 10px 14px 4px; }
+  .ra-form textarea { flex: 1; resize: none; border: 2px solid var(--black, #0b0c0c); border-radius: 8px; padding: 8px 10px;
+    font: 16px/1.4 var(--font-sans, sans-serif); max-height: 140px; background: #fff; color: inherit; }
+  .ra-form button { border: 0; border-radius: 8px; padding: 0 14px; background: var(--green, #00703c); color: #fff; font-weight: 600; cursor: pointer; }
+  .ra-form button:disabled { opacity: .5; cursor: default; }
+  .ra-note { margin: 0; padding: 2px 14px 10px; font-size: 12px; color: var(--grey-1, #505a5f); }
+  html[data-theme="dark"] .ra-panel { background: #1b1d1f; color: #e9ebed; border-color: #3a3f44; }
+  html[data-theme="dark"] .ra-assistant { background: #2a2e32; }
+  html[data-theme="dark"] .ra-form textarea, html[data-theme="dark"] .ra-suggest button { background: #111315; color: #e9ebed; border-color: #6f777b; }
+  html[data-theme="dark"] .ra-sources, html[data-theme="dark"] .ra-note { color: #b1b4b6; }
+  @media (max-width: 520px) {
+    .ra { inset-inline-end: 12px; bottom: 12px; }
+    .ra[data-open="true"] { inset: 0; }
+    .ra[data-open="true"] .ra-panel { width: 100vw; height: 100dvh; border-radius: 0; border: 0; }
+    .ra-launch { padding: 12px 16px; font-size: 16px; }
+    .ra:not([data-open="true"]) { inset-inline-start: 12px; display: flex; justify-content: flex-end; }
+    .ra-bar:not(.ra-bar-min) { width: 100%; padding: 10px 10px 10px 16px; }
+    .ra-bar-text b { font-size: 16px; } .ra-bar-text span { font-size: 12px; }
+    .ra-bar .ra-launch { padding: 11px 12px; gap: 6px; }
+    .ra-bar:not(.ra-bar-min) .ra-launch svg { display: none; } /* room for the title on phones */
+    .ra-bar { gap: 10px; }
+    html.ra-has-bar body { padding-bottom: 92px; } /* keep the footer readable above the bar */
+  }
+  .ra-hbar[hidden] { display: none; }
+  .ra-hbar { display: flex; align-items: center; gap: 10px; padding: 6px 14px; border-top: 1px solid var(--grey-4, #e7e6e5); font-size: 14px; }
+  .ra-link { background: none; border: 0; padding: 4px 0; color: var(--blue, #1d70b8); font: inherit; font-weight: 600; text-decoration: underline; cursor: pointer; }
+  .ra-link[hidden], .ra-hstate[hidden] { display: none; }
+  #ra-back { margin-inline-start: auto; }
+  .ra-hstate { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--green, #00703c); }
+  .ra-dot { width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+  .ra-msg.ra-agent { align-self: flex-start; background: #e8f1fb; border-inline-start: 3px solid var(--blue, #1d70b8); }
+  .ra-who { font-size: 12px; font-weight: 700; color: var(--blue, #1d70b8); margin-bottom: 2px; }
+  .ra-msg.ra-note { align-self: stretch; background: none; color: var(--grey-1, #505a5f); font-size: 14px; text-align: center; padding: 2px 6px; }
+  .ra-msg.ra-note.ra-hasform { background: var(--grey-3, #f3f2f1); border-radius: 10px; padding: 12px; text-align: start; font-size: 15px; color: var(--black, #0b0c0c); }
+  html[data-theme="dark"] .ra-msg.ra-note.ra-hasform { background: #1b1f22; color: #e9ebed; }
+  .ra-handoff-btn { display: block; margin-top: 10px; background: var(--red, #d4351c); color: #fff; border: 0; border-radius: 999px; padding: 8px 14px; font: 600 14px/1.2 var(--font-sans, sans-serif); cursor: pointer; }
+  .ra-cform { display: grid; gap: 6px; margin-top: 6px; text-align: start; color: var(--black, #0b0c0c); }
+  .ra-cform p { margin: 0; } .ra-ctitle { font-weight: 700; }
+  .ra-cform label { font-size: 13px; font-weight: 600; }
+  .ra-cform input:not([type=radio]), .ra-cform select, .ra-cform textarea { width: 100%; box-sizing: border-box; padding: 8px 10px; border: 1px solid var(--grey-2, #b1b4b6); border-radius: 6px; font: 15px/1.3 var(--font-sans, sans-serif); background: #fff; color: inherit; }
+  .ra-cform fieldset { border: 0; margin: 4px 0 0; padding: 0; } .ra-cform legend { font-size: 13px; font-weight: 600; padding: 0; margin-bottom: 4px; }
+  .ra-seg { display: flex; flex-wrap: wrap; gap: 6px 14px; } .ra-seg label { font-weight: 400; font-size: 14px; display: inline-flex; align-items: center; gap: 4px; }
+  .ra-wa-row { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 8px; }
+  .ra-cerr { color: var(--red, #d4351c); font-size: 13px; font-weight: 600; }
+  .ra-cbtns button { background: var(--green, #00703c); color: #fff; border: 0; border-radius: 6px; padding: 9px 16px; font: 600 15px/1 var(--font-sans, sans-serif); cursor: pointer; }
+  .ra-cbtns button:disabled { opacity: .6; }
+  .ra-launch.ra-unread::before { content: ""; position: absolute; top: -3px; inset-inline-end: -3px; width: 14px; height: 14px; border-radius: 50%; background: #ffdd00; border: 2px solid #fff; }
+  html[data-theme="dark"] .ra-msg.ra-agent { background: #1d2b3a; color: #e9ebed; }
+  html[data-theme="dark"] .ra-cform { color: #e9ebed; }
+  html[data-theme="dark"] .ra-cform input:not([type=radio]), html[data-theme="dark"] .ra-cform select, html[data-theme="dark"] .ra-cform textarea { background: #0e1113; color: #e9ebed; border-color: #505a5f; }
+  /* Full-screen page (/ask/): the chat sits in the page like Claude / ChatGPT. */
+  .ra.ra-page { position: static; inset: auto; z-index: auto; max-width: 860px; margin: 0 auto; padding: 0 12px; }
+  .ra.ra-page .ra-panel { position: static; width: 100%; height: calc(100dvh - 150px); min-height: 460px; border-radius: 14px; box-shadow: none; }
+  .ra.ra-page .ra-head { position: static; }
+  .ra.ra-page .ra-msg { max-width: 100%; font-size: 17px; }
+  .ra.ra-page .ra-msg.ra-user { max-width: 80%; }
+  .ra.ra-page .ra-log { padding: 20px clamp(12px, 4vw, 40px); }
+  @media (max-width: 520px) {
+    .ra.ra-page { padding: 0; }
+    .ra.ra-page[data-open="true"] { position: static; inset: auto; }
+    .ra.ra-page .ra-panel, .ra.ra-page[data-open="true"] .ra-panel { width: 100%; height: calc(100dvh - 120px); border-radius: 0; border-inline: 0; }
+  }
+  @media print { .ra { display: none; } }
+</style>

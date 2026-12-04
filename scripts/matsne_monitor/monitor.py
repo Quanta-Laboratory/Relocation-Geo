@@ -43,6 +43,9 @@ from pathlib import Path
 
 import requests
 
+import relevance
+import watchlist
+
 # --------------------------------------------------------------------------- #
 # Configuration
 # --------------------------------------------------------------------------- #
@@ -68,7 +71,7 @@ FEED_CANDIDATES = [
 MAX_ITEMS = 60
 
 # Claude model used for translation.
-CLAUDE_MODEL = "claude-sonnet-4-6"
+CLAUDE_MODEL = "claude-haiku-4-5-20251001"  # titles only — the cheap model is enough
 
 # Pause (seconds) between Claude calls so we translate one-by-one politely.
 TRANSLATE_PAUSE = 1.5
@@ -264,19 +267,22 @@ def telegram_enabled() -> bool:
     return bool(TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID)
 
 
-def send_telegram(text: str) -> bool:
+def send_telegram(text: str, buttons: list | None = None) -> bool:
     if not telegram_enabled():
         return False
     url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
+    payload = {
+        "chat_id": TELEGRAM_CHAT_ID,
+        "text": text,
+        "parse_mode": "HTML",
+        "disable_web_page_preview": False,
+    }
+    if buttons:
+        payload["reply_markup"] = {"inline_keyboard": buttons}
     try:
         resp = requests.post(
             url,
-            json={
-                "chat_id": TELEGRAM_CHAT_ID,
-                "text": text,
-                "parse_mode": "HTML",
-                "disable_web_page_preview": False,
-            },
+            json=payload,
             timeout=HTTP_TIMEOUT,
         )
         resp.raise_for_status()
@@ -286,11 +292,16 @@ def send_telegram(text: str) -> bool:
         return False
 
 
-def format_message(item: dict, title_en: str, topic_en: str, translated: bool) -> str:
+def format_message(item: dict, title_en: str, topic_en: str, translated: bool,
+                   rel_block: str = "") -> str:
     note = "" if translated else "\n\n<i>Translation skipped — showing Georgian original.</i>"
     lines = [
         "<b>🆕 New document on matsne.gov.ge</b>",
         "",
+    ]
+    if rel_block:
+        lines += [rel_block, ""]
+    lines += [
         f"📅 {html.escape(item.get('pub_date') or '—')}",
         f"🔢 {html.escape(item.get('id') or '—')}",
         f"📄 {html.escape(title_en or '—')}",
@@ -300,6 +311,26 @@ def format_message(item: dict, title_en: str, topic_en: str, translated: bool) -
     if item.get("link"):
         lines.append(f"🔗 {html.escape(item['link'])}")
     return "\n".join(lines) + note
+
+
+def edit_buttons(doc_id: str, rel: dict) -> list | None:
+    """'Prepare edit' button for relevant alerts (scripts/edits). Needs the API key,
+    which also signs the link."""
+    if not ANTHROPIC_API_KEY:
+        return None
+    try:
+        sys.path.insert(0, str(BASE_DIR.parent / "edits"))
+        from lib import start_url  # type: ignore
+    except Exception as exc:  # noqa: BLE001
+        print(f"WARN: edit button unavailable ({exc})")
+        return None
+    from lib import dismiss_url  # type: ignore
+    slugs = rel.get("pages") or []
+    label = "✍️ Prepare edit" if slugs else "✍️ Draft new article"
+    rows = [[{"text": label, "url": start_url(doc_id, slugs)}]]
+    if rel.get("score") == 3 and slugs:
+        rows.append([{"text": "✅ No change needed", "url": dismiss_url(doc_id)}])
+    return rows
 
 
 # --------------------------------------------------------------------------- #
@@ -316,7 +347,8 @@ def ensure_log_header() -> None:
         )
 
 
-def append_log(item: dict, title_en: str, topic_en: str, translated: bool) -> None:
+def append_log(item: dict, title_en: str, topic_en: str, translated: bool,
+               rel: dict | None = None) -> None:
     ensure_log_header()
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     flag = "" if translated else " _(translation skipped)_"
@@ -331,6 +363,8 @@ def append_log(item: dict, title_en: str, topic_en: str, translated: bool) -> No
         block.append(f"- **Topic (KA):** {item.get('topic') or '—'}")
     if item.get("link"):
         block.append(f"- **Link:** {item['link']}")
+    if rel is not None:
+        block.append(relevance.log_line(rel))
     block.append("")
     with LOG_FILE.open("a", encoding="utf-8") as fh:
         fh.write("\n".join(block) + "\n")
@@ -424,6 +458,19 @@ def send_today_list() -> int:
 
 
 # --------------------------------------------------------------------------- #
+# Watchlist sweep (priority acts — see watchlist.py)
+# --------------------------------------------------------------------------- #
+
+def run_watchlist_sweep() -> None:
+    """Search matsne for watched acts; never fails the run."""
+    try:
+        n = watchlist.sweep(send_telegram)
+        print(f"Watchlist sweep: {n} alert(s) sent.")
+    except Exception as exc:  # noqa: BLE001 — the sweep must never break the monitor
+        print(f"WARN: watchlist sweep crashed ({exc}).")
+
+
+# --------------------------------------------------------------------------- #
 # Main
 # --------------------------------------------------------------------------- #
 
@@ -498,6 +545,14 @@ def main() -> int:
         print(f"First run: baseline of {len(items)} documents recorded. No notifications sent.")
         return 0
 
+    # Relevance filter: live catalogue of site pages = the topics we care about.
+    try:
+        pages = relevance.sync_catalogue(send_telegram)
+        print(f"Relevance filter: {len(pages)} site topics; alert threshold {relevance.ALERT_MIN_SCORE}.")
+    except Exception as exc:  # noqa: BLE001 — never block the monitor
+        print(f"WARN: relevance catalogue unavailable ({exc}); alerting on keywords.")
+        pages = []
+
     # Feed is newest-first; process oldest-of-the-new first so the log/notifs
     # read chronologically.
     new_items = [it for it in items if it["id"] not in seen_ids]
@@ -506,9 +561,11 @@ def main() -> int:
     if not new_items:
         print("No new documents since last run.")
         save_state(state)
+        run_watchlist_sweep()
         return 0
 
     print(f"Found {len(new_items)} new document(s).")
+    alerts = 0
 
     for idx, item in enumerate(new_items):
         title_en, t1 = translate_text(item["title"])
@@ -517,8 +574,24 @@ def main() -> int:
         topic_en, t2 = translate_text(item["topic"])
         translated = t1 or t2
 
-        append_log(item, title_en, topic_en, translated)
-        send_telegram(format_message(item, title_en, topic_en, translated))
+        extra = topic_en if topic_en and topic_en != title_en else ""
+        rel = relevance.score(item["title"], title_en, pages, extra)
+        append_log(item, title_en, topic_en, translated, rel)
+        if rel.get("score") == 3 and rel.get("pages"):
+            # 🔴: hold the pages' "checked" date and show an update banner until resolved.
+            try:
+                sys.path.insert(0, str(BASE_DIR.parent / "edits"))
+                import pending  # type: ignore
+                if pending.add(item["id"], rel["pages"], title_en or item["title"], item.get("link", "")):
+                    print(f"Pending update recorded for {rel['pages']}")
+            except Exception as exc:  # noqa: BLE001
+                print(f"WARN: could not record pending update ({exc})")
+        if relevance.is_alert(rel):
+            send_telegram(format_message(item, title_en, topic_en, translated,
+                                         relevance.format_block(rel, pages)),
+                          edit_buttons(item["id"], rel))
+            alerts += 1
+        watchlist.check_feed_items([item], send_telegram)
 
         seen_ids.add(item["id"])
         if idx < len(new_items) - 1:
@@ -530,7 +603,8 @@ def main() -> int:
     state["seen_ids"] = merged[: MAX_ITEMS * 5]
     save_state(state)
 
-    print(f"Done. Logged {len(new_items)} new document(s).")
+    print(f"Done. Logged {len(new_items)} new document(s); {alerts} relevant alert(s) sent.")
+    run_watchlist_sweep()
     return 0
 
 

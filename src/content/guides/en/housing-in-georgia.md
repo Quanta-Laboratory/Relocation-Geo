@@ -3,8 +3,8 @@ title: "Housing in Georgia: Renting and Buying"
 category: live
 lang: en
 summary: "A short overview of housing in Georgia for foreigners: renting is quick and flexible, while buying is open to foreigners for almost all property except agricultural land. This page explains which route fits whom and links to the detailed guides on renting and on buying property."
-reviewed: 2026-07-08
-checked: 2026-08-15
+reviewed: 2026-08-31
+checked: 2026-12-04
 order: 1
 sources:
   - name: Civil Code of Georgia (Legislative Herald)

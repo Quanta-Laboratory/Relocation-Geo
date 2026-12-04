@@ -4,8 +4,8 @@ category: immigration
 parent: guide-to-residence-permits
 lang: en
 summary: "The Special Residence Permit is a discretionary and protective category granted to foreigners in specific circumstances. It covers four situations: residence initiated in writing by a member of the Government of Georgia; victims and injured parties of human trafficking; persons who previously held the right of temporary stay under the Law on the Legal Status of Aliens and Stateless Persons; and foreign nationals holding the status of a compatriot living abroad."
-reviewed: 2026-07-10
-checked: 2026-08-15
+reviewed: 2026-08-31
+checked: 2026-12-04
 order: 17
 sources:
   - name: Law of Georgia on the Legal Status of Aliens and Stateless Persons — Legislative Herald (matsne)
@@ -143,4 +143,4 @@ Unlike **[Work](/en/work-residence-permit-georgia)**, **[Investment](/en/inves
 
 If you believe you may qualify under one of these categories, you should contact the **Public Service Development Agency (PSDA)** or the competent authority responsible for the relevant procedure.
 
-Human trafficking is a sensitive matter. If you or someone you know may be a victim of human trafficking, contact the competent authorities or an organisation providing assistance to victims. This guide provides **general information only**and does **not constitute legal advice**. Residence permit requirements, procedures and state fees may change over time.
+Human trafficking is a sensitive matter. If you or someone you know may be a victim of human trafficking, contact the competent authorities or an organisation providing assistance to victims. This guide provides **general information only** and does **not constitute legal advice**. Residence permit requirements, procedures and state fees may change over time.

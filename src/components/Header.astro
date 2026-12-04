@@ -1,6 +1,7 @@
 ---
 import ThemeToggle from './ThemeToggle.astro';
 import LanguageSwitcher from './LanguageSwitcher.astro';
+import FontSizeToggle from './FontSizeToggle.astro';
 const { translations = [], languageLabel = 'Language' } = Astro.props;
 ---
 <header class="site-header">
@@ -14,6 +15,7 @@ const { translations = [], languageLabel = 'Language' } = Astro.props;
       <span class="site-logo__word">Relocation<span class="site-logo__ge">.ge</span></span>
     </a>
     <div class="site-header__tools">
+      <FontSizeToggle />
       <LanguageSwitcher links={translations} label={languageLabel} />
       <ThemeToggle />
     </div>

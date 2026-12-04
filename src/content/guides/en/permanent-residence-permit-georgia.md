@@ -4,8 +4,8 @@ category: immigration
 parent: guide-to-residence-permits
 lang: en
 summary: "Georgia's Permanent Residence Permit gives foreigners the right to live in the country indefinitely. There are two routes: being a close family member of a Georgian citizen — a spouse, a minor child, or a parent of a minor Georgian citizen — or having lived legally in Georgia for the last ten years on temporary residence permits. Applications go to the Public Service Development Agency and require proof of the qualifying basis (family relationship and legal income, or the ten-year residence record)."
-reviewed: 2026-07-10
-checked: 2026-08-15
+reviewed: 2026-08-31
+checked: 2026-12-04
 order: 13
 sources:
   - name: Law of Georgia on the Legal Status of Aliens and Stateless Persons — Legislative Herald (matsne)
@@ -85,7 +85,7 @@ Applications for a **Permanent Residence Permit** are submitted to the **Publ
 
 A **Permanent Residence Permit** allows its holder to **live in Georgia indefinitely**, without the need to renew their residence permit at regular intervals.
 
-However, **permanent residence is not the same as Georgian citizenship**. A Permanent Residence Permit does **not**entitle its holder to a **Georgian passport**, the **right to vote**, or any other rights reserved exclusively to Georgian citizens.
+However, **permanent residence is not the same as Georgian citizenship**. A Permanent Residence Permit does **not** entitle its holder to a **Georgian passport**, the **right to vote**, or any other rights reserved exclusively to Georgian citizens.
 
 Permanent residence may also be **terminated** in the circumstances prescribed by law, including certain periods of absence from Georgia or other statutory grounds.
 

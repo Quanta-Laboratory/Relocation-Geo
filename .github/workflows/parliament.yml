@@ -1,10 +1,9 @@
 name: Parliament Monitor
 
 on:
-  schedule:
-    # Daily. Times are UTC (GitHub cron is always UTC).
-    # 07:00 UTC = 11:00 Tbilisi.
-    - cron: '0 7 * * *'
+  # Schedule paused (Nov 2026): the official bill registry answers 403 to
+  # GitHub/cloud IPs. Re-enable here and in worker/scheduler.ts once access
+  # is granted by the Parliament.
   workflow_dispatch:
 
 permissions:
@@ -15,7 +14,38 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Skip a late GitHub `schedule:` run when the Cloudflare scheduler
+  # (worker/scheduler.ts) already dispatched this workflow on time.
+  guard:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+    outputs:
+      skip: ${{ steps.check.outputs.skip }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "skip=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          wf=$(gh api "repos/$REPO/actions/runs/${{ github.run_id }}" --jq .workflow_id)
+          since=$(date -u -d '12 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+          n=$(gh api -X GET "repos/$REPO/actions/workflows/$wf/runs" \
+                -f event=workflow_dispatch -f "created=>=$since" -f per_page=1 --jq .total_count || echo 0)
+          if [ "${n:-0}" -gt 0 ]; then
+            echo "Already dispatched in the last 12 h ($n run(s)) — skipping late scheduled run."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "No recent dispatch — running as fallback."
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
   parliament:
+    needs: guard
+    if: needs.guard.outputs.skip != 'true'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -26,10 +56,14 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Install dependencies
+        run: pip install requests
+
       - name: Run parliament monitor
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python scripts/matsne_monitor/parliament_monitor.py
 
       - name: Commit state and log if changed

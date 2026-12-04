@@ -4,8 +4,8 @@ category: immigration
 parent: guide-to-residence-permits
 lang: en
 summary: The family reunification residence permit lets the family members of a foreign national who legally resides in Georgia — or of a Georgian citizen — live in the country on the basis of family unity. It is usually issued for 6 months to 1 year and is renewable while the sponsor's status and the family relationship remain valid. Applicants must show legal income of at least twice the subsistence minimum per month (or equivalent funds in a bank account) and proof of the qualifying relationship.
-reviewed: 2026-07-10
-checked: 2026-08-15
+reviewed: 2026-08-31
+checked: 2026-12-04
 order: 15
 sources:
   - name: Law of Georgia on the Legal Status of Aliens and Stateless Persons — Legislative Herald (matsne)
@@ -33,7 +33,7 @@ tags:
 
 A **Family Reunification Residence Permit** is granted to the **family members of a Georgian citizen** or of a **foreign national holding a residence permit in Georgia**, allowing them to live together in the country on the basis of family unity. It is the residence status available to a spouse, children and other qualifying family members who do not have their own independent basis for obtaining a residence permit.
 ## Who is eligible
-The permit is available to the **family members** of a **Georgian citizen** or of a **foreign national holding a valid Georgian residence permit or permanent residence permit** (the "sponsor" or main permit holder). The sponsor may hold, for example, a **[Work Residence Permit](/en/work-residence-permit-georgia)**, an **[Investment Residence Permit](/en/investment-residence-permit-georgia)**, a **[Study Residence Permit](/en/study-residence-permit-georgia)**, or another type of Georgian residence permit.
+The permit is available to the **family members** of a **Georgian citizen** or of a **foreign national holding a valid Georgian residence permit or permanent residence permit** (the "sponsor" or main permit holder). The sponsor may hold, for example, a **[Work Residence Permit](/en/work-residence-permit-georgia)**, an **[Investment Residence Permit](/en/investment-residence-permit-georgia)**, a **[Study Residence Permit](/en/student-visa-and-residence-georgia)**, or another type of Georgian residence permit.
 
 
 **A. Family members of a foreigner or a stateless person with status in Georgia.** 

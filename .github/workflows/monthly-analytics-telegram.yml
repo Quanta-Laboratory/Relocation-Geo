@@ -1,0 +1,35 @@
+name: Monthly analytics to Telegram
+
+# On the 1st of every month: GA4 + Search Console summary of the previous month
+# (vs the month before, 3-month trend, top pages/queries, quick wins) to the
+# same Telegram chat as the daily report. Script: scripts/monthly-analytics-report.mjs
+# Secrets: GA4_PROPERTY_ID, GA_SERVICE_ACCOUNT_JSON, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID.
+on:
+  schedule:
+    - cron: '17 6 1 * *' # 1st of the month, 06:17 UTC (~10:17 Tbilisi)
+  workflow_dispatch:
+    inputs:
+      month:
+        description: 'Month to report (YYYY-MM), "all" = every month in one table; empty = previous month'
+        type: string
+        default: ''
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Send monthly report to Telegram
+        env:
+          GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
+          GA_SERVICE_ACCOUNT_JSON: ${{ secrets.GA_SERVICE_ACCOUNT_JSON }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          REPORT_MONTH: ${{ github.event.inputs.month }}
+        run: node scripts/monthly-analytics-report.mjs

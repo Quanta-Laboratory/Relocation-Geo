@@ -4,8 +4,8 @@ category: "live"
 parent: everyday-essentials-georgia
 lang: "en"
 summary: "Foreigners may drive in Georgia on a valid foreign licence for up to one year after their last entry, and can exchange it for a Georgian licence without retaking the driving test. A foreign-plated car can be used for 90 days before customs clearance, and all foreign vehicles must carry compulsory MTPL insurance."
-reviewed: 2026-06-27
-checked: 2026-08-15
+reviewed: 2026-08-31
+checked: 2026-12-04
 sources:
   - name: "Service Agency of the Ministry of Internal Affairs of Georgia"
     url: "https://sa.gov.ge/en"
@@ -52,6 +52,10 @@ If you buy a car locally, ownership and plates are handled through the Service A
 ## Selling or leaving Georgia
 
 If you later leave Georgia permanently, remember that any vehicle registered in your name remains your legal responsibility until ownership is formally transferred or the vehicle is deregistered.
+
+## Driving an electric car
+
+If you drive an EV, Georgia has a growing charging network covering the major cities and highways. See our [interactive map of EV charging stations in Georgia](/en/ev-charging-stations-georgia) for locations, connectors and a practical guide to networks and apps.
 
 ## A note on changing rules
 

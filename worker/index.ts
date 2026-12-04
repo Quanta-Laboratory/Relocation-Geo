@@ -1,7 +1,8 @@
 /**
  * Cloudflare Worker for relocation.ge
  *
- * Serves the static site, plus ONE dynamic endpoint: POST /api/match.
+ * Serves the static site, plus dynamic endpoints: POST /api/match (below) and
+ * POST /api/chat (site assistant, worker/assistant.ts).
  *
  * THE ONE RULE THIS FILE EXISTS TO ENFORCE
  * ----------------------------------------
@@ -23,10 +24,21 @@
  * logged, not stored, and not sent anywhere except the Anthropic API.
  */
 import classifier from "../src/data/activity-classifier.json";
+import { runScheduled } from "./scheduler";
+import { handleChat, LANG_NAMES } from "./assistant";
+import { handleEdits } from "./edits";
+import { handleAdmin, type AdminEnv } from "./admin";
+import { handleChatEvent, recordUsage } from "./stats";
+import { handleSupport, type SupportEnv } from "./support";
+import { handleNotFound } from "./not-found";
 
-export interface Env {
+export interface Env extends AdminEnv {
   ASSETS: Fetcher;
   ANTHROPIC_API_KEY?: string;
+  /** Fine-grained GitHub PAT (Actions: read & write) for the on-time scheduler. */
+  GH_DISPATCH_TOKEN?: string;
+  /** Rate limiter for /api/chat (wrangler.jsonc → ratelimits). */
+  CHAT_LIMITER?: { limit(o: { key: string }): Promise<{ success: boolean }> };
 }
 
 const MODEL = "claude-haiku-4-5-20251001";
@@ -163,7 +175,8 @@ async function handleMatch(request: Request, env: Env): Promise<Response> {
 
   let parsed: unknown = null;
   try {
-    const data = (await upstream.json()) as { content?: { type: string; text?: string }[] };
+    const data = (await upstream.json()) as { content?: { type: string; text?: string }[]; usage?: any };
+    await recordUsage(env, "guide-finder", MODEL, data.usage);
     const text = (data.content ?? [])
       .filter((b) => b.type === "text")
       .map((b) => b.text ?? "")
@@ -195,6 +208,36 @@ export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
     if (url.pathname === "/api/match") return handleMatch(request, env);
-    return env.ASSETS.fetch(request);
+    if (url.pathname === "/api/chat") return handleChat(request, env);
+    if (url.pathname === "/api/chat/event") return handleChatEvent(request, env, LANG_NAMES);
+    if (url.pathname.startsWith("/api/support/")) return handleSupport(request, env, url, LANG_NAMES);
+    if (url.pathname === "/admin" || url.pathname.startsWith("/admin/")) {
+      const r = await handleAdmin(request, env);
+      if (r) return r;
+    }
+    if (url.pathname.startsWith("/api/edits/") || url.pathname.startsWith("/edits/")) {
+      const r = await handleEdits(request, env);
+      if (r) return r;
+    }
+    // Preview versions of article edits (workers.dev aliases) must never be indexed.
+    if (url.hostname.endsWith(".workers.dev")) {
+      const res = await env.ASSETS.fetch(request);
+      const h = new Headers(res.headers);
+      h.set("x-robots-tag", "noindex, nofollow");
+      return new Response(res.body, { status: res.status, headers: h });
+    }
+    const res = await env.ASSETS.fetch(request);
+    if (res.status === 404) {
+      // No empty 404s: send the visitor to the closest existing page (worker/not-found.ts).
+      const moved = await handleNotFound(request, env.ASSETS);
+      if (moved) return moved;
+    }
+    return res;
+  },
+
+  // Cloudflare Cron Trigger (wrangler.jsonc → triggers.crons): starts GitHub
+  // Actions on time. See worker/scheduler.ts.
+  async scheduled(event: ScheduledController, env: Env, ctx: ExecutionContext): Promise<void> {
+    ctx.waitUntil(runScheduled(event.scheduledTime, env.GH_DISPATCH_TOKEN));
   },
 };

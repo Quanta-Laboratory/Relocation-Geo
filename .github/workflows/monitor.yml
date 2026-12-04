@@ -16,16 +16,52 @@ on:
         description: 'Send a LIST of all documents published today to Telegram, then exit'
         type: boolean
         default: false
+      relevance_backtest:
+        description: 'Score the last N logged documents with the relevance filter and send a summary (e.g. 40); empty = normal run'
+        type: string
+        default: ''
 
 permissions:
   contents: write
+  actions: write # dispatch deploy when a page's pending-update banner changes
 
 concurrency:
   group: matsne-monitor
   cancel-in-progress: false
 
 jobs:
+  # Skip a late GitHub `schedule:` run when the Cloudflare scheduler
+  # (worker/scheduler.ts) already dispatched this workflow on time.
+  guard:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+    outputs:
+      skip: ${{ steps.check.outputs.skip }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "skip=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          wf=$(gh api "repos/$REPO/actions/runs/${{ github.run_id }}" --jq .workflow_id)
+          since=$(date -u -d '12 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+          n=$(gh api -X GET "repos/$REPO/actions/workflows/$wf/runs" \
+                -f event=workflow_dispatch -f "created=>=$since" -f per_page=1 --jq .total_count || echo 0)
+          if [ "${n:-0}" -gt 0 ]; then
+            echo "Already dispatched in the last 12 h ($n run(s)) — skipping late scheduled run."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "No recent dispatch — running as fallback."
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
   monitor:
+    needs: guard
+    if: needs.guard.outputs.skip != 'true'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -46,7 +82,13 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TEST_TELEGRAM: ${{ github.event.inputs.test_telegram }}
           TODAY_LIST: ${{ github.event.inputs.today_list }}
-        run: python scripts/matsne_monitor/monitor.py
+          RELEVANCE_BACKTEST: ${{ github.event.inputs.relevance_backtest }}
+        run: |
+          if [ -n "$RELEVANCE_BACKTEST" ]; then
+            cd scripts/matsne_monitor && python relevance.py --backtest "$RELEVANCE_BACKTEST"
+          else
+            python scripts/matsne_monitor/monitor.py
+          fi
 
       - name: Commit state and log if changed
         run: |
@@ -54,10 +96,19 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
           git add scripts/matsne_monitor/state.json 2>/dev/null || true
           git add scripts/matsne_monitor/changes_log.md 2>/dev/null || true
+          git add scripts/matsne_monitor/watchlist_state.json 2>/dev/null || true
+          git add scripts/matsne_monitor/topics_state.json 2>/dev/null || true
+          git add src/data/pending-updates.json 2>/dev/null || true
+          PENDING_CHANGED=$(git diff --cached --quiet -- src/data/pending-updates.json && echo 0 || echo 1)
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
             git commit -m "chore: matsne monitor update [skip ci]"
             git pull --rebase --autostash origin ${{ github.ref_name }} || true
             git push
+            # A push with GITHUB_TOKEN doesn't trigger deploy — dispatch it so the
+            # "update in progress" banner appears now, not at tomorrow's deploy.
+            if [ "$PENDING_CHANGED" = "1" ]; then gh workflow run deploy.yml --ref main; fi
           fi
+        env:
+          GH_TOKEN: ${{ github.token }}
