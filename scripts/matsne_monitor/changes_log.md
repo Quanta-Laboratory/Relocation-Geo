@@ -22314,3 +22314,201 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7060590
 - **Relevance:** 1 | pages: — | topic: Government scholarship programme for study abroad | claude
 
+
+## 2026-12-04 16:01 UTC — doc 7058879
+
+- **Published:** Thu, 03 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of Instructions Regarding Requirements for the Internal Audit Function of an Insurer and the Conduct of Internal Audit Inspections
+- **Title (KA):** მზღვეველის შიდა აუდიტის ფუნქციის მიმართ მოთხოვნების და შიდა აუდიტორული შემოწმების ჩატარების ინსტრუქციის დამტკიცების თაობაზე
+- **Topic (EN):** On the Approval of Requirements for the Internal Audit Function of an Insurer and Instructions for Conducting Internal Audit Inspections
+- **Topic (KA):** მზღვეველის შიდა აუდიტის ფუნქციის მიმართ მოთხოვნების და შიდა აუდიტორული შემოწმების ჩატარების ინსტრუქციის დამტკიცების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7058879
+- **Relevance:** 0 | pages: — | topic: Internal audit standards for insurance companies | claude
+
+
+## 2026-12-04 16:01 UTC — doc 7060039
+
+- **Published:** Thu, 03 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Announcement by LLC "Index" Regarding the Designation of an Auction (Owner: Maia Mamageishvili G 1700)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: მაია მამაგეიშვილი G 1700)
+- **Topic (EN):** JSC "Index" Public Notice Regarding the Appointment of an Auction (Owner: Maia Mamagashvili G 1700)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: მაია მამაგეიშვილი G 1700)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7060039
+- **Relevance:** 0 | pages: — | topic: Municipal property auction notice | claude
+
+
+## 2026-12-04 16:01 UTC — doc 7060059
+
+- **Published:** Thu, 03 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Announcement by LLC "Indeksi" Regarding the Designation of an Auction (Owner: Giorgi Shiukashvili G 1701)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: გიორგი შიუკაშვილი G 1701)
+- **Topic (EN):** LLC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Giorgi Shiukashvili G 1701)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: გიორგი შიუკაშვილი G 1701)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7060059
+- **Relevance:** 0 | pages: — | topic: Property auction announcement | claude
+
+
+## 2026-12-04 16:01 UTC — doc 7060073
+
+- **Published:** Thu, 03 Dec 2026 04:00:00 +04
+- **Title (EN):** JSC "Index" Public Announcement Regarding the Appointment of an Auction (Owner: Shamshaddin Mekhtievi M2175)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: შამშადინ მეხტიევი M2175)
+- **Topic (EN):** JSC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Shamshaddin Mekhtievi M2175)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: შამშადინ მეხტიევი M2175)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7060073
+- **Relevance:** 0 | pages: — | topic: Property auction announcement for specific owner | claude
+
+
+## 2026-12-04 16:01 UTC — doc 7060087
+
+- **Published:** Thu, 03 Dec 2026 04:00:00 +04
+- **Title (EN):** JSC "Index" Public Announcement Regarding the Appointment of an Auction (Owner: Nino Kvinikadze M2184)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ნინო კვინიკაძე M2184)
+- **Topic (EN):** JSC "Index" Public Announcement Regarding the Appointment of an Auction (Owner: Nino Kvinikadze M2184)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ნინო კვინიკაძე M2184)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7060087
+- **Relevance:** 0 | pages: — | topic: Property auction announcement by private company | claude
+
+
+## 2026-12-04 16:01 UTC — doc 7060471
+
+- **Published:** Wed, 02 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Regulations of the Structural Units of the Ministry of Education and Culture of the Autonomous Republic of Abkhazia
+- **Title (KA):** აფხაზეთის ავტონომიური რესპუბლიკის განათლებისა და კულტურის სამინისტროს სტრუქტურული ერთეულების დებულებების დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of Regulations for Structural Units of the Ministry of Education and Culture of the Autonomous Republic of Abkhazia
+- **Topic (KA):** აფხაზეთის ავტონომიური რესპუბლიკის განათლებისა და კულტურის სამინისტროს სტრუქტურული ერთეულების დებულებების დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7060471
+- **Relevance:** 0 | pages: — | topic: Internal ministry structure regulations for Abkhazia | claude
+
+
+## 2026-12-04 16:01 UTC — doc 7060660
+
+- **Published:** Thu, 03 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Government of Georgia Resolution No. 121 of February 6, 2014 "On Approval of the Rules for Distribution, Classification of the State Auto Fleet and Procurement of Official Vehicles"
+- **Title (KA):** „სახელმწიფო ავტოპარკის გადანაწილების, კლასიფიკაციისა და სამსახურებრივი ავტომანქანის შესყიდვის წესის დამტკიცების შესახებ“ საქართველოს მთავრობის 2014 წლის 6 თებერვლის №121 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Resolution of the Government of Georgia No. 121 of February 6, 2014 "On Approval of the Rules for Distribution, Classification of the State Vehicle Fleet and Procurement of Official Vehicles"
+- **Topic (KA):** „სახელმწიფო ავტოპარკის გადანაწილების, კლასიფიკაციისა და სამსახურებრივი ავტომანქანის შესყიდვის წესის დამტკიცების შესახებ“ საქართველოს მთავრობის 2014 წლის 6 თებერვლის №121 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7060660
+- **Relevance:** 0 | pages: — | topic: State vehicle fleet procurement rules | claude
+
+
+## 2026-12-04 16:02 UTC — doc 7060701
+
+- **Published:** Thu, 03 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the introduction of amendments to the Resolution No. 336 of the Government of Georgia of July 18, 2016 on the approval of the regulations of the Commission on Georgia's integration into the European Union
+- **Title (KA):** „საქართველოს ევროკავშირში ინტეგრაციის კომისიის დებულების დამტკიცების შესახებ“ საქართველოს მთავრობის 2016 წლის 18 ივლისის №336 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to the Resolution №336 of the Government of Georgia of July 18, 2016 on the approval of the regulations of the Commission for Georgia's Integration into the European Union
+- **Topic (KA):** „საქართველოს ევროკავშირში ინტეგრაციის კომისიის დებულების დამტკიცების შესახებ“ საქართველოს მთავრობის 2016 წლის 18 ივლისის №336 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7060701
+- **Relevance:** 0 | pages: — | topic: EU integration commission internal regulations | claude
+
+
+## 2026-12-04 16:02 UTC — doc 7060712
+
+- **Published:** Thu, 03 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Government of Georgia Resolution No. 66 of February 16, 2026 "On the Establishment of an Interdepartmental Commission and Approval of Regulations on Issues of Construction and Rehabilitation of General Education Institutions Within the System of the Ministry of Education, Science and Youth of Georgia"
+- **Title (KA):** „საქართველოს განათლების, მეცნიერებისა და ახალგაზრდობის სამინისტროს სისტემაში შემავალი ზოგადსაგანმანათლებლო დაწესებულებების მშენებლობისა და რეაბილიტაციის საკითხებზე უწყებათაშორისი კომისიის შექმნისა და დებულების დამტკიცების შესახებ“ საქართველოს მთავრობის 2026 წლის 16 თებერვლის №66 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Government of Georgia Resolution No. 66 of February 16, 2026 "On the Establishment of an Interdepartmental Commission and Approval of Regulations Regarding the Construction and Rehabilitation of General Educational Institutions within the System of the Ministry of Education, Science and Youth of Georgia"
+- **Topic (KA):** „საქართველოს განათლების, მეცნიერებისა და ახალგაზრდობის სამინისტროს სისტემაში შემავალი ზოგადსაგანმანათლებლო დაწესებულებების მშენებლობისა და რეაბილიტაციის საკითხებზე უწყებათაშორისი კომისიის შექმნისა და დებულების დამტკიცების შესახებ“ საქართველოს მთავრობის 2026 წლის 16 თებერვლის №66 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7060712
+- **Relevance:** 0 | pages: — | topic: Internal commission for school construction oversight | claude
+
+
+## 2026-12-04 16:02 UTC — doc 7060732
+
+- **Published:** Thu, 03 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 185 of the Government of Georgia of April 26, 2021 on the Approval of the State Program "Renewed Regions"
+- **Title (KA):** „სახელმწიფო პროგრამის − „განახლებული რეგიონების“ დამტკიცების შესახებ“ საქართველოს მთავრობის 2021 წლის 26 აპრილის №185 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to the Resolution №185 of the Government of Georgia of April 26, 2021 on the approval of the state program "Renewed Regions"
+- **Topic (KA):** „სახელმწიფო პროგრამის − „განახლებული რეგიონების“ დამტკიცების შესახებ“ საქართველოს მთავრობის 2021 წლის 26 აპრილის №185 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7060732
+- **Relevance:** 0 | pages: — | topic: Regional development program amendments | claude
+
+
+## 2026-12-04 16:02 UTC — doc 7060976
+
+- **Published:** Thu, 03 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Transformation (Reorganization) of the Non-Commercial (Non-Profit) Legal Entity − Georgian Film Development Fund (ID: 202274412) into a Public Law Legal Entity and Its Merger with LEPL − National Centre of Cinematography of Georgia
+- **Title (KA):** არასამეწარმეო (არაკომერციული) იურიდიული პირის − ქართული ფილმის განვითარების ფონდის (ს/ნ: 202274412) საჯარო სამართლის იურიდიულ პირად გარდაქმნისა (რეორგანიზაციის) და სსიპ − საქართველოს კინემატოგრაფიის ეროვნულ ცენტრთან შერწყმის შესახებ
+- **Topic (EN):** Regarding the transformation (reorganization) of the non-commercial (non-profit) legal entity − Georgian Film Development Fund (ID: 202274412) into a public law legal entity and its merger with SSIP − National Center for Cinematography of Georgia
+- **Topic (KA):** არასამეწარმეო (არაკომერციული) იურიდიული პირის − ქართული ფილმის განვითარების ფონდის (ს/ნ: 202274412) საჯარო სამართლის იურიდიულ პირად გარდაქმნისა (რეორგანიზაციის) და სსიპ − საქართველოს კინემატოგრაფიის ეროვნულ ცენტრთან შერწყმის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7060976
+- **Relevance:** 0 | pages: — | topic: Merger of film-industry state bodies | claude
+
+
+## 2026-12-04 16:02 UTC — doc 7061034
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the "Unified Electronic System for Data Collection and Analysis and Instructions for the Protection of a Child's Personal Data"
+- **Title (KA):** „მონაცემთა შეგროვებისა და ანალიზის ერთიანი ელექტრონული სისტემისა და ბავშვის პერსონალური მონაცემების დაცვის ინსტრუქციის“ დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the "Unified Electronic System for Data Collection and Analysis and Instructions for the Protection of a Child's Personal Data"
+- **Topic (KA):** „მონაცემთა შეგროვებისა და ანალიზის ერთიანი ელექტრონული სისტემისა და ბავშვის პერსონალური მონაცემების დაცვის ინსტრუქციის“ დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7061034
+- **Relevance:** 1 | pages: — | topic: Child data protection system approval | claude
+
+
+## 2026-12-04 16:02 UTC — doc 7061045
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to Government of Georgia Resolution No. 235 of May 10, 2022 "On Determining the Procedure for Transfer of Real Property in Protected Territories for Use and Use for Special Purposes"
+- **Title (KA):** „დაცული ტერიტორიების უძრავი ქონების სარგებლობაში გადაცემისა და სპეციალური დანიშნულებით სარგებლობის წესის განსაზღვრის თაობაზე“ საქართველოს მთავრობის 2022 წლის 10 მაისის №235 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Government of Georgia Decree No. 235 of May 10, 2022 "On Determining the Rules for the Transfer of Real Property in Protected Areas to Use and the Use for Special Purposes"
+- **Topic (KA):** „დაცული ტერიტორიების უძრავი ქონების სარგებლობაში გადაცემისა და სპეციალური დანიშნულებით სარგებლობის წესის განსაზღვრის თაობაზე“ საქართველოს მთავრობის 2022 წლის 10 მაისის №235 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7061045
+- **Relevance:** 0 | pages: — | topic: Protected territories property transfer procedures | claude
+
+
+## 2026-12-04 16:02 UTC — doc 7061064
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Procedure for Submission of Information Regarding Imported Radiopharmaceutical Preparations for Medical Use
+- **Title (KA):** იმპორტირებული სამედიცინო დანიშნულების რადიოფარმპრეპარატების შესახებ ინფორმაციის წარდგენის წესის დამტკიცების თაობაზე
+- **Topic (EN):** On Approval of the Procedure for Submission of Information Regarding Imported Radiopharmaceuticals for Medical Use
+- **Topic (KA):** იმპორტირებული სამედიცინო დანიშნულების რადიოფარმპრეპარატების შესახებ ინფორმაციის წარდგენის წესის დამტკიცების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7061064
+- **Relevance:** 0 | pages: — | topic: Radiopharmaceutical import procedures | claude
+
+
+## 2026-12-04 16:02 UTC — doc 7061075
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Decree of the Government of Georgia No. 90 of March 7, 2012 on Special Rules for the Hygiene of Foodstuffs of Animal Origin
+- **Title (KA):** „ცხოველური წარმოშობის სურსათის ჰიგიენის სპეციალური წესის შესახებ“ საქართველოს მთავრობის 2012 წლის 7 მარტის №90 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Government of Georgia Resolution No. 90 of March 7, 2012 Concerning Special Rules on the Hygiene of Foodstuffs of Animal Origin
+- **Topic (KA):** „ცხოველური წარმოშობის სურსათის ჰიგიენის სპეციალური წესის შესახებ“ საქართველოს მთავრობის 2012 წლის 7 მარტის №90 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7061075
+- **Relevance:** 0 | pages: — | topic: Food hygiene standards for animal-origin products | claude
+
+
+## 2026-12-04 16:02 UTC — doc 7061086
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Creation of an Interagency Coordinating Council for the Development of Georgia's Tourism Strategy and Approval of Its Charter
+- **Title (KA):** საქართველოს ტურიზმის სტრატეგიის შემუშავების მაკოორდინირებელი უწყებათაშორისი საბჭოს შექმნისა და დებულების დამტკიცების შესახებ
+- **Topic (EN):** On the Establishment of an Interagency Coordinating Council for the Development of Georgia's Tourism Strategy and the Approval of Its Regulations
+- **Topic (KA):** საქართველოს ტურიზმის სტრატეგიის შემუშავების მაკოორდინირებელი უწყებათაშორისი საბჭოს შექმნისა და დებულების დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7061086
+- **Relevance:** 0 | pages: — | topic: Interagency tourism strategy coordination council | claude
+
+
+## 2026-12-04 16:03 UTC — doc 7061113
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding amendments to the Resolution No. 47 of the Government of Georgia dated January 20, 2020 "On approval of the Technical Regulation on the Safety of Toys"
+- **Title (KA):** „სათამაშოების უსაფრთხოების შესახებ ტექნიკური რეგლამენტის დამტკიცების თაობაზე“ საქართველოს მთავრობის 2020 წლის 20 იანვრის №47 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Resolution No. 47 of the Government of Georgia dated January 20, 2020 "On Approval of the Technical Regulation on the Safety of Toys"
+- **Topic (KA):** „სათამაშოების უსაფრთხოების შესახებ ტექნიკური რეგლამენტის დამტკიცების თაობაზე“ საქართველოს მთავრობის 2020 წლის 20 იანვრის №47 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7061113
+- **Relevance:** 0 | pages: — | topic: Toy safety technical regulation amendments | claude
+
+
+## 2026-12-04 16:03 UTC — doc 7061508
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Decision No. 16 of the Sakrebulo (Representative Body) of Qazbegi Municipality of December 26, 2025 "On Approval of the 2026 Budget of Qazbegi Municipality"
+- **Title (KA):** „ყაზბეგის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ყაზბეგის მუნიციპალიტეტის საკრებულოს 2025 წლის 26 დეკემბრის №16 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** ON AMENDING THE RESOLUTION NO. 16 OF THE SAKREBULO (REPRESENTATIVE BODY) OF KAZBEGI MUNICIPALITY OF DECEMBER 26, 2025 "ON APPROVAL OF THE 2026 BUDGET OF KAZBEGI MUNICIPALITY"
+- **Topic (KA):** „ყაზბეგის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ყაზბეგის მუნიციპალიტეტის საკრებულოს 2025 წლის 26 დეკემბრის №16 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7061508
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Qazbegi | claude
+
