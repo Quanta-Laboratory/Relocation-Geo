@@ -1,35 +1,35 @@
 ---
 title: "Tax Residency in Georgia: The 183-Day Rule and the HNWI Route (2026)"
-category: "tax"
-lang: "en"
-summary: "Georgia decides individual tax residency mainly on physical presence: under Article 34 of the Tax Code, a person who spends 183 days or more in Georgia in any continuous 12-month period ending in the tax year is a Georgian tax resident for that entire year. There is also a High Net Worth Individual (HNWI) route, set by Order of the Minister of Finance No 60 of 1 March 2023, that grants residency without the day count to people who meet a wealth-or-income threshold plus a Georgian-connection condition. Tax residency matters because Georgia taxes residents only on Georgian-source income and because a residency certificate unlocks Georgia's double-tax treaties. This guide explains both routes, how days are counted, the HNWI thresholds, and how to obtain a tax-residency certificate, checked against the primary Georgian law."
+category: tax
+lang: en
+summary: "Georgia decides individual tax residency mainly on physical presence: under Article 34 of the Tax Code, a person who spends 183 days or more in Georgia in any continuous 12-month period ending in the tax year is a Georgian tax resident for that entire year. There is also a High Net Worth Individual (HNWI) route, set by Order of the Minister of Finance No 60 of 1 March 2023, that grants residency without the day count to people who meet a wealth-or-income threshold plus a Georgian-connection condition. Tax residency matters because Georgia taxes residents only on Georgian-source income and because a residency certificate unlocks Georgia's double-tax treaties."
 reviewed: 2026-07-10
 checked: 2026-08-15
 order: 1
 sources:
-  - name: "Tax Code of Georgia, Article 34 (residence) — Legislative Herald, consolidated Georgian text"
-    url: "https://matsne.gov.ge/ka/document/view/1043717?publication=224"
-  - name: "Tax Code of Georgia — official English translation (PDF, Legislative Herald)"
-    url: "https://matsne.gov.ge/en/document/download/1043717/93/en/pdf"
-  - name: "Order of the Minister of Finance of Georgia No 60 of 1 March 2023 (procedure for issuing a tax-residency certificate to a natural person possessing significant property) — Legislative Herald"
-    url: "https://matsne.gov.ge/"
-  - name: "Revenue Service of Georgia (tax-residency certificates)"
-    url: "https://rs.ge/"
+  - name: Tax Code of Georgia, Article 34 (residence) — Legislative Herald, consolidated Georgian text
+    url: https://matsne.gov.ge/ka/document/view/1043717?publication=224
+  - name: Tax Code of Georgia — official English translation (PDF, Legislative Herald)
+    url: https://matsne.gov.ge/en/document/download/1043717/93/en/pdf
+  - name: Order of the Minister of Finance of Georgia No 60 of 1 March 2023 (procedure for issuing a tax-residency certificate to a natural person possessing significant property) — Legislative Herald
+    url: https://matsne.gov.ge/
+  - name: Revenue Service of Georgia (tax-residency certificates)
+    url: https://rs.ge/
 faq:
-  - q: "How many days do I need to spend in Georgia to be a tax resident?"
-    a: "183 days. Under Article 34 of the Tax Code, a natural person is a Georgian tax resident for the whole of a tax year if they were actually present in Georgia for 183 days or more in any continuous 12-month period that ends in that tax year. The 12-month window rolls; it is not tied to the 1 January–31 December calendar year, although the residency status it produces attaches to the calendar tax year."
-  - q: "Which days count toward the 183?"
-    a: "Days of actual physical presence in Georgia, with the day of arrival and the day of departure each counting as a full day. Certain days are not counted — for example, time spent in Georgia purely in transit between two other countries, or time spent as a person holding diplomatic or consular status (and their family members). For an ordinary visitor, tourist and remote-work days in the country do count."
-  - q: "Does Georgian citizenship make me a tax resident automatically?"
-    a: "No. For individuals, Georgia's residency test is based on physical presence (the 183-day rule) or the HNWI route — not on citizenship by itself. A Georgian citizen who lives abroad and spends little time in Georgia is generally not a Georgian tax resident, and a foreigner who meets the day count is."
-  - q: "Can I become a Georgian tax resident without living there?"
-    a: "Yes, through the High Net Worth Individual (HNWI) route, set by Order of the Minister of Finance No 60 of 1 March 2023. You must meet a wealth-or-income threshold — confirmed property worth more than 3,000,000 GEL, or annual income above 200,000 GEL in each of the three years before applying — and show a connection to Georgia, principally ownership of Georgian real estate or other qualifying assets worth at least the GEL equivalent of USD 500,000 on the date of application. An applicant who does not hold a Georgian residence permit or citizenship must additionally show Georgian-source income of at least 25,000 GEL in the preceding calendar year. HNWI residency is granted for one tax year and must be renewed each year."
-  - q: "Why does tax residency matter in Georgia?"
+  - q: How many days do I need to spend in Georgia to be a tax resident?
+    a: 183 days. Under Article 34 of the Tax Code, a natural person is a Georgian tax resident for the whole of a tax year if they were actually present in Georgia for 183 days or more in any continuous 12-month period that ends in that tax year. The 12-month window rolls; it is not tied to the 1 January–31 December calendar year, although the residency status it produces attaches to the calendar tax year.
+  - q: Which days count toward the 183?
+    a: Days of actual physical presence in Georgia, with the day of arrival and the day of departure each counting as a full day. Certain days are not counted — for example, time spent in Georgia purely in transit between two other countries, or time spent as a person holding diplomatic or consular status (and their family members). For an ordinary visitor, tourist and remote-work days in the country do count.
+  - q: Does Georgian citizenship make me a tax resident automatically?
+    a: No. For individuals, Georgia's residency test is based on physical presence (the 183-day rule) or the HNWI route — not on citizenship by itself. A Georgian citizen who lives abroad and spends little time in Georgia is generally not a Georgian tax resident, and a foreigner who meets the day count is.
+  - q: Can I become a Georgian tax resident without living there?
+    a: Yes, through the High Net Worth Individual (HNWI) route, set by Order of the Minister of Finance No 60 of 1 March 2023. You must meet a wealth-or-income threshold — confirmed property worth more than 3,000,000 GEL, or annual income above 200,000 GEL in each of the three years before applying — and show a connection to Georgia, principally ownership of Georgian real estate or other qualifying assets worth at least the GEL equivalent of USD 500,000 on the date of application. An applicant who does not hold a Georgian residence permit or citizenship must additionally show Georgian-source income of at least 25,000 GEL in the preceding calendar year. HNWI residency is granted for one tax year and must be renewed each year.
+  - q: Why does tax residency matter in Georgia?
     a: "Two main reasons. First, Georgia taxes individuals territorially: a resident pays the 20% personal income tax on Georgian-source income but, in general, not on foreign-source income, so residency status determines what is taxed. Second, a Georgian tax-residency certificate is what lets you claim relief under Georgia's network of double-tax treaties, so that the same income is not taxed twice."
-  - q: "How do I prove I am a Georgian tax resident?"
-    a: "You apply to the Revenue Service for a tax-residency certificate. The certificate confirms your status for a given year and is the document foreign tax authorities and payers will ask for when you claim treaty benefits. For the day-count route you support the application with evidence of your presence; for the HNWI route you submit the documents required by the Minister of Finance's order."
-  - q: "Can spending 183 days in Georgia make me tax resident in two countries at once?"
-    a: "It can. Many countries also use a day count or a 'centre of vital interests' test, so it is possible to be treated as resident in two places for the same year. Where Georgia has a double-tax treaty with the other country, the treaty's tie-breaker rules decide which country has the primary right to tax — which is one reason the residency certificate and the treaty network matter together. This is general information, not personal tax advice."
+  - q: How do I prove I am a Georgian tax resident?
+    a: You apply to the Revenue Service for a tax-residency certificate. The certificate confirms your status for a given year and is the document foreign tax authorities and payers will ask for when you claim treaty benefits. For the day-count route you support the application with evidence of your presence; for the HNWI route you submit the documents required by the Minister of Finance's order.
+  - q: Can spending 183 days in Georgia make me tax resident in two countries at once?
+    a: It can. Many countries also use a day count or a 'centre of vital interests' test, so it is possible to be treated as resident in two places for the same year. Where Georgia has a double-tax treaty with the other country, the treaty's tie-breaker rules decide which country has the primary right to tax — which is one reason the residency certificate and the treaty network matter together. This is general information, not personal tax advice.
 ---
 
 Tax residency is the hinge on which an individual's Georgian tax position turns. It decides **what income Georgia can tax** — because Georgia taxes individuals on a territorial basis — and it is the key that unlocks **Georgia's double-tax treaties**. Georgia sets residency primarily by a simple, mechanical day count, with a separate route for high-net-worth individuals who want the status without living in the country. Everything below is checked against the **primary Georgian law**, principally Article 34 of the Tax Code.

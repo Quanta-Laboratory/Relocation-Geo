@@ -30,6 +30,7 @@ tags:
   - VASP
 ---
 
+
 Georgia regulates crypto businesses through a dedicated **Virtual Asset Service Provider (VASP)** regime supervised by the **National Bank of Georgia (NBG)**. If you plan to establish or relocate a crypto business to Georgia, this framework determines whether VASP registration is required, which virtual-asset services may be provided, and what regulatory and compliance obligations apply.
 
 A VASP is, broadly, a person that provides a virtual-asset service **for the benefit of another person**. The regime therefore focuses on businesses providing crypto services to customers rather than individuals simply buying, holding or trading virtual assets for their own account.
