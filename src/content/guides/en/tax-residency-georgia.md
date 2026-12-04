@@ -32,7 +32,7 @@ faq:
     a: It can. Many countries also use a day count or a 'centre of vital interests' test, so it is possible to be treated as resident in two places for the same year. Where Georgia has a double-tax treaty with the other country, the treaty's tie-breaker rules decide which country has the primary right to tax — which is one reason the residency certificate and the treaty network matter together. This is general information, not personal tax advice.
 ---
 
-Tax residency is the hinge on which an individual's Georgian tax position turns. It decides **what income Georgia can tax** — because Georgia taxes individuals on a territorial basis — and it is the key that unlocks **Georgia's double-tax treaties**. Georgia sets residency primarily by a simple, mechanical day count, with a separate route for high-net-worth individuals who want the status without living in the country. Everything below is checked against the **primary Georgian law**, principally Article 34 of the Tax Code.
+Tax residency is the hinge on which an individual's Georgian tax position turns. It decides **what income Georgia can tax** — because Georgia taxes individuals on a territorial basis — and it is the key that unlocks **Georgia's double-tax treaties**. Georgia sets residency primarily by a simple, mechanical day count, with a separate route for high-net-worth individuals who want the status without living in the country. 
 
 ## The basic rule: 183 days
 
