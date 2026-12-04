@@ -105,12 +105,18 @@ That certificate is what a foreign tax authority or a foreign payer will request
 
 ## Why residency is worth getting right
 
-The stakes of the residency question follow directly from how Georgia taxes individuals. A **resident** is subject to the **20% [personal income tax](https://relocation.ge/en/personal-income-tax-georgia/)** but, under Georgia's **territorial system**, generally only on **Georgian-source income** — foreign-source income of a resident individual is usually outside the Georgian tax base. A **non-resident** is taxed only on **Georgian-source income**. So your residency status, combined with where your income is sourced, determines your entire Georgian liability.
+Under Article 82 of the Georgian Tax Code, foreign-source income received by a Georgian resident individual is generally exempt from personal income tax.
 
-Residency also has an international dimension. If another country also treats you as resident for the same year, **dual residency** can arise; where Georgia has a treaty with that country, the treaty's tie-breaker rules allocate the primary taxing right. That is why a Georgian residency certificate and Georgia's treaty network are best understood together.
+However, income received from a foreign employer or client is not automatically classified as foreign-source income. The source of income must be determined in accordance with Article 104 of the Tax Code.
+
+Georgian-source income is generally subject to taxation, although different tax rates, exemptions and preferential tax regimes may apply.
+
+A Georgian tax residency certificate may support claims for relief under applicable double taxation agreements. However, obtaining a certificate does not automatically guarantee treaty benefits.
+
+If an individual is considered a tax resident of two countries, their residency for treaty purposes must be determined in accordance with the applicable double taxation agreement, including its tie-breaker provisions.
 
 This guide explains the law as a general matter and is **not personal tax advice**. Residency outcomes — especially dual-residency and treaty questions — depend on the facts, so take professional advice before acting on a specific situation.
 
 ## Legal sources
 
-This guide is based on the **Tax Code of Georgia**, principally **Article 34** on residence, and on **Order of the Minister of Finance of Georgia No 60 of 1 March 2023** on the procedure for issuing a tax-residency certificate to a natural person possessing significant property (the HNWI route). Official consolidated texts are published by the **Legislative Herald of Georgia (Matsne)** at [matsne.gov.ge](https://matsne.gov.ge/), and tax-residency certificates are issued by the **Revenue Service of Georgia**. Thresholds, qualifying assets and procedures are periodically updated, so confirm the current requirements against the primary law before applying.
+This guide is based on the **Tax Code of Georgia**, principally **Article 34** on residence, and on **Order of the Minister of Finance of Georgia No 60 of 1 March 2023** on the procedure for issuing a tax-residency certificate to a natural person possessing significant property (the HNWI route). Official consolidated texts are published by the **Legislative Herald of Georgia (Matsne)** at [matsne.gov.ge](https://matsne.gov.ge/)
