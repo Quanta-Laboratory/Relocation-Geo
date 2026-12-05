@@ -22512,3 +22512,14 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7061508
 - **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Qazbegi | claude
 
+
+## 2026-12-05 08:01 UTC — doc 7062122
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding amendments to Resolution No. 3 of the Supreme Council of Justice of Georgia dated June 16, 2020 "On the establishment of district (city) courts of appeal of Tbilisi and Kutaisi, the determination of their territorial jurisdiction and the number of judges"
+- **Title (KA):** „რაიონული (საქალაქო), თბილისისა და ქუთაისის სააპელაციო სასამართლოების შექმნის, მათი სამოქმედო ტერიტორიისა და მოსამართლეთა რაოდენობის განსაზღვრის შესახებ“ საქართველოს იუსტიციის უმაღლესი საბჭოს 2020 წლის 16 ივნისის №3 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to Resolution No. 3 of the Supreme Council of Justice of Georgia of June 16, 2020 "On the establishment of district (city) appellate courts of Tbilisi and Kutaisi, the determination of their territorial jurisdiction and the number of judges"
+- **Topic (KA):** „რაიონული (საქალაქო), თბილისისა და ქუთაისის სააპელაციო სასამართლოების შექმნის, მათი სამოქმედო ტერიტორიისა და მოსამართლეთა რაოდენობის განსაზღვრის შესახებ“ საქართველოს იუსტიციის უმაღლესი საბჭოს 2020 წლის 16 ივნისის №3 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7062122
+- **Relevance:** 0 | pages: — | topic: Court system restructuring and judicial administration | claude
+
