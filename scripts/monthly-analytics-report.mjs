@@ -49,7 +49,11 @@ export function previousMonth(now = new Date()) {
 }
 
 const HISTORY = process.env.REPORT_MONTH?.trim() === 'all';
-const target = HISTORY ? previousMonth() : (process.env.REPORT_MONTH?.trim() || previousMonth());
+// "ctr-export": print page- and page+query-level Search Console data for the
+// last 90 days as JSON to the log (nothing is sent to Telegram). Used to pick
+// snippets to rewrite.
+const CTR_EXPORT = process.env.REPORT_MONTH?.trim() === 'ctr-export';
+const target = (HISTORY || CTR_EXPORT) ? previousMonth() : (process.env.REPORT_MONTH?.trim() || previousMonth());
 if (!/^\d{4}-\d{2}$/.test(target)) { console.error(`Bad REPORT_MONTH: ${target}`); process.exit(1); }
 const cur = monthRange(target);
 const prev = monthRange(shiftMonth(target, -1));
@@ -323,6 +327,26 @@ async function runHistory(token) {
 }
 
 // --- Main -----------------------------------------------------------------------
+if (CTR_EXPORT) {
+  try {
+    const token = await getAccessToken();
+    const end = new Date(Date.now() - 2 * 864e5).toISOString().slice(0, 10);
+    const start = new Date(Date.now() - 92 * 864e5).toISOString().slice(0, 10);
+    const [pages, pairs] = await Promise.all([
+      gsc(token, { startDate: start, endDate: end, dimensions: ['page'], rowLimit: 500 }),
+      gsc(token, { startDate: start, endDate: end, dimensions: ['page', 'query'], rowLimit: 5000 }),
+    ]);
+    const out = { start, end, pages, pairs };
+    console.log('CTR_EXPORT_BEGIN');
+    console.log(JSON.stringify(out));
+    console.log('CTR_EXPORT_END');
+  } catch (err) {
+    console.error(err);
+    process.exit(1);
+  }
+  process.exit(0);
+}
+
 if (HISTORY) {
   try {
     const msg = await runHistory(await getAccessToken());
