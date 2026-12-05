@@ -336,10 +336,11 @@ if (CTR_EXPORT) {
       gsc(token, { startDate: start, endDate: end, dimensions: ['page'], rowLimit: 500 }),
       gsc(token, { startDate: start, endDate: end, dimensions: ['page', 'query'], rowLimit: 5000 }),
     ]);
-    const out = { start, end, pages, pairs };
-    console.log('CTR_EXPORT_BEGIN');
-    console.log(JSON.stringify(out));
-    console.log('CTR_EXPORT_END');
+    const lines = [`CTR_EXPORT_BEGIN ${start} ${end}`,
+      ...pages.map((r) => 'P\t' + JSON.stringify(r)),
+      ...pairs.map((r) => 'Q\t' + JSON.stringify(r)),
+      'CTR_EXPORT_END'];
+    await new Promise((resolve) => process.stdout.write(lines.join('\n') + '\n', resolve));
   } catch (err) {
     console.error(err);
     process.exit(1);
