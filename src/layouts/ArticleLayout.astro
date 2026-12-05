@@ -58,7 +58,7 @@ const translations = LANGS.map((l) => {
   return {
     code: l.code,
     native: l.native,
-    href: `/${l.code}/${slug}`,
+    href: `/${l.code}/${slug}/`, // trailing slash = the canonical URL form
     active: l.code === lang,
   };
 }).filter((x): x is NonNullable<typeof x> => x !== null);
@@ -78,7 +78,7 @@ const crumbs = [
   { href: '/en/', label: t.home },
   { href: catHref[d.category], label: catLabels[d.category] },
   ...(parentEntry
-    ? [{ href: `/${lang}/${d.parent}`, label: parentEntry.data.title }]
+    ? [{ href: `/${lang}/${d.parent}/`, label: parentEntry.data.title }]
     : []),
   { label: d.title },
 ];
