@@ -11,6 +11,8 @@ import AssistantChat from '../components/AssistantChat.astro';
 
 const {
   title,
+  // Exact <title> for search results; when set, no suffix is added.
+  seoTitle,
   description = 'Clear, source-based guidance on relocating to Georgia: visas, residence permits, business, taxes and daily life.',
   lang = 'en',
   dir = 'ltr',
@@ -32,7 +34,9 @@ const alternates = (translations as { code: string; href: string; active: boolea
 }));
 const xDefault =
   alternates.find((a) => a.code === 'en')?.href ?? canonical;
-const fullTitle = title ? `${title} — Relocation.ge` : 'Relocation.ge — Guidance on moving to Georgia';
+const fullTitle = seoTitle
+  ? seoTitle
+  : title ? `${title} — Relocation.ge` : 'Relocation.ge — Guidance on moving to Georgia';
 
 // Site-wide structured data (always emitted)
 const organizationLd = {

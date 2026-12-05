@@ -3,6 +3,8 @@ title: "VAT in Georgia: Rates, Registration & Reverse Charge (2026)"
 category: "tax"
 lang: "en"
 summary: "Georgia's standard VAT rate is 18%. A person must register for VAT once taxable turnover exceeds GEL 100,000 in any continuous 12-month period; below that, registration is voluntary. Supplies can be taxable at 18%, exempt (for example many financial, medical and education services), or zero-rated (notably exports). VAT on services bought from non-residents is accounted for by the Georgian recipient under the reverse-charge mechanism, and non-resident providers of digital services to Georgian consumers must register and pay VAT here. Registered payers file monthly, generally by the 15th of the following month, through rs.ge. This guide sets out the rate, the registration threshold, the categories of supply, reverse charge and filing, checked against the Tax Code and the Revenue Service."
+seoTitle: "VAT in Georgia 2026: 18% Rate, GEL 100,000 Threshold"
+seoDescription: "Georgia's VAT is 18%. Registration is required once 12-month turnover passes GEL 100,000. Exempt vs zero-rated supplies and reverse charge on foreign services."
 reviewed: 2026-08-31
 checked: 2026-12-05
 order: 7

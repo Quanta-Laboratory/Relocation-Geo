@@ -43,9 +43,9 @@ const crumbs = [
   { label: 'Georgian Holiday Calendar' },
 ];
 const description =
-  `Georgian public holidays for ${current.year} and beyond — all ${current.items.length} statutory days under Article 30 of the Labour Code, including the movable Orthodox Easter block. Subscribe to the calendar feed, download the .ics, or use the JSON API. Free and source-based.`;
+  `Is it a holiday in Georgia? All ${current.items.length} public holidays for ${current.year}, incl. Giorgoba and Orthodox Easter, under the Labour Code. Add to your calendar (.ics).`;
 ---
-<BaseLayout title={`Georgian Public Holidays — Calendar ${current.year}`} description={description}>
+<BaseLayout title={`Georgian Public Holidays — Calendar ${current.year}`} seoTitle={`Georgia Holiday Calendar ${current.year}: Public & Bank Holidays`} description={description}>
   <Breadcrumbs items={crumbs} />
   <main id="main" class="wrap">
     <h1>Georgian Public Holidays — Calendar</h1>

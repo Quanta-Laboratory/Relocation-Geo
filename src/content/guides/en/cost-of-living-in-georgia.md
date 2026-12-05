@@ -4,6 +4,8 @@ category: live
 parent: everyday-essentials-georgia
 lang: en
 summary: Georgia is inexpensive by European standards. In Tbilisi, a single person typically budgets around USD 900–1,200 a month with rent, a couple around USD 1,300–1,800, and a family with one child around USD 1,650–2,500. Rent is the largest expense, with central Tbilisi and the Batumi seafront the priciest; food, transport and utilities are modest.
+seoTitle: "Cost of Living in Georgia (Country) 2026: Tbilisi Budget"
+seoDescription: "Monthly budgets in Tbilisi, in USD: single ~900–1,200, couple ~1,300–1,800, family ~1,650–2,500. Rent, food, transport and utilities compared."
 reviewed: 2026-08-31
 checked: 2026-12-05
 sources:

@@ -158,7 +158,8 @@ const toc = headings.filter((h: { depth: number }) => h.depth === 2);
 ---
 <BaseLayout
   title={d.title}
-  description={d.summary}
+  seoTitle={d.seoTitle}
+  description={d.seoDescription ?? d.summary}
   lang={lang}
   dir={dirFor(lang)}
   translations={translations}

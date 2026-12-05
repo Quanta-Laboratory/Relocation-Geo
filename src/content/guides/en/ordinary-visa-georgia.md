@@ -4,6 +4,8 @@ category: immigration
 parent: guide-to-georgian-visas
 lang: en
 summary: "The ordinary visa (category C) is the everyday short-term Georgian visa for people who need a visa to visit: C1 for tourism, C2 for visiting relatives and friends, C3 for business meetings, conferences, journalism, ship crews and international drivers, C4 for humanitarian, medical, guardianship and pilgrimage visits, and C5 for short-term visitors who work only for a non-resident (the closest thing Georgia has to a remote-worker visa). It is defined in Article 7 of the Law on the Legal Status of Aliens and Stateless Persons. A single-entry short-term visa runs up to 30 days; multiple-entry versions up to five years, and C5 can be issued with five-year validity and a one-year stay. If your nationality is on the visa-free list you usually will not need a C visa at all. Since 1 March 2026, paid work in Georgia also requires a separate work permit."
+seoTitle: "Georgia C1–C5 Visa 2026: Tourist, Business & Remote Work"
+seoDescription: "C1 tourism, C2 family visits, C3 business, C4 medical or humanitarian, C5 remote workers (up to 5-year validity, 1-year stay). Who needs one and how to apply."
 reviewed: 2026-08-31
 checked: 2026-12-05
 order: 4
