@@ -3,6 +3,8 @@ title: "Health in Georgia: Care and Insurance"
 category: "live"
 lang: "en"
 summary: "A short overview of health in Georgia for foreigners: accessible private clinics and well-stocked pharmacies (emergency number 112), and the insurance you need — since 1 January 2026 tourists must hold health and accident cover of at least GEL 30,000, while residents typically buy private insurance. This page links to the detailed guides on healthcare and on health insurance."
+seoTitle: "Healthcare in Georgia for Foreigners: Clinics, 112 & Cover"
+seoDescription: "How healthcare works in Georgia for expats and visitors: private clinics, pharmacies, the 112 emergency line, and the insurance tourists and residents need."
 reviewed: 2026-08-31
 checked: 2026-12-05
 order: 2
@@ -43,9 +45,10 @@ Staying healthy in Georgia has two sides: **getting care** — private clinics, 
 
 **Everyday care.** Private clinics and pharmacies are accessible and affordable, especially in Tbilisi and Batumi, and 112 is the single emergency number. Most care is paid privately or through insurance rather than the state programme.
 
-**Insurance.** Since 1 January 2026 tourists must carry health and accident insurance of at least GEL 30,000 for their stay. Residents are not covered by the state programme and typically buy private insurance for routine and major care alike.
+**Insurance.** Since 1 January 2026 tourists must carry health and accident insurance of at least GEL 30,000 for their stay — see **[medical insurance in Georgia for foreigners](/en/health-insurance-in-georgia-for-foreigners/)** for what the policy must cover and how to choose 6- or 12-month cover. Residents are not covered by the state programme and typically buy private insurance for routine and major care alike.
 
 ## What to explore further
 
+- **[Health insurance for foreigners in Georgia](/en/health-insurance-in-georgia-for-foreigners/)** — the GEL 30,000 entry rule, long-stay (6- and 12-month) cover and who is exempt.
 - **[Healthcare in Georgia](/en/healthcare-in-georgia)** — seeing a doctor, clinics, pharmacies and emergencies.
 - **[Health Insurance in Georgia for Foreigners](/en/health-insurance-in-georgia-for-foreigners)** — the 2026 tourist requirement, what a policy must cover, and options for residents.

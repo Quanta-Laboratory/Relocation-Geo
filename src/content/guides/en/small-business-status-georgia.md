@@ -74,6 +74,8 @@ Among Georgia's **[special tax regimes](/en/special-tax-regimes-georgia)**, **Sm
 
 ## Who can obtain it?
 
+Only an Individual Entrepreneur can hold the status — a company (LLC) cannot. For the trade-offs between the two forms, see **[Individual Entrepreneur vs LLC](/en/run-a-business-in-georgia/)**.
+
 **Small Business Status** may be granted to a **natural person who carries out entrepreneurial activity and is registered with the Revenue Service as an Individual Entrepreneur**.
 
 To qualify, the applicant must:

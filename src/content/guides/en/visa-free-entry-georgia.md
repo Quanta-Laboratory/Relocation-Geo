@@ -80,6 +80,8 @@ For most eligible nationalities, the visa-free period lasts **365 consecutive d
 
 Unlike the Schengen Area, Georgia does **not** apply a **90 days in any 180-day period** rule. Nor does the legislation impose a mandatory cooling-off period between visa-free stays. As a result, the visa-free period generally **restarts each time you lawfully re-enter Georgia**.
 
+Since 1 January 2026, tourists must also hold [health insurance for the whole stay](/en/health-insurance-in-georgia-for-foreigners/) — for a year-long visa-free stay, that means a 12-month policy with cover of at least GEL 30,000.
+
 This is why many long-term visitors make a short **"border run"** by crossing into a neighbouring country, such as Armenia or Turkey, and then returning to Georgia to begin a new visa-free period.
 
 There are, however, two important points to keep in mind.
