@@ -259,7 +259,7 @@ const askHref = `/${T[lang] ? lang : 'en'}/ask/`;
     if (!state.messages.length) suggestions();
     state.messages.forEach(bubble);
     log.scrollTop = log.scrollHeight;
-    humanBar();
+    humanBar(); offerHuman();
   }
   function setOpen(open) {
     state.open = open; save();
@@ -267,8 +267,6 @@ const askHref = `/${T[lang] ? lang : 'en'}/ask/`;
     launch.setAttribute('aria-expanded', String(open));
     if (open) {
       launch.classList.remove('ra-unread');
-      // Hide 'Talk to a person' until the Telegram support group is connected.
-      status().then(function (st) { hbar.hidden = !st.configured && !(state.human && state.human.id); });
       render(); setTimeout(function () { input.focus(); }, 50);
       if (state.human && state.human.id && state.human.mode !== 'ended') poll();
       if (!state.opened) { state.opened = true; save(); }
@@ -335,6 +333,7 @@ const askHref = `/${T[lang] ? lang : 'en'}/ask/`;
     if (reply.error) { state.messages.pop(); mine.remove(); input.value = text; autosize(); } else { state.messages.push(reply); }
     save(); bubble(reply);
     log.scrollTop = log.scrollHeight;
+    if (!reply.error) offerHuman();
     busy = false; send.disabled = false; input.focus();
   }
 
@@ -396,9 +395,30 @@ const askHref = `/${T[lang] ? lang : 'en'}/ask/`;
   function note(text, extra) { var sug = log.querySelector('.ra-suggest'); if (sug) sug.remove(); var m = Object.assign({ role: 'note', content: text }, extra || {}); state.messages.push(m); save(); bubble(m); log.scrollTop = log.scrollHeight; return m; }
   function humanBar() {
     var live = !!(state.human && state.human.active && state.human.mode === 'live');
-    hstate.hidden = !live; hback.hidden = !live; hbtn.hidden = live;
+    // The bar above the input is only for a live chat with a person (state + 'back to AI').
+    // 'Talk to a person' is offered as a button under an answer instead (offerHuman).
+    hbar.hidden = !live; hstate.hidden = !live; hback.hidden = !live; hbtn.hidden = true;
     root.classList.toggle('ra-is-human', live);
     input.placeholder = live ? cfg.h.connected + '…' : t.placeholder;
+  }
+  // Offer 'Talk to a person' under the latest answer once the visitor has had HANDOFF_AFTER answers
+  // (only if the support group is connected and no handoff is under way).
+  function offerHuman() {
+    var HANDOFF_AFTER = 3;
+    log.querySelectorAll('.ra-offer').forEach(function (b) { b.remove(); });
+    if (state.human && (state.human.active || state.human.mode === 'offline')) return;
+    var n = state.messages.filter(function (m) { return m.role === 'assistant' && !m.error; }).length;
+    if (n < HANDOFF_AFTER) return;
+    status().then(function (st) {
+      if (!st.configured || (state.human && state.human.active)) return;
+      var last = log.querySelectorAll('.ra-msg.ra-assistant:not(.ra-wait)'); last = last[last.length - 1];
+      if (!last || last.querySelector('.ra-handoff-btn')) return;
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'ra-handoff-btn ra-offer';
+      b.textContent = cfg.h.talk;
+      b.addEventListener('click', function () { b.remove(); startHuman('after_answers'); });
+      last.appendChild(b);
+      if (log.scrollHeight - log.scrollTop - log.clientHeight < 160) log.scrollTop = log.scrollHeight;
+    });
   }
   function transcript() {
     return state.messages.filter(function (m) { return (m.role === 'user' || m.role === 'assistant') && !m.h && !m.error; })
