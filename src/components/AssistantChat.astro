@@ -17,6 +17,7 @@ const COUNTRIES = 'AC247,AD376,AE971,AF93,AG1,AI1,AL355,AM374,AO244,AR54,AS1,AT4
 
 const T: Record<string, Record<string, string>> = {
   en: {
+    inTitle: "Still have a question about this?", inSub: "Describe your situation — the AI assistant answers from our guides, with sources.", inPh: "E.g. I'm a … citizen and I want to …", inBtn: "Ask",
     launch: 'Ask AI', title: 'Relocation.ge assistant',
     hello: "Hi! Ask me about visas, residence permits, the right to work, taxes, IE registration or banking in Georgia. I answer from this site's guides, with links to the sources.",
     expand: 'Open full screen',
@@ -30,6 +31,7 @@ const T: Record<string, Record<string, string>> = {
     s1: 'How long can I stay without a visa?', s2: 'How do I register as an IE remotely?', s3: 'Do I need a permit to work?',
   },
   ru: {
+    inTitle: "Остался вопрос по этой теме?", inSub: "Опишите свою ситуацию — AI-ассистент ответит по нашим гайдам, со ссылками на источники.", inPh: "Например: я гражданин …, хочу …", inBtn: "Спросить",
     launch: 'Спросить AI', title: 'Ассистент Relocation.ge',
     hello: 'Здравствуйте! Спросите о визах, ВНЖ, праве на работу, налогах, регистрации ИП или банках в Грузии. Отвечаю по материалам сайта со ссылками на источники.',
     expand: 'Открыть на весь экран',
@@ -43,6 +45,7 @@ const T: Record<string, Record<string, string>> = {
     s1: 'Сколько можно находиться в Грузии без визы?', s2: 'Как зарегистрировать ИП удалённо?', s3: 'Нужно ли разрешение на работу?',
   },
   uk: {
+    inTitle: "Залишилося питання з цієї теми?", inSub: "Опишіть свою ситуацію — AI-асистент відповість за нашими гайдами, з посиланнями на джерела.", inPh: "Наприклад: я громадянин …, хочу …", inBtn: "Запитати",
     launch: 'Запитати AI', title: 'Асистент Relocation.ge',
     hello: 'Вітаю! Запитайте про візи, посвідку на проживання, право на роботу, податки, реєстрацію ФОП (IE) чи банки в Грузії. Відповідаю за матеріалами сайту з посиланнями на джерела.',
     expand: 'Відкрити на весь екран',
@@ -56,6 +59,7 @@ const T: Record<string, Record<string, string>> = {
     s1: 'Скільки можна перебувати в Грузії без візи?', s2: 'Як зареєструвати IE дистанційно?', s3: 'Чи потрібен дозвіл на роботу?',
   },
   ka: {
+    inTitle: "კიდევ გაქვთ კითხვა ამ თემაზე?", inSub: "აღწერეთ თქვენი სიტუაცია — AI ასისტენტი გიპასუხებთ ჩვენი გზამკვლევების მიხედვით, წყაროების მითითებით.", inPh: "მაგალითად: ვარ … მოქალაქე, მინდა …", inBtn: "კითხვა",
     launch: 'ჰკითხეთ AI-ს', title: 'Relocation.ge ასისტენტი',
     hello: 'გამარჯობა! მკითხეთ ვიზების, ბინადრობის ნებართვის, მუშაობის უფლების, გადასახადების, ინდმეწარმის რეგისტრაციის ან ბანკების შესახებ. ვპასუხობ საიტის მასალებით, წყაროების ბმულებით.',
     expand: 'სრულ ეკრანზე გახსნა',
@@ -69,6 +73,7 @@ const T: Record<string, Record<string, string>> = {
     s1: 'რამდენ ხანს შემიძლია ვიყო ვიზის გარეშე?', s2: 'როგორ დავრეგისტრირდე ინდმეწარმედ დისტანციურად?', s3: 'მჭირდება თუ არა მუშაობის ნებართვა?',
   },
   de: {
+    inTitle: "Noch eine Frage zu diesem Thema?", inSub: "Beschreiben Sie Ihre Situation – der KI-Assistent antwortet auf Basis unserer Ratgeber, mit Quellen.", inPh: "Z. B.: Ich bin … Staatsbürger und möchte …", inBtn: "Fragen",
     launch: 'KI fragen', title: 'Relocation.ge-Assistent',
     hello: 'Hallo! Fragen Sie mich zu Visa, Aufenthaltstiteln, Arbeitserlaubnis, Steuern, Einzelunternehmer-Registrierung oder Banken in Georgien. Ich antworte aus den Leitfäden dieser Website, mit Quellenlinks.',
     expand: 'Im Vollbild öffnen',
@@ -82,6 +87,7 @@ const T: Record<string, Record<string, string>> = {
     s1: 'Wie lange darf ich ohne Visum bleiben?', s2: 'Wie registriere ich mich aus der Ferne als Einzelunternehmer?', s3: 'Brauche ich eine Arbeitserlaubnis?',
   },
   fr: {
+    inTitle: "Une question sur ce sujet ?", inSub: "Décrivez votre situation : l’assistant IA répond à partir de nos guides, avec les sources.", inPh: "Ex. : je suis citoyen …, je veux …", inBtn: "Demander",
     launch: 'Demander à l’IA', title: 'Assistant Relocation.ge',
     hello: "Bonjour ! Posez-moi vos questions sur les visas, les titres de séjour, le droit de travailler, les impôts, l'enregistrement d'entrepreneur individuel ou les banques en Géorgie. Je réponds à partir des guides du site, avec les sources.",
     expand: 'Ouvrir en plein écran',
@@ -95,6 +101,7 @@ const T: Record<string, Record<string, string>> = {
     s1: 'Combien de temps puis-je rester sans visa ?', s2: "Comment s'enregistrer comme entrepreneur individuel à distance ?", s3: 'Faut-il un permis pour travailler ?',
   },
   he: {
+    inTitle: "נשארה לכם שאלה בנושא?", inSub: "תארו את המצב שלכם — עוזר ה-AI עונה על סמך המדריכים שלנו, עם מקורות.", inPh: "לדוגמה: אני אזרח/ית …, רוצה …", inBtn: "שאלו",
     launch: 'שאלו את ה-AI', title: 'העוזר של Relocation.ge',
     hello: 'שלום! שאלו אותי על ויזות, היתרי שהייה, הזכות לעבוד, מיסים, רישום עוסק או בנקים בגאורגיה. אני עונה מתוך המדריכים באתר, עם קישורים למקורות.',
     expand: 'פתיחה במסך מלא',
@@ -136,10 +143,10 @@ const askHref = `/${T[lang] ? lang : 'en'}/ask/`;
     <p class="ra-note">{t.note}</p>
   </section>
   <div class="ra-bar" id="ra-bar" hidden={mode === "page"}>
-  <div class="ra-bar-text"><b>{t.barTitle}</b></div>
+  <div class="ra-bar-text"><b>{t.barTitle}</b><span>{t.barSub}</span></div>
   <button type="button" class="ra-launch" id="ra-launch" aria-controls="ra-panel" aria-expanded="false">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 2l1.9 5.6L17.5 9.5l-5.6 1.9L10 17l-1.9-5.6L2.5 9.5l5.6-1.9L10 2zm8 10l.95 2.55L21.5 15.5l-2.55.95L18 19l-.95-2.55-2.55-.95 2.55-.95L18 12zM6 16l.7 1.8L8.5 18.5l-1.8.7L6 21l-.7-1.8-1.8-.7 1.8-.7L6 16z"/></svg>
-    <span>{t.launch}</span><span class="ra-arrow" aria-hidden="true">→</span>
+    <span>{t.launch}</span><span class="ra-arrow" aria-hidden="true">→</span><span class="ra-shine" aria-hidden="true"></span>
   </button>
   <button type="button" class="ra-bar-x" id="ra-bar-x" aria-label={t.close}>×</button>
   </div>
@@ -335,7 +342,35 @@ const askHref = `/${T[lang] ? lang : 'en'}/ask/`;
   input.addEventListener('input', autosize);
   input.addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); ask(input.value); } });
   form.addEventListener('submit', function (e) { e.preventDefault(); ask(input.value); });
+  // Attention effects (bar slide-in, shine, ring) only until the visitor has opened the chat once.
+  try { if (localStorage.getItem('ra-seen') === '1') document.documentElement.classList.add('ra-seen'); } catch (e) {}
+  function markSeen() { document.documentElement.classList.add('ra-seen'); try { localStorage.setItem('ra-seen', '1'); } catch (e) {} }
+  // In-article card: "Still have a question?" with a text field. Placed before the 3rd H2
+  // (or before the FAQ / at the end) so readers meet it mid-article. Submitting opens the chat and sends.
+  function inlineCard() {
+    if (PAGE) return;
+    var prose = document.querySelector('.prose'); if (!prose || prose.querySelector('.ra-inline')) return;
+    var h2s = prose.querySelectorAll(':scope > h2, :scope > * > h2');
+    var anchor = h2s.length >= 4 ? h2s[2] : prose.querySelector('.faq') || prose.querySelector('.sources');
+    var f = document.createElement('form'); f.className = 'ra-inline';
+    f.innerHTML = '<p class="ra-inline-t">' + esc(t.inTitle) + '</p><p class="ra-inline-s">' + esc(t.inSub) + '</p>' +
+      '<div class="ra-inline-row"><textarea rows="2" name="q" aria-label="' + esc(t.inTitle) + '" placeholder="' + esc(t.inPh) + '"></textarea>' +
+      '<button type="submit">' + esc(t.inBtn) + ' →</button></div>';
+    var q = f.querySelector('textarea');
+    function go(e) {
+      if (e) e.preventDefault();
+      var text = q.value.trim(); if (!text) { q.focus(); return; }
+      try { navigator.sendBeacon('/api/chat/event', JSON.stringify({ event: 'open', lang: cfg.lang })); } catch (e2) {}
+      track('assistant_inline_ask'); markSeen();
+      q.value = ''; setOpen(true); ask(text);
+    }
+    f.addEventListener('submit', go);
+    q.addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.shiftKey) go(e); });
+    q.addEventListener('focus', function () { track('assistant_inline_focus'); }, { once: true });
+    if (anchor) anchor.parentNode.insertBefore(f, anchor); else prose.appendChild(f);
+  }
   launch.addEventListener('click', function () {
+    markSeen();
     // Anonymous daily counter (worker/stats.ts): no cookies, ids or text. Only real clicks count.
     if (!state.open) { try { navigator.sendBeacon('/api/chat/event', JSON.stringify({ event: 'open', lang: cfg.lang })); } catch (e) {} }
     setOpen(!state.open);
@@ -532,7 +567,7 @@ const askHref = `/${T[lang] ? lang : 'en'}/ask/`;
   else watchBanner();
 
   // Show the widget only when the assistant is configured (cached per tab).
-  function reveal() { root.hidden = false; if (PAGE || state.open) setOpen(true); }
+  function reveal() { root.hidden = false; inlineCard(); if (PAGE || state.open) setOpen(true); }
   var avail = null; try { avail = sessionStorage.getItem('ra-available'); } catch (e) {}
   if (avail === '1') reveal();
   else if (avail !== '0') {
@@ -571,6 +606,32 @@ const askHref = `/${T[lang] ? lang : 'en'}/ask/`;
   .ra-bar .ra-launch:hover { background: var(--green-dark, #005a30); }
   .ra-bar .ra-launch::after { display: none; } /* no red pulse in the bar */
   .ra-arrow { font-size: 18px; line-height: 1; }
+  .ra-bar .ra-launch.ra-unread::before { top: 3px; inset-inline-end: 3px; } /* inside the clipped button */
+  /* Attention (first visits only, see ra-seen): the bar slides up, the button gets a light sweep and a soft green ring. */
+  .ra-bar:not(.ra-bar-min) { animation: ra-in .55s cubic-bezier(.2,.8,.2,1) .6s both; }
+  @keyframes ra-in { from { transform: translateY(28px); opacity: 0; } to { transform: none; opacity: 1; } }
+  .ra-bar .ra-launch { overflow: hidden; animation: ra-ring 2s ease-out 2.2s 3; }
+  @keyframes ra-ring { 0% { box-shadow: 0 2px 0 var(--green-dark, #005a30), 0 0 0 0 rgba(0,160,90,.6); } 100% { box-shadow: 0 2px 0 var(--green-dark, #005a30), 0 0 0 14px rgba(0,160,90,0); } }
+  .ra-shine { position: absolute; top: 0; bottom: 0; left: -60%; width: 45%; pointer-events: none;
+    background: linear-gradient(100deg, transparent, rgba(255,255,255,.5), transparent); transform: skewX(-20deg); }
+  .ra-bar .ra-shine { animation: ra-sweep 5s ease-in-out 1.6s 4; }
+  @keyframes ra-sweep { 0% { left: -60%; } 22%, 100% { left: 130%; } }
+  html.ra-seen .ra-bar, html.ra-seen .ra-bar .ra-launch, html.ra-seen .ra-shine { animation: none; }
+  @media (prefers-reduced-motion: reduce) { .ra-bar, .ra-bar .ra-launch, .ra-shine { animation: none !important; } }
+  /* In-article card */
+  .ra-inline { margin: 32px 0; padding: 20px; border-inline-start: 6px solid var(--green, #00703c); background: #f3f2f1; border-radius: 4px; }
+  .ra-inline-t { font-weight: 700; font-size: 20px; line-height: 1.3; margin: 0 0 4px; }
+  .ra-inline-s { margin: 0 0 12px; color: #505a5f; font-size: 16px; }
+  .ra-inline-row { display: flex; gap: 10px; align-items: stretch; }
+  .ra-inline textarea { flex: 1; min-width: 0; resize: vertical; font: inherit; font-size: 16px; padding: 10px 12px; border: 2px solid #0b0c0c; border-radius: 0; background: #fff; color: #0b0c0c; }
+  .ra-inline textarea:focus { outline: 3px solid var(--yellow, #fd0); outline-offset: 0; }
+  .ra-inline button { flex: none; border: 0; border-radius: 4px; padding: 0 20px; background: var(--green, #00703c); color: #fff; font: 700 17px/1 var(--font-sans, sans-serif); cursor: pointer; box-shadow: 0 2px 0 var(--green-dark, #005a30); }
+  .ra-inline button:hover { background: var(--green-dark, #005a30); }
+  .ra-inline button:focus-visible { outline: 3px solid var(--yellow, #fd0); outline-offset: 2px; }
+  html[data-theme="dark"] .ra-inline { background: #1d2023; }
+  html[data-theme="dark"] .ra-inline-s { color: #b1b4b6; }
+  html[data-theme="dark"] .ra-inline textarea { background: #111315; color: #e9ebed; border-color: #6f777b; }
+  @media (max-width: 520px) { .ra-inline-row { flex-direction: column; } .ra-inline button { padding: 13px 20px; } }
   .ra-bar-x { position: absolute; top: -8px; inset-inline-end: -8px; width: 24px; height: 24px; border-radius: 50%; border: 0;
     background: #505a5f; color: #fff; font-size: 15px; line-height: 24px; padding: 0; cursor: pointer; }
   .ra-bar.ra-bar-min { width: auto; padding: 0; background: none; box-shadow: none; }
