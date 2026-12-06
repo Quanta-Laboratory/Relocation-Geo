@@ -345,13 +345,12 @@ const askHref = `/${T[lang] ? lang : 'en'}/ask/`;
   // Attention effects (bar slide-in, shine, ring) only until the visitor has opened the chat once.
   try { if (localStorage.getItem('ra-seen') === '1') document.documentElement.classList.add('ra-seen'); } catch (e) {}
   function markSeen() { document.documentElement.classList.add('ra-seen'); try { localStorage.setItem('ra-seen', '1'); } catch (e) {} }
-  // In-article card: "Still have a question?" with a text field. Placed before the 3rd H2
-  // (or before the FAQ / at the end) so readers meet it mid-article. Submitting opens the chat and sends.
+  // In-article card: "Still have a question?" with a text field. Placed at the end of the article,
+  // before the FAQ (or sources). Submitting opens the chat and sends.
   function inlineCard() {
     if (PAGE) return;
     var prose = document.querySelector('.prose'); if (!prose || prose.querySelector('.ra-inline')) return;
-    var h2s = prose.querySelectorAll(':scope > h2, :scope > * > h2');
-    var anchor = h2s.length >= 4 ? h2s[2] : prose.querySelector('.faq') || prose.querySelector('.sources');
+    var anchor = prose.querySelector('.faq') || prose.querySelector('.sources');
     var f = document.createElement('form'); f.className = 'ra-inline';
     f.innerHTML = '<p class="ra-inline-t">' + esc(t.inTitle) + '</p><p class="ra-inline-s">' + esc(t.inSub) + '</p>' +
       '<div class="ra-inline-row"><textarea rows="2" name="q" aria-label="' + esc(t.inTitle) + '" placeholder="' + esc(t.inPh) + '"></textarea>' +
