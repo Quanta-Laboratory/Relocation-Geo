@@ -3,6 +3,8 @@ title: "Tax Residency in Georgia: The 183-Day Rule and the HNWI Route (2026)"
 category: tax
 lang: en
 summary: "Georgia decides individual tax residency mainly on physical presence: under Article 34 of the Tax Code, a person who spends 183 days or more in Georgia in any continuous 12-month period ending in the tax year is a Georgian tax resident for that entire year. There is also a High Net Worth Individual (HNWI) route, set by Order of the Minister of Finance No 60 of 1 March 2023, that grants residency without the day count to people who meet a wealth-or-income threshold plus a Georgian-connection condition. Tax residency matters because Georgia taxes residents only on Georgian-source income and because a residency certificate unlocks Georgia's double-tax treaties."
+seoTitle: "Georgia Tax Residency 2026: 183-Day Rule, HNWI & Certificate"
+seoDescription: "Tax residency in Georgia: 183 days in any 12 months — or none via the HNWI route (GEL 3M assets or GEL 200k income). How to get the certificate."
 reviewed: 2026-08-31
 checked: 2026-12-06
 order: 1
@@ -22,8 +24,10 @@ faq:
     a: Generally, any day of physical presence in Georgia counts as a full day, including arrival and departure days. However, Article 34 of the Tax Code establishes exceptions for certain stays and absences, including those related to transit, medical treatment and recreation.
   - q: Does Georgian citizenship make me a tax resident automatically?
     a: No. For individuals, Georgia's residency test is based on physical presence (the 183-day rule) or the HNWI route — not on citizenship by itself. A Georgian citizen who lives abroad and spends little time in Georgia is generally not a Georgian tax resident, and a foreigner who meets the day count is.
-  - q: Can I become a Georgian tax resident without living there?
+  - q: Can I get Georgian tax residency without 183 days?
     a: Yes. Under the HNWI route, an individual must own assets worth more than GEL 3 million or demonstrate annual income exceeding GEL 200,000 in each of the previous three tax years. In addition, all applicants must own assets in Georgia worth at least USD 500,000 and either hold a Georgian residence permit, residence card or citizen's ID, or demonstrate Georgian-source income of at least GEL 25,000 during the previous tax year. HNWI tax residency must be applied for separately each year.
+  - q: Is a Georgian residence permit the same as tax residency?
+    a: No. A residence permit is an immigration status; tax residency is decided under Article 34 of the Tax Code by the 183-day presence test or the HNWI route. Holding a permit or a Georgian ID does not by itself make you a tax resident — although under the HNWI route a residence permit, residence card or citizen's ID can satisfy the Georgian-connection condition.
   - q: Why does tax residency matter in Georgia?
     a: Georgian tax residents generally benefit from an exemption on foreign-source income and may be eligible for relief under Georgia's double taxation agreements. The applicable tax treatment depends on the source and nature of the income and the provisions of any relevant international agreement.
   - q: How do I prove I am a Georgian tax resident?
@@ -56,7 +60,7 @@ Conversely, certain periods spent outside Georgia specifically for medical treat
 
 Individuals should maintain records of their travel dates and the circumstances of their stays and absences to support their tax residency assessment.
 
-## Citizenship and residence permits are not the test
+## Tax residency vs residence permit
 
 Georgian citizenship or possession of a Georgian residence permit does not automatically establish Georgian tax residency.
 
@@ -64,7 +68,7 @@ However, under Article 34(6¹) of the Tax Code, a Georgian citizen whose tax res
 
 A Georgian residence permit is also relevant under the HNWI route, where it may satisfy one of the required conditions.
 
-## The HNWI route: residency without the day count
+## Tax residency without 183 days: the HNWI route
 
 Georgia also lets certain **High Net Worth Individuals (HNWIs)** — described in the legislation as natural persons possessing significant property — obtain tax residency **without** meeting the 183-day count. 
 
@@ -95,7 +99,7 @@ The legislation does not expressly restrict qualifying assets to real estate. Ap
 
 HNWI tax residency is granted separately for each tax year. Applications may only be submitted for the current tax year, and applicants wishing to maintain residency under this route must reapply annually and resubmit the required documentation.
 
-## Getting a tax-residency certificate
+## How to get a tax residency certificate in Georgia
 
 Whichever route applies, the document that proves your status is a **tax-residency certificate** issued by the **Revenue Service of Georgia**. You apply to the Revenue Service, support the application with the relevant evidence (presence records for the day-count route, or the order's documents for the HNWI route), and receive a certificate for the year in question. 
 

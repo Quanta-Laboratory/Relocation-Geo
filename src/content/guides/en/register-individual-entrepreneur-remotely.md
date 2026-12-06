@@ -46,6 +46,8 @@ Georgia allows a foreign national to register an **Individual Entrepreneur (IE)*
 
 Remote registration is commonly used by freelancers, IT specialists, consultants, online entrepreneurs and other remote service providers. See also the guides on [running a business in Georgia](/en/run-a-business-in-georgia) and [business statuses in Georgia](/en/business-statuses-georgia).
 
+Not sure whether an IE is the right form? Compare it with a company in **[Individual Entrepreneur vs LLC](/en/run-a-business-in-georgia/)**. If you are in Georgia, you can also [register in person at a Public Service Hall](/en/register-individual-entrepreneur-in-person-georgia/).
+
 ## How remote registration works
 
 Remote registration is completed through a **representative in Georgia** acting under a Power of Attorney. The representative submits the documents to the **National Agency of Public Registry** at the **Public Service Hall** and completes the registration procedure on your behalf.

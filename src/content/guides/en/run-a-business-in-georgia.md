@@ -3,6 +3,8 @@ title: "Run a Business in Georgia: IE, LLC and Statuses"
 category: "work"
 lang: "en"
 summary: "A short overview of how to do business in Georgia: register as an Individual Entrepreneur (IE) for solo and freelance activity, or set up a company (usually an LLC) when you have partners or want limited liability. Both can then apply for special tax statuses. This page explains which route fits whom, and links to the detailed guides on IE, company registration, and business statuses."
+seoTitle: "Individual Entrepreneur vs LLC in Georgia 2026: Which to Choose"
+seoDescription: "IE or LLC in Georgia? IE: 1% tax on turnover up to GEL 500,000, personal liability, GEL 26 fee. LLC: limited liability, 15% tax on distributed profit."
 reviewed: 2026-08-31
 checked: 2026-12-06
 order: 1
@@ -81,6 +83,19 @@ Once you are registered, you may qualify for a **special status** that lowers or
 An **Individual Entrepreneur (IE)** is usually the best choice for people working on their own — freelancers, consultants, remote professionals, content creators and other self-employed individuals. It is the simplest and most cost-effective business structure, can be registered remotely, and is the only form eligible for **Small Business Status**, under which qualifying businesses are taxed at **1% of turnover** up to the statutory threshold. The main trade-off is that an Individual Entrepreneur is **personally liable** for the obligations of the business.
 
 A **Limited Liability Company (LLC)** is generally more suitable for businesses with partners, outside investors, higher growth plans or anyone wishing to separate personal and business liability. It is the most common company form in Georgia and **does not require any minimum share capital**. Certain preferential regimes, such as **International Company Status** and **Virtual Zone Person Status**, are available only to companies and are designed primarily for eligible IT and export-oriented businesses.
+
+## Individual entrepreneur vs LLC: side by side
+
+| | Individual Entrepreneur (IE) | Limited Liability Company (LLC) |
+| --- | --- | --- |
+| Who it suits | Freelancers, consultants, remote workers | Partners, investors, growing businesses |
+| Liability | Personal — your own assets are at risk | Limited to the company's assets |
+| Main tax option | [Small Business Status](/en/small-business-status-georgia/): **1%** of turnover up to **GEL 500,000** a year, **3%** above | [Profit tax](/en/corporate-profit-tax-georgia/) **15%**, charged when profit is distributed; **5%** tax on dividends paid to individuals |
+| Minimum capital | None | None |
+| Public Registry fee | **GEL 26** (next working day), **GEL 75** (same day) | **GEL 200** (one business day), **GEL 400** (same day) |
+| Special statuses | Small Business Status | International Company, Virtual Zone and others |
+
+Fees are set by the National Agency of Public Registry and change from time to time — confirm them before you apply.
 
 ## What to explore further 
 

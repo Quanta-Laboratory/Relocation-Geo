@@ -80,7 +80,7 @@ For a step-by-step guide, see **[How to Register an Individual Entrepreneur Rem
 
 Georgia applies a **territorial system of taxation**, meaning that income which is treated as **foreign-source under the Georgian Tax Code** is generally **not subject to Georgian income tax**. Whether particular income is considered Georgian-source or foreign-source depends on the rules of the Tax Code.
 
-An individual generally becomes a **Georgian tax resident** after spending **183 days or more in any continuous 12-month period** ending in the relevant tax year. Becoming a tax resident does **not**, by itself, mean that all foreign income becomes taxable in Georgia.
+An individual generally becomes a **[Georgian tax resident](/en/tax-residency-georgia/)** after spending **183 days or more in any continuous 12-month period** ending in the relevant tax year. Becoming a tax resident does **not**, by itself, mean that all foreign income becomes taxable in Georgia. Residency is also possible without the 183 days through the [HNWI route](/en/tax-residency-georgia/).
 
 For many digital nomads, freelancers and remote workers, Georgia's territorial tax system can be an important advantage. However, the tax treatment of remote-work income depends on the nature of the work, the source of the income and the applicable tax rules. You should also consider the tax laws of your home country and any applicable double taxation treaty.
 

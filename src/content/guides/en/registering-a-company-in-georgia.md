@@ -4,6 +4,8 @@ category: work
 parent: run-a-business-in-georgia
 lang: en
 summary: Under the Law of Georgia on Entrepreneurs, foreigners can set up a Georgian company on the same terms as locals. Registration is handled by the National Agency of Public Registry, counts as both state and tax registration, and the company exists from the moment it is registered. The law recognises five company forms — general partnership, limited partnership, LLC, joint-stock company and cooperative — and the LLC is the most common, with no minimum capital requirement.
+seoTitle: "How to Register a Company (LLC) in Georgia 2026: Steps & Fees"
+seoDescription: "Register an LLC in Georgia with no minimum capital: business forms compared, the charter, documents and the fee — GEL 200 in a business day, GEL 400 same day."
 reviewed: 2026-08-31
 checked: 2026-12-06
 sources:
