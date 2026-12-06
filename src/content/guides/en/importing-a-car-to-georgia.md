@@ -4,6 +4,8 @@ category: live
 parent: everyday-essentials-georgia
 lang: en
 summary: Importing a car into Georgia means clearing it through customs with the Revenue Service — paying import duty, excise and VAT — and then registering it and getting Georgian plates at the Service Agency of the Ministry of Internal Affairs.
+seoTitle: "Importing a Car to Georgia 2026: Excise, Customs & Plates"
+seoDescription: "Excise is GEL 1.5/cm³ for cars up to 6 years old, GEL 4.5/cm³ for older, plus duty and VAT. Registration: GEL 20 inspection, GEL 80 plates, GEL 100 certificate."
 reviewed: 2026-08-31
 checked: 2026-12-06
 order: 7

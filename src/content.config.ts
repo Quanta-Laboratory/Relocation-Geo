@@ -16,6 +16,12 @@ const guides = defineCollection({
     lang: z.string().default('en'),
     // Answer-first summary used for meta description + AI extraction
     summary: z.string(),
+    // Optional search snippet overrides. seoTitle is the full <title> (no
+    // " — Relocation.ge" suffix added; keep it under ~60 characters).
+    // seoDescription replaces summary in <meta name="description"> (~120–155
+    // characters). The H1 and on-page summary stay as they are.
+    seoTitle: z.string().max(70).optional(),
+    seoDescription: z.string().max(170).optional(),
     // "Last reviewed" — changes ONLY on a real content review (trust signal)
     reviewed: z.coerce.date(),
     // "Last checked" — bumped automatically every day by GitHub Actions

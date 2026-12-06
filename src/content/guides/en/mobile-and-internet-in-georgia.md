@@ -4,6 +4,8 @@ category: live
 parent: everyday-essentials-georgia
 lang: en
 summary: "Georgia has cheap, fast and widely available connectivity. Three main operators — Magti, Silknet and Cellfie — sell prepaid SIMs on a passport, mobile data is inexpensive, and home fibre internet is common in cities. A Georgian number is more than a convenience: government and banking services authenticate by SMS code sent to a local number, so it gates the Revenue Service portal, the Public Service Hall and your bank account — which matters if you registered a business remotely."
+seoTitle: "SIM Cards & Internet in Georgia: Magti, Silknet, Cellfie"
+seoDescription: "Buy a prepaid SIM with your passport at the airport or any branch. Why a Georgian number matters for banks and government services, plus home fibre options."
 reviewed: 2026-08-31
 checked: 2026-12-06
 sources:

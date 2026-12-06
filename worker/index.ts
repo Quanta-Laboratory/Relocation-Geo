@@ -226,6 +226,16 @@ export default {
       h.set("x-robots-tag", "noindex, nofollow");
       return new Response(res.body, { status: res.status, headers: h });
     }
+    // One URL per page for search engines: /en/some-page → 301 → /en/some-page/
+    // (the canonical form). The asset server's own redirect is a temporary
+    // 307, which left both forms in Google's index and split their impressions.
+    const p = url.pathname;
+    if ((request.method === "GET" || request.method === "HEAD") && p !== "/" && !p.endsWith("/") &&
+        !p.split("/").pop()!.includes(".") && !p.startsWith("/api/")) {
+      const slashed = new URL(url); slashed.pathname = `${p}/`;
+      const probe = await env.ASSETS.fetch(new Request(slashed, { method: "HEAD" }));
+      if (probe.ok) return Response.redirect(slashed.toString(), 301);
+    }
     const res = await env.ASSETS.fetch(request);
     if (res.status === 404) {
       // No empty 404s: send the visitor to the closest existing page (worker/not-found.ts).

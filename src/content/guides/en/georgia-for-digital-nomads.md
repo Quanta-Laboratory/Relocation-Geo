@@ -4,6 +4,8 @@ category: work
 lang: en
 notice: The remote-work exemptions are now explicit. Working <strong>fully remotely</strong>, or supplying services to a <strong>non-resident</strong> for their activity outside Georgia, falls outside the right-to-work requirement — but <strong>not</strong> if you are an Individual Entrepreneur who needs a residence permit to stay lawfully. See <a href="/en/right-to-work-georgia">the right to work</a>.
 summary: "Georgia lets citizens of 90+ countries enter visa-free and stay up to a year, taxes individuals only on Georgian-source income, and offers a 1% small-business regime for sole traders. The big 2026 change: earning income from within Georgia generally requires the right to work — though fully remote work and work for foreign (non-resident) clients are generally exempt"
+seoTitle: "Georgia for Digital Nomads 2026: Visa-Free Year, 1% Tax"
+seoDescription: "Stay up to a year visa-free, pay tax only on Georgian-source income or use the 1% small-business regime. What 2026 right-to-work rules mean for remote work."
 reviewed: 2026-08-31
 checked: 2026-12-06
 order: 2
