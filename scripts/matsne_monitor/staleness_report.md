@@ -1,4 +1,4 @@
-# Matsne redaction staleness — 2026-11-30
+# Matsne redaction staleness — 2026-12-07
 
 ## New redactions since last probe
 _None._
