@@ -22523,3 +22523,58 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7062122
 - **Relevance:** 0 | pages: — | topic: Court system restructuring and judicial administration | claude
 
+
+## 2026-12-07 08:01 UTC — doc 7061102
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** JSC "Index" Public Announcement Regarding the Designation of an Auction (Owner: David Chaduneli G 1702)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: დავით ჩადუნელი G 1702)
+- **Topic (EN):** Public Announcement by LLC "Index" Regarding the Appointment of an Auction (Owner: David Chaduneli G 1702)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: დავით ჩადუნელი G 1702)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7061102
+- **Relevance:** 0 | pages: — | topic: Property auction announcement for specific asset | claude
+
+
+## 2026-12-07 08:01 UTC — doc 7061129
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** JSC "Index" Public Announcement Regarding Auction Assignment (Owner: Mikheil Adeishvili G 1703)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: მიხეილ ადეიშვილი G 1703)
+- **Topic (EN):** JSC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Mikheil Adeishvili G 1703)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: მიხეილ ადეიშვილი G 1703)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7061129
+- **Relevance:** 0 | pages: — | topic: Property auction announcement by private company | claude
+
+
+## 2026-12-07 08:01 UTC — doc 7061249
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** JSC "Index" Public Announcement Regarding the Designation of an Auction (Owner: David Filauri M2187)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: დავით ფილაური M2187)
+- **Topic (EN):** JSC "Index" Public Announcement Regarding Auction Assignment (Owner: David Filauri M2187)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: დავით ფილაური M2187)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7061249
+- **Relevance:** 0 | pages: — | topic: Municipal property auction notice | claude
+
+
+## 2026-12-07 08:01 UTC — doc 7061445
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 01-413 of November 2, 2022 of the Minister of Foreign Affairs of Georgia "On Approval of the Rules for Completion of a Mandatory Special Preparatory Program for Appointment to a Consular Position"
+- **Title (KA):** „საკონსულო თანამდებობის პირის დასანიშნად სავალდებულო სპეციალური მოსამზადებელი პროგრამის გავლის წესის დამტკიცების შესახებ“ საქართველოს საგარეო საქმეთა მინისტრის 2022 წლის 2 ნოემბრის №01-413 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order No. 01-413 of November 2, 2022 of the Minister of Foreign Affairs of Georgia "On Approval of the Rules for Completion of a Mandatory Special Preparatory Program for Appointment to a Consular Position"
+- **Topic (KA):** „საკონსულო თანამდებობის პირის დასანიშნად სავალდებულო სპეციალური მოსამზადებელი პროგრამის გავლის წესის დამტკიცების შესახებ“ საქართველოს საგარეო საქმეთა მინისტრის 2022 წლის 2 ნოემბრის №01-413 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7061445
+- **Relevance:** 1 | pages: — | topic: Consular staff training programme requirements | claude
+
+
+## 2026-12-07 08:01 UTC — doc 7062106
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** JSC "First Georgian Auction" Public Notice Regarding the Appointment of an Auction (Owner: Giorgi Shashurashvili N034-26)
+- **Title (KA):** შპს „პირველი ქართული აუქციონის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: გიორგი შაშურაშვილი N034-26)
+- **Topic (EN):** Public Announcement by LLC "First Georgian Auction" Regarding the Appointment of an Auction (Owner: Giorgi Shashurashvili N034-26)
+- **Topic (KA):** შპს „პირველი ქართული აუქციონის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: გიორგი შაშურაშვილი N034-26)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7062106
+- **Relevance:** 0 | pages: — | topic: Property auction notice for single property | claude
+
