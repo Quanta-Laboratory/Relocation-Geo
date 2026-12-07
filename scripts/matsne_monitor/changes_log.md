@@ -22578,3 +22578,157 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7062106
 - **Relevance:** 0 | pages: — | topic: Property auction notice for single property | claude
 
+
+## 2026-12-07 16:01 UTC — doc 7059681
+
+- **Published:** Fri, 13 Nov 2026 04:00:00 +04
+- **Title (EN):** Agreement between the Ministry of Education, Science and Youth of Georgia and the Ministry of Education of the People's Republic of China on cooperation in the fields of education and science
+- **Title (KA):** „საქართველოს განათლების, მეცნიერებისა და ახალგაზრდობის სამინისტროსა და ჩინეთის სახალხო რესპუბლიკის განათლების სამინისტროს შორის განათლებისა და მეცნიერების სფეროებში თანამშრომლობის შესახებ“ შეთანხმება
+- **Topic (EN):** Agreement on Cooperation in the Fields of Education and Science between the Ministry of Education, Science and Youth of Georgia and the Ministry of Education of the People's Republic of China
+- **Topic (KA):** „საქართველოს განათლების, მეცნიერებისა და ახალგაზრდობის სამინისტროსა და ჩინეთის სახალხო რესპუბლიკის განათლების სამინისტროს შორის განათლებისა და მეცნიერების სფეროებში თანამშრომლობის შესახებ“ შეთანხმება
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7059681
+- **Relevance:** 1 | pages: — | topic: Georgia–China bilateral education cooperation agreement | claude
+
+
+## 2026-12-07 16:01 UTC — doc 7061057
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the introduction of amendments to Resolution No. 04 of the Telavi Municipality Assembly dated December 29, 2025 "On the approval of the 2026 budget of Telavi Municipality"
+- **Title (KA):** თელავის მუნიციპალიტეტის საკრებულოს 2025 წლის 29 დეკემბრის №04 დადგენილებაში „თელავის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding the Introduction of Amendments to Resolution No. 04 of December 29, 2025 of the Telavi Municipality Assembly "On the Approval of the 2026 Budget of Telavi Municipality"
+- **Topic (KA):** თელავის მუნიციპალიტეტის საკრებულოს 2025 წლის 29 დეკემბრის №04 დადგენილებაში „თელავის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7061057
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Telavi | claude
+
+
+## 2026-12-07 16:01 UTC — doc 7061226
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** JSC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Elene Kurdadze M2186)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ელენე ქურდაძე M2186)
+- **Topic (EN):** JSC "Index" Public Announcement Regarding the Appointment of an Auction (Owner: Elene Kurdadze M2186)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ელენე ქურდაძე M2186)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7061226
+- **Relevance:** 0 | pages: — | topic: Property auction announcement by private company | claude
+
+
+## 2026-12-07 16:01 UTC — doc 7061272
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Budget of Kareli Municipality for 2027
+- **Title (KA):** ქარელის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Budget of Qareli Municipality for 2027
+- **Topic (KA):** ქარელის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7061272
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval | claude
+
+
+## 2026-12-07 16:01 UTC — doc 7061291
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Announcement by LLC "First Georgian Auction" Regarding the Appointment of an Auction (Owner: Zviad Ratiani; Mariam Margvelani N035-26)
+- **Title (KA):** შპს „პირველი ქართული აუქციონის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ზვიად რატიანი;მარიამ მარგველანი N035-26)
+- **Topic (EN):** Private Limited Liability Company "First Georgian Auction" Public Announcement regarding the Appointment of an Auction (Owner: Zviad Ratiani; Mariam Margvelani N035-26)
+- **Topic (KA):** შპს „პირველი ქართული აუქციონის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ზვიად რატიანი;მარიამ მარგველანი N035-26)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7061291
+- **Relevance:** 0 | pages: — | topic: Private property auction announcement | claude
+
+
+## 2026-12-07 16:02 UTC — doc 7061520
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution No. 33 of September 6, 2019 of the Zugdidi Municipality Council Regarding the Approval of the Regulations of the Administrative Department of the Office of the Mayor of Zugdidi Municipality
+- **Title (KA):** „ზუგდიდის მუნიციპალიტეტის მერიის ადმინისტრაციული სამსახურის დებულების დამტკიცების შესახებ“ ზუგდიდის მუნიციპალიტეტის საკრებულოს 2019 წლის 6 სექტემბრის №33 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 33 of September 6, 2019 of the Zugdidi Municipality Assembly "On Approval of the Regulations of the Administrative Office of the Office of the Mayor of Zugdidi Municipality"
+- **Topic (KA):** „ზუგდიდის მუნიციპალიტეტის მერიის ადმინისტრაციული სამსახურის დებულების დამტკიცების შესახებ“ ზუგდიდის მუნიციპალიტეტის საკრებულოს 2019 წლის 6 სექტემბრის №33 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7061520
+- **Relevance:** 0 | pages: — | topic: Zugdidi municipal administrative office regulations | claude
+
+
+## 2026-12-07 16:02 UTC — doc 7061585
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution No. 37 of September 6, 2019 of the Zugdidi Municipality Assembly Regarding the Approval of the Regulations of the Financial and Budget Department of the Zugdidi Municipality Mayor's Office
+- **Title (KA):** „ზუგდიდის მუნიციპალიტეტის მერიის საფინანსო-საბიუჯეტო სამსახურის დებულების დამტკიცების შესახებ“ ზუგდიდის მუნიციპალიტეტის საკრებულოს 2019 წლის 6 სექტემბრის №37 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding the introduction of amendments to Resolution No. 37 of the Zugdidi Municipality Council of September 6, 2019 "On the approval of the regulations of the financial and budgetary department of the office of the mayor of Zugdidi Municipality"
+- **Topic (KA):** „ზუგდიდის მუნიციპალიტეტის მერიის საფინანსო-საბიუჯეტო სამსახურის დებულების დამტკიცების შესახებ“ ზუგდიდის მუნიციპალიტეტის საკრებულოს 2019 წლის 6 სექტემბრის №37 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7061585
+- **Relevance:** 0 | pages: — | topic: Municipal financial department internal regulations | claude
+
+
+## 2026-12-07 16:02 UTC — doc 7061611
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of Rules for the Care and Keeping of Domestic Animals in the Territory of Lagodekhi Municipality
+- **Title (KA):** ლაგოდეხის მუნიციპალიტეტის ტერიტორიაზე შინაური ბინადარი ცხოველების მოვლა-პატრონობისა და ყოლის წესის დამტკიცების შესახებ
+- **Topic (EN):** Regarding the Approval of the Rules for the Care and Keeping of Domestic Animals in the Territory of Lagodekhi Municipality
+- **Topic (KA):** ლაგოდეხის მუნიციპალიტეტის ტერიტორიაზე შინაური ბინადარი ცხოველების მოვლა-პატრონობისა და ყოლის წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7061611
+- **Relevance:** 0 | pages: — | topic: Municipal animal care rules for Lagodekhi | claude
+
+
+## 2026-12-07 16:02 UTC — doc 7061621
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Decision No. 40 of September 6, 2019 of the Zugdidi Municipality Assembly Regarding the Approval of the Regulation of the Department of Spatial Planning and Infrastructure of the Zugdidi Municipality Mayor's Office
+- **Title (KA):** „ზუგდიდის მუნიციპალიტეტის მერიის სივრცითი მოწყობისა და ინფრასტრუქტურის სამსახურის დებულების დამტკიცების შესახებ“ ზუგდიდის მუნიციპალიტეტის საკრებულოს 2019 წლის 6 სექტემბრის №40 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amending the Decision No. 40 of September 6, 2019 of the Zugdidi Municipality Council Regarding the Approval of the Statute of the Department of Spatial Planning and Infrastructure of the Zugdidi Municipality Mayor's Office
+- **Topic (KA):** „ზუგდიდის მუნიციპალიტეტის მერიის სივრცითი მოწყობისა და ინფრასტრუქტურის სამსახურის დებულების დამტკიცების შესახებ“ ზუგდიდის მუნიციპალიტეტის საკრებულოს 2019 წლის 6 სექტემბრის №40 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7061621
+- **Relevance:** 0 | pages: — | topic: Municipal department statute amendment | claude
+
+
+## 2026-12-07 16:02 UTC — doc 7061663
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 35 of September 6, 2019 of the Zugdidi Municipality Council Concerning the Approval of the Regulations of the Department of Social Affairs and Healthcare of the Office of the Mayor of Zugdidi Municipality
+- **Title (KA):** „ზუგდიდის მუნიციპალიტეტის მერიის სოციალური და ჯანდაცვის სამსახურის დებულების დამტკიცების შესახებ“ ზუგდიდის მუნიციპალიტეტის საკრებულოს 2019 წლის 6 სექტემბრის №35 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amending the Decision No. 35 of the Zugdidi Municipality Council of September 6, 2019 Regarding the Approval of the Regulations of the Department of Social Affairs and Healthcare of the Office of the Mayor of Zugdidi Municipality
+- **Topic (KA):** „ზუგდიდის მუნიციპალიტეტის მერიის სოციალური და ჯანდაცვის სამსახურის დებულების დამტკიცების შესახებ“ ზუგდიდის მუნიციპალიტეტის საკრებულოს 2019 წლის 6 სექტემბრის №35 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7061663
+- **Relevance:** 0 | pages: — | topic: Municipal department internal regulations amendment | claude
+
+
+## 2026-12-07 16:02 UTC — doc 7061690
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to Resolution No. 34 of June 19, 2026 of the Zugdidi Municipality Assembly on the Approval of the Regulations of the Procurement Department of the Zugdidi Municipality Mayor's Office
+- **Title (KA):** „ზუგდიდის მუნიციპალიტეტის მერიის შესყიდვების სამსახურის დებულების დამტკიცების შესახებ“ ზუგდიდის მუნიციპალიტეტის საკრებულოს 2026 წლის 19 ივნისის №34 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 34 of the Zugdidi Municipality Assembly of June 19, 2026 "On Approval of the Regulations of the Procurement Department of the Zugdidi Municipality Mayor's Office"
+- **Topic (KA):** „ზუგდიდის მუნიციპალიტეტის მერიის შესყიდვების სამსახურის დებულების დამტკიცების შესახებ“ ზუგდიდის მუნიციპალიტეტის საკრებულოს 2026 წლის 19 ივნისის №34 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7061690
+- **Relevance:** 0 | pages: — | topic: Municipal procurement department internal regulations | claude
+
+
+## 2026-12-07 16:02 UTC — doc 7061697
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** On amending the Resolution No. 9 of February 7, 2025 of the Zugdidi Municipality Assembly "On determining the amount of the fee for construction permits on the territory of Zugdidi Municipality (excluding construction of radiation or nuclear facilities of special importance) and approving the instructions for payment of the fee"
+- **Title (KA):** „ზუგდიდის მუნიციპალიტეტის ტერიტორიაზე მშენებლობის (გარდა განსაკუთრებული მნიშვნელობის რადიაციული ან ბირთვული ობიექტების მშენებლობისა) ნებართვისათვის მოსაკრებლის ოდენობის განსაზღვრისა და მოსაკრებლის გადახდის ინსტრუქციის დამტკიცების შესახებ“ ზუგდიდის მუნიციპალიტეტის საკრებულოს 2025 წლის 7 თებერვლის №9 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 9 of February 7, 2025 of the Zugdidi Municipality Assembly "On Determining the Amount of a Fee for Construction Permits in the Territory of Zugdidi Municipality (Excluding Construction of Radiation or Nuclear Facilities of Special Importance) and Approving Instructions for Payment of the Fee"
+- **Topic (KA):** „ზუგდიდის მუნიციპალიტეტის ტერიტორიაზე მშენებლობის (გარდა განსაკუთრებული მნიშვნელობის რადიაციული ან ბირთვული ობიექტების მშენებლობისა) ნებართვისათვის მოსაკრებლის ოდენობის განსაზღვრისა და მოსაკრებლის გადახდის ინსტრუქციის დამტკიცების შესახებ“ ზუგდიდის მუნიციპალიტეტის საკრებულოს 2025 წლის 7 თებერვლის №9 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7061697
+- **Relevance:** 0 | pages: — | topic: Municipal construction permit fee amendment | claude
+
+
+## 2026-12-07 16:02 UTC — doc 7061922
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution No. 34 of September 6, 2019 of the Zugdidi Municipality Council Regarding the Approval of the Regulations of the Department of Economics of the Office of the Mayor of Zugdidi Municipality
+- **Title (KA):** „ზუგდიდის მუნიციპალიტეტის მერიის ეკონომიკის სამსახურის დებულების დამტკიცების შესახებ“ ზუგდიდის მუნიციპალიტეტის საკრებულოს 2019 წლის 6 სექტემბრის №34 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Resolution No. 34 of September 6, 2019 of the Zugdidi Municipality Council Regarding the Approval of the Regulations of the Economic Department of the Office of the Mayor of Zugdidi Municipality
+- **Topic (KA):** „ზუგდიდის მუნიციპალიტეტის მერიის ეკონომიკის სამსახურის დებულების დამტკიცების შესახებ“ ზუგდიდის მუნიციპალიტეტის საკრებულოს 2019 წლის 6 სექტემბრის №34 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7061922
+- **Relevance:** 0 | pages: — | topic: Municipal department regulations amendment | claude
+
+
+## 2026-12-07 16:02 UTC — doc 7062209
+
+- **Published:** Mon, 07 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Decision No. 12 of the Tighvi Municipality Council of December 22, 2025 Regarding the Approval of the 2026 Budget of Tighvi Municipality
+- **Title (KA):** „თიღვის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ თიღვის მუნიციპალიტეტის საკრებულოს 2025 წლის 22 დეკემბრის №12 დადგენილებაში ცვლილებების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Resolution No. 12 of the Tighvi Municipality Council of December 22, 2025 Regarding the Approval of the 2026 Budget of Tighvi Municipality
+- **Topic (KA):** „თიღვის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ თიღვის მუნიციპალიტეტის საკრებულოს 2025 წლის 22 დეკემბრის №12 დადგენილებაში ცვლილებების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7062209
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Tighvi | claude
+
