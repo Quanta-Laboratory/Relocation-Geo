@@ -8,7 +8,7 @@ summary: The 'right to work' is the permission a foreign national needs to take 
 seoTitle: "Georgia Work Permit 2026: The Right to Work Explained"
 seoDescription: "Since the 2026 labour-migration reform, foreigners need a separate right-to-work permit from the Ministry of Labour for a job or a business. Who needs it."
 reviewed: 2026-08-31
-checked: 2026-12-06
+checked: 2026-12-07
 order: 5
 sources:
   - name: Law of Georgia on Labour Migration (consolidated, English)

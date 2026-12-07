@@ -7,7 +7,7 @@ summary: Under the Law of Georgia on Entrepreneurs, foreigners can set up a Geor
 seoTitle: "How to Register a Company (LLC) in Georgia 2026: Steps & Fees"
 seoDescription: "Register an LLC in Georgia with no minimum capital: business forms compared, the charter, documents and the fee — GEL 200 in a business day, GEL 400 same day."
 reviewed: 2026-08-31
-checked: 2026-12-06
+checked: 2026-12-07
 sources:
   - name: Law of Georgia on Entrepreneurs (Legislative Herald)
     url: https://matsne.gov.ge/en/document/view/5230186

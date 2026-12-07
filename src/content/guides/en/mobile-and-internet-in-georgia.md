@@ -7,7 +7,7 @@ summary: "Georgia has cheap, fast and widely available connectivity. Three main 
 seoTitle: "SIM Cards & Internet in Georgia: Magti, Silknet, Cellfie"
 seoDescription: "Buy a prepaid SIM with your passport at the airport or any branch. Why a Georgian number matters for banks and government services, plus home fibre options."
 reviewed: 2026-08-31
-checked: 2026-12-06
+checked: 2026-12-07
 sources:
   - name: Georgian National Communications Commission (ComCom)
     url: https://comcom.ge/en/

@@ -7,7 +7,7 @@ summary: "Georgia lets citizens of 90+ countries enter visa-free and stay up to 
 seoTitle: "Georgia for Digital Nomads 2026: Visa-Free Year, 1% Tax"
 seoDescription: "Stay up to a year visa-free, pay tax only on Georgian-source income or use the 1% small-business regime. What 2026 right-to-work rules mean for remote work."
 reviewed: 2026-08-31
-checked: 2026-12-06
+checked: 2026-12-07
 order: 2
 sources:
   - name: Law of Georgia on the Legal Status of Aliens and Stateless Persons (Legislative Herald)

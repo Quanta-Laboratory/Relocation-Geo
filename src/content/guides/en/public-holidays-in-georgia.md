@@ -7,7 +7,7 @@ summary: "Georgia has 14 fixed public holidays plus a four-day Easter block, set
 seoTitle: "Public Holidays in Georgia 2026: All 18 Days & Easter Dates"
 seoDescription: "All public holidays in Georgia (country) for 2026 under the Labour Code: 14 fixed dates plus the Orthodox Easter block on 10–13 April 2026."
 reviewed: 2026-08-31
-checked: 2026-12-06
+checked: 2026-12-07
 order: 10
 sources:
   - name: "Organic Law of Georgia — Labour Code of Georgia, Article 30 (Holidays), consolidated English text"
