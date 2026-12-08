@@ -7,7 +7,7 @@ summary: Citizens of more than 90 countries can enter Georgia without a visa and
 seoTitle: "Georgia Visa-Free Countries 2026: Stay Up to 365 Days"
 seoDescription: "Citizens of 90+ countries — EU, UK, US, Canada, Australia, the Gulf — can stay in Georgia visa-free for a full year. EU/UK ID cards accepted. Check the list."
 reviewed: 2026-08-31
-checked: 2026-12-07
+checked: 2026-12-08
 order: 1
 sources:
   - name: Ordinance of the Government of Georgia No 255 (5 June 2015) — On Approval of the List of Countries Whose Citizens May Enter Georgia without a Visa (Legislative Herald)

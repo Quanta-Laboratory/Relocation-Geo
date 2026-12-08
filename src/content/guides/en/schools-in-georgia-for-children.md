@@ -6,7 +6,7 @@ summary: "A practical overview for relocating families of K-12 schooling in Geor
 seoTitle: "Schools in Georgia (Country): Public, Private & International"
 seoDescription: "The school year runs 15 Sept–15 June. Can foreign children join public schools, which curricula (Georgian, British, IB, US) and how to transfer from abroad."
 reviewed: 2026-08-31
-checked: 2026-12-07
+checked: 2026-12-08
 order: 3
 sources:
   - name: "NCEQE — Education System (general education structure)"

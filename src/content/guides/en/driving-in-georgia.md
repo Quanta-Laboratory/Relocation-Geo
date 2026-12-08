@@ -7,7 +7,7 @@ summary: "Foreigners may drive in Georgia on a valid foreign licence for up to o
 seoTitle: "Driving in Georgia with a Foreign Licence (2026 Rules)"
 seoDescription: "Drive on your foreign licence for up to a year after entry, then swap it for a Georgian one without a test. Foreign-plated cars: 90 days, MTPL required."
 reviewed: 2026-08-31
-checked: 2026-12-07
+checked: 2026-12-08
 sources:
   - name: "Service Agency of the Ministry of Internal Affairs of Georgia"
     url: "https://sa.gov.ge/en"

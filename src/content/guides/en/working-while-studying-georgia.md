@@ -8,7 +8,7 @@ summary: Holding a study residence permit does not by itself give the right to w
 seoTitle: "Can International Students Work in Georgia? (2026 Rules)"
 seoDescription: "A study residence permit is not a work permit. Since 1 March 2026 students need a separate right-to-work permit for paid jobs or a business. How to get it."
 reviewed: 2026-08-31
-checked: 2026-12-07
+checked: 2026-12-08
 sources:
   - name: Law of Georgia on the Legal Status of Aliens and Stateless Persons (Legislative Herald)
     url: https://matsne.gov.ge/en/document/view/2278806
