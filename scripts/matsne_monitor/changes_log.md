@@ -22732,3 +22732,25 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7062209
 - **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Tighvi | claude
 
+
+## 2026-12-08 08:01 UTC — doc 7062292
+
+- **Published:** Mon, 07 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Announcement by LLC "First Georgian Auction" regarding the Appointment of an Auction (Owner: Tamar Samadalashvili N038-26)
+- **Title (KA):** შპს „პირველი ქართული აუქციონის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: თამარ სამადალაშვილი N038-26)
+- **Topic (EN):** LLC "First Georgian Auction" Public Notice Regarding the Appointment of an Auction (Owner: Tamar Samadalashvili N038-26)
+- **Topic (KA):** შპს „პირველი ქართული აუქციონის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: თამარ სამადალაშვილი N038-26)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7062292
+- **Relevance:** 0 | pages: — | topic: Property auction notice for single property | claude
+
+
+## 2026-12-08 08:01 UTC — doc 7062443
+
+- **Published:** Mon, 07 Dec 2026 04:00:00 +04
+- **Title (EN):** LLC "Consulting Groups" Public Notice Regarding the Appointment of an Auction (Owner: Paata Kandelakishvili No. 4167)
+- **Title (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: პაატა კანდელაკიშვილი №4167)
+- **Topic (EN):** LLC "Consulting Groups" Public Notice Regarding Auction Appointment (Owner: Paata Kandelakishvili No. 4167)
+- **Topic (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: პაატა კანდელაკიშვილი №4167)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7062443
+- **Relevance:** 0 | pages: — | topic: Municipal property auction notice | claude
+
