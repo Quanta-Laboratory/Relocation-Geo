@@ -22754,3 +22754,157 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7062443
 - **Relevance:** 0 | pages: — | topic: Municipal property auction notice | claude
 
+
+## 2026-12-08 16:01 UTC — doc 7060153
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Rules for the Redistribution and Classification of the Vehicle Fleet of Ajara (Upper Abkhazia) Municipality and the Procurement of Official Vehicles
+- **Title (KA):** აჟარის (ზემო აფხაზეთის) მუნიციპალიტეტის ავტოპარკის გადანაწილების, კლასიფიკაციისა და სამსახურებრივი ავტომანქანის შესყიდვის წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Procedure for the Distribution, Classification, and Procurement of Official Vehicles of the Motor Pool of Ajara (Upper Abkhazia) Municipality
+- **Topic (KA):** აჟარის (ზემო აფხაზეთის) მუნიციპალიტეტის ავტოპარკის გადანაწილების, კლასიფიკაციისა და სამსახურებრივი ავტომანქანის შესყიდვის წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7060153
+- **Relevance:** 0 | pages: — | topic: Municipal vehicle fleet management rules | claude
+
+
+## 2026-12-08 16:01 UTC — doc 7061306
+
+- **Published:** Mon, 07 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Budget of Eredvi Municipality for 2027
+- **Title (KA):** ერედვის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Budget of Eredvi Municipality for 2027
+- **Topic (KA):** ერედვის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7061306
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval for 2027 | claude
+
+
+## 2026-12-08 16:01 UTC — doc 7061313
+
+- **Published:** Mon, 19 Jun 2023 04:00:00 +04
+- **Title (EN):** Agreement on the Conservation and Sustainable Use of Marine Biological Diversity of Areas Beyond National Jurisdiction concluded within the framework of the United Nations Convention on the Law of the Sea
+- **Title (KA):** გაერთიანებული ერების ორგანიზაციის „საზღვაო სამართლის შესახებ“ კონვენციის ფარგლებში დადებული „ეროვნული იურისდიქციის ფარგლებს მიღმა არსებული არეალების საზღვაო ბიოლოგიური მრავალფეროვნების შენარჩუნებისა და მდგრადი გამოყენების შესახებ“ შეთანხმება
+- **Topic (EN):** Agreement on the Conservation and Sustainable Use of Marine Biological Diversity of Areas Beyond the Limits of National Jurisdiction, concluded within the framework of the United Nations Convention on the Law of the Sea
+- **Topic (KA):** გაერთიანებული ერების ორგანიზაციის „საზღვაო სამართლის შესახებ“ კონვენციის ფარგლებში დადებული „ეროვნული იურისდიქციის ფარგლებს მიღმა არსებული არეალების საზღვაო ბიოლოგიური მრავალფეროვნების შენარჩუნებისა და მდგრადი გამოყენების შესახებ“ შეთანხმება
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7061313
+- **Relevance:** 0 | pages: — | topic: UN marine biodiversity treaty beyond national jurisdiction | claude
+
+
+## 2026-12-08 16:01 UTC — doc 7061388
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding amendments to Resolution No. 6 of the Zugdidi Municipality Council of November 14, 2017 "On the ranking of positions of officials of the Zugdidi Municipality Mayor's Office and other employees, determination of the amount of official benefits, and approval of the staff list"
+- **Title (KA):** „ზუგდიდის მუნიციპალიტეტის მერიის თანამდებობის პირთა და სხვა მოსამსახურეთა თანამდებობის რანგირების, თანამდებობრივი სარგოების ოდენობის განსაზღვრისა და საშტატო ნუსხის დამტკიცების თაობაზე“ ზუგდიდის მუნიციპალიტეტის საკრებულოს 2017 წლის 14 ნოემბრის №6 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to Resolution No. 6 of the Zugdidi Municipality Council of November 14, 2017 "On the Classification of Official Positions of Officials and Other Employees of the Zugdidi Municipality Mayor's Office, Determination of the Amount of Official Benefits, and Approval of the Staffing Schedule"
+- **Topic (KA):** „ზუგდიდის მუნიციპალიტეტის მერიის თანამდებობის პირთა და სხვა მოსამსახურეთა თანამდებობის რანგირების, თანამდებობრივი სარგოების ოდენობის განსაზღვრისა და საშტატო ნუსხის დამტკიცების თაობაზე“ ზუგდიდის მუნიციპალიტეტის საკრებულოს 2017 წლის 14 ნოემბრის №6 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7061388
+- **Relevance:** 0 | pages: — | topic: Zugdidi Municipality staffing and benefits | claude
+
+
+## 2026-12-08 16:01 UTC — doc 7062313
+
+- **Published:** Mon, 07 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to Resolution No. 18 of the Eredvi Municipality Council dated December 23, 2025 "On Approval of the 2026 Budget of Eredvi Municipality"
+- **Title (KA):** „ერედვის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ერედვის მუნიციპალიტეტის საკრებულოს 2025 წლის 23 დეკემბრის №18 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to Resolution No. 18 of the Eredvi Municipality Council of December 23, 2025, on the approval of the 2026 budget of Eredvi Municipality
+- **Topic (KA):** „ერედვის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ერედვის მუნიციპალიტეტის საკრებულოს 2025 წლის 23 დეკემბრის №18 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7062313
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Eredvi | claude
+
+
+## 2026-12-08 16:01 UTC — doc 7062423
+
+- **Published:** Mon, 07 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Notice of LLC "Consulting Groups" Regarding the Appointment of an Auction (Owner: Nino Gabarashvili No. 4176)
+- **Title (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ნინო გაბარაშვილი №4176)
+- **Topic (EN):** LLC "Consulting Groups" Public Notice Regarding the Appointment of an Auction (Owner: Nino Gabarashvili No. 4176)
+- **Topic (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ნინო გაბარაშვილი №4176)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7062423
+- **Relevance:** 0 | pages: — | topic: Private company auction notice | claude
+
+
+## 2026-12-08 16:02 UTC — doc 7062499
+
+- **Published:** Mon, 07 Dec 2026 04:00:00 +04
+- **Title (EN):** For the attention of creditors (legal entities and individuals) of LLC "Microfinance Organization Cross Credit"
+- **Title (KA):** სს „მიკროსაფინანსო ორგანიზაცია კროს კრედიტი“-ს კრედიტორ იურიდიულ და ფიზიკურ პირთა საყურადღებოდ
+- **Topic (EN):** For the attention of creditor legal entities and individuals of LLC "Microfinance Organization Cross Credit"
+- **Topic (KA):** სს „მიკროსაფინანსო ორგანიზაცია კროს კრედიტი“-ს კრედიტორ იურიდიულ და ფიზიკურ პირთა საყურადღებოდ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7062499
+- **Relevance:** 0 | pages: — | topic: Creditor notice for microfinance company | claude
+
+
+## 2026-12-08 16:02 UTC — doc 7062537
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Strategy of the National Spatial Data Infrastructure for 2026-2029 and the Action Plan of the National Spatial Data Infrastructure for 2026
+- **Title (KA):** ეროვნული სივრცითი მონაცემების ინფრასტრუქტურის 2026 – 2029 წლების სტრატეგიისა და ეროვნული სივრცითი მონაცემების ინფრასტრუქტურის 2026 წლის სამოქმედო გეგმის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Strategy of the National Spatial Data Infrastructure for 2026-2029 and the Action Plan of the National Spatial Data Infrastructure for 2026
+- **Topic (KA):** ეროვნული სივრცითი მონაცემების ინფრასტრუქტურის 2026 – 2029 წლების სტრატეგიისა და ეროვნული სივრცითი მონაცემების ინფრასტრუქტურის 2026 წლის სამოქმედო გეგმის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7062537
+- **Relevance:** 0 | pages: — | topic: National spatial data infrastructure strategy 2026–2029 | claude
+
+
+## 2026-12-08 16:02 UTC — doc 7062700
+
+- **Published:** Tue, 08 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding amendments to the resolution N17 of December 25, 2025 of the Oni Municipality Assembly on "Approval of the 2026 budget of Oni Municipality"
+- **Title (KA):** „ონის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ონის მუნიციპალიტეტის საკრებულოს 2025 წლის 25 დეკემბრის N17 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On amending the decision No. 17 of the Oni Municipality Council of December 25, 2025 "On approval of the 2026 budget of Oni Municipality"
+- **Topic (KA):** „ონის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ონის მუნიციპალიტეტის საკრებულოს 2025 წლის 25 დეკემბრის N17 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7062700
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Oni | claude
+
+
+## 2026-12-08 16:02 UTC — doc 7062908
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** On Approval of the Electronic Document Management Rules of the Office of the Mayor of Chiatura Municipality
+- **Title (KA):** ჭიათურის მუნიციპალიტეტის მერიის ელექტრონული საქმისწარმოების წესის დამტკიცების შესახებ
+- **Topic (EN):** Regarding the Approval of the Rules of Electronic Document Management of the Office of the Mayor of Chiatura Municipality
+- **Topic (KA):** ჭიათურის მუნიციპალიტეტის მერიის ელექტრონული საქმისწარმოების წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7062908
+- **Relevance:** 0 | pages: — | topic: Municipal e-document management procedure | claude
+
+
+## 2026-12-08 16:02 UTC — doc 7062921
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution No. 13 of October 1, 2021 of the Sakrebulo (Representative Body) of Chiatura Municipality "On Approval of the Rules for the Form of a Fine Receipt for Administrative Violations – Administrative Violation Record, its Completion, Submission, Conduct, and Record-keeping and Reporting"
+- **Title (KA):** „ადმინისტრაციულ სამართალდარღვევათა საჯარიმო ქვითრის – ადმინისტრაციული სამართალდარღვევის ოქმის ფორმის, შევსების, ჩაბარების, წარმოებისა და აღრიცხვა-ანგარიშგების წესის დამტკიცების შესახებ“ ჭიათურის მუნიციპალიტეტის საკრებულოს 2021 წლის 01 ოქტომბრის №13 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Resolution No. 13 of October 1, 2021 of the Sakrebulo (Representative Body) of Chiatura Municipality Regarding the Approval of the Procedure for the Form, Completion, Submission, Conduct, and Record-Keeping and Reporting of Fine Receipts for Administrative Violations – Minutes of Administrative Violations
+- **Topic (KA):** „ადმინისტრაციულ სამართალდარღვევათა საჯარიმო ქვითრის – ადმინისტრაციული სამართალდარღვევის ოქმის ფორმის, შევსების, ჩაბარების, წარმოებისა და აღრიცხვა-ანგარიშგების წესის დამტკიცების შესახებ“ ჭიათურის მუნიციპალიტეტის საკრებულოს 2021 წლის 01 ოქტომბრის №13 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7062921
+- **Relevance:** 0 | pages: — | topic: Municipal administrative procedure for fine receipts | claude
+
+
+## 2026-12-08 16:02 UTC — doc 7062948
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 23 of December 23, 2025 of the Chiaturi Municipality Council Regarding the Approval of the 2026 Budget of Chiaturi Municipality
+- **Title (KA):** „ჭიათურის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ჭიათურის მუნიციპალიტეტის საკრებულოს 2025 წლის 23 დეკემბრის №23 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 23 of the Chiaturi Municipality Council of December 23, 2025 "On Approval of the 2026 Budget of Chiaturi Municipality"
+- **Topic (KA):** „ჭიათურის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ჭიათურის მუნიციპალიტეტის საკრებულოს 2025 წლის 23 დეკემბრის №23 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7062948
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Chiaturi | claude
+
+
+## 2026-12-08 16:02 UTC — doc 7063259
+
+- **Published:** Tue, 08 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding amendments to Resolution No. 25 of the Bagdati Municipality Council of December 26, 2025, concerning the approval of the 2026 budget of Bagdati Municipality.
+- **Title (KA):** „ბაღდათის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ბაღდათის მუნიციპალიტეტის საკრებულოს 2025 წლის 26 დეკემბრის №25 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** Regarding amendments to Resolution No. 25 of the Bagdati Municipality Council dated December 26, 2025, on the approval of the 2026 budget of Bagdati Municipality.
+- **Topic (KA):** „ბაღდათის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ბაღდათის მუნიციპალიტეტის საკრებულოს 2025 წლის 26 დეკემბრის №25 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7063259
+- **Relevance:** 0 | pages: — | topic: Bagdati municipal budget amendment 2026 | claude
+
+
+## 2026-12-08 16:02 UTC — doc 7063460
+
+- **Published:** Tue, 08 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order №026 of May 6, 2020 of the Prosecutor General of Georgia Regarding the Approval of the Regulation of the Administration (Department) of the Prosecutor General's Office of Georgia
+- **Title (KA):** ,,საქართველოს გენერალური პროკურატურის ადმინისტრაციის (დეპარტამენტი) დებულების დამტკიცების შესახებ“ საქართველოს გენერალური პროკურორის 2020 წლის 6 მაისის №026 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Order No. 026 of the Prosecutor General of Georgia dated May 6, 2020 "On Approval of the Regulations of the Administration (Department) of the Office of the Prosecutor General of Georgia"
+- **Topic (KA):** ,,საქართველოს გენერალური პროკურატურის ადმინისტრაციის (დეპარტამენტი) დებულების დამტკიცების შესახებ“ საქართველოს გენერალური პროკურორის 2020 წლის 6 მაისის №026 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7063460
+- **Relevance:** 0 | pages: — | topic: Internal statute of Prosecutor General's office | claude
+
