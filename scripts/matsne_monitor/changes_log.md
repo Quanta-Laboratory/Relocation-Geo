@@ -22908,3 +22908,36 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7063460
 - **Relevance:** 0 | pages: — | topic: Internal statute of Prosecutor General's office | claude
 
+
+## 2026-12-09 08:01 UTC — doc 7062648
+
+- **Published:** Tue, 08 Dec 2026 04:00:00 +04
+- **Title (EN):** On Accession to the Statute of the International Institute for the Unification of Private Law (UNIDROIT)
+- **Title (KA):** „კერძო სამართლის უნიფიკაციის საერთაშორისო ინსტიტუტის (UNIDROIT) წესდებასთან“ შეერთების თაობაზე
+- **Topic (EN):** On Accession to the Statute of the International Institute for the Unification of Private Law (UNIDROIT)
+- **Topic (KA):** „კერძო სამართლის უნიფიკაციის საერთაშორისო ინსტიტუტის (UNIDROIT) წესდებასთან“ შეერთების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7062648
+- **Relevance:** 0 | pages: — | topic: Georgia accedes to UNIDROIT statute | claude
+
+
+## 2026-12-09 08:01 UTC — doc 7063000
+
+- **Published:** Tue, 08 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 25/n of April 19, 2023 of the Minister of Education and Science of Georgia "On Approval of the Official Form of the Mandate of an Educational Institution"
+- **Title (KA):** „საგანმანათლებლო დაწესებულების მანდატურის სამსახურებრივი ფორმის დამტკიცების შესახებ“ საქართველოს განათლებისა და მეცნიერების მინისტრის 2023 წლის 19 აპრილის №25/ნ ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to the Order No. 25/n of April 19, 2023 of the Minister of Education and Science of Georgia "On approval of the official form of the mandate of an educational institution"
+- **Topic (KA):** „საგანმანათლებლო დაწესებულების მანდატურის სამსახურებრივი ფორმის დამტკიცების შესახებ“ საქართველოს განათლებისა და მეცნიერების მინისტრის 2023 წლის 19 აპრილის №25/ნ ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7063000
+- **Relevance:** 1 | pages: — | topic: Educational institution mandate form amendment | claude
+
+
+## 2026-12-09 08:01 UTC — doc 7063871
+
+- **Published:** Tue, 08 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 77 of the Minister of Internal Affairs of Georgia of October 6, 2023 "On Approval of the Procedure for Implementation of Video Monitoring, Storage, Deletion and Destruction of Records in the Migration Department of the Ministry of Internal Affairs of Georgia"
+- **Title (KA):** „საქართველოს შინაგან საქმეთა სამინისტროს მიგრაციის დეპარტამენტში ვიდეომონიტორინგის განხორციელების, ჩანაწერების შენახვის, წაშლისა და განადგურების წესის დამტკიცების შესახებ“ საქართველოს შინაგან საქმეთა მინისტრის 2023 წლის 6 ოქტომბრის №77 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order No. 77 of the Minister of Internal Affairs of Georgia dated October 6, 2023, "On Approval of the Procedure for Implementation of Video Monitoring, Storage, Deletion and Destruction of Recordings in the Migration Department of the Ministry of Internal Affairs of Georgia"
+- **Topic (KA):** „საქართველოს შინაგან საქმეთა სამინისტროს მიგრაციის დეპარტამენტში ვიდეომონიტორინგის განხორციელების, ჩანაწერების შენახვის, წაშლისა და განადგურების წესის დამტკიცების შესახებ“ საქართველოს შინაგან საქმეთა მინისტრის 2023 წლის 6 ოქტომბრის №77 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7063871
+- **Relevance:** 1 | pages: — | topic: Video monitoring procedures at Migration Department | claude
+
