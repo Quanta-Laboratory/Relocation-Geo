@@ -7,7 +7,7 @@ summary: Foreign residents receive an 11-digit personal number with their Georgi
 seoTitle: "Georgia Personal Number & Tax ID (TIN) for Foreigners"
 seoDescription: "The 11-digit personal number comes with a residence-permit ID card; a 9-digit TIN needs only a passport and is usually issued the same day. How to get each."
 reviewed: 2026-08-31
-checked: 2026-12-08
+checked: 2026-12-09
 sources:
   - name: Public Service Development Agency (PSDA)
     url: https://sda.gov.ge/en

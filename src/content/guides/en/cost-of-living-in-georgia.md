@@ -7,7 +7,7 @@ summary: Georgia is inexpensive by European standards. In Tbilisi, a single pers
 seoTitle: "Cost of Living in Georgia (Country) 2026: Tbilisi Budget"
 seoDescription: "Monthly budgets in Tbilisi, in USD: single ~900–1,200, couple ~1,300–1,800, family ~1,650–2,500. Rent, food, transport and utilities compared."
 reviewed: 2026-08-31
-checked: 2026-12-08
+checked: 2026-12-09
 sources:
   - name: National Statistics Office of Georgia (Geostat) — Prices and inflation
     url: https://www.geostat.ge/en/modules/categories/25/price

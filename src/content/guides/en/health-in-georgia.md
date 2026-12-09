@@ -6,7 +6,7 @@ summary: "A short overview of health in Georgia for foreigners: accessible priva
 seoTitle: "Healthcare in Georgia for Foreigners: Clinics, 112 & Cover"
 seoDescription: "How healthcare works in Georgia for expats and visitors: private clinics, pharmacies, the 112 emergency line, and the insurance tourists and residents need."
 reviewed: 2026-08-31
-checked: 2026-12-08
+checked: 2026-12-09
 order: 2
 sources:
   - name: "Ministry of Internally Displaced Persons, Labour, Health and Social Affairs of Georgia"

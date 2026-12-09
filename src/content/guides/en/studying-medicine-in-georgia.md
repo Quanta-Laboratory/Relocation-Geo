@@ -7,7 +7,7 @@ summary: "Georgia is a major destination for international medical students: six
 seoTitle: "Study Medicine in Georgia (MD/MBBS): Fees & Universities 2026"
 seoDescription: "Six-year English-taught MD/MBBS, tuition about USD 4,000–8,000 a year, WDOMS-listed universities — and how recognition works back home."
 reviewed: 2026-08-31
-checked: 2026-12-08
+checked: 2026-12-09
 order: 2
 sources:
   - name: National Center for Educational Quality Enhancement (NCEQE)

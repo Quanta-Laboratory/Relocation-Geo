@@ -6,7 +6,7 @@ summary: "A short overview of how to do business in Georgia: register as an Indi
 seoTitle: "Individual Entrepreneur vs LLC in Georgia 2026: Which to Choose"
 seoDescription: "IE or LLC in Georgia? IE: 1% tax on turnover up to GEL 500,000, personal liability, GEL 26 fee. LLC: limited liability, 15% tax on distributed profit."
 reviewed: 2026-08-31
-checked: 2026-12-08
+checked: 2026-12-09
 order: 1
 sources:
   - name: "Law of Georgia on Entrepreneurs (Legislative Herald)"

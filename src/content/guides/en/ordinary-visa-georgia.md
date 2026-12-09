@@ -7,7 +7,7 @@ summary: "The ordinary visa (category C) is the everyday short-term Georgian vis
 seoTitle: "Georgia C1–C5 Visa 2026: Tourist, Business & Remote Work"
 seoDescription: "C1 tourism, C2 family visits, C3 business, C4 medical or humanitarian, C5 remote workers (up to 5-year validity, 1-year stay). Who needs one and how to apply."
 reviewed: 2026-08-31
-checked: 2026-12-08
+checked: 2026-12-09
 order: 4
 sources:
   - name: Law of Georgia on the Legal Status of Aliens and Stateless Persons, Article 7 (Legislative Herald)
