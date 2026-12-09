@@ -22941,3 +22941,91 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7063871
 - **Relevance:** 1 | pages: — | topic: Video monitoring procedures at Migration Department | claude
 
+
+## 2026-12-09 16:01 UTC — doc 7060147
+
+- **Published:** Mon, 07 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Procedure for Provision of Social Assistance from the Local Budget of Eredvi Municipality for 2027
+- **Title (KA):** ერედვის მუნიციპალიტეტის 2027 წლის ადგილობრივი ბიუჯეტიდან სოციალური დახმარების გაცემის წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Procedure for Provision of Social Assistance from the Local Budget of Eredzevi Municipality for 2027
+- **Topic (KA):** ერედვის მუნიციპალიტეტის 2027 წლის ადგილობრივი ბიუჯეტიდან სოციალური დახმარების გაცემის წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7060147
+- **Relevance:** 0 | pages: — | topic: Municipal social assistance budget procedure | claude
+
+
+## 2026-12-09 16:01 UTC — doc 7061572
+
+- **Published:** Fri, 04 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding amendments to Resolution No. 38 of September 6, 2019 of the Zugdidi Municipality Assembly on the approval of the Regulations of the Department of Education, Culture and Sports of the Zugdidi Municipality Mayor's Office
+- **Title (KA):** „ზუგდიდის მუნიციპალიტეტის მერიის განათლების, კულტურისა და სპორტის სამსახურის დებულების დამტკიცების შესახებ“ ზუგდიდის მუნიციპალიტეტის საკრებულოს 2019 წლის 6 სექტემბრის №38 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to Resolution No. 38 of the Zugdidi Municipality Council of September 6, 2019 on the approval of the regulations of the Department of Education, Culture and Sports of the Mayor's Office of Zugdidi Municipality
+- **Topic (KA):** „ზუგდიდის მუნიციპალიტეტის მერიის განათლების, კულტურისა და სპორტის სამსახურის დებულების დამტკიცების შესახებ“ ზუგდიდის მუნიციპალიტეტის საკრებულოს 2019 წლის 6 სექტემბრის №38 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7061572
+- **Relevance:** 0 | pages: — | topic: Municipal department internal regulations | claude
+
+
+## 2026-12-09 16:01 UTC — doc 7062843
+
+- **Published:** Thu, 03 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to the Order №2 of January 9, 2002 of the Head of the State Agency for the Regulation of Oil and Gas Resources of Georgia "On the Approval of National Rules Regulating the Production of Oil and Gas Operations"
+- **Title (KA):** „ნავთობისა და გაზის ოპერაციების წარმოების მარეგულირებელი ეროვნული წესების დამტკიცების შესახებ“ საქართველოს ნავთობისა და გაზის რესურსების მარეგულირებელი სახელმწიფო სააგენტოს უფროსის 2002 წლის 9 იანვრის №2 ბრძანებაში ცვლილებების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Order No. 2 of January 9, 2002 of the Head of the State Agency for Regulation of Oil and Gas Resources of Georgia "On Approval of National Rules Regulating the Production of Oil and Gas Operations"
+- **Topic (KA):** „ნავთობისა და გაზის ოპერაციების წარმოების მარეგულირებელი ეროვნული წესების დამტკიცების შესახებ“ საქართველოს ნავთობისა და გაზის რესურსების მარეგულირებელი სახელმწიფო სააგენტოს უფროსის 2002 წლის 9 იანვრის №2 ბრძანებაში ცვლილებების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7062843
+- **Relevance:** 0 | pages: — | topic: Oil and gas production regulations | claude
+
+
+## 2026-12-09 16:01 UTC — doc 7063252
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Ratification of the Agreement Regarding the Establishment of the World Organization for Cooperation on Artificial Intelligence
+- **Title (KA):** „ხელოვნური ინტელექტის თანამშრომლობის მსოფლიო ორგანიზაციის დაფუძნების შესახებ“ შეთანხმების რატიფიცირების თაობაზე
+- **Topic (EN):** On the Ratification of the Agreement on the Establishment of the World Organization for Cooperation on Artificial Intelligence
+- **Topic (KA):** „ხელოვნური ინტელექტის თანამშრომლობის მსოფლიო ორგანიზაციის დაფუძნების შესახებ“ შეთანხმების რატიფიცირების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7063252
+- **Relevance:** 0 | pages: — | topic: International AI cooperation agreement ratification | claude
+
+
+## 2026-12-09 16:01 UTC — doc 7063745
+
+- **Published:** Tue, 08 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to the Order No. 77 of August 30, 2006 of the Minister of Energy of Georgia on the Approval of the Rules of the Electricity (Capacity) Market
+- **Title (KA):** „ელექტროენერგიის (სიმძლავრის) ბაზრის წესების დამტკიცების შესახებ“ საქართველოს ენერგეტიკის მინისტრის 2006 წლის 30 აგვისტოს №77 ბრძანებაში ცვლილებების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order №77 of August 30, 2006 of the Minister of Energy of Georgia Approving the Rules of the Electricity (Capacity) Market
+- **Topic (KA):** „ელექტროენერგიის (სიმძლავრის) ბაზრის წესების დამტკიცების შესახებ“ საქართველოს ენერგეტიკის მინისტრის 2006 წლის 30 აგვისტოს №77 ბრძანებაში ცვლილებების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7063745
+- **Relevance:** 0 | pages: — | topic: Electricity market capacity rules amendment | claude
+
+
+## 2026-12-09 16:01 UTC — doc 7063832
+
+- **Published:** Tue, 08 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amending the Order №598 of August 1, 2012 of the Minister of Internal Affairs of Georgia "On Approval of the Rules and Conditions for Conducting Driving License Examinations, Issuing, Canceling, Suspending, Revoking or Terminating (Annulling) Driving Licenses and Restoring Suspended, Revoked or Terminated (Annulled) Driving Licenses, Issuing (Including Replacement and Restoration) and Canceling Driving Licenses, Tram Driving Licenses and International Driving Permits, Maintaining a Register of Issued Driving Licenses, as well as Replacing and Recognizing Documents Confirming the Right to Drive Motor Vehicles Issued by Foreign Countries"
+- **Title (KA):** „სატრანსპორტო საშუალებათა მართვის უფლების მისაღები გამოცდის ჩატარების, მართვის უფლების მინიჭების, გაუქმების, შეჩერებული, ჩამორთმეული ან შეწყვეტილი (გაუქმებული) მართვის უფლების აღდგენის, მართვის მოწმობის, ტრამვაის მართვის მოწმობისა და საერთაშორისო მართვის მოწმობის გაცემის (მათ შორის, შეცვლისა და აღდგენის) და გაუქმების, მართვის მოწმობათა გაცემის რეესტრის წარმოების, აგრეთვე უცხო ქვეყნის მიერ გაცემული სატრანსპორტო საშუალებათა მართვის უფლების დამადასტურებელი დოკუმენტის შეცვლისა და აღიარების წესისა და პირობების დამტკიცების შესახებ“ საქართველოს შინაგან საქმეთა მინისტრის 2012 წლის 1 აგვისტოს №598 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On amendments to the order №598 of August 1, 2012 of the Minister of Internal Affairs of Georgia "On approval of the procedure and conditions for conducting examinations for obtaining the right to drive motor vehicles, granting, cancellation, restoration of suspended, revoked or terminated (cancelled) driving rights, issuance (including replacement and restoration) and cancellation of driving licenses, tram driving licenses and international driving permits, maintaining a register of issued driving licenses, as well as exchange and recognition of documents confirming the right to drive motor vehicles issued by a foreign country"
+- **Topic (KA):** „სატრანსპორტო საშუალებათა მართვის უფლების მისაღები გამოცდის ჩატარების, მართვის უფლების მინიჭების, გაუქმების, შეჩერებული, ჩამორთმეული ან შეწყვეტილი (გაუქმებული) მართვის უფლების აღდგენის, მართვის მოწმობის, ტრამვაის მართვის მოწმობისა და საერთაშორისო მართვის მოწმობის გაცემის (მათ შორის, შეცვლისა და აღდგენის) და გაუქმების, მართვის მოწმობათა გაცემის რეესტრის წარმოების, აგრეთვე უცხო ქვეყნის მიერ გაცემული სატრანსპორტო საშუალებათა მართვის უფლების დამადასტურებელი დოკუმენტის შეცვლისა და აღიარების წესისა და პირობების დამტკიცების შესახებ“ საქართველოს შინაგან საქმეთა მინისტრის 2012 წლის 1 აგვისტოს №598 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7063832
+- **Relevance:** 2 | pages: driving-in-georgia | topic: Driving licence examination and foreign licence recognition rules | claude
+
+
+## 2026-12-09 16:02 UTC — doc 7064116
+
+- **Published:** Wed, 11 Feb 2026 04:00:00 +04
+- **Title (EN):** Letter-Agreement No. 2 of Amendment to the "Loan Agreement between Georgia and the Asian Development Bank (Ordinary Operations) (Project for the Improvement of the East-West Highway (Shorapani-Argveta Section))" dated November 27, 2019
+- **Title (KA):** „2019 წლის 27 ნოემბრის „საქართველოსა და აზიის განვითარების ბანკს შორის სასესხო შეთანხმების (ჩვეულებრივი ოპერაციები) (აღმოსავლეთ-დასავლეთის მაგისტრალის (შორაპანი-არგვეთას მონაკვეთი) გაუმჯობესების პროექტი)“ №2 ცვლილების წერილ-შეთანხმება“
+- **Topic (EN):** Letter-Agreement No. 2 of Amendment to the "Loan Agreement between Georgia and the Asian Development Bank (Ordinary Operations) (Project for Improvement of the East-West Highway (Shorapani-Argveti Section))" dated November 27, 2019
+- **Topic (KA):** „2019 წლის 27 ნოემბრის „საქართველოსა და აზიის განვითარების ბანკს შორის სასესხო შეთანხმების (ჩვეულებრივი ოპერაციები) (აღმოსავლეთ-დასავლეთის მაგისტრალის (შორაპანი-არგვეთას მონაკვეთი) გაუმჯობესების პროექტი)“ №2 ცვლილების წერილ-შეთანხმება“
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7064116
+- **Relevance:** 0 | pages: — | topic: East-West Highway loan amendment with ADB | claude
+
+
+## 2026-12-09 16:02 UTC — doc 7064379
+
+- **Published:** Wed, 04 Nov 2026 04:00:00 +04
+- **Title (EN):** On Amending the Regulations of the Supreme Council of the Autonomous Republic of Abkhazia
+- **Title (KA):** აფხაზეთის ავტონომიური რესპუბლიკის უმაღლესი საბჭოს რეგლამენტში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Regulations of the Supreme Council of the Autonomous Republic of Abkhazia
+- **Topic (KA):** აფხაზეთის ავტონომიური რესპუბლიკის უმაღლესი საბჭოს რეგლამენტში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7064379
+- **Relevance:** 0 | pages: — | topic: Internal parliamentary procedures in Abkhazia | claude
+
