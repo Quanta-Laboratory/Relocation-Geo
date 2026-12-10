@@ -23040,3 +23040,124 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7064292
 - **Relevance:** 0 | pages: — | topic: Property auction notice for specific LLC | claude
 
+
+## 2026-12-10 16:01 UTC — doc 7063027
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of Financing Terms and Conditions Differing from those Provided for by the Law of Georgia "On General Education" for General Education Institutions Participating in the Second Phase of the Pilot Project of the New Model of Financing General Education Institutions, and on the Determination of the List of General Education Institutions
+- **Title (KA):** ზოგადსაგანმანათლებლო დაწესებულებების დაფინანსების ახალი მოდელის პილოტირების მეორე ეტაპში მონაწილე ზოგადსაგანმანათლებლო დაწესებულებების „ზოგადი განათლების შესახებ“ საქართველოს კანონით გათვალისწინებულისგან განსხვავებული დაფინანსების წესისა და პირობების დამტკიცებისა და ზოგადსაგანმანათლებლო დაწესებულებების ჩამონათვალის განსაზღვრის შესახებ
+- **Topic (EN):** On the Approval of Financing Terms and Conditions Differing from Those Provided for by the Law of Georgia "On General Education" for General Education Institutions Participating in the Second Phase of the Pilot Project of a New Model for Financing General Education Institutions, and on the Determination of a List of General Education Institutions
+- **Topic (KA):** ზოგადსაგანმანათლებლო დაწესებულებების დაფინანსების ახალი მოდელის პილოტირების მეორე ეტაპში მონაწილე ზოგადსაგანმანათლებლო დაწესებულებების „ზოგადი განათლების შესახებ“ საქართველოს კანონით გათვალისწინებულისგან განსხვავებული დაფინანსების წესისა და პირობების დამტკიცებისა და ზოგადსაგანმანათლებლო დაწესებულებების ჩამონათვალის განსაზღვრის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7063027
+- **Relevance:** 1 | pages: — | topic: Pilot financing model for select state schools | claude
+
+
+## 2026-12-10 16:01 UTC — doc 7064195
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** Limited Liability Company "Index" Public Announcement Regarding the Designation of an Auction (Owner: Tatia Moiscrapeshvili G 1683)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: თათია მოისწრაფეშვილი G 1683)
+- **Topic (EN):** JSC "Index" Public Notice Regarding the Appointment of an Auction (Owner: Tatia Moistrapeshvili G 1683)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: თათია მოისწრაფეშვილი G 1683)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7064195
+- **Relevance:** 0 | pages: — | topic: Property auction notice for single property | claude
+
+
+## 2026-12-10 16:01 UTC — doc 7064220
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** JSC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Shargia Soin Kizi G 1693)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: შარგია სოინ კიზი G 1693)
+- **Topic (EN):** LLC "Index" Public Announcement Regarding Auction Designation (Owner: Shargia Soin Kizi G 1693)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: შარგია სოინ კიზი G 1693)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7064220
+- **Relevance:** 0 | pages: — | topic: Property auction announcement | claude
+
+
+## 2026-12-10 16:01 UTC — doc 7064240
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** JSC "Indeksi" Public Announcement Regarding the Appointment of an Auction (Owner: Jemal Qarum Ogli G 1694)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ჯემალ ქარუმ ოღლი G 1694)
+- **Topic (EN):** LLC "Index" Public Announcement Regarding the Appointment of an Auction (Owner: Jemal Qarum Ogli G 1694)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ჯემალ ქარუმ ოღლი G 1694)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7064240
+- **Relevance:** 0 | pages: — | topic: Property auction announcement for specific owner | claude
+
+
+## 2026-12-10 16:01 UTC — doc 7064254
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** JSC "Index" Public Announcement Regarding the Designation of an Auction (Owner: David Ghvaladje B013)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: დავით ღვალაძე B013)
+- **Topic (EN):** JSC "Index" Public Notice Regarding the Appointment of an Auction (Owner: David Ghvalaдze B013)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: დავით ღვალაძე B013)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7064254
+- **Relevance:** 0 | pages: — | topic: Property auction notice for single property | claude
+
+
+## 2026-12-10 16:01 UTC — doc 7064414
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Uniform and Attributes Form for Personnel of the State Security Service of Georgia
+- **Title (KA):** საქართველოს სახელმწიფო უსაფრთხოების სამსახურის მოსამსახურის ფორმის ტანსაცმლისა და ატრიბუტიკის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Form of Uniforms and Attributes for Employees of the State Security Service of Georgia
+- **Topic (KA):** საქართველოს სახელმწიფო უსაფრთხოების სამსახურის მოსამსახურის ფორმის ტანსაცმლისა და ატრიბუტიკის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7064414
+- **Relevance:** 0 | pages: — | topic: State Security Service uniform standards | claude
+
+
+## 2026-12-10 16:02 UTC — doc 7064619
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Issuance of an Electricity Generation License by the National Regulatory Commission for Energy and Water Supply of Georgia
+- **Title (KA):** საქართველოს ენერგეტიკისა და წყალმომარაგების მარეგულირებელი ეროვნული კომისიის მიერ ელექტროენერგიის წარმოების ლიცენზიის გაცემის შესახებ
+- **Topic (EN):** On the Issuance of an Electricity Generation License by the National Regulatory Commission for Energy and Water Supply of Georgia
+- **Topic (KA):** საქართველოს ენერგეტიკისა და წყალმომარაგების მარეგულირებელი ეროვნული კომისიის მიერ ელექტროენერგიის წარმოების ლიცენზიის გაცემის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7064619
+- **Relevance:** 0 | pages: — | topic: Electricity generation licensing procedures | claude
+
+
+## 2026-12-10 16:02 UTC — doc 7064641
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Introduction of Changes to the Natural Gas Distribution License by the National Regulatory Commission for Energy and Water Supply of Georgia
+- **Title (KA):** საქართველოს ენერგეტიკისა და წყალმომარაგების მარეგულირებელი ეროვნული კომისიის მიერ ბუნებრივი გაზის განაწილების ლიცენზიაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** Regarding the Introduction of Changes to the Natural Gas Distribution License by the National Regulatory Commission for Energy and Water Supply of Georgia
+- **Topic (KA):** საქართველოს ენერგეტიკისა და წყალმომარაგების მარეგულირებელი ეროვნული კომისიის მიერ ბუნებრივი გაზის განაწილების ლიცენზიაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7064641
+- **Relevance:** 0 | pages: — | topic: Natural gas distribution licence regulatory change | claude
+
+
+## 2026-12-10 16:02 UTC — doc 7064789
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** On amendments to the Resolution No. 536 of the Government of Georgia dated October 19, 2015 on the approval of the composition and regulations of the National Council for Mountain Development
+- **Title (KA):** „მთის განვითარების ეროვნული საბჭოს შემადგენლობისა და დებულების დამტკიცების შესახებ“ საქართველოს მთავრობის 2015 წლის 19 ოქტომბრის №536 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Government of Georgia Decree No. 536 of October 19, 2015 "On Approval of the Composition and Regulations of the National Council for Mountain Development"
+- **Topic (KA):** „მთის განვითარების ეროვნული საბჭოს შემადგენლობისა და დებულების დამტკიცების შესახებ“ საქართველოს მთავრობის 2015 წლის 19 ოქტომბრის №536 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7064789
+- **Relevance:** 0 | pages: — | topic: Mountain Development Council internal governance | claude
+
+
+## 2026-12-10 16:02 UTC — doc 7064800
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of Special Rules for the Procurement of Goods and Services by JSC Georgian Oil and Gas Corporation
+- **Title (KA):** სს საქართველოს ნავთობისა და გაზის კორპორაციის მიერ საქონლისა და მომსახურების შესყიდვების სპეციალური წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of Special Procedures for the Purchase of Goods and Services by JSC Georgian Oil and Gas Corporation
+- **Topic (KA):** სს საქართველოს ნავთობისა და გაზის კორპორაციის მიერ საქონლისა და მომსახურების შესყიდვების სპეციალური წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7064800
+- **Relevance:** 0 | pages: — | topic: Internal procurement rules for state oil/gas company | claude
+
+
+## 2026-12-10 16:02 UTC — doc 7064952
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to Decision No. 43 of the Sakrebulo (Representative Body) of Adigeni Municipality of December 22, 2025 on the Approval of the 2026 Budget of Adigeni Municipality
+- **Title (KA):** „ადიგენის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ადიგენის მუნიციპალიტეტის საკრებულოს 2025 წლის 22 დეკემბრის №43 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 43 of the Sakrebulo (Municipal Assembly) of Adygeni Municipality of December 22, 2025, Regarding the Approval of the 2026 Budget of Adygeni Municipality
+- **Topic (KA):** „ადიგენის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ადიგენის მუნიციპალიტეტის საკრებულოს 2025 წლის 22 დეკემბრის №43 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7064952
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Adigeni | claude
+
