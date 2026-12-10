@@ -3,7 +3,7 @@ title: "How to Register an Individual Entrepreneur Remotely (2026)"
 category: "work"
 parent: run-a-business-in-georgia
 lang: "en"
-notice: 'Self-employed foreigners: <strong>Ordinance No 321 of 9 July 2026</strong> changed how the <strong>right to work</strong> is obtained — you must now apply <strong>in person</strong> and pass a <strong>compulsory video interview</strong>, and a turnover test applies. The exemption for serving foreign clients does <strong>not</strong> cover an Individual Entrepreneur who needs a residence permit to stay lawfully. <a href="/en/right-to-work-georgia">Read more</a>.'
+notice: 'Self-employed foreigners: <strong>Ordinance No 321 of 9 July 2026</strong> changed how the <strong>right to work</strong> is obtained — you must now apply <strong>in person</strong> and pass a <strong>compulsory video interview</strong>, and a turnover test applies. Serving non-resident clients in connection with their activity outside Georgia remains exempt, including through an IE. <a href="/en/right-to-work-georgia">Read more</a>.'
 summary: "Georgia allows a foreign national to register an Individual Entrepreneur (IE) without travelling to the country, by issuing a notarised and apostilled Power of Attorney to a representative who completes the registration at the Public Service Hall. Registration itself usually takes 1–5 working days once documents are in Georgia; the full process, including courier delivery, translation and notarisation, typically takes 1–3 weeks."
 reviewed: 2026-08-31
 checked: 2026-12-10
@@ -38,7 +38,7 @@ faq:
   - q: "Can I apply for Small Business status remotely?"
     a: "Yes. After the IE is registered, an application for Small Business status can be submitted through the Revenue Service of Georgia. If granted, it applies a 1% tax rate on turnover up to GEL 500,000 per year, subject to the conditions in the Tax Code."
   - q: "Do I need a work permit as a foreign entrepreneur?"
-    a: "Generally yes. Since 1 March 2026 carrying out entrepreneurial activity in Georgia requires the right to work unless an exemption applies. Ordinance No 321 of 9 July 2026 made the self-employed route stricter: you must apply in person rather than through a representative, pass a compulsory video interview with the Agency in Georgian or English holding your original passport, and evidence annual turnover of at least GEL 50,000 per applicant — although a newly registered IE is excused from the turnover certificate for the first three months. Note too that the exemption for serving foreign clients does not apply to an individual entrepreneur who needs a residence permit to stay lawfully. See the right to work in Georgia guide."
+    a: "Generally yes. Since 1 March 2026 carrying out entrepreneurial activity in Georgia requires the right to work unless an exemption applies. Ordinance No 321 of 9 July 2026 made the self-employed route stricter: you must apply in person rather than through a representative, pass a compulsory video interview with the Agency in Georgian or English holding your original passport, and evidence annual turnover of at least GEL 50,000 per applicant — although a newly registered IE is excused from the turnover certificate for the first three months. Serving non-resident clients in connection with their activity outside Georgia remains exempt, including through an IE. See the right to work in Georgia guide."
 order: 1
 ---
 

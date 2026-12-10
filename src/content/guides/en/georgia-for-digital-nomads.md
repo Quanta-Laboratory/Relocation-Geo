@@ -2,7 +2,7 @@
 title: Georgia for Digital Nomads (2026)
 category: work
 lang: en
-notice: The remote-work exemptions are now explicit. Working <strong>fully remotely</strong>, or supplying services to a <strong>non-resident</strong> for their activity outside Georgia, falls outside the right-to-work requirement — but <strong>not</strong> if you are an Individual Entrepreneur who needs a residence permit to stay lawfully. See <a href="/en/right-to-work-georgia">the right to work</a>.
+notice: The remote-work exemptions are now explicit. Working <strong>fully remotely</strong>, or supplying services to a <strong>non-resident</strong> for their activity outside Georgia, falls outside the right-to-work requirement — including when you work through an Individual Entrepreneur registration. See <a href="/en/right-to-work-georgia">the right to work</a>.
 summary: "Georgia lets citizens of 90+ countries enter visa-free and stay up to a year, taxes individuals only on Georgian-source income, and offers a 1% small-business regime for sole traders. The big 2026 change: earning income from within Georgia generally requires the right to work — though fully remote work and work for foreign (non-resident) clients are generally exempt"
 seoTitle: "Georgia for Digital Nomads 2026: Visa-Free Year, 1% Tax"
 seoDescription: "Stay up to a year visa-free, pay tax only on Georgian-source income or use the 1% small-business regime. What 2026 right-to-work rules mean for remote work."
@@ -30,7 +30,7 @@ faq:
   - q: Do remote workers need a work permit now?
     a: "Often not. Since 1 March 2026 most foreign nationals need the right to work plus a D1 visa or work residence permit to earn income from within Georgia — but the exemptions were widened by Law No 1509 of 15 April 2026 and written into the procedure by Ordinance No 321 of 9 July 2026. Two of them cover the typical nomad: working completely remotely for an employer where you do not need to enter Georgia, and supplying labour or services to a non-resident in connection with that non-resident's activity outside Georgia. The edges are still settling in administrative practice, so confirm your own position."
   - q: I have an Individual Entrepreneur registration. Am I still exempt?
-    a: Possibly not, and this is the trap. The foreign-client exemption expressly does not apply where the foreigner is an individual entrepreneur who needs a residence permit in order to stay in Georgia lawfully. If you are relying on a residence permit to be in the country, do not assume that serving only foreign clients through an IE keeps you outside the right-to-work regime. If your stay is lawful on another basis — visa-free entry, for example — the analysis differs. Confirm your situation before relying on either reading.
+    a: "Yes, if your work qualifies. The foreign-client exemption depends on who the client is and where its activity takes place, not on whether you operate through an IE or hold a residence permit — the Law on Labour Migration contains no carve-out for individual entrepreneurs. If you also serve clients in Georgia, that work falls outside the exemption and needs the right to work. Confirm your situation before relying on it."
 ---
 
 Georgia remains one of the world's most attractive destinations for **digital nomads and remote workers**. Its generous visa-free regime, territorial tax system, relatively low cost of living and straightforward business registration continue to make it an appealing base for location-independent professionals. 
@@ -60,7 +60,9 @@ At first glance, these rules appeared to affect virtually all remote workers. Ho
 - works **entirely remotely for an employer**, without needing to enter Georgia to perform that work; or
 - provides **labour or services to a non-resident person**, where those services relate to the non-resident's activities carried on **outside Georgia**.
 
-### The Individual Entrepreneur exception
+### Individual Entrepreneurs
+
+Registering as an **Individual Entrepreneur** does not take you out of these exemptions. The foreign-client exemption turns on who your client is and where its activity takes place; the Law contains no carve-out for IEs who hold or need a residence permit. Work for clients in Georgia, however, requires the right to work.
 
 As the legislation and administrative practice continue to develop, anyone whose circumstances fall close to the boundary between an exempt and a non-exempt activity should confirm how the rules apply before relying on an exemption.
 
@@ -95,7 +97,7 @@ Georgia continues to offer many of the advantages that have made it a popular de
 
 The main change since **2026** is that the **right to work** is now regulated separately from immigration status. While the legislation provides important exemptions for many forms of genuine remote work and services provided to foreign clients, anyone planning to work from Georgia should first understand how the new rules apply to their particular circumstances.
 
-This is especially important if you intend to operate as an **Individual Entrepreneur**, as the legislation contains a specific qualification to one of the main exemptions.
+This is especially important if you intend to operate as an **Individual Entrepreneur** with clients in Georgia, because the foreign-client exemption does not cover work for the Georgian market.
 
 With a clear understanding of the immigration, employment and tax rules, Georgia remains one of the most attractive places in Europe and the wider region to live and work remotely.
 
