@@ -8,7 +8,7 @@ summary: The NCEQE is Georgia's official body for recognising foreign qualificat
 seoTitle: "Diploma Recognition in Georgia (NCEQE): How It Works"
 seoDescription: "How NCEQE recognises foreign diplomas and legalises or apostilles Georgian degrees for use abroad: documents, steps and what the decision means."
 reviewed: 2026-08-31
-checked: 2026-12-09
+checked: 2026-12-10
 sources:
   - name: National Center for Educational Quality Enhancement (NCEQE)
     url: https://eqe.ge/en

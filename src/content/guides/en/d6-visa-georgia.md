@@ -7,7 +7,7 @@ summary: D6 is a new immigration (D) sub-category added to the Law on the Legal 
 seoTitle: "D6 Visa Georgia: Minor Students & Parents (from 1 Sept 2026)"
 seoDescription: "The new D6 immigration visa, in force from 1 September 2026, for minor foreign students at Georgian schools and colleges and their parents. Who qualifies."
 reviewed: 2026-08-31
-checked: 2026-12-09
+checked: 2026-12-10
 order: 7
 sources:
   - name: Law of Georgia on the Legal Status of Aliens and Stateless Persons, Article 7 (Legislative Herald)

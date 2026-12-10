@@ -8,7 +8,7 @@ summary: "The National Bank of Georgia licenses 17 commercial banks. The market 
 seoTitle: "Banks in Georgia 2026: All 17 Licensed Banks Compared"
 seoDescription: "Bank of Georgia, TBC, Liberty, Basisbank, ProCredit, Credo and the digital banks Paysera, Hash and Pave — all 17 licensed banks and what each offers."
 reviewed: 2026-11-25
-checked: 2026-12-09
+checked: 2026-12-10
 sources:
   - name: "Deposit Insurance Agency Order No. 35/ნ of 25 September 2026 on Setting the Maximum Compensation Limit for Insured Deposits"
     url: https://www.matsne.gov.ge/ka/document/view/7008577

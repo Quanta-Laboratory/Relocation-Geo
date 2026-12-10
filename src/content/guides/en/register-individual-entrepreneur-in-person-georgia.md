@@ -8,7 +8,7 @@ summary: "A foreign national who is physically present in Georgia can register a
 seoTitle: "Individual Entrepreneur Registration in Georgia: In Person 2026"
 seoDescription: "Register as an individual entrepreneur at a Public Service Hall: documents, GEL 26 next-day or GEL 75 same-day fee, Revenue Service registration and 1% status."
 reviewed: 2026-08-31
-checked: 2026-12-09
+checked: 2026-12-10
 sources:
   - name: "National Agency of Public Registry — official fee schedule for business registration"
     url: "https://www.napr.gov.ge/en/page/fees-and-terms/business-registration-fee"
