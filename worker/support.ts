@@ -166,7 +166,7 @@ async function post(env: SupportEnv, chatId: string, topicId: number, text: stri
   }
 }
 
-const LANG_FLAG: Record<string, string> = { en: "🇬🇧", ru: "🇷🇺", uk: "🇺🇦", ka: "🇬🇪", de: "🇩🇪", fr: "🇫🇷", he: "🇮🇱" };
+const LANG_FLAG: Record<string, string> = { en: "🇬🇧", ru: "🇷🇺", uk: "🇺🇦", ka: "🇬🇪", de: "🇩🇪", fr: "🇫🇷", he: "🇮🇱", zh: "🇨🇳", ja: "🇯🇵", ko: "🇰🇷" };
 
 function contactLines(t: { email: string | null; tg: string | null; wa: string | null }) {
   const out: string[] = [];

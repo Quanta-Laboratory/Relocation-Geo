@@ -1,15 +1,21 @@
 ---
+import { ui, LANG_MAP } from '../i18n/ui';
+const { lang = 'en' } = Astro.props;
+const t = ui(lang);
+// Hub pages and About exist only in English; the assistant page exists in
+// every language.
+const askLang = LANG_MAP[lang] ? lang : 'en';
 const items = [
-  { href: '/en/#immigration', label: 'Immigration & Visa' },
-  { href: '/en/#work', label: 'Work & Business' },
-  { href: '/en/#tax', label: 'Taxes' },
-  { href: '/en/#students', label: 'Study in Georgia' },
-  { href: '/en/#live', label: 'Live in Georgia' },
-  { href: '/en/about', label: 'About' },
-  { href: '/en/ask/', label: 'Ask AI' },
+  { href: '/en/#immigration', label: t.categories.immigration },
+  { href: '/en/#work', label: t.categories.work },
+  { href: '/en/#tax', label: t.categories.tax },
+  { href: '/en/#students', label: t.categories.students },
+  { href: '/en/#live', label: t.categories.live },
+  { href: '/en/about', label: t.categories.about },
+  { href: `/${askLang}/ask/`, label: t.askAi },
 ];
 ---
-<nav class="site-nav" aria-label="Primary">
+<nav class="site-nav" aria-label={t.primaryNav}>
   <div class="site-nav__inner">
     <ul>
       {items.map((i) => (

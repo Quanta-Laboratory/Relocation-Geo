@@ -2,11 +2,13 @@
 import ThemeToggle from './ThemeToggle.astro';
 import LanguageSwitcher from './LanguageSwitcher.astro';
 import FontSizeToggle from './FontSizeToggle.astro';
-const { translations = [], languageLabel = 'Language' } = Astro.props;
+import { ui } from '../i18n/ui';
+const { translations = [], languageLabel = 'Language', lang = 'en' } = Astro.props;
+const t = ui(lang);
 ---
 <header class="site-header">
   <div class="site-header__inner">
-    <a href="/en/" class="site-logo" aria-label="Relocation.ge — home">
+    <a href="/en/" class="site-logo" aria-label={t.homeAria}>
       <svg class="site-logo__seal" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
         <circle cx="20" cy="20" r="18.5" fill="none" stroke="#fff" stroke-width="2"/>
         <circle cx="20" cy="20" r="14" fill="none" stroke="#fff" stroke-width="1" opacity="0.6"/>
