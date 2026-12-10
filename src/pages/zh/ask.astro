@@ -1,0 +1,24 @@
+---
+// Full-screen AI assistant (hybrid with the floating widget: same conversation).
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import AssistantChat from '../../components/AssistantChat.astro';
+import { LANGS } from '../../i18n/ui';
+const translations = LANGS.map((l) => ({ code: l.code, native: l.native, href: `/${l.code}/ask/`, active: l.code === 'zh' }));
+---
+<BaseLayout title={"格鲁吉亚移居 AI 助手"} description={"免费的格鲁吉亚移居 AI 助手：签证、居留许可、工作权、税务、个体工商户注册和银行。答案来自 relocation.ge 指南，并附来源。"} lang="zh" dir="ltr" translations={translations} assistant="page">
+  <main id="main" class="ask-page">
+    <div class="ask-intro">
+      <h1>向 AI 咨询移居格鲁吉亚</h1>
+      <p>签证、居留、工作、税务、个体工商户和银行——答案来自我们的指南，并附来源。</p>
+    </div>
+    <AssistantChat lang="zh" mode="page" />
+  </main>
+</BaseLayout>
+
+<style>
+  .ask-page { padding: 16px 0 24px; }
+  .ask-intro { max-width: 860px; margin: 0 auto 12px; padding: 0 16px; }
+  .ask-intro h1 { font-size: calc(26px * var(--fs, 1)); margin: 0 0 4px; }
+  .ask-intro p { margin: 0; color: var(--grey-1, #505a5f); font-size: calc(16px * var(--fs, 1)); }
+  @media (max-width: 520px) { .ask-intro h1 { font-size: calc(21px * var(--fs, 1)); } .ask-intro p { display: none; } }
+</style>

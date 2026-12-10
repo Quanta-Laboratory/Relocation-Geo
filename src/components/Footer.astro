@@ -1,17 +1,20 @@
 ---
+import { ui } from '../i18n/ui';
+const { lang = 'en' } = Astro.props;
+const t = ui(lang);
 const support = [
-  { href: '/en/methodology', label: 'Methodology' },
-  { href: '/en/data-integrity-standard', label: 'Data Integrity Standard' },
-  { href: '/en/use-of-materials', label: 'Use of Materials' },
-  { href: '/en/ai-compliance-disclosure', label: 'AI Compliance Disclosure' },
-  { href: '/sitemap-index.xml', label: 'Sitemap' },
+  { href: '/en/methodology', label: t.methodology },
+  { href: '/en/data-integrity-standard', label: t.dataIntegrity },
+  { href: '/en/use-of-materials', label: t.useOfMaterials },
+  { href: '/en/ai-compliance-disclosure', label: t.aiDisclosure },
+  { href: '/sitemap-index.xml', label: t.sitemap },
   // AGPL-3.0 §13: a public deployment must offer users the source.
-  { href: 'https://github.com/Quanta-Laboratory/Relocation-Geo', label: 'Source code (AGPL-3.0)', external: true },
+  { href: 'https://github.com/Quanta-Laboratory/Relocation-Geo', label: t.sourceCode, external: true },
 ];
 ---
 <footer class="site-footer">
   <div class="site-footer__inner">
-    <h3>Support links</h3>
+    <h3>{t.supportLinks}</h3>
     <ul>
       {support.map((s) => (
         <li>
@@ -32,25 +35,21 @@ const support = [
         href="https://www.heraldika.ge/?lng=eng"
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="National emblem of Georgia — State Council of Heraldry at the Parliament of Georgia"
+        aria-label={t.emblemAlt}
       >
         <img
           src="/coat-of-arms-georgia.webp"
-          alt="National emblem of Georgia"
+          alt={t.emblemAlt}
           width="46"
           height="40"
           loading="lazy"
         />
       </a>
-      <p>Relocation.ge is a <strong>non-governmental, privately-run initiative</strong>.</p>
+      <p set:html={t.nonGov} />
     </div>
-    <p class="disclaimer">
-      Relocation.ge is an independent, privately-run open-source project. It is not
-      affiliated with, or endorsed by, any government body. Information is structured
-      from publicly available official publications. © Relocation.ge.
-    </p>
+    <p class="disclaimer">{t.disclaimer}</p>
     <p class="credit">
-      Developed by
+      {t.developedBy}
       <a href="https://quanta.ge" target="_blank" rel="noopener noreferrer">Quanta Laboratory</a>
     </p>
   </div>

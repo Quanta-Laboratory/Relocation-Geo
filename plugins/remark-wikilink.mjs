@@ -22,7 +22,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const GUIDES_DIR = path.resolve('src/content/guides');
-const LANGS = ['en', 'ka', 'ru', 'uk', 'de', 'fr', 'he'];
+const LANGS = ['en', 'ka', 'ru', 'uk', 'de', 'fr', 'he', 'zh', 'ja', 'ko'];
 const WIKILINK = /\[\[([^\]|#]+)(?:\|([^\]]+))?\]\]/g;
 
 /** slug -> { lang -> title }, built once per build from the guide frontmatter. */

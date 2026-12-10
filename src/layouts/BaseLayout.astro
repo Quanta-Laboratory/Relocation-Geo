@@ -124,10 +124,10 @@ const allLd = [organizationLd, websiteLd, ...jsonLd];
     <Analytics />
     <AiReferral />
     <a class="skip-link" href="#main">Skip to main content</a>
-    <Header translations={translations} languageLabel={languageLabel} />
-    <Nav />
+    <Header translations={translations} languageLabel={languageLabel} lang={lang} />
+    <Nav lang={lang} />
     <slot />
-    <Footer />
+    <Footer lang={lang} />
     {/* Support widget temporarily disabled — re-enable by uncommenting. */}
     {/* <SupportChat /> */}
     {assistant !== 'page' && <AssistantChat lang={lang} />}

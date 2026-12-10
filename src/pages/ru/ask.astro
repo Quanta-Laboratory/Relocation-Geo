@@ -2,7 +2,8 @@
 // Full-screen AI assistant (hybrid with the floating widget: same conversation).
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AssistantChat from '../../components/AssistantChat.astro';
-const translations = [{"code": "en", "native": "English", "href": "/en/ask/", "active": false}, {"code": "ru", "native": "Русский", "href": "/ru/ask/", "active": true}, {"code": "uk", "native": "Українська", "href": "/uk/ask/", "active": false}, {"code": "ka", "native": "ქართული", "href": "/ka/ask/", "active": false}, {"code": "de", "native": "Deutsch", "href": "/de/ask/", "active": false}, {"code": "fr", "native": "Français", "href": "/fr/ask/", "active": false}, {"code": "he", "native": "עברית", "href": "/he/ask/", "active": false}];
+import { LANGS } from '../../i18n/ui';
+const translations = LANGS.map((l) => ({ code: l.code, native: l.native, href: `/${l.code}/ask/`, active: l.code === 'ru' }));
 ---
 <BaseLayout title={"AI-помощник по переезду в Грузию"} description={"Бесплатный AI-помощник по переезду в Грузию: визы, ВНЖ, право на работу, налоги, регистрация ИП и банки. Ответы по материалам relocation.ge со ссылками на источники."} lang="ru" dir="ltr" translations={translations} assistant="page">
   <main id="main" class="ask-page">

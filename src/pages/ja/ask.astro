@@ -1,0 +1,24 @@
+---
+// Full-screen AI assistant (hybrid with the floating widget: same conversation).
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import AssistantChat from '../../components/AssistantChat.astro';
+import { LANGS } from '../../i18n/ui';
+const translations = LANGS.map((l) => ({ code: l.code, native: l.native, href: `/${l.code}/ask/`, active: l.code === 'ja' }));
+---
+<BaseLayout title={"ジョージア移住 AIアシスタント"} description={"ジョージア移住のための無料AIアシスタント：ビザ、在留許可、就労権、税金、個人事業主登録、銀行。relocation.ge のガイドをもとに出典付きで回答します。"} lang="ja" dir="ltr" translations={translations} assistant="page">
+  <main id="main" class="ask-page">
+    <div class="ask-intro">
+      <h1>ジョージア移住についてAIに質問</h1>
+      <p>ビザ、在留、仕事、税金、個人事業主、銀行 — 当サイトのガイドをもとに出典付きで回答します。</p>
+    </div>
+    <AssistantChat lang="ja" mode="page" />
+  </main>
+</BaseLayout>
+
+<style>
+  .ask-page { padding: 16px 0 24px; }
+  .ask-intro { max-width: 860px; margin: 0 auto 12px; padding: 0 16px; }
+  .ask-intro h1 { font-size: calc(26px * var(--fs, 1)); margin: 0 0 4px; }
+  .ask-intro p { margin: 0; color: var(--grey-1, #505a5f); font-size: calc(16px * var(--fs, 1)); }
+  @media (max-width: 520px) { .ask-intro h1 { font-size: calc(21px * var(--fs, 1)); } .ask-intro p { display: none; } }
+</style>

@@ -1,0 +1,24 @@
+---
+// Full-screen AI assistant (hybrid with the floating widget: same conversation).
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import AssistantChat from '../../components/AssistantChat.astro';
+import { LANGS } from '../../i18n/ui';
+const translations = LANGS.map((l) => ({ code: l.code, native: l.native, href: `/${l.code}/ask/`, active: l.code === 'ko' }));
+---
+<BaseLayout title={"조지아 이주 AI 어시스턴트"} description={"조지아 이주를 위한 무료 AI 어시스턴트: 비자, 체류 허가, 취업 권리, 세금, 개인사업자 등록, 은행. relocation.ge 가이드를 바탕으로 출처와 함께 답변합니다."} lang="ko" dir="ltr" translations={translations} assistant="page">
+  <main id="main" class="ask-page">
+    <div class="ask-intro">
+      <h1>조지아 이주에 대해 AI에게 묻기</h1>
+      <p>비자, 체류, 취업, 세금, 개인사업자, 은행 — 저희 가이드를 바탕으로 출처와 함께 답변합니다.</p>
+    </div>
+    <AssistantChat lang="ko" mode="page" />
+  </main>
+</BaseLayout>
+
+<style>
+  .ask-page { padding: 16px 0 24px; }
+  .ask-intro { max-width: 860px; margin: 0 auto 12px; padding: 0 16px; }
+  .ask-intro h1 { font-size: calc(26px * var(--fs, 1)); margin: 0 0 4px; }
+  .ask-intro p { margin: 0; color: var(--grey-1, #505a5f); font-size: calc(16px * var(--fs, 1)); }
+  @media (max-width: 520px) { .ask-intro h1 { font-size: calc(21px * var(--fs, 1)); } .ask-intro p { display: none; } }
+</style>
