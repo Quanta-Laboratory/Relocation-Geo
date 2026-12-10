@@ -23029,3 +23029,14 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7064379
 - **Relevance:** 0 | pages: — | topic: Internal parliamentary procedures in Abkhazia | claude
 
+
+## 2026-12-10 08:01 UTC — doc 7064292
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** LLC "Consulting Groups" Public Notice Regarding Appointment of Auction (Owner: Nikoloz Khetaguashvili No. 4179)
+- **Title (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ნიკოლოზ ხეთაგაშვილი №4179)
+- **Topic (EN):** LLC "Consulting Groups" Public Notice Regarding the Appointment of an Auction (Owner: Nikoloz Khetagashvili No. 4179)
+- **Topic (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ნიკოლოზ ხეთაგაშვილი №4179)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7064292
+- **Relevance:** 0 | pages: — | topic: Property auction notice for specific LLC | claude
+
