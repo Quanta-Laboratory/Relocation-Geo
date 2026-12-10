@@ -31,7 +31,7 @@ faq:
   - q: What is the 'right to work' in Georgia?
     a: It is the permission a foreign national needs to take paid employment or carry out entrepreneurial activity for economic benefit in Georgia. Under the Law on Labour Migration, only a foreigner who holds both the right to work and a qualifying immigration status (a work residence permit, an IT-employed residence permit, a D1 immigration visa or another residence permit) may legally work in Georgia, unless one of the statutory exemptions applies. It is granted by the Ministry of Internally Displaced Persons from the Occupied Territories, Labour, Health and Social Affairs through its electronic labour-migration system, and is a separate authorisation from the residence permit itself.
   - q: Do remote workers and people serving foreign clients need the right to work?
-    a: Generally no. The Law lists exemptions, and Law No 1509 of 15 April 2026 widened them. Among the exempt categories are a person who works completely remotely for an employer and does not need to enter Georgia to do the work, and a person who supplies labour or services to a non-resident in connection with that non-resident's activity carried on outside Georgia (in practice, freelancers and contractors serving clients abroad). Holders of any other residence permit are also outside the requirement. Because the precise edges are still being settled in administrative practice, confirm your own position before relying on a specific exemption.
+    a: Generally no. The Law lists exemptions, and Law No 1509 of 15 April 2026 widened them. Among the exempt categories are a person who works completely remotely for an employer and does not need to enter Georgia to do the work, and a person who supplies labour or services to a non-resident in connection with that non-resident's activity carried on outside Georgia (in practice, freelancers and contractors serving clients abroad). Holding another residence permit does not by itself exempt you from the right to work; it only means you need not obtain a separate work residence permit or D1 visa once the right to work is granted. Because the precise edges are still being settled in administrative practice, confirm your own position before relying on a specific exemption.
   - q: How does an employee get the right to work, and how does a self-employed person?
     a: "An employee does not apply alone: after concluding an employment contract, the local employer applies on the employee's behalf through the electronic labour-migration system, and the right to work is tied to that specific employer. A self-employed foreigner applies directly and, since Ordinance No 321 of 9 July 2026, must do so in person rather than through a representative, and must then pass a compulsory video interview with the Agency. The review period is a maximum of 30 calendar days from the date a complete file is submitted, or 10 working days under the expedited procedure."
   - q: What is 'short-term professional activity' and how long can it last?
@@ -92,17 +92,17 @@ You are exempt if you are:
 - carrying out **short-term professional activity**, where the applicable legal requirements are met;
 - carrying out activities **for the benefit of a public institution or an enterprise established with state participation**;
 - working **entirely remotely for a local employer**, where the work does not require you to enter Georgia;
-- providing **labour or services to a non-resident** where those services relate to the non-resident's activities **outside Georgia** (except where you are registered as an **Individual Entrepreneur** and require a residence permit to remain lawfully in Georgia);
+- providing **labour or services to a non-resident** where those services relate to the non-resident's activities **outside Georgia**;
 - carrying out **managerial or governance functions**, or serving on an **audit committee**, in a Category I, II or III enterprise or in a **public-interest entity** within the meaning of the Law of Georgia on Accounting, Reporting and Auditing;
 - carrying out activities relating to the **conservation, restoration or rehabilitation of a cultural heritage monument**;
 - a person holding the **temporary right of stay** under Article 60 of the Law of Georgia on the Legal Status of Aliens and Stateless Persons.
 
-One exemption deserves particular attention. The exemption for providing **labour or services to a non-resident** applies only where those services relate to the non-resident's activities **outside Georgia**. However, it **does not apply** where the foreigner is registered as an **Individual Entrepreneur** and requires a residence permit to remain lawfully in Georgia. In that situation, obtaining the right to work may still be necessary. 
+One exemption deserves particular attention. The exemption for providing **labour or services to a non-resident** applies where those services relate to the non-resident's activities **outside Georgia**. What matters is who the client is and where its activity takes place, not how you are registered: Article 1(4) of the Law on Labour Migration contains no carve-out for an **Individual Entrepreneur**, including one who holds or needs a residence permit. Work for clients in Georgia, or work connected with a client's activity in Georgia, falls outside the exemption and requires the right to work. 
 
 For many remote workers and freelancers, the two most relevant exemptions are:
 
 - **working entirely remotely for a local employer**, where the work does not require the foreigner to enter Georgia; and
-- **providing services to non-resident clients** in connection with their activities outside Georgia, subject to the Individual Entrepreneur exception described above. 
+- **providing services to non-resident clients** in connection with their activities outside Georgia. 
 
 
 ## Short-term professional activity: the four-month rule
