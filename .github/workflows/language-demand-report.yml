@@ -1,0 +1,29 @@
+name: Language demand report
+
+# On demand: Search Console + GA4 demand by country and language, printed to
+# the job log (nothing is sent anywhere). Script: scripts/language-demand-report.mjs
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        description: 'Look-back window in days'
+        type: string
+        default: '180'
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Print language demand report
+        env:
+          GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
+          GA_SERVICE_ACCOUNT_JSON: ${{ secrets.GA_SERVICE_ACCOUNT_JSON }}
+          DAYS: ${{ github.event.inputs.days }}
+        run: node scripts/language-demand-report.mjs
