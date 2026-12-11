@@ -23304,3 +23304,245 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7065603
 - **Relevance:** 0 | pages: — | topic: Municipal street naming in Vani | claude
 
+
+## 2026-12-11 16:01 UTC — doc 6821083
+
+- **Published:** Fri, 11 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Order No. 2-249 of March 19, 2019 of the Minister of Environment Protection and Agriculture of Georgia "On Approval of the Charter of the Legal Entity of Public Law – National Agency for Fauna"
+- **Title (KA):** „საჯარო სამართლის იურიდიული პირის – ველური ბუნების ეროვნული სააგენტოს დებულების დამტკიცების შესახებ“ საქართველოს გარემოს დაცვისა და სოფლის მეურნეობის მინისტრის 2019 წლის 19 მარტის №2-249 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amending the Order No. 2-249 of March 19, 2019 of the Minister of Environment Protection and Agriculture of Georgia "On Approval of the Charter of the Legal Entity of Public Law – National Agency for Wildife Nature"
+- **Topic (KA):** „საჯარო სამართლის იურიდიული პირის – ველური ბუნების ეროვნული სააგენტოს დებულების დამტკიცების შესახებ“ საქართველოს გარემოს დაცვისა და სოფლის მეურნეობის მინისტრის 2019 წლის 19 მარტის №2-249 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/6821083
+- **Relevance:** 0 | pages: — | topic: Internal statute amendment of wildlife agency | claude
+
+
+## 2026-12-11 16:01 UTC — doc 7062654
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the ratification of Amendment No. 1 to the Framework Agreement on Credit Resources between the French Development Agency (Lender) and Georgia (Borrower) of November 13, 2023 (Program to Support the Development of Irrigated Agriculture in Georgia)
+- **Title (KA):** „2023 წლის 13 ნოემბრის „საფრანგეთის განვითარების სააგენტოსა (გამსესხებელი) და საქართველოს (მსესხებელი) შორის საკრედიტო რესურსის ჩარჩოშეთანხმების (საქართველოში სარწყავი სოფლის მეურნეობის განვითარების ხელშეწყობის პროგრამა)“ №1 ცვლილების“ რატიფიცირების თაობაზე
+- **Topic (EN):** On the ratification of Amendment No. 1 to the Framework Agreement on Credit Resources between the French Development Agency (Lender) and Georgia (Borrower) of November 13, 2023 (Program to Support the Development of Irrigated Agriculture in Georgia)
+- **Topic (KA):** „2023 წლის 13 ნოემბრის „საფრანგეთის განვითარების სააგენტოსა (გამსესხებელი) და საქართველოს (მსესხებელი) შორის საკრედიტო რესურსის ჩარჩოშეთანხმების (საქართველოში სარწყავი სოფლის მეურნეობის განვითარების ხელშეწყობის პროგრამა)“ №1 ცვლილების“ რატიფიცირების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7062654
+- **Relevance:** 0 | pages: — | topic: French development loan amendment ratification | claude
+
+
+## 2026-12-11 16:01 UTC — doc 7063111
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Ratification of the Agreement between the Government of Georgia and the Government of the Republic of Tajikistan concerning Air Communication
+- **Title (KA):** „საქართველოს მთავრობასა და ტაჯიკეთის რესპუბლიკის მთავრობას შორის საჰაერო მიმოსვლის შესახებ“ შეთანხმების რატიფიცირების თაობაზე
+- **Topic (EN):** On the Ratification of the Agreement Between the Government of Georgia and the Government of the Republic of Tajikistan Regarding Air Traffic
+- **Topic (KA):** „საქართველოს მთავრობასა და ტაჯიკეთის რესპუბლიკის მთავრობას შორის საჰაერო მიმოსვლის შესახებ“ შეთანხმების რატიფიცირების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7063111
+- **Relevance:** 0 | pages: — | topic: Air traffic agreement with Tajikistan | claude
+
+
+## 2026-12-11 16:01 UTC — doc 7064022
+
+- **Published:** Mon, 10 Nov 2025 04:00:00 +04
+- **Title (EN):** Letter-Agreement No. 1 to the Loan Agreement between Georgia and the Asian Development Bank (Regular Operations) (North-South Corridor (Zugdidi-Kobi) Road Project) dated August 27, 2019
+- **Title (KA):** „2019 წლის 27 აგვისტოს „საქართველოსა და აზიის განვითარების ბანკს შორის სასესხო შეთანხმების (ჩვეულებრივი ოპერაციები) (ჩრდილოეთ-სამხრეთ დერეფნის (ქვეშეთი-კობი) გზის პროექტი)“ №1 ცვლილების წერილ-შეთანხმება“
+- **Topic (EN):** Letter Agreement No. 1 to the Loan Agreement between Georgia and the Asian Development Bank (Regular Operations) (North-South Corridor (Subsurface-Kobi) Road Project) dated August 27, 2019
+- **Topic (KA):** „2019 წლის 27 აგვისტოს „საქართველოსა და აზიის განვითარების ბანკს შორის სასესხო შეთანხმების (ჩვეულებრივი ოპერაციები) (ჩრდილოეთ-სამხრეთ დერეფნის (ქვეშეთი-კობი) გზის პროექტი)“ №1 ცვლილების წერილ-შეთანხმება“
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7064022
+- **Relevance:** 0 | pages: — | topic: Road infrastructure loan amendment | claude
+
+
+## 2026-12-11 16:01 UTC — doc 7064108
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Ratification of the "Loan Agreement between Georgia and the Asian Development Bank (Ordinary Operations) (Project for Railway Rolling Stock of Georgia)"
+- **Title (KA):** „საქართველოსა და აზიის განვითარების ბანკს შორის სასესხო შეთანხმების (ჩვეულებრივი ოპერაციები) (საქართველოს სარკინიგზო მოძრავი შემადგენლობის პროექტი)“ რატიფიცირების თაობაზე
+- **Topic (EN):** On the Ratification of the "Loan Agreement between Georgia and the Asian Development Bank (Ordinary Operations) (Project for Railway Rolling Stock of Georgia)"
+- **Topic (KA):** „საქართველოსა და აზიის განვითარების ბანკს შორის სასესხო შეთანხმების (ჩვეულებრივი ოპერაციები) (საქართველოს სარკინიგზო მოძრავი შემადგენლობის პროექტი)“ რატიფიცირების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7064108
+- **Relevance:** 0 | pages: — | topic: Railway loan agreement ratification | claude
+
+
+## 2026-12-11 16:01 UTC — doc 7064441
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Regulations of the Representative Body of Vani Municipality
+- **Title (KA):** „ვანის მუნიციპალიტეტის საკრებულოს რეგლამენტის დამტკიცების შესახებ“
+- **Topic (EN):** On the Approval of the Regulations of the Representative Body of Vani Municipality
+- **Topic (KA):** „ვანის მუნიციპალიტეტის საკრებულოს რეგლამენტის დამტკიცების შესახებ“
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7064441
+- **Relevance:** 0 | pages: — | topic: Municipal assembly internal procedure rules | claude
+
+
+## 2026-12-11 16:01 UTC — doc 7064895
+
+- **Published:** Fri, 11 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 99/n of October 1, 2010 of the Minister of Education and Science of Georgia "On the Approval of the Regulations on the Authorization of Educational Institutions and the Fee"
+- **Title (KA):** „საგანმანათლებლო დაწესებულებების ავტორიზაციის დებულებისა და საფასურის დამტკიცების შესახებ“ საქართველოს განათლებისა და მეცნიერების მინისტრის 2010 წლის 1 ოქტომბრის №99/ნ ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Order No. 99/n of October 1, 2010 of the Minister of Education and Science of Georgia "On Approval of the Regulations on Authorization of Educational Institutions and the Fee"
+- **Topic (KA):** „საგანმანათლებლო დაწესებულებების ავტორიზაციის დებულებისა და საფასურის დამტკიცების შესახებ“ საქართველოს განათლებისა და მეცნიერების მინისტრის 2010 წლის 1 ოქტომბრის №99/ნ ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7064895
+- **Relevance:** 2 | pages: admissions-and-enrolment-georgia,universities-in-georgia,studying-in-georgia | topic: Authorization and fees for educational institutions | claude
+
+
+## 2026-12-11 16:02 UTC — doc 7064965
+
+- **Published:** Thu, 02 Apr 2026 04:00:00 +04
+- **Title (EN):** Letter-Agreement No. 5 Amending the Loan Agreement between Georgia and the Asian Development Bank (Ordinary Operations) (Batum Bypass Road Project) of June 12, 2017
+- **Title (KA):** „2017 წლის 12 ივნისის „საქართველოსა და აზიის განვითარების ბანკს შორის სასესხო შეთანხმების (ჩვეულებრივი ოპერაციები) (ბათუმის შემოვლითი გზის პროექტი)“ №5 ცვლილების წერილ-შეთანხმება“
+- **Topic (EN):** Letter-Agreement No. 5 Amending the Loan Agreement between Georgia and the Asian Development Bank (Ordinary Operations) (Batum Bypass Road Project) of June 12, 2017
+- **Topic (KA):** „2017 წლის 12 ივნისის „საქართველოსა და აზიის განვითარების ბანკს შორის სასესხო შეთანხმების (ჩვეულებრივი ოპერაციები) (ბათუმის შემოვლითი გზის პროექტი)“ №5 ცვლილების წერილ-შეთანხმება“
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7064965
+- **Relevance:** 0 | pages: — | topic: ADB loan amendment for road infrastructure | claude
+
+
+## 2026-12-11 16:02 UTC — doc 7065033
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 48 of September 14, 2022 of the Adjara Municipality Council "On Approval of the Procedure for Financial Assistance to Successful Young People Registered in Adjara Municipality"
+- **Title (KA):** „ადიგენის მუნიციპალიტეტში რეგისტრირებული წარმატებული ახალგაზრდების ფინანსური დახმარების წესის დამტკიცების შესახებ“ ადიგენის მუნიციპალიტეტის საკრებულოს 2022 წლის 14 სექტემბრის №48 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 48 of September 14, 2022 of the Adigeni Municipality Council "On Approval of the Rules for Financial Assistance to Successful Young People Registered in Adigeni Municipality"
+- **Topic (KA):** „ადიგენის მუნიციპალიტეტში რეგისტრირებული წარმატებული ახალგაზრდების ფინანსური დახმარების წესის დამტკიცების შესახებ“ ადიგენის მუნიციპალიტეტის საკრებულოს 2022 წლის 14 სექტემბრის №48 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065033
+- **Relevance:** 0 | pages: — | topic: Municipal financial assistance for young people | claude
+
+
+## 2026-12-11 16:02 UTC — doc 7065058
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Amendment to Resolution No. 48 of November 19, 2026 of the Sakrebulo (Representative Body) of Adygenia Municipality concerning the approval of the forms of protocols on administrative violations, penalty receipts, and case proceedings documents within the scope of powers granted to the Abasidzmnidze Agency
+- **Title (KA):** სსიპ აბასთუმნის სააგენტოსთვის მინიჭებული უფლებამოსილებების ფარგლებში ადმინისტრაციულ სამართალდარღვევათა ოქმის, საჯარიმო ქვითრისა და საქმისწარმოების დოკუმენტების ფორმების დამტკიცების შესახებ ადიგენის მუნიციპალიტეტის საკრებულოს 2026 წლის 19 ნოემბრის №48 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding the Amendment to Resolution No. 48 of November 19, 2026 of the Sakrebulo (Representative Body) of Adygenia Municipality on the Approval of Forms of Administrative Violation Reports, Fine Receipts, and Case File Documents within the Powers Vested in the Agency for the Prevention of Corruption
+- **Topic (KA):** სსიპ აბასთუმნის სააგენტოსთვის მინიჭებული უფლებამოსილებების ფარგლებში ადმინისტრაციულ სამართალდარღვევათა ოქმის, საჯარიმო ქვითრისა და საქმისწარმოების დოკუმენტების ფორმების დამტკიცების შესახებ ადიგენის მუნიციპალიტეტის საკრებულოს 2026 წლის 19 ნოემბრის №48 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065058
+- **Relevance:** 0 | pages: — | topic: Municipal administrative procedure forms | claude
+
+
+## 2026-12-11 16:02 UTC — doc 7065226
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** JSC "Index" Public Notice Regarding the Appointment of an Auction (Owner: Gela Dzidziguri G 1704)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: გელა ძიძიგური G 1704)
+- **Topic (EN):** JSC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Gela Dzidziguri G 1704)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: გელა ძიძიგური G 1704)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065226
+- **Relevance:** 0 | pages: — | topic: Specific property auction notice | claude
+
+
+## 2026-12-11 16:02 UTC — doc 7065240
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** Joint Stock Company "Indeksi" Public Announcement Regarding the Designation of an Auction (Owner: Private Individual Ramaz Gochashvili G 1705)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ი/მ რამაზ გოჩაშვილი G 1705)
+- **Topic (EN):** LLC "Index" Public Announcement Regarding the Appointment of an Auction (Owner: Mr. Ramaz Gochashvili G 1705)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ი/მ რამაზ გოჩაშვილი G 1705)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065240
+- **Relevance:** 0 | pages: — | topic: Property auction announcement for specific individual | claude
+
+
+## 2026-12-11 16:02 UTC — doc 7065260
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** JSC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Naira Qitoshvili M2180)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ნაირა ქიტოშვილი M2180)
+- **Topic (EN):** JSC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Naira Qitoshvili M2180)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ნაირა ქიტოშვილი M2180)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065260
+- **Relevance:** 0 | pages: — | topic: Property auction announcement for specific residential unit | claude
+
+
+## 2026-12-11 16:02 UTC — doc 7065310
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** Limited Liability Company "Index" Public Announcement Regarding the Designation of an Auction (Owner: Irakli Mikaiya M2190)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ირაკლი მიქაია M2190)
+- **Topic (EN):** LLC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Irakli Mikaiya M2190)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ირაკლი მიქაია M2190)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065310
+- **Relevance:** 0 | pages: — | topic: Municipal property auction announcement | claude
+
+
+## 2026-12-11 16:02 UTC — doc 7065340
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 2742 of June 2, 2011 of the Head of the Revenue Service Regarding the Approval of the Regulations of Structural Units of the Revenue Service as a Legal Entity of Public Law
+- **Title (KA):** „საჯარო სამართლის იურიდიული პირის – შემოსავლების სამსახურის სტრუქტურული ერთეულების დებულების დამტკიცების თაობაზე“ შემოსავლების სამსახურის უფროსის 2011 წლის 2 ივნისის №2742 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Order No. 2742 of June 2, 2011 of the Head of the Revenue Service Regarding the Approval of the Regulations of Structural Units of the Revenue Service, a Public Legal Entity
+- **Topic (KA):** „საჯარო სამართლის იურიდიული პირის – შემოსავლების სამსახურის სტრუქტურული ერთეულების დებულების დამტკიცების თაობაზე“ შემოსავლების სამსახურის უფროსის 2011 წლის 2 ივნისის №2742 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065340
+- **Relevance:** 1 | pages: — | topic: Revenue Service internal structural regulations | claude
+
+
+## 2026-12-11 16:02 UTC — doc 7065411
+
+- **Published:** Wed, 11 Feb 2026 04:00:00 +04
+- **Title (EN):** "Letter-Agreement of Amendment No. 2 to the Loan Agreement between Georgia and the Asian Development Bank (Ordinary Operations) (Investment Program for Livable Cities) of December 9, 2019"
+- **Title (KA):** „2019 წლის 9 დეკემბრის „საქართველოსა და აზიის განვითარების ბანკს შორის სასესხო შეთანხმების (ჩვეულებრივი ოპერაციები) (საცხოვრებლად ვარგისი ქალაქების საინვესტიციო პროგრამა)“ №2 ცვლილების წერილ-შეთანხმება“
+- **Topic (EN):** Letter-Agreement No. 2 to the Amendment of the Loan Agreement between Georgia and the Asian Development Bank of December 9, 2019 (Regular Operations) (Investment Program for Livable Cities)
+- **Topic (KA):** „2019 წლის 9 დეკემბრის „საქართველოსა და აზიის განვითარების ბანკს შორის სასესხო შეთანხმების (ჩვეულებრივი ოპერაციები) (საცხოვრებლად ვარგისი ქალაქების საინვესტიციო პროგრამა)“ №2 ცვლილების წერილ-შეთანხმება“
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065411
+- **Relevance:** 0 | pages: — | topic: ADB loan amendment for urban infrastructure | claude
+
+
+## 2026-12-11 16:02 UTC — doc 7065615
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On amending the Government of Georgia Regulation No. 150 of March 6, 2020 concerning the approval of maximum permissible standards for substances released from filtered and unfiltered cigarettes intended for sale in Georgia (excluding heated tobacco) - namely nicotine, copper, and carbon monoxide - the methods of their measurement and regulation, as well as the maximum permissible standards for the volume of nicotine-containing material/cartridge/capsule/container of electronic cigarettes or other similar devices intended for sale in Georgia and the nicotine content therein, and the approval of medical warnings to be indicated at tobacco product sales locations, as well as on packages/blocks and packaging, and the rules for their application.
+- **Title (KA):** „საქართველოში სარეალიზაციოდ განკუთვნილი ფილტრიანი და უფილტრო სიგარეტებისგან (გარდა გასახურებელი თამბაქოსი) გამოფრქვეული ნივთიერებების (ნიკოტინის, კუპრის, მხუთავი გაზის) ზღვრულად დასაშვები ნორმების, მათი გაზომვისა და რეგულირების წესებისა და საქართველოში სარეალიზაციოდ განკუთვნილი ელექტრონული სიგარეტის ან სხვა მსგავსი მოწყობილობის ნიკოტინის შემცველი მასალის/კარტრიჯის/კაფსულის/ კონტეინერის მოცულობის, მასში ნიკოტინის შემცველობის ზღვრულად დასაშვები ნორმებისა და თამბაქოს ნაწარმის რეალიზაციის ადგილებში, ასევე კოლოფსა/ბლოკსა და შეფუთვაზე მისათითებელი სამედიცინო გაფრთხილებებისა და მათი დატანის წესის დამტკიცების შესახებ“ საქართველოს მთავრობის 2020 წლის 6 მარტის №150 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On amendments to the Government of Georgia Resolution No. 150 of March 6, 2020 "On approval of the maximum permissible standards for substances (nicotine, copper, carbon monoxide) emitted from filtered and unfiltered cigarettes intended for sale in Georgia (excluding heated tobacco), the methods of their measurement and regulation, the volume of nicotine-containing material/cartridge/capsule/container of electronic cigarettes or other similar devices intended for sale in Georgia, the maximum permissible standards for nicotine content therein, the medical warnings to be indicated at tobacco product sales locations, as well as on packages/blocks and packaging, and the procedure for their application"
+- **Topic (KA):** „საქართველოში სარეალიზაციოდ განკუთვნილი ფილტრიანი და უფილტრო სიგარეტებისგან (გარდა გასახურებელი თამბაქოსი) გამოფრქვეული ნივთიერებების (ნიკოტინის, კუპრის, მხუთავი გაზის) ზღვრულად დასაშვები ნორმების, მათი გაზომვისა და რეგულირების წესებისა და საქართველოში სარეალიზაციოდ განკუთვნილი ელექტრონული სიგარეტის ან სხვა მსგავსი მოწყობილობის ნიკოტინის შემცველი მასალის/კარტრიჯის/კაფსულის/ კონტეინერის მოცულობის, მასში ნიკოტინის შემცველობის ზღვრულად დასაშვები ნორმებისა და თამბაქოს ნაწარმის რეალიზაციის ადგილებში, ასევე კოლოფსა/ბლოკსა და შეფუთვაზე მისათითებელი სამედიცინო გაფრთხილებებისა და მათი დატანის წესის დამტკიცების შესახებ“ საქართველოს მთავრობის 2020 წლის 6 მარტის №150 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065615
+- **Relevance:** 0 | pages: — | topic: Tobacco product standards and health warnings | claude
+
+
+## 2026-12-11 16:03 UTC — doc 7065633
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Assignment of the Name of "Ilia II," Public Servant of Georgia, Catholic-Patriarch, to Street No. 1 in the Village of Dikhashkho Located in the Dikhashkho Administrative Unit of Vani Municipality (Including 6 Alleys)
+- **Title (KA):** ვანის მუნიციპალიტეტის დიხაშხოს ადმინისტრაციულ ერთეულში მდებარე სოფელ დიხაშხოს №1 ქუჩისთვის (6 ჩიხის ჩათვლით) საზოგადო მოღვაწის საქართველოს კათოლიკოს-პატრიარქის „ილია II-ის“ სახელის მინიჭების შესახებ
+- **Topic (EN):** Regarding the Assignment of the Name of "Illia II", Public Figure of Georgia, to the Catholic Patriarch of Georgia, to Street No. 1 of the Village of Dikhashkho Located in the Dikhashkho Administrative Unit of Vani Municipality (Including 6 Alleys)
+- **Topic (KA):** ვანის მუნიციპალიტეტის დიხაშხოს ადმინისტრაციულ ერთეულში მდებარე სოფელ დიხაშხოს №1 ქუჩისთვის (6 ჩიხის ჩათვლით) საზოგადო მოღვაწის საქართველოს კათოლიკოს-პატრიარქის „ილია II-ის“ სახელის მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065633
+- **Relevance:** 0 | pages: — | topic: Street naming in village municipality | claude
+
+
+## 2026-12-11 16:03 UTC — doc 7065645
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Call-up of Citizens to the National Military Service
+- **Title (KA):** წვევამდელთა ეროვნულ სამხედრო სამსახურში გაწვევის შესახებ
+- **Topic (EN):** On the Conscription of Citizens into the National Military Service
+- **Topic (KA):** წვევამდელთა ეროვნულ სამხედრო სამსახურში გაწვევის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065645
+- **Relevance:** 0 | pages: — | topic: Military conscription of Georgian citizens | claude
+
+
+## 2026-12-11 16:03 UTC — doc 7066204
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of Special Rules for the Purchase of Goods and Services by LLC Tsqaltubos Thermal Waters
+- **Title (KA):** შპს წყალტუბოს თერმული წყლების მიერ საქონლისა და მომსახურების შესყიდვების სპეციალური წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of Special Rules for the Procurement of Goods and Services by LLC Tsqaltubos Thermal Waters
+- **Topic (KA):** შპს წყალტუბოს თერმული წყლების მიერ საქონლისა და მომსახურების შესყიდვების სპეციალური წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7066204
+- **Relevance:** 0 | pages: — | topic: Procurement rules for a specific company | claude
+
+
+## 2026-12-11 16:03 UTC — doc 7066217
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of Special Rules for the Procurement of Goods and Services Using the Funds of LLC Borjomi Likani International
+- **Title (KA):** სს ბორჯომი ლიკანი ინტერნეიშენალის სახსრებით საქონლისა და მომსახურების შესყიდვების სპეციალური წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of Special Rules for the Purchase of Goods and Services with the Funds of SS Borjomi Likani International
+- **Topic (KA):** სს ბორჯომი ლიკანი ინტერნეიშენალის სახსრებით საქონლისა და მომსახურების შესყიდვების სპეციალური წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7066217
+- **Relevance:** 0 | pages: — | topic: Internal procurement rules for specific company | claude
+
+
+## 2026-12-11 16:03 UTC — doc 7066270
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of Special Rules for the Purchase of Goods and Services by LLC Gardabani Thermal Power Station
+- **Title (KA):** შპს გარდაბნის თბოსადგურის მიერ საქონლისა და მომსახურების შესყიდვების სპეციალური წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of Special Rules for the Procurement of Goods and Services by LLC Gardabani Thermal Power Station
+- **Topic (KA):** შპს გარდაბნის თბოსადგურის მიერ საქონლისა და მომსახურების შესყიდვების სპეციალური წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7066270
+- **Relevance:** 0 | pages: — | topic: Internal procurement rules for state power utility | claude
+
