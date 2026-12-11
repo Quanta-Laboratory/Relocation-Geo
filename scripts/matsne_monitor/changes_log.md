@@ -23249,3 +23249,58 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7065523
 - **Relevance:** 0 | pages: — | topic: Property auction notice for specific owner | claude
 
+
+## 2026-12-11 08:01 UTC — doc 7063963
+
+- **Published:** Sun, 27 Sep 2026 04:00:00 +04
+- **Title (EN):** Loan Agreement between Georgia and the Asian Infrastructure Investment Bank (Trans-Caspian Transport Corridor - Project for Improving Georgia's Accessibility and Transport)
+- **Title (KA):** „საქართველოსა და აზიის ინფრასტრუქტურის საინვესტიციო ბანკს შორის სასესხო შეთანხმება (ტრანსკასპიური სატრანსპორტო დერეფანი - საქართველოს ხელმისაწვდომობისა და ტრანსპორტის გაუმჯობესების პროექტი)“
+- **Topic (EN):** Loan Agreement between Georgia and the Asian Infrastructure Investment Bank (Trans-Caspian Transport Corridor - Project for Improving Georgia's Accessibility and Transport)
+- **Topic (KA):** „საქართველოსა და აზიის ინფრასტრუქტურის საინვესტიციო ბანკს შორის სასესხო შეთანხმება (ტრანსკასპიური სატრანსპორტო დერეფანი - საქართველოს ხელმისაწვდომობისა და ტრანსპორტის გაუმჯობესების პროექტი)“
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7063963
+- **Relevance:** 0 | pages: — | topic: Bilateral loan agreement for transport infrastructure | claude
+
+
+## 2026-12-11 08:01 UTC — doc 7065274
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Announcement by LLC "Index" Regarding the Designation of an Auction (Owner: Galina Geladze M2188)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: გალინა გელაძე M2188)
+- **Topic (EN):** LLC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Galina Geladze M2188)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: გალინა გელაძე M2188)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065274
+- **Relevance:** 0 | pages: — | topic: Real estate auction notice for specific property | claude
+
+
+## 2026-12-11 08:01 UTC — doc 7065288
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** JSC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Fridon Chigoga M2189)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ფრიდონ ჩიგოგა M2189)
+- **Topic (EN):** JSC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Fridon Chigoga M2189)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ფრიდონ ჩიგოგა M2189)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065288
+- **Relevance:** 0 | pages: — | topic: Property auction announcement for specific owner | claude
+
+
+## 2026-12-11 08:01 UTC — doc 7065543
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Notice by LLC "Consulting Groups" Regarding the Announcement of an Auction (Owner: Shalva Demetrashvili N4188)
+- **Title (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: შალვა დემეტრაშვილი N4188)
+- **Topic (EN):** LLC "Consulting Groups" Public Notice Regarding the Appointment of an Auction (Owner: Shalva Demetrashvili N4188)
+- **Topic (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: შალვა დემეტრაშვილი N4188)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065543
+- **Relevance:** 0 | pages: — | topic: Private property auction notice | claude
+
+
+## 2026-12-11 08:01 UTC — doc 7065603
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Assignment of the Name of Academician Korneli Kekelidze to Street No. 8 (including 2 alleys) in the village of Mikelefoni located in the Tobianiery administrative unit of Vani Municipality, and on the Assignment of the Name of Korneli Kekelidze Street, 1st Turn to Street No. 12 of the same village
+- **Title (KA):** ვანის მუნიციპალიტეტის ტობანიერის ადმინისტრაციულ ერთეულში მდებარე სოფელ მიქელეფონის N8 ქუჩისთვის (2 ჩიხის ჩათვლით) აკადემიკოს კორნელი კეკელიძის სახელის მინიჭებისა და ამავე სოფლის N12 ქუჩისთვის კორნელი კეკელიძის ქუჩის I შესახვევის სახელის მინიჭების შესახებ
+- **Topic (EN):** Regarding the assignment of the name of Academician Korneli Kekelidze to Street No. 8 (including 2 alleys) in the village of Mikelefoni located in the administrative unit of Topanieri of Vani Municipality, and regarding the assignment of the name of the first lane of Korneli Kekelidze Street to Street No. 12 of the same village.
+- **Topic (KA):** ვანის მუნიციპალიტეტის ტობანიერის ადმინისტრაციულ ერთეულში მდებარე სოფელ მიქელეფონის N8 ქუჩისთვის (2 ჩიხის ჩათვლით) აკადემიკოს კორნელი კეკელიძის სახელის მინიჭებისა და ამავე სოფლის N12 ქუჩისთვის კორნელი კეკელიძის ქუჩის I შესახვევის სახელის მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065603
+- **Relevance:** 0 | pages: — | topic: Municipal street naming in Vani | claude
+
