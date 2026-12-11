@@ -6,7 +6,7 @@ summary: "Georgia's standard VAT rate is 18%. A person must register for VAT onc
 seoTitle: "VAT in Georgia 2026: 18% Rate, GEL 100,000 Threshold"
 seoDescription: "Georgia's VAT is 18%. Registration is required once 12-month turnover passes GEL 100,000. Exempt vs zero-rated supplies and reverse charge on foreign services."
 reviewed: 2026-08-31
-checked: 2026-12-10
+checked: 2026-12-11
 order: 7
 sources:
   - name: "Tax Code of Georgia — official English translation (PDF, Legislative Herald)"

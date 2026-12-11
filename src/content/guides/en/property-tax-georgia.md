@@ -7,7 +7,7 @@ summary: "Property tax in Georgia is a local tax under the Tax Code. For individ
 seoTitle: "Property Tax in Georgia 2026: GEL 100,000 Exemption & Rates"
 seoDescription: "Individuals pay no property tax if family income last year was under GEL 100,000 (from 1 Oct 2026); above that, 0.8–1% of market value. Companies explained too."
 reviewed: 2026-10-09
-checked: 2026-12-10
+checked: 2026-12-11
 order: 8
 sources:
   - name: "Tax Code of Georgia (Legislative Herald, doc. 1043717)"
