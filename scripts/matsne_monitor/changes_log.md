@@ -23161,3 +23161,91 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7064952
 - **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Adigeni | claude
 
+
+## 2026-12-11 07:57 UTC — doc 7065117
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Law of Georgia "On the Procedure for Exit and Entry of Georgian Citizens from and into Georgia"
+- **Title (KA):** „საქართველოს მოქალაქეების საქართველოდან გასვლისა და საქართველოში შემოსვლის წესების შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Law of Georgia "On the Procedure for Exit and Entry of Georgian Citizens from and into Georgia"
+- **Topic (KA):** „საქართველოს მოქალაქეების საქართველოდან გასვლისა და საქართველოში შემოსვლის წესების შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065117
+- **Relevance:** 1 | pages: — | topic: Exit and entry procedures for Georgian citizens | claude
+
+
+## 2026-12-11 07:57 UTC — doc 7065140
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Law of Georgia "On the Legal Status of Foreigners and Stateless Persons"
+- **Title (KA):** „უცხოელთა და მოქალაქეობის არმქონე პირთა სამართლებრივი მდგომარეობის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Law of Georgia "On the Legal Status of Foreigners and Stateless Persons"
+- **Topic (KA):** „უცხოელთა და მოქალაქეობის არმქონე პირთა სამართლებრივი მდგომარეობის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065140
+- **Relevance:** 3 | pages: guide-to-residence-permits,entry-rules-by-citizenship-georgia,immigration-visa-georgia | topic: Amendments to the Law on Legal Status of Foreigners and Stateless Persons | claude
+
+
+## 2026-12-11 07:57 UTC — doc 7065147
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Organic Law of Georgia "On the Citizenship of Georgia"
+- **Title (KA):** „საქართველოს მოქალაქეობის შესახებ“ საქართველოს ორგანულ კანონში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Organic Law of Georgia "On the Citizenship of Georgia"
+- **Topic (KA):** „საქართველოს მოქალაქეობის შესახებ“ საქართველოს ორგანულ კანონში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065147
+- **Relevance:** 2 | pages: georgian-citizenship-and-naturalisation | topic: Amendments to Georgian citizenship law | claude
+
+
+## 2026-12-11 07:57 UTC — doc 7065161
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Law of Georgia "On Health Protection"
+- **Title (KA):** „ჯანმრთელობის დაცვის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding Amendments to the Law of Georgia "On Health Protection"
+- **Topic (KA):** „ჯანმრთელობის დაცვის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065161
+- **Relevance:** 2 | pages: health-insurance-in-georgia-for-foreigners,health-in-georgia | topic: Health Protection Law amendments | claude
+
+
+## 2026-12-11 07:57 UTC — doc 7065168
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Law of Georgia "On Civil Acts"
+- **Title (KA):** „სამოქალაქო აქტების შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Law of Georgia "On Civil Acts"
+- **Topic (KA):** „სამოქალაქო აქტების შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065168
+- **Relevance:** 2 gap | pages: marriage-and-birth-registration-georgia,personal-number-and-tax-id-georgia | topic: Civil registry procedures and document registration | claude
+
+
+## 2026-12-11 07:57 UTC — doc 7065175
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Criminal Code of Georgia
+- **Title (KA):** საქართველოს სისხლის სამართლის კოდექსში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Criminal Code of Georgia
+- **Topic (KA):** საქართველოს სისხლის სამართლის კოდექსში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065175
+- **Relevance:** 0 | pages: — | topic: Criminal Code amendments | claude
+
+
+## 2026-12-11 07:57 UTC — doc 7065024
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Notice by LLC "Consulting Groups" Regarding the Appointment of an Auction (Owner: Ana Mumladze No. 4163)
+- **Title (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ანა მუმლაძე №4163)
+- **Topic (EN):** Public Notice of JSC "Consulting Groups" Regarding the Appointment of an Auction (Owner: Ana Mumladze No. 4163)
+- **Topic (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ანა მუმლაძე №4163)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065024
+- **Relevance:** 0 | pages: — | topic: Property auction notice for single owner | claude
+
+
+## 2026-12-11 07:58 UTC — doc 7065523
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Notice of LLC "Consulting Groups" Regarding the Designation of an Auction (Owner: Gaji Shamilov No. 4144)
+- **Title (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: გაჯი შამილოვი №4144)
+- **Topic (EN):** Limited Liability Company "Consulting Groups" Public Notice Regarding the Appointment of an Auction (Owner: Gaji Shamilov No. 4144)
+- **Topic (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: გაჯი შამილოვი №4144)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065523
+- **Relevance:** 0 | pages: — | topic: Property auction notice for specific owner | claude
+
