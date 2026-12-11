@@ -70,7 +70,7 @@ For more information, see our [**Right to Work in Georgia**](/en/right-to-work-
 
 ## Tax: the 1% Small Business regime
 
-One of Georgia's biggest attractions for freelancers and independent professionals is the **Individual Entrepreneur (IE) regime with **Small Business Status**. Eligible activities are taxed at **1% of annual turnover** up to **GEL 500,000**. If annual turnover exceeds **GEL 500,000**, the excess is generally taxed at **3%**, while continued eligibility for Small Business Status depends on the rules governing the regime.
+One of Georgia's biggest attractions for freelancers and independent professionals is the **Individual Entrepreneur (IE) regime with Small Business Status**. Eligible activities are taxed at **1% of annual turnover** up to **GEL 500,000**. If annual turnover exceeds **GEL 500,000**, the excess is generally taxed at **3%**, while continued eligibility for Small Business Status depends on the rules governing the regime.
 
 For very small businesses with annual turnover of up to **GEL 30,000**, **Micro Business Status** may be available, allowing qualifying income to be taxed at **0%**.
 
