@@ -30,6 +30,7 @@ export default defineConfig({
           zh: 'zh-CN',
           ja: 'ja',
           ko: 'ko',
+          tr: 'tr',
         },
       },
     }),
