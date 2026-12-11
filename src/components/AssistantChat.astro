@@ -204,6 +204,36 @@ const T: Record<string, Record<string, string>> = {
     s2: "개인사업자를 원격으로 등록하려면?",
     s3: "일하려면 허가가 필요한가요?",
   },
+  tr: {
+    inTitle: "Bu konuda hâlâ sorunuz mu var?",
+    inSub: "Durumunuzu anlatın; yapay zekâ asistanı rehberlerimize dayanarak, kaynaklarıyla birlikte yanıt verir.",
+    inPh: "Örneğin: … vatandaşıyım ve … istiyorum",
+    inBtn: "Sor",
+    launch: "Yapay zekâya sor",
+    title: "Relocation.ge asistanı",
+    hello: "Merhaba! Gürcistan'daki vizeler, oturma izinleri, çalışma hakkı, vergiler, şahıs şirketi (IE) kaydı veya bankalar hakkında soru sorabilirsiniz. Sitedeki rehberlere dayanarak, kaynak bağlantılarıyla yanıt veririm.",
+    expand: "Tam ekranda aç",
+    barTitle: "Gürcistan hakkında sorunuz mu var?",
+    barSub: "Yapay zekâ saniyeler içinde yanıtlar · ücretsiz · 7/24",
+    exLabel: "Soru ne kadar ayrıntılı olursa yanıt o kadar doğru olur. Örnek:",
+    example: "Türkiye vatandaşıyım ve 8 aydır Tiflis'te yaşıyorum. Bir Alman şirketi için uzaktan çalışıyor, ödemeyi euro olarak alıyorum. Şahıs şirketi (IE) olarak kayıt olmam gerekiyor mu? Hangi vergileri öderim ve Gürcistan'da vergi mukimi olur muyum?",
+    exUse: "Şablon olarak kullan",
+    placeholder: "Sorunuzu yazın…",
+    send: "Gönder",
+    thinking: "Mevzuatı inceleyip yanıtı hazırlıyorum",
+    human: "Bir kişiyle görüş",
+    humanHint: "Ekibimiz bu konuda yardımcı olabilir:",
+    sources: "Kaynaklar",
+    error: "Bir şeyler ters gitti. Lütfen tekrar deneyin veya doğrudan bize yazın.",
+    limited: "Çok fazla mesaj gönderildi. Lütfen bir dakika bekleyin.",
+    close: "Kapat",
+    reset: "Yeni sohbet",
+    note: "Bilgiler relocation.ge'den alınmıştır, hukuki danışmanlık değildir.",
+    prefill: "Merhaba! relocation.ge üzerinden yazıyorum.",
+    s1: "Vizesiz ne kadar kalabilirim?",
+    s2: "Şahıs şirketini uzaktan nasıl kurarım?",
+    s3: "Çalışmak için izin gerekir mi?",
+  },
 };
 const t = T[lang] ?? T.en;
 const h = (H as Record<string, Record<string, string>>)[lang] ?? H.en;
@@ -602,7 +632,7 @@ const askHref = `/${T[lang] ? lang : 'en'}/ask/`;
     var sel = f.querySelector('select');
     list.forEach(function (c) { var o = document.createElement('option'); o.value = c.iso; o.textContent = flag(c.iso) + ' ' + c.name + ' +' + c.code; sel.appendChild(o); });
     status().then(function (s) {
-      var guess = (s && s.country && COUNTRY.some(function (c) { return c.iso === s.country; })) ? s.country : ({ ka: 'GE', ru: 'RU', uk: 'UA', de: 'DE', fr: 'FR', he: 'IL', zh: 'CN', ja: 'JP', ko: 'KR' })[cfg.lang] || 'GE';
+      var guess = (s && s.country && COUNTRY.some(function (c) { return c.iso === s.country; })) ? s.country : ({ ka: 'GE', ru: 'RU', uk: 'UA', de: 'DE', fr: 'FR', he: 'IL', zh: 'CN', ja: 'JP', ko: 'KR', tr: 'TR' })[cfg.lang] || 'GE';
       sel.value = guess;
     });
     f.addEventListener('input', function () { f.querySelector('.ra-cerr').hidden = true; });

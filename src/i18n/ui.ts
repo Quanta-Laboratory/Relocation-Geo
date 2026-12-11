@@ -8,7 +8,7 @@
 // To add a language: add it to LANGS, add a UI block below, add a routing page
 // src/pages/<lang>/[...slug].astro, and add translated content files.
 
-export type LangCode = 'en' | 'ka' | 'ru' | 'uk' | 'de' | 'fr' | 'he' | 'zh' | 'ja' | 'ko';
+export type LangCode = 'en' | 'ka' | 'ru' | 'uk' | 'de' | 'fr' | 'he' | 'zh' | 'ja' | 'ko' | 'tr';
 
 export interface LangMeta {
   code: LangCode;
@@ -32,6 +32,7 @@ export const LANGS: LangMeta[] = [
   { code: 'zh', native: '简体中文', dir: 'ltr', locale: 'zh-CN' },
   { code: 'ja', native: '日本語', dir: 'ltr', locale: 'ja-JP' },
   { code: 'ko', native: '한국어', dir: 'ltr', locale: 'ko-KR' },
+  { code: 'tr', native: 'Türkçe', dir: 'ltr', locale: 'tr-TR' },
 ];
 
 export const LANG_MAP: Record<string, LangMeta> = Object.fromEntries(
@@ -425,6 +426,41 @@ export const UI: Record<LangCode, UIStrings> = {
     developedBy: "개발",
     emblemAlt: "조지아 국가 문장",
     homeAria: "Relocation.ge — 홈",
+  },
+  tr: {
+    home: "Ana sayfa",
+    contents: "İçindekiler",
+    inThisSection: "Bu bölümde",
+    faqHeading: "Sık sorulan sorular",
+    sources: "Kaynaklar",
+    usefulHeading: "Bu sayfa yararlı oldu mu?",
+    yes: "Evet",
+    no: "Hayır",
+    reviewed: "Son inceleme",
+    checked: "Son kontrol",
+    language: "Dil",
+    categories: {
+      immigration: "Göç ve vizeler",
+      work: "Çalışma ve iş",
+      tax: "Vergiler",
+      students: "Gürcistan'da eğitim",
+      live: "Gürcistan'da yaşam",
+      about: "Hakkımızda",
+    },
+    askAi: "Yapay zekâya sor",
+    primaryNav: "Ana menü",
+    supportLinks: "Faydalı bağlantılar",
+    methodology: "Metodoloji",
+    dataIntegrity: "Veri Bütünlüğü Standardı",
+    useOfMaterials: "İçeriklerin kullanımı",
+    aiDisclosure: "Yapay zekâ kullanımı beyanı",
+    sitemap: "Site haritası",
+    sourceCode: "Kaynak kodu (AGPL-3.0)",
+    nonGov: "Relocation.ge, <strong>hükümet dışı, özel bir girişimdir</strong>.",
+    disclaimer: "Relocation.ge bağımsız, özel olarak yürütülen açık kaynaklı bir projedir. Hiçbir devlet kurumuyla bağlantılı değildir ve hiçbir kurum tarafından onaylanmamıştır. Bilgiler, kamuya açık resmî yayınlardan derlenmiştir. © Relocation.ge.",
+    developedBy: "Geliştiren",
+    emblemAlt: "Gürcistan devlet arması",
+    homeAria: "Relocation.ge — ana sayfa",
   },
 };
 

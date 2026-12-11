@@ -36,7 +36,7 @@ const MAX_PAGE_CHARS = 32000;
 export const LANG_NAMES: Record<string, string> = {
   en: "English", ru: "Russian", uk: "Ukrainian", ka: "Georgian",
   de: "German", fr: "French", he: "Hebrew",
-  zh: "Simplified Chinese", ja: "Japanese", ko: "Korean",
+  zh: "Simplified Chinese", ja: "Japanese", ko: "Korean", tr: "Turkish",
 };
 
 // Interactive tools on the site that the model may point to (not fetchable).
