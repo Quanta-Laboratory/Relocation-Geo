@@ -30,7 +30,7 @@ Georgia offers several types of residence permit, depending on the purpose of st
 
 **Investment Residence Permit** — for foreign nationals who make a **qualifying investment of at least USD 300,000** in Georgia or own **non-agricultural real estate** with a market value of at least **USD 300,000**. It is intended for larger investors and may lead to **indefinite residence** if the statutory conditions continue to be met.
 
-**Short-Term Residence Permit (real estate based)** — for foreign nationals who own **non-agricultural real estate** in Georgia with a market value of at least **USD 150,000**(threshold applicable from **1 March 2026**). It is issued for **one year at a time** and may be **renewed** while the qualifying property is retained.
+**Short-Term Residence Permit (real estate based)** — for foreign nationals who own **non-agricultural real estate** in Georgia with a market value of at least **USD 150,000** (threshold applicable from **1 March 2026**). It is issued for **one year at a time** and may be **renewed** while the qualifying property is retained.
 
 Eight further types exist: Family Reunification, Study, Indefinite, Permanent, Former Citizen, Stateless Person, Special, and the Domestic / Gender-Based Violence permit.
 
