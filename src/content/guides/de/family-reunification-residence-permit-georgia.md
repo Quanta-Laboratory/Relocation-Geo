@@ -1,103 +1,104 @@
 ---
-title: "Aufenthaltstitel zur Familienzusammenführung in Georgien (2026)"
-category: "immigration"
+title: "Aufenthaltserlaubnis zur Familienzusammenführung in Georgien (2026)"
+category: immigration
+parent: guide-to-residence-permits
 lang: "de"
-summary: "Der Aufenthaltstitel zur Familienzusammenführung ermöglicht es den Familienangehörigen eines ausländischen Staatsangehörigen, der sich rechtmäßig in Georgien aufhält — oder eines georgischen Staatsbürgers —, auf der Grundlage der Familieneinheit im Land zu leben. Er wird in der Regel für 6 Monate bis 1 Jahr ausgestellt und ist verlängerbar, solange der Status des Sponsors und die familiäre Beziehung gültig bleiben. Antragsteller müssen ein legales Einkommen von mindestens dem Zweifachen des Existenzminimums pro Monat (oder entsprechende Mittel auf einem Bankkonto) sowie einen Nachweis der qualifizierenden Beziehung vorlegen."
+summary: "Die Aufenthaltserlaubnis zur Familienzusammenführung ermöglicht es den Familienangehörigen eines ausländischen Staatsangehörigen, der sich rechtmäßig in Georgien aufhält – oder eines georgischen Staatsbürgers –, auf Grundlage der Familieneinheit im Land zu leben. Sie wird in der Regel für 6 Monate bis 1 Jahr erteilt und ist verlängerbar, solange der Status des Zusammenführenden und das Familienverhältnis fortbestehen. Antragsteller müssen ein legales Einkommen von mindestens dem Doppelten des Existenzminimums pro Monat (oder gleichwertige Mittel auf einem Bankkonto) sowie das berechtigende Verwandtschaftsverhältnis nachweisen."
 reviewed: 2026-08-31
 checked: 2026-12-11
 order: 15
 sources:
-  - name: "Gesetz Georgiens über den rechtlichen Status von Ausländern und Staatenlosen — Gesetzblatt (matsne)"
+  - name: "Gesetz Georgiens über die Rechtsstellung von Ausländern und Staatenlosen – Gesetzesanzeiger (matsne)"
     url: https://www.matsne.gov.ge/en/document/view/2278806
-  - name: "Verordnung der Regierung Georgiens Nr. 520 vom 1. September 2014 — Verfahren zur Prüfung und Entscheidung über die Erteilung von Aufenthaltstiteln in Georgien (matsne)"
+  - name: "Beschluss der Regierung Georgiens Nr. 520 vom 1. September 2014 – Verfahren zur Prüfung und Entscheidung über die Erteilung von Aufenthaltserlaubnissen in Georgien (matsne)"
     url: https://www.matsne.gov.ge/en/document/view/2483468
-  - name: "Agentur für die Entwicklung öffentlicher Dienstleistungen (PSDA) — Migration / Aufenthaltstitel"
+  - name: "Agentur für die Entwicklung staatlicher Dienstleistungen (Public Service Development Agency) – Migration / Aufenthaltserlaubnisse"
     url: https://sda.gov.ge/en/products/migration-residence-permits/
 faq:
-  - q: "Wer kann einen Aufenthaltstitel zur Familienzusammenführung erhalten?"
-    a: "Familienangehörige eines ausländischen Staatsangehörigen, der bereits einen gültigen georgischen Aufenthaltstitel besitzt, oder Familienangehörige eines georgischen Staatsbürgers. Dies umfasst in der Regel Ehepartner, minderjährige Kinder, Minderjährige unter Vormundschaft oder Pflegschaft, Unterhaltsberechtigte sowie den Elternteil eines minderjährigen Ausländers, Staatenlosen oder georgischen Staatsbürgers."
-  - q: "Wie lange ist er gültig?"
-    a: "Er wird in der Regel für 6 Monate bis 1 Jahr ausgestellt und ist verlängerbar, solange der Hauptinhaber des Aufenthaltstitels sich weiterhin rechtmäßig in Georgien aufhält und die familiäre Beziehung gültig bleibt. Seine Gültigkeit entspricht in der Regel der Gültigkeit des Aufenthaltstitels des Hauptantragstellers."
-  - q: "Welche finanziellen Bedingungen gelten?"
-    a: "Der Sponsor oder Antragsteller muss ein legales Einkommen von mindestens dem Zweifachen des Existenzminimums eines durchschnittlichen Verbrauchers pro Monat für die Dauer des beantragten Aufenthaltstitels nachweisen. Kann das Einkommen nicht durch Beschäftigungs- oder sonstige Einkommensnachweise belegt werden, können stattdessen Mittel auf dem persönlichen Bankkonto des Ausländers (nachgewiesen durch einen Kontoauszug) akzeptiert werden, die mindestens dem Zweifachen des Existenzminimums pro Monat entsprechen."
-  - q: "Welche Dokumente belegen die Beziehung?"
-    a: "Personenstandsdokumente wie eine Heiratsurkunde oder Geburtsurkunde oder andere amtliche Dokumente zum Nachweis familiärer Bindungen, zusammen mit einer Kopie des gültigen Aufenthaltstitels des Sponsors oder einem Nachweis der georgischen Staatsbürgerschaft. Ausländische Dokumente müssen in der Regel legalisiert oder mit einer Apostille versehen sowie ins Georgische übersetzt und notariell beglaubigt werden."
-  - q: "Wie viel kostet es und wie lange dauert es?"
-    a: "Die staatlichen Gebühren hängen von der Bearbeitungsgeschwindigkeit ab — 300 GEL für eine Prüfung in 30 Tagen, 450 GEL für 20 Tage und 600 GEL für 10 Tage. Nach der Erteilung des Aufenthaltstitels kostet die georgische ID-Karte (Aufenthaltskarte) zusätzlich zwischen 60 GEL (10 Arbeitstage) und 150 GEL (Ausstellung am selben Tag)."
-  - q: "Kann der Aufenthaltstitel zu einem dauerhaften Aufenthalt führen?"
-    a: "Rechtmäßig auf qualifizierenden befristeten Aufenthaltstiteln verbrachte Zeit kann auf die zehn Jahre angerechnet werden, die für einen unbefristeten Aufenthaltstitel erforderlich sind, und Familienangehörige georgischer Staatsbürger können sich direkt für einen unbefristeten Aufenthalt qualifizieren. Die Wege finden Sie im Leitfaden zum unbefristeten Aufenthalt."
+  - q: "Wer kann eine Aufenthaltserlaubnis zur Familienzusammenführung erhalten?"
+    a: "Familienangehörige eines ausländischen Staatsangehörigen, der bereits eine gültige georgische Aufenthaltserlaubnis besitzt, oder Familienangehörige eines georgischen Staatsbürgers. Dazu gehören typischerweise Ehegatten, minderjährige Kinder, Minderjährige unter Vormundschaft oder Pflegschaft, unterhaltsabhängige Personen sowie ein Elternteil eines minderjährigen Ausländers, Staatenlosen oder georgischen Staatsbürgers."
+  - q: "Wie lange ist sie gültig?"
+    a: "Sie wird in der Regel für 6 Monate bis 1 Jahr erteilt und ist verlängerbar, solange der Hauptinhaber der Erlaubnis sich weiterhin rechtmäßig in Georgien aufhält und das Familienverhältnis fortbesteht. Ihre Gültigkeit entspricht in der Regel der Gültigkeit der Aufenthaltserlaubnis des Hauptantragstellers."
+  - q: "Welche finanziellen Voraussetzungen gelten?"
+    a: "Der Zusammenführende oder der Antragsteller muss für die Dauer der beantragten Erlaubnis ein legales Einkommen von mindestens dem Doppelten des monatlichen Existenzminimums eines durchschnittlichen Verbrauchers nachweisen. Kann das Einkommen nicht durch Beschäftigungs- oder andere Einkommensnachweise belegt werden, können stattdessen Mittel auf dem persönlichen Bankkonto des Ausländers (belegt durch einen Kontoauszug) anerkannt werden, die mindestens dem Doppelten des Existenzminimums pro Monat entsprechen."
+  - q: "Welche Unterlagen belegen das Verwandtschaftsverhältnis?"
+    a: "Personenstandsurkunden wie eine Heiratsurkunde oder Geburtsurkunde oder andere amtliche Dokumente, die die familiäre Bindung bestätigen, zusammen mit einer Kopie der gültigen Aufenthaltserlaubnis des Zusammenführenden oder einem Nachweis der georgischen Staatsbürgerschaft. Ausländische Dokumente müssen in der Regel legalisiert oder mit einer Apostille versehen und ins Georgische übersetzt und notariell beglaubigt werden."
+  - q: "Was kostet sie und wie lange dauert es?"
+    a: "Die staatlichen Gebühren hängen von der Bearbeitungsdauer ab – 300 GEL bei einer Prüfung in 30 Tagen, 450 GEL bei 20 Tagen und 600 GEL bei 10 Tagen. Nach Erteilung der Erlaubnis kostet die georgische ID-Karte (Aufenthaltskarte) zusätzlich 60 GEL (10 Arbeitstage) bis 150 GEL (Ausstellung am selben Tag)."
+  - q: "Kann die Erlaubnis zu einem Daueraufenthalt führen?"
+    a: "Zeiten des rechtmäßigen Aufenthalts mit berechtigenden befristeten Aufenthaltserlaubnissen können auf die zehn Jahre angerechnet werden, die für eine Daueraufenthaltserlaubnis erforderlich sind, und Familienangehörige georgischer Staatsbürger können sich unmittelbar für einen Daueraufenthalt qualifizieren. Die Wege dorthin erläutert der Ratgeber zum Daueraufenthalt."
 tags:
   - RP
 ---
 
-Ein **Aufenthaltstitel zur Familienzusammenführung** wird den **Familienangehörigen eines georgischen Staatsbürgers** oder eines **ausländischen Staatsangehörigen mit einem Aufenthaltstitel in Georgien** erteilt und ermöglicht es ihnen, auf der Grundlage der Familieneinheit gemeinsam im Land zu leben. Es ist der Aufenthaltsstatus, der einem Ehepartner, Kindern und anderen qualifizierenden Familienangehörigen zur Verfügung steht, die keine eigene, unabhängige Grundlage für die Erlangung eines Aufenthaltstitels haben.
-## Wer ist berechtigt
-Der Aufenthaltstitel steht den **Familienangehörigen** eines **georgischen Staatsbürgers** oder eines **ausländischen Staatsangehörigen mit einem gültigen georgischen Aufenthaltstitel oder unbefristeten Aufenthaltstitel** (der „Sponsor" oder Hauptinhaber des Aufenthaltstitels) zur Verfügung. Der Sponsor kann beispielsweise einen **[Arbeitsaufenthaltstitel](/en/work-residence-permit-georgia)**, einen **[Investitionsaufenthaltstitel](/en/investment-residence-permit-georgia)**, einen **[Studienaufenthaltstitel](/en/student-visa-and-residence-georgia)** oder eine andere Art georgischen Aufenthaltstitels besitzen.
+Eine **Aufenthaltserlaubnis zur Familienzusammenführung** wird den **Familienangehörigen eines georgischen Staatsbürgers** oder eines **ausländischen Staatsangehörigen mit einer Aufenthaltserlaubnis in Georgien** erteilt und ermöglicht ihnen, auf Grundlage der Familieneinheit gemeinsam im Land zu leben. Es ist der Aufenthaltsstatus, der Ehegatten, Kindern und anderen berechtigten Familienangehörigen offensteht, die keine eigene, unabhängige Grundlage für eine Aufenthaltserlaubnis haben.
+## Wer berechtigt ist
+Die Erlaubnis steht den **Familienangehörigen** eines **georgischen Staatsbürgers** oder eines **ausländischen Staatsangehörigen mit einer gültigen georgischen Aufenthaltserlaubnis oder Daueraufenthaltserlaubnis** (dem „Zusammenführenden“ bzw. Hauptinhaber der Erlaubnis) offen. Der Zusammenführende kann zum Beispiel eine **[Aufenthaltserlaubnis zu Arbeitszwecken](/de/work-residence-permit-georgia)**, eine **[Aufenthaltserlaubnis für Investoren](/de/investment-residence-permit-georgia)**, eine **[Aufenthaltserlaubnis zu Studienzwecken](/de/student-visa-and-residence-georgia)** oder eine andere Art georgischer Aufenthaltserlaubnis besitzen.
 
 
 **A. Familienangehörige eines Ausländers oder eines Staatenlosen mit Status in Georgien.**
-Dies kann umfassen:
+Dazu können gehören:
 
-- Ehepartner;
+- Ehegatte;
 - minderjähriges Kind;
-- Minderjähriger unter Vormundschaft oder Pflegschaft;
-- Minderjähriger, der vollständig vom Ausländer abhängig ist;
-- eine unterhaltsberechtigte Person, die Unterstützung erhält;
-- eine Person mit Behinderung oder Arbeitsunfähigkeit, die vom Ausländer abhängig ist;
+- Minderjährige unter Vormundschaft oder Pflegschaft;
+- Minderjährige, die vollständig vom Ausländer unterhalten werden;
+- eine unterhaltsabhängige Person, die Unterstützung erhält;
+- eine Person mit Behinderung oder eine erwerbsunfähige Person, die vom Ausländer unterhalten wird;
 - Elternteil eines minderjährigen Ausländers;
 - Elternteil eines minderjährigen Staatenlosen mit Status in Georgien.
 
-**B. Familienangehörige eines georgischen Staatsbürgers.** Dies kann umfassen:
+**B. Familienangehörige eines georgischen Staatsbürgers.** Dazu können gehören:
 
-- ausländischer Ehepartner eines georgischen Staatsbürgers;
+- ausländischer Ehegatte eines georgischen Staatsbürgers;
 - minderjähriges Kind;
-- Minderjähriger unter Vormundschaft oder Pflegschaft;
-- Minderjähriger, der vollständig vom georgischen Staatsbürger abhängig ist;
+- Minderjährige unter Vormundschaft oder Pflegschaft;
+- Minderjährige, die vollständig vom georgischen Staatsbürger unterhalten werden;
 - Elternteil eines minderjährigen georgischen Staatsbürgers.
 
-Der Aufenthaltsstatus des Sponsors ist die Grundlage für den Aufenthaltstitel zur Familienzusammenführung. Folglich ist das Aufenthaltsrecht des Familienangehörigen im Rahmen dieses Titels an den Status des Sponsors gebunden. Wenn der Aufenthaltstitel des Sponsors abläuft, widerrufen wird oder anderweitig ungültig wird, kann auch der Aufenthaltsstatus des Familienangehörigen betroffen sein und sollte umgehend überprüft werden.
+Der Aufenthaltsstatus des Zusammenführenden ist die Grundlage für die Aufenthaltserlaubnis zur Familienzusammenführung. Das Recht des Familienangehörigen, sich mit dieser Erlaubnis im Land aufzuhalten, ist daher an den Status des Zusammenführenden gebunden. Läuft die Aufenthaltserlaubnis des Zusammenführenden ab, wird sie widerrufen oder verliert sie auf andere Weise ihre Gültigkeit, kann auch der Aufenthaltsstatus des Familienangehörigen betroffen sein und sollte umgehend überprüft werden.
 
-## Finanzielle Bedingungen
+## Finanzielle Voraussetzungen
 
-Der Antragsteller muss **ausreichende finanzielle Mittel** zur Sicherung seines Aufenthalts in Georgien nachweisen. Diese Anforderung kann durch Vorlage eines **Dokuments erfüllt werden, das ein legales Einkommen bestätigt**, und zwar:
+Der Antragsteller muss **ausreichende finanzielle Mittel** für seinen Aufenthalt in Georgien nachweisen. Diese Voraussetzung kann durch Vorlage eines **Nachweises über ein legales Einkommen** erfüllt werden:
 
 - des **ausländischen Staatsangehörigen**;
 - des **georgischen Staatsbürgers**; oder
-- des **sponsernden Verwandten mit Wohnsitz in Georgien, der einen Aufenthaltstitel besitzt**.
+- des **zusammenführenden Verwandten mit Wohnsitz in Georgien, der eine Aufenthaltserlaubnis besitzt**.
 
-Das Einkommen muss **mindestens das Zweifache des Existenzminimums eines durchschnittlichen Verbrauchers in Georgien pro Monat** betragen, berechnet für die **gesamte Dauer des beantragten Aufenthaltstitels zur Familienzusammenführung**.
+Das Einkommen muss **mindestens das Doppelte des monatlichen Existenzminimums eines durchschnittlichen Verbrauchers in Georgien** betragen, berechnet für die **gesamte Dauer der beantragten Aufenthaltserlaubnis zur Familienzusammenführung**.
 
-Kann diese Anforderung nicht durch Einkommensnachweise erfüllt werden, kann sie stattdessen durch Vorlage eines **Kontoauszugs für das persönliche Bankkonto des ausländischen Staatsangehörigen** erfüllt werden, der Mittel in Höhe von **mindestens dem Zweifachen des monatlichen Existenzminimums für den gesamten beantragten Aufenthaltszeitraum** ausweist.
+Kann diese Voraussetzung nicht durch Einkommensnachweise erfüllt werden, kann sie stattdessen durch Vorlage eines **Kontoauszugs des persönlichen Bankkontos des ausländischen Staatsangehörigen** erfüllt werden, der Mittel in Höhe von **mindestens dem Doppelten des monatlichen Existenzminimums für den gesamten beantragten Aufenthaltszeitraum** ausweist.
 
-## Antragstellung
+## Antrag
 
-Anträge werden bei der **Agentur für die Entwicklung öffentlicher Dienstleistungen Georgiens** eingereicht. Der typische Dokumentensatz umfasst:
+Anträge werden bei der **Agentur für die Entwicklung staatlicher Dienstleistungen (Public Service Development Agency)** eingereicht. Die übliche Unterlagenliste umfasst:
 
 - den **Antrag**;
 - eine **Kopie des Reisepasses** oder Reisedokuments;
-- ein **Dokument zum Nachweis des rechtmäßigen Aufenthalts** in Georgien;
-- eine **Kopie des Aufenthaltstitels** des ausländischen Hauptantragstellers oder einen Nachweis der georgischen Staatsbürgerschaft;
-- ein **Dokument zum Nachweis der familiären Beziehung** — zum Beispiel eine Heiratsurkunde, Geburtsurkunde oder ein anderes amtliches Dokument zum Nachweis familiärer Bindungen;
-- einen **Nachweis des legalen Einkommens**, das die finanzielle Bedingung erfüllt, oder einen qualifizierenden **Kontoauszug**;
-- ein **Farbfoto, 3×4** cm, in elektronischem Format;
-- die **Quittung** zur Bestätigung der Zahlung der staatlichen Gebühr.
+- einen **Nachweis über den rechtmäßigen Aufenthalt** in Georgien;
+- eine **Kopie der Aufenthaltserlaubnis** des ausländischen Hauptantragstellers oder einen Nachweis der georgischen Staatsbürgerschaft;
+- einen **Nachweis des Familienverhältnisses** – zum Beispiel eine Heiratsurkunde, Geburtsurkunde oder ein anderes amtliches Dokument, das die familiäre Bindung bestätigt;
+- einen **Nachweis über ein legales Einkommen**, das die finanzielle Voraussetzung erfüllt, oder einen entsprechenden **Kontoauszug**;
+- ein **Farbfoto im Format 3×4** cm in elektronischer Form;
+- die **Quittung** über die Zahlung der staatlichen Gebühr.
 
 
-Ausländische Dokumente müssen in der Regel **legalisiert oder mit einer Apostille versehen** und von einer **von einem georgischen Notar beglaubigten georgischen Übersetzung** begleitet werden.
+Ausländische Dokumente müssen in der Regel **legalisiert oder mit einer Apostille versehen** sein und mit einer **von einem georgischen Notar beglaubigten georgischen Übersetzung** vorgelegt werden.
 
 ## Dauer und Verlängerung
 
-Ein **Aufenthaltstitel zur Familienzusammenführung** wird in der Regel für einen Zeitraum ausgestellt, der **der Gültigkeit des Aufenthaltstitels des Sponsors entspricht**, wobei die genaue Dauer von der Agentur für die Entwicklung öffentlicher Dienstleistungen anhand der Umstände des Einzelfalls festgelegt wird.
+Eine **Aufenthaltserlaubnis zur Familienzusammenführung** wird in der Regel für einen Zeitraum erteilt, der **der Gültigkeit der Aufenthaltserlaubnis des Zusammenführenden entspricht**; die genaue Dauer legt jedoch die Agentur für die Entwicklung staatlicher Dienstleistungen nach den Umständen des Einzelfalls fest.
 
-Der Aufenthaltstitel **kann verlängert werden**, sofern die rechtlichen Grundlagen für die Familienzusammenführung weiterhin bestehen. Insbesondere muss der Sponsor weiterhin einen gültigen Aufenthaltstitel besitzen (sofern zutreffend), und die qualifizierende familiäre Beziehung muss fortbestehen.
+Die Erlaubnis **kann verlängert werden**, sofern die rechtlichen Gründe für die Familienzusammenführung fortbestehen. Insbesondere muss der Zusammenführende (sofern zutreffend) weiterhin eine gültige Aufenthaltserlaubnis besitzen, und das berechtigende Familienverhältnis muss fortbestehen.
 
-Rechtmäßig in Georgien unter qualifizierenden befristeten Aufenthaltstiteln verbrachte Zeit kann auf die **zehnjährige Aufenthaltsvoraussetzung** für einen **[unbefristeten Aufenthaltstitel](/en/permanent-residence-permit-georgia)** angerechnet werden, sofern die gesetzlichen Bedingungen erfüllt sind. Einen Überblick über alle Kategorien von Aufenthaltstiteln finden Sie in unserem **[Leitfaden zu Aufenthaltstiteln](/en/guide-to-residence-permits)**.
+Zeiten des rechtmäßigen Aufenthalts in Georgien mit berechtigenden befristeten Aufenthaltserlaubnissen können auf die **zehnjährige Aufenthaltsvoraussetzung** für eine **[Daueraufenthaltserlaubnis](/de/permanent-residence-permit-georgia)** angerechnet werden, sofern die gesetzlichen Voraussetzungen erfüllt sind. Einen Überblick über alle Kategorien von Aufenthaltserlaubnissen bietet unser **[Ratgeber zu Aufenthaltserlaubnissen](/de/guide-to-residence-permits)**.
 
-## Bearbeitungszeit und staatliche Gebühren
+## Bearbeitungsdauer und staatliche Gebühren
 
 Die staatliche Gebühr hängt davon ab, wie schnell der Antrag bearbeitet wird:
 
-| Bearbeitungszeit | Staatliche Gebühr |
+| Bearbeitungsdauer | Staatliche Gebühr |
 | --- | --- |
 | 30 Kalendertage | 300 GEL |
 | 20 Kalendertage | 450 GEL |
@@ -105,11 +106,11 @@ Die staatliche Gebühr hängt davon ab, wie schnell der Antrag bearbeitet wird:
 
 ## Georgische ID-Karte (Aufenthaltskarte)
 
-Nach Erhalt des Aufenthaltstitels zur Familienzusammenführung muss ein ausländischer Staatsangehöriger innerhalb eines Monats eine **georgische Aufenthaltskarte (ID-Karte)** beantragen. Anträge können über das Public Service Hall (Haus der Justiz) oder eine territoriale Geschäftsstelle der Agentur für die Entwicklung öffentlicher Dienstleistungen eingereicht werden.
+Nach Erhalt der Aufenthaltserlaubnis zur Familienzusammenführung muss ein ausländischer Staatsangehöriger innerhalb eines Monats eine **georgische Aufenthaltskarte (ID-Karte)** beantragen. Anträge können im Haus der Justiz (Public Service Hall) oder in einer territorialen Dienststelle der Agentur für die Entwicklung staatlicher Dienstleistungen gestellt werden.
 
-Die Gebühr hängt von der Bearbeitungszeit ab:
+Die Gebühr hängt von der Bearbeitungsdauer ab:
 
-| Ausstellungszeit | Gebühr |
+| Ausstellungsdauer | Gebühr |
 | --- | --- |
 | 10 Arbeitstage | 60 GEL |
 | 5 Arbeitstage | 80 GEL |
