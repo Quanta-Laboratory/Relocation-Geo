@@ -234,6 +234,36 @@ const T: Record<string, Record<string, string>> = {
     s2: "Şahıs şirketini uzaktan nasıl kurarım?",
     s3: "Çalışmak için izin gerekir mi?",
   },
+  ar: {
+    inTitle: "هل لديك أسئلة أخرى حول هذا الموضوع؟",
+    inSub: "صِف وضعك، وسيجيبك المساعد الذكي استنادًا إلى أدلّتنا مع ذكر المصادر.",
+    inPh: "مثال: أنا مواطن … وأريد أن …",
+    inBtn: "اسأل",
+    launch: "اسأل الذكاء الاصطناعي",
+    title: "مساعد Relocation.ge",
+    hello: "مرحبًا! اسألني عن التأشيرات وتصاريح الإقامة وحق العمل والضرائب وتسجيل رائد أعمال فردي (IE) والبنوك في جورجيا. أجيب استنادًا إلى أدلة الموقع مع روابط للمصادر.",
+    expand: "فتح بملء الشاشة",
+    barTitle: "لديك سؤال عن جورجيا؟",
+    barSub: "يجيب الذكاء الاصطناعي خلال ثوانٍ · مجانًا · على مدار الساعة",
+    exLabel: "كلما كان السؤال أكثر تفصيلًا، كانت الإجابة أدق. مثال:",
+    example: "أنا مواطن أردني وأعيش في تبليسي منذ 8 أشهر. أعمل عن بُعد لدى شركة ألمانية وأتقاضى راتبي باليورو. هل أحتاج إلى التسجيل كرائد أعمال فردي (IE)؟ ما الضرائب التي سأدفعها، وهل سأصبح مقيمًا ضريبيًا في جورجيا؟",
+    exUse: "استخدمه كنموذج",
+    placeholder: "اكتب سؤالك…",
+    send: "إرسال",
+    thinking: "أراجع التشريعات وأُعِدّ الإجابة",
+    human: "التحدث مع شخص",
+    humanHint: "يمكن لفريقنا مساعدتك في ذلك:",
+    sources: "المصادر",
+    error: "حدث خطأ ما. يُرجى المحاولة مرة أخرى أو مراسلتنا مباشرة.",
+    limited: "رسائل كثيرة جدًا. يُرجى الانتظار دقيقة.",
+    close: "إغلاق",
+    reset: "محادثة جديدة",
+    note: "معلومات من relocation.ge، وليست استشارة قانونية.",
+    prefill: "مرحبًا! أتواصل معكم من relocation.ge.",
+    s1: "كم يمكنني البقاء دون تأشيرة؟",
+    s2: "كيف أسجّل رائد أعمال فردي عن بُعد؟",
+    s3: "هل أحتاج إلى تصريح للعمل؟",
+  },
 };
 const t = T[lang] ?? T.en;
 const h = (H as Record<string, Record<string, string>>)[lang] ?? H.en;
@@ -632,7 +662,7 @@ const askHref = `/${T[lang] ? lang : 'en'}/ask/`;
     var sel = f.querySelector('select');
     list.forEach(function (c) { var o = document.createElement('option'); o.value = c.iso; o.textContent = flag(c.iso) + ' ' + c.name + ' +' + c.code; sel.appendChild(o); });
     status().then(function (s) {
-      var guess = (s && s.country && COUNTRY.some(function (c) { return c.iso === s.country; })) ? s.country : ({ ka: 'GE', ru: 'RU', uk: 'UA', de: 'DE', fr: 'FR', he: 'IL', zh: 'CN', ja: 'JP', ko: 'KR', tr: 'TR' })[cfg.lang] || 'GE';
+      var guess = (s && s.country && COUNTRY.some(function (c) { return c.iso === s.country; })) ? s.country : ({ ka: 'GE', ru: 'RU', uk: 'UA', de: 'DE', fr: 'FR', he: 'IL', zh: 'CN', ja: 'JP', ko: 'KR', tr: 'TR', ar: 'AE' })[cfg.lang] || 'GE';
       sel.value = guess;
     });
     f.addEventListener('input', function () { f.querySelector('.ra-cerr').hidden = true; });
