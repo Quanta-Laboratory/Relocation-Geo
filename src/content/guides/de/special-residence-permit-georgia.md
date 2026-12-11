@@ -1,120 +1,121 @@
 ---
-title: "Sonderaufenthaltstitel in Georgien (2026)"
-category: "immigration"
+title: "Besondere Aufenthaltserlaubnis in Georgien (2026)"
+category: immigration
+parent: guide-to-residence-permits
 lang: "de"
-summary: "Der Sonderaufenthaltstitel ist eine Ermessens- und Schutzkategorie, die Ausländern unter bestimmten Umständen gewährt wird. Er umfasst vier Situationen: einen Aufenthalt, der schriftlich von einem Mitglied der Regierung Georgiens veranlasst wird; Opfer und Geschädigte des Menschenhandels; Personen, die zuvor ein Recht auf vorübergehenden Aufenthalt nach dem Gesetz über den Rechtsstatus von Ausländern und Staatenlosen besaßen; sowie ausländische Staatsangehörige mit dem Status eines im Ausland lebenden Landsmanns."
+summary: "Die besondere Aufenthaltserlaubnis ist eine Ermessens- und Schutzkategorie, die ausländischen Staatsangehörigen unter bestimmten Umständen erteilt wird. Sie umfasst vier Fallgruppen: einen Aufenthalt, der schriftlich von einem Mitglied der Regierung Georgiens initiiert wird; Opfer und Geschädigte von Menschenhandel; Personen, die zuvor ein Recht auf vorübergehenden Aufenthalt nach dem Gesetz über die Rechtsstellung von Ausländern und Staatenlosen besaßen; sowie ausländische Staatsangehörige mit dem Status eines im Ausland lebenden Landsmanns."
 reviewed: 2026-08-31
 checked: 2026-12-11
 order: 17
 sources:
-  - name: "Gesetz Georgiens über den Rechtsstatus von Ausländern und Staatenlosen — Gesetzblatt (matsne)"
+  - name: "Gesetz Georgiens über die Rechtsstellung von Ausländern und Staatenlosen – Gesetzesanzeiger (Matsne)"
     url: https://www.matsne.gov.ge/en/document/view/2278806
-  - name: "Verordnung der Regierung Georgiens Nr. 520 vom 1. September 2014 — Verfahren zur Prüfung und Entscheidung über die Erteilung von Aufenthaltstiteln in Georgien (matsne)"
+  - name: "Verordnung der Regierung Georgiens Nr. 520 vom 1. September 2014 – Verfahren zur Prüfung und Entscheidung über die Erteilung von Aufenthaltserlaubnissen in Georgien (Matsne)"
     url: https://www.matsne.gov.ge/en/document/view/2483468
-  - name: "Agentur für die Entwicklung öffentlicher Dienstleistungen (PSDA) — Migration / Aufenthaltstitel"
+  - name: "Agentur für die Entwicklung staatlicher Dienstleistungen (Public Service Development Agency) – Migration / Aufenthaltserlaubnisse"
     url: https://sda.gov.ge/en/products/migration-residence-permits/
 faq:
-  - q: "Was ist der Sonderaufenthaltstitel?"
-    a: "Ein Ermessens- und Schutztitel, der Ausländern unter bestimmten, im georgischen Recht definierten Umständen gewährt wird, und nicht anhand eines einzelnen Eignungstests. Er umfasst einen von einem Regierungsmitglied veranlassten Aufenthalt, Opfer des Menschenhandels, Personen, die zuvor ein Recht auf vorübergehenden Aufenthalt nach Artikel 60 des Gesetzes besaßen, sowie im Ausland lebende ausländische Landsleute."
-  - q: "Welche vier Gruppen umfasst er?"
-    a: "Erstens Ausländer, deren Aufenthalt schriftlich von einem Mitglied der Regierung Georgiens veranlasst wird. Zweitens Opfer und Geschädigte des Menschenhandels, auf Antrag einer Unterstützungseinrichtung oder der zuständigen Verfahrensbehörde. Drittens Personen, die zuvor ein Recht auf vorübergehenden Aufenthalt nach Artikel 60 des Gesetzes besaßen. Viertens ausländische Staatsangehörige mit dem Status eines im Ausland lebenden Landsmanns."
-  - q: "Wie funktioniert der Weg über Artikel 60?"
-    a: "Nach Artikel 60 kann das Innenministerium einem Ausländer, der nicht ausgewiesen werden kann, ein Recht auf vorübergehenden Aufenthalt gewähren, das durch eine vorübergehende Identitätskarte nachgewiesen wird, für ein Jahr und jährlich verlängerbar. Nach fünf Jahren ab der Ausstellung dieser Karte kann der Ausländer bei der Agentur für die Entwicklung öffentlicher Dienstleistungen einen Sonderaufenthaltstitel beantragen, der für ein Jahr gewährt und auf Antrag des Innenministeriums jährlich verlängert werden kann."
-  - q: "Wie schnell wird er ausgestellt?"
-    a: "Der Titel wird in der Regel innerhalb von etwa zehn Tagen nach Einreichung des Antrags ausgestellt, was den schützenden und ermessensbasierten Charakter der Kategorie widerspiegelt."
-  - q: "Fällt eine Bearbeitungsgebühr an?"
-    a: "In den meisten Fällen fällt keine Bearbeitungsgebühr an. Die Ausnahme bilden Fälle nach Artikel 60, für die die Standardstaffel gilt — 300 GEL für eine Entscheidung in 30 Tagen, 450 GEL für 20 Tage und 600 GEL für 10 Tage — zuzüglich einer gesonderten Gebühr für die Identitätskarte."
-  - q: "Welche Dokumente benötige ich?"
-    a: "Der Dokumentensatz hängt davon ab, welche Situation zutrifft. Zu den üblichen Unterlagen gehören ein Antrag, eine Passkopie, ein Nachweis des rechtmäßigen Aufenthalts und ein Farbfoto 3x4. Bei regierungsveranlassten Fällen kommt das schriftliche Ersuchen des Regierungsmitglieds hinzu; Menschenhandelsfälle beruhen auf einem Antrag einer Unterstützungseinrichtung oder Verfahrensbehörde; bei Fällen nach Artikel 60 kommen die vorübergehende Identitätskarte, eine Bescheinigung über fünf Jahre rechtmäßigen Aufenthalts und ein Zahlungsbeleg hinzu; bei Landsmann-Fällen kommt ein Dokument zum Nachweis des Landsmann-Status hinzu."
+  - q: "Was ist die besondere Aufenthaltserlaubnis?"
+    a: "Eine Ermessens- und Schutzerlaubnis, die ausländischen Staatsangehörigen in bestimmten, im georgischen Recht festgelegten Situationen erteilt wird, statt auf einer einheitlichen Prüfung der Voraussetzungen zu beruhen. Sie umfasst einen von einem Regierungsmitglied initiierten Aufenthalt, Opfer von Menschenhandel, Personen, die zuvor ein Recht auf vorübergehenden Aufenthalt nach Artikel 60 des Gesetzes besaßen, sowie ausländische Landsleute, die im Ausland leben."
+  - q: "Welche vier Gruppen umfasst sie?"
+    a: "Erstens ausländische Staatsangehörige, deren Aufenthalt schriftlich von einem Mitglied der Regierung Georgiens initiiert wird. Zweitens Opfer und Geschädigte von Menschenhandel, auf Antrag einer Unterstützungseinrichtung oder der zuständigen Verfahrensbehörde. Drittens Personen, die zuvor ein Recht auf vorübergehenden Aufenthalt nach Artikel 60 des Gesetzes besaßen. Viertens ausländische Staatsangehörige mit dem Status eines im Ausland lebenden Landsmanns."
+  - q: "Wie funktioniert der Weg nach Artikel 60?"
+    a: "Nach Artikel 60 kann das Innenministerium einer ausländischen Person, die nicht ausgewiesen werden kann, ein Recht auf vorübergehenden Aufenthalt gewähren, nachgewiesen durch einen vorläufigen Identitätsausweis, für ein Jahr und jährlich verlängerbar. Fünf Jahre nach Ausstellung dieses Ausweises kann die Person bei der Agentur für die Entwicklung staatlicher Dienstleistungen eine besondere Aufenthaltserlaubnis beantragen, die für ein Jahr erteilt wird und auf Ersuchen des Innenministeriums jährlich verlängert werden kann."
+  - q: "Wie schnell wird sie erteilt?"
+    a: "Die Erlaubnis wird in der Regel innerhalb von etwa zehn Tagen nach Antragstellung erteilt, was dem Schutz- und Ermessenscharakter dieser Kategorie entspricht."
+  - q: "Fällt eine Dienstleistungsgebühr an?"
+    a: "In den meisten Fällen fällt keine Dienstleistungsgebühr an. Ausgenommen sind Fälle nach Artikel 60, für die die Standardgebühren gelten – 300 GEL für eine Entscheidung innerhalb von 30 Tagen, 450 GEL für 20 Tage und 600 GEL für 10 Tage – zuzüglich einer gesonderten Gebühr für die Aufenthaltskarte."
+  - q: "Welche Unterlagen brauche ich?"
+    a: "Die Unterlagen hängen davon ab, welche Fallgruppe vorliegt. Üblich sind ein Antrag, eine Kopie des Reisepasses, ein Nachweis des rechtmäßigen Aufenthalts und ein Farbfoto 3x4. Bei von der Regierung initiierten Fällen kommt das schriftliche Ersuchen des Regierungsmitglieds hinzu; Fälle von Menschenhandel beruhen auf dem Antrag einer Unterstützungseinrichtung oder Verfahrensbehörde; bei Fällen nach Artikel 60 kommen der vorläufige Identitätsausweis, eine Bescheinigung über fünf Jahre rechtmäßigen Aufenthalt und ein Gebührenbeleg hinzu; bei Landsleuten ein Dokument, das den Status als Landsmann bestätigt."
 tags:
   - RP
 ---
-Der **Sonderaufenthaltstitel** ist eine eigenständige Aufenthaltskategorie, die nur unter **bestimmten, im georgischen Recht definierten Umständen** verfügbar ist. Je nach Rechtsgrundlage kann er im **Interesse des Staates**, zum **Schutz von Opfern des Menschenhandels**, über den gesetzlichen Weg nach **Artikel 60** des Gesetzes über den Rechtsstatus von Ausländern und Staatenlosen oder für im Ausland lebende **ausländische Landsleute** gewährt werden.
+Die **besondere Aufenthaltserlaubnis** ist eine eigenständige Aufenthaltskategorie, die nur in **bestimmten, in der georgischen Gesetzgebung festgelegten Situationen** zur Verfügung steht. Je nach Rechtsgrundlage kann sie im **Interesse des Staates**, zum **Schutz von Opfern des Menschenhandels**, auf dem gesetzlichen Weg nach **Artikel 60** des Gesetzes über die Rechtsstellung von Ausländern und Staatenlosen oder an **ausländische Landsleute**, die im Ausland leben, erteilt werden.
 
-Einen Überblick über alle Aufenthaltskategorien finden Sie im **[Leitfaden zu Aufenthaltstiteln](/en/guide-to-residence-permits)**.
+Einen Überblick über alle Aufenthaltskategorien bietet der **[Leitfaden zu Aufenthaltserlaubnissen](/de/guide-to-residence-permits)**.
 
-## Wer ist berechtigt
+## Wer berechtigt ist
 
-Ein Sonderaufenthaltstitel kann in vier verschiedenen Fällen gewährt werden.
+Eine besondere Aufenthaltserlaubnis kann in vier unterschiedlichen Fällen erteilt werden.
 
 **A. Auf Initiative eines Mitglieds der Regierung Georgiens.** 
-Ein Aufenthaltstitel kann einem Ausländer **auf schriftliche Initiative eines Mitglieds der Regierung Georgiens** erteilt werden.
+Eine Aufenthaltserlaubnis kann einer ausländischen Person **auf schriftliche Initiative eines Mitglieds der Regierung Georgiens** erteilt werden.
 
-**B. Opfer des Menschenhandels.** 
-Ein Aufenthaltstitel kann einem **Opfer oder Geschädigten der Straftat des Menschenhandels** erteilt werden, auf der Grundlage eines **Antrags der Einrichtung, die Dienstleistungen für Opfer des Menschenhandels erbringt, oder der zuständigen Verfahrensbehörde**.
+**B. Opfer von Menschenhandel.** 
+Eine Aufenthaltserlaubnis kann einem **Opfer oder Geschädigten der Straftat des Menschenhandels** erteilt werden, und zwar auf Grundlage eines **Antrags der Einrichtung, die Dienstleistungen für Opfer von Menschenhandel erbringt, oder der zuständigen Verfahrensbehörde**.
 
-**C. Personen im Sinne von Artikel 60 des Gesetzes über den Rechtsstatus von Ausländern und Staatenlosen**
-Ein Ausländer kann einen Sonderaufenthaltstitel erhalten, wenn er zuvor das **Recht auf vorübergehenden Aufenthalt in Georgien nach Artikel 60 des Gesetzes über den Rechtsstatus von Ausländern und Staatenlosen** besaß. Nach Artikel 60:
-- Das **Innenministerium** kann einem Ausländer das **Recht auf vorübergehenden Aufenthalt in Georgien** gewähren, wenn der Ausländer aufgrund bestimmter rechtlicher oder tatsächlicher Umstände **nicht aus Georgien ausgewiesen werden kann**, darunter:
-    - die Ausweisung ist aufgrund gesetzlich vorgesehener rechtlicher Beschränkungen unmöglich;
-    - die mit der Ausweisung verbundenen Umstände haben sich nicht geändert;
-    - der Ausländer **kann nicht identifiziert werden**;
-    - **kein Staat erklärt sich bereit, den Ausländer aufzunehmen**;
-    - sonstige gesetzlich definierte Umstände.
-- In solchen Fällen wird dem Ausländer eine **vorübergehende Identitätskarte** ausgestellt, die das Recht auf vorübergehenden Aufenthalt bestätigt.
-- Das **Recht auf vorübergehenden Aufenthalt wird für 1 Jahr gewährt** und kann **um weitere Zeiträume von jeweils einem Jahr verlängert werden**.
-- Während dieses Zeitraums prüft das Innenministerium regelmäßig, ob die die Ausweisung verhindernden Umstände weiterhin bestehen.
-- Nach **5 Jahren ab der Ausstellung der vorübergehenden Identitätskarte** kann der Ausländer **bei der Agentur für die Entwicklung öffentlicher Dienstleistungen einen Sonderaufenthaltstitel beantragen**.
-- Ein **auf dieser Grundlage erteilter Sonderaufenthaltstitel wird für 1 Jahr gewährt** und kann **auf Antrag des Innenministeriums jährlich verlängert werden**.
+**C. Personen nach Artikel 60 des Gesetzes über die Rechtsstellung von Ausländern und Staatenlosen**
+Eine ausländische Person kann eine besondere Aufenthaltserlaubnis erhalten, wenn sie zuvor ein **Recht auf vorübergehenden Aufenthalt in Georgien nach Artikel 60 des Gesetzes über die Rechtsstellung von Ausländern und Staatenlosen** besaß. Nach Artikel 60 gilt:
+- Das **Innenministerium** kann einer ausländischen Person ein **Recht auf vorübergehenden Aufenthalt in Georgien** gewähren, wenn sie **aufgrund bestimmter rechtlicher oder tatsächlicher Umstände nicht aus Georgien ausgewiesen werden kann**, unter anderem wenn:
+    - die Ausweisung aufgrund gesetzlich vorgesehener rechtlicher Beschränkungen unmöglich ist;
+    - sich die mit der Ausweisung zusammenhängenden Umstände nicht geändert haben;
+    - die ausländische Person **nicht identifiziert werden kann**;
+    - **kein Staat bereit ist, die ausländische Person aufzunehmen**;
+    - sonstige gesetzlich festgelegte Umstände vorliegen.
+- In solchen Fällen erhält die ausländische Person einen **vorläufigen Identitätsausweis**, der das Recht auf vorübergehenden Aufenthalt bestätigt.
+- Das **Recht auf vorübergehenden Aufenthalt wird für 1 Jahr gewährt** und kann **um jeweils ein weiteres Jahr verlängert** werden.
+- Während dieses Zeitraums prüft das Innenministerium regelmäßig, ob die Umstände, die der Ausweisung entgegenstehen, weiterhin bestehen.
+- **5 Jahre nach Ausstellung des vorläufigen Identitätsausweises** **kann die ausländische Person bei der Agentur für die Entwicklung staatlicher Dienstleistungen eine besondere Aufenthaltserlaubnis beantragen**.
+- Eine **auf dieser Grundlage erteilte besondere Aufenthaltserlaubnis gilt für 1 Jahr** und kann **auf Ersuchen des Innenministeriums jährlich verlängert** werden.
 
 **D. Personen mit dem Status eines im Ausland lebenden Landsmanns.** 
-Ein **Staatsangehöriger eines anderen Staates, der den Status eines im Ausland lebenden Landsmanns besitzt**, kann einen Sonderaufenthaltstitel beantragen.
+Ein **Staatsangehöriger eines anderen Staates, der den Status eines im Ausland lebenden Landsmanns besitzt**, kann eine besondere Aufenthaltserlaubnis beantragen.
 
-## Dauer und Gültigkeit
+## Geltungsdauer und Gültigkeit
 
-Die Dauer eines **Sonderaufenthaltstitels** hängt von der Rechtsgrundlage ab, auf der er gewährt wird.
+Die Geltungsdauer einer **besonderen Aufenthaltserlaubnis** hängt von der Rechtsgrundlage ab, auf der sie erteilt wird.
 
-Für Personen, die unter **Artikel 60** des Gesetzes über den Rechtsstatus von Ausländern und Staatenlosen fallen (Personen, die nicht aus Georgien abgeschoben werden können), wird der Titel **für ein Jahr ausgestellt**. Er kann auf Antrag der bevollmächtigten Stelle des Innenministeriums **um weitere Zeiträume von jeweils einem Jahr verlängert werden**, sofern die gesetzlichen Voraussetzungen weiterhin erfüllt sind. Das zugrunde liegende **Recht auf vorübergehenden Aufenthalt** nach Artikel 60 wird ebenfalls **jeweils für ein Jahr** gewährt und regelmäßig vom Innenministerium überprüft.
+Für Personen nach **Artikel 60** des Gesetzes über die Rechtsstellung von Ausländern und Staatenlosen (Personen, die nicht aus Georgien abgeschoben werden können) wird die Erlaubnis **für ein Jahr erteilt**. Sie kann auf Antrag der zuständigen Stelle des Innenministeriums **um jeweils ein weiteres Jahr verlängert** werden, sofern die gesetzlichen Voraussetzungen weiterhin erfüllt sind. Das zugrunde liegende **Recht auf vorübergehenden Aufenthalt** nach Artikel 60 wird ebenfalls **jeweils für ein Jahr** gewährt und vom Innenministerium regelmäßig überprüft.
 
-Für Sonderaufenthaltstitel, die **auf Initiative eines Regierungsmitglieds, an Opfer des Menschenhandels oder an im Ausland lebende ausländische Landsleute** gewährt werden, schreibt das Gesetz keine feste Gültigkeitsdauer vor. Der Titel wird gemäß den anwendbaren gesetzlichen Bestimmungen und den Umständen des Einzelfalls ausgestellt.
+Für besondere Aufenthaltserlaubnisse, die **auf Initiative eines Regierungsmitglieds, an Opfer von Menschenhandel oder an im Ausland lebende ausländische Landsleute** erteilt werden, schreibt die Gesetzgebung keine feste Geltungsdauer vor. Die Erlaubnis wird nach den geltenden Rechtsvorschriften und den Umständen des Einzelfalls erteilt.
 
-## Antragstellung
+## Antrag
 
-Anträge werden bei der **Agentur für die Entwicklung öffentlicher Dienstleistungen Georgiens** eingereicht. Der Dokumentensatz hängt davon ab, welche Situation zutrifft.
+Anträge werden bei der **Agentur für die Entwicklung staatlicher Dienstleistungen Georgiens (Public Service Development Agency)** eingereicht. Welche Unterlagen erforderlich sind, hängt von der jeweiligen Fallgruppe ab.
 
-**Auf Initiative eines Regierungsmitglieds erteilter Aufenthaltstitel:**
+**Aufenthaltserlaubnis auf Initiative eines Regierungsmitglieds:**
 
 - der Antrag;
-- eine Kopie des Passes des Ausländers (Reisedokument);
+- eine Kopie des Reisepasses (Reisedokuments) der ausländischen Person;
 - das schriftliche Ersuchen eines Mitglieds der Regierung Georgiens;
-- ein Dokument zum Nachweis des rechtmäßigen Aufenthalts in Georgien;
-- ein Farbfoto, 3x4 cm, in elektronischem Format.
+- ein Dokument, das den rechtmäßigen Aufenthalt in Georgien bestätigt;
+- ein Farbfoto 3x4 cm in elektronischer Form.
 
-**Opfer des Menschenhandels:**
+**Opfer von Menschenhandel:**
 
-- ein Antrag, der von der Einrichtung, die Dienstleistungen für Opfer des Menschenhandels erbringt, oder von der zuständigen Verfahrensbehörde eingereicht wird.
+- ein Antrag der Einrichtung, die Dienstleistungen für Opfer von Menschenhandel erbringt, oder der zuständigen Verfahrensbehörde.
 
-**Personen im Sinne von Artikel 60 des Gesetzes über den Rechtsstatus von Ausländern und Staatenlosen:**
+**Personen nach Artikel 60 des Gesetzes über die Rechtsstellung von Ausländern und Staatenlosen:**
 
 - der Antrag;
-- eine Kopie des Passes des Ausländers (falls verfügbar);
-- eine Kopie einer gültigen vorübergehenden Identitätskarte;
-- eine Bescheinigung der zuständigen Behörde des Innenministeriums über den rechtmäßigen vorübergehenden Aufenthalt in Georgien während der fünf Jahre vor der Antragstellung;
-- ein Farbfoto, 3x4 cm, in elektronischem Format;
-- der Beleg über die Zahlung der Bearbeitungsgebühr.
+- eine Kopie des Reisepasses der ausländischen Person (falls vorhanden);
+- eine Kopie eines gültigen vorläufigen Identitätsausweises;
+- eine Bescheinigung der zuständigen Stelle des Innenministeriums, die den rechtmäßigen vorübergehenden Aufenthalt in Georgien während der fünf Jahre vor der Antragstellung bestätigt;
+- ein Farbfoto 3x4 cm in elektronischer Form;
+- der Beleg über die Zahlung der Dienstleistungsgebühr.
 
 **Ausländische Staatsangehörige mit dem Status eines im Ausland lebenden Landsmanns:**
 
 - der Antrag;
-- eine Kopie des Passes des Ausländers;
-- ein Dokument zum Nachweis des rechtmäßigen Aufenthalts in Georgien;
-- ein Dokument zum Nachweis des Status eines im Ausland lebenden Landsmanns;
-- ein Farbfoto, 3x4 cm, in elektronischem Format.
+- eine Kopie des Reisepasses der ausländischen Person;
+- ein Dokument, das den rechtmäßigen Aufenthalt in Georgien bestätigt;
+- ein Dokument, das den Status eines im Ausland lebenden Landsmanns bestätigt;
+- ein Farbfoto 3x4 cm in elektronischer Form.
 
-**Verlängerung eines Sonderaufenthaltstitels (Fälle nach Artikel 60):**
+**Verlängerung einer besonderen Aufenthaltserlaubnis (Fälle nach Artikel 60):**
 
 - der Antrag;
-- eine Kopie des Passes des Ausländers (falls verfügbar);
-- eine Kopie einer gültigen vorübergehenden Identitätskarte;
-- ein Ersuchen der zuständigen Behörde des Innenministeriums bezüglich der Verlängerung des Titels;
-- ein Farbfoto, 3x4 cm, in elektronischem Format;
-- der Beleg über die Zahlung der Bearbeitungsgebühr.
+- eine Kopie des Reisepasses der ausländischen Person (falls vorhanden);
+- eine Kopie eines gültigen vorläufigen Identitätsausweises;
+- ein Ersuchen der zuständigen Stelle des Innenministeriums um Verlängerung der Erlaubnis;
+- ein Farbfoto 3x4 cm in elektronischer Form;
+- der Beleg über die Zahlung der Dienstleistungsgebühr.
 
 ## Bearbeitungszeit und Gebühren
 
-Ein **Sonderaufenthaltstitel** wird in der Regel **innerhalb von 10 Kalendertagen** nach Einreichung des Antrags **ausgestellt**. In **den meisten Fällen** ist **keine staatliche Bearbeitungsgebühr zu entrichten**.
+Eine **besondere Aufenthaltserlaubnis** wird in der Regel **innerhalb von 10 Kalendertagen** nach Antragstellung **erteilt**. In **den meisten Fällen** ist **keine staatliche Dienstleistungsgebühr zu zahlen**.
 
-Die Ausnahme bilden **Fälle nach Artikel 60 des Gesetzes über den Rechtsstatus von Ausländern und Staatenlosen** (Personen, die nicht aus Georgien abgeschoben werden können). Für diese Anträge gilt die Standardgebührenstaffel für Aufenthaltstitel:
+Ausgenommen sind **Fälle nach Artikel 60 des Gesetzes über die Rechtsstellung von Ausländern und Staatenlosen** (Personen, die nicht aus Georgien abgeschoben werden können). Für diese Anträge gilt die Standardgebührenordnung für Aufenthaltserlaubnisse:
 
 | Bearbeitungszeit | Staatliche Gebühr |
 | --- | --- |
@@ -122,24 +123,24 @@ Die Ausnahme bilden **Fälle nach Artikel 60 des Gesetzes über den Rechtsstatus
 | 20 Kalendertage | 450 GEL |
 | 10 Kalendertage | 600 GEL |
 
-## Georgische Identitätskarte (Aufenthaltskarte)
+## Georgische ID-Karte (Aufenthaltskarte)
 
-Nach Erhalt des Sonderaufenthaltstitels muss ein ausländischer Staatsangehöriger innerhalb eines Monats eine **georgische Aufenthaltskarte (Identitätskarte)** beantragen. Anträge können über die Halle der öffentlichen Dienstleistungen oder eine Gebietsstelle der Agentur für die Entwicklung öffentlicher Dienstleistungen eingereicht werden.
+Nach Erhalt der besonderen Aufenthaltserlaubnis muss eine ausländische Person innerhalb eines Monats eine **georgische Aufenthaltskarte (ID-Karte)** beantragen. Anträge können im Haus der Justiz (Public Service Hall) oder in einer territorialen Dienststelle der Agentur für die Entwicklung staatlicher Dienstleistungen gestellt werden.
 
 Die Gebühr hängt von der Bearbeitungszeit ab:
 
-| Ausstellungszeit | Gebühr |
+| Ausstellungsdauer | Gebühr |
 | --- | --- |
-| 10 Werktage | 60 GEL |
-| 5 Werktage | 80 GEL |
-| 3 Werktage | 100 GEL |
-| 2 Werktage | 120 GEL |
+| 10 Arbeitstage | 60 GEL |
+| 5 Arbeitstage | 80 GEL |
+| 3 Arbeitstage | 100 GEL |
+| 2 Arbeitstage | 120 GEL |
 | Am selben Tag | 150 GEL |
 
-## Worin er sich von den gewöhnlichen Titeln unterscheidet
+## Der Unterschied zu den gewöhnlichen Erlaubnissen
 
-Anders als die Aufenthaltstitel für **[Arbeit](/en/work-residence-permit-georgia)**, **[Investition](/en/investment-residence-permit-georgia)** oder **[Familienzusammenführung](/en/family-reunification-residence-permit-georgia)** wird ein **Sonderaufenthaltstitel** in der Regel **nicht über einen gewöhnlichen Einwanderungsantrag auf der Grundlage von Beschäftigung, Investition oder familiären Bindungen erlangt**. Stattdessen ist er nur in bestimmten, gesetzlich definierten Situationen verfügbar, darunter eine **schriftliche Initiative eines Mitglieds der Regierung Georgiens**, der **Schutz von Opfern des Menschenhandels**, das **gesetzliche Verfahren für Personen, die unter Artikel 60 des Gesetzes über den Rechtsstatus von Ausländern und Staatenlosen fallen**, sowie **im Ausland lebende ausländische Landsleute**.
+Anders als die Aufenthaltserlaubnisse **[zu Arbeitszwecken](/de/work-residence-permit-georgia)**, **[für Investoren](/de/investment-residence-permit-georgia)** oder **[zur Familienzusammenführung](/de/family-reunification-residence-permit-georgia)** wird eine **besondere Aufenthaltserlaubnis** in der Regel **nicht über einen gewöhnlichen aufenthaltsrechtlichen Antrag auf Grundlage von Beschäftigung, Investition oder familiären Bindungen erlangt**. Sie steht vielmehr nur in bestimmten, gesetzlich festgelegten Situationen zur Verfügung, darunter **die schriftliche Initiative eines Mitglieds der Regierung Georgiens**, **der Schutz von Opfern des Menschenhandels**, **das gesetzliche Verfahren für Personen nach Artikel 60 des Gesetzes über die Rechtsstellung von Ausländern und Staatenlosen** sowie **im Ausland lebende ausländische Landsleute**.
 
-Wenn Sie glauben, dass Sie unter eine dieser Kategorien fallen könnten, sollten Sie sich an die **Agentur für die Entwicklung öffentlicher Dienstleistungen (PSDA)** oder die für das jeweilige Verfahren zuständige Behörde wenden.
+Wenn Sie glauben, unter eine dieser Kategorien zu fallen, wenden Sie sich an die **Agentur für die Entwicklung staatlicher Dienstleistungen (PSDA)** oder an die für das jeweilige Verfahren zuständige Behörde.
 
-Menschenhandel ist ein sensibles Thema. Wenn Sie oder jemand, den Sie kennen, möglicherweise Opfer von Menschenhandel sind, wenden Sie sich an die zuständigen Behörden oder eine Organisation, die Opfern Hilfe leistet. Dieser Leitfaden bietet **ausschließlich allgemeine Informationen** und **stellt keine Rechtsberatung dar**. Anforderungen, Verfahren und staatliche Gebühren für Aufenthaltstitel können sich im Laufe der Zeit ändern.
+Menschenhandel ist ein sensibles Thema. Wenn Sie oder jemand, den Sie kennen, möglicherweise Opfer von Menschenhandel sind, wenden Sie sich an die zuständigen Behörden oder an eine Organisation, die Opfern Unterstützung leistet. Dieser Leitfaden bietet **nur allgemeine Informationen** und **stellt keine Rechtsberatung dar**. Voraussetzungen, Verfahren und staatliche Gebühren für Aufenthaltserlaubnisse können sich mit der Zeit ändern.
