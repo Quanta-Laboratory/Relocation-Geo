@@ -1,163 +1,129 @@
 ---
 title: "Einzelunternehmer in Georgien aus der Ferne registrieren (2026)"
 category: "work"
+parent: run-a-business-in-georgia
 lang: "de"
-notice: 'Selbständige Ausländer: <strong>Verordnung Nr. 321 vom 9. Juli 2026</strong> hat den Erwerb des <strong>Arbeitsrechts</strong> geändert — der Antrag ist nun <strong>persönlich</strong> zu stellen, ein <strong>obligatorisches Video-Interview</strong> ist zu absolvieren, und es gilt eine Umsatzprüfung. Dienstleistungen für gebietsfremde Kunden im Zusammenhang mit deren Tätigkeit außerhalb Georgiens bleiben ausgenommen, auch über einen Einzelunternehmer. <a href="/en/right-to-work-georgia">Mehr erfahren</a>.'
-summary: "Georgien erlaubt es Ausländern, einen Einzelunternehmer (Individual Entrepreneur, IE) zu registrieren, ohne einzureisen: Dazu wird eine notariell beglaubigte und mit Apostille versehene Vollmacht an einen Vertreter erteilt, der die Registrierung im Public Service Hall abschließt. Die Registrierung selbst dauert in der Regel 1–5 Werktage, sobald die Unterlagen in Georgien sind; der gesamte Vorgang einschließlich Kurierversand, Übersetzung und Beglaubigung dauert typischerweise 1–3 Wochen."
+notice: "Selbstständige Ausländer: Die <strong>Verordnung Nr. 321 vom 9. Juli 2026</strong> hat geändert, wie das <strong>Recht auf Arbeitstätigkeit</strong> erlangt wird — der Antrag muss jetzt <strong>persönlich</strong> gestellt und ein <strong>verpflichtendes Videointerview</strong> absolviert werden, außerdem gilt ein Umsatznachweis. Die Betreuung gebietsfremder Kunden im Zusammenhang mit deren Tätigkeit außerhalb Georgiens bleibt davon ausgenommen, auch über einen Einzelunternehmer (IE). <a href=\"/de/right-to-work-georgia\">Mehr erfahren</a>."
+summary: "Georgien ermöglicht es ausländischen Staatsangehörigen, einen Einzelunternehmer (IE) zu registrieren, ohne ins Land zu reisen: Sie erteilen einem Vertreter eine notariell beglaubigte und mit Apostille versehene Vollmacht, und dieser schließt die Registrierung im Haus der Justiz (Public Service Hall) ab. Die Registrierung selbst dauert in der Regel 1–5 Arbeitstage, sobald die Unterlagen in Georgien sind; der gesamte Vorgang einschließlich Kurierversand, Übersetzung und notarieller Beglaubigung dauert typischerweise 1–3 Wochen."
 reviewed: 2026-08-31
 checked: 2026-12-11
-order: 1
 sources:
-  - name: "National Agency of Public Registry — official fee schedule for business registration"
+  - name: "Nationale Agentur des Öffentlichen Registers — offizielle Gebührenordnung für die Unternehmensregistrierung"
     url: "https://www.napr.gov.ge/en/page/fees-and-terms/business-registration-fee"
-  - name: "Regierungsverordnung Nr. 321 vom 9. Juli 2026 — Verfahren zum Arbeitsrecht (georgisches Original)"
+  - name: "Regierungsverordnung Nr. 321 vom 9. Juli 2026 — Verfahren für das Recht auf Arbeitstätigkeit (georgisches Original)"
     url: "https://matsne.gov.ge/ka/document/view/6940189"
-  - name: "Public Service Hall (Haus der Justiz)"
+  - name: "Haus der Justiz (Public Service Hall)"
     url: "https://psh.gov.ge/"
-  - name: "Nationale Agentur des öffentlichen Registers"
+  - name: "Nationale Agentur des Öffentlichen Registers"
     url: "https://napr.gov.ge/"
-  - name: "Steuerbehörde Georgiens (Revenue Service)"
+  - name: "Finanzverwaltung Georgiens (Revenue Service)"
     url: "https://www.rs.ge/"
-  - name: "Steuergesetzbuch Georgiens (Gesetzblatt)"
+  - name: "Steuergesetzbuch Georgiens (Gesetzesanzeiger)"
     url: "https://matsne.gov.ge/en/document/view/1043717"
-  - name: "Gesetz Georgiens über Unternehmer (Gesetzblatt)"
+  - name: "Gesetz Georgiens über Unternehmer (Gesetzesanzeiger)"
     url: "https://matsne.gov.ge/en/document/view/5142530"
-  - name: "Gesetzblatt Georgiens (Matsne)"
+  - name: "Gesetzesanzeiger Georgiens (Matsne)"
     url: "https://www.matsne.gov.ge/en"
 faq:
   - q: "Muss ich nach Georgien reisen, um einen Einzelunternehmer zu registrieren?"
-    a: "Nein. Ein IE kann aus der Ferne registriert werden, indem Sie einem Vertreter in Georgien eine Vollmacht erteilen, der die Unterlagen beim Public Service Hall einreicht und die Registrierung in Ihrem Namen abschließt."
-  - q: "Welche Dokumente müssen notariell beglaubigt und apostilliert werden?"
-    a: "Die Vollmacht und eine Kopie der Hauptseite Ihres Reisepasses werden in Ihrem Wohnsitzland notariell beglaubigt. In vielen Ländern müssen sie zusätzlich apostilliert oder legalisiert werden, bevor sie nach Georgien gesendet werden. In Georgien werden die Unterlagen ins Georgische übersetzt und die Übersetzung notariell beglaubigt."
+    a: "Nein. Ein Einzelunternehmer kann aus der Ferne registriert werden, indem Sie einem Vertreter in Georgien eine Vollmacht erteilen. Dieser reicht die Unterlagen im Haus der Justiz ein und schließt die Registrierung in Ihrem Namen ab."
+  - q: "Welche Unterlagen müssen notariell beglaubigt und mit Apostille versehen werden?"
+    a: "Die Vollmacht und eine Kopie der Hauptseite Ihres Reisepasses werden in Ihrem Wohnsitzland notariell beglaubigt. In vielen Ländern müssen sie außerdem mit einer Apostille versehen oder legalisiert werden, bevor sie nach Georgien geschickt werden. In Georgien werden die Unterlagen dann ins Georgische übersetzt, und die Übersetzung wird notariell beglaubigt."
   - q: "Wie lange dauert die Registrierung aus der Ferne?"
-    a: "Die Registrierung im öffentlichen Register dauert nach Eingang der Unterlagen in Georgien in der Regel 1–5 Werktage. Einschließlich Kurierversand der Originale, Übersetzung und Beglaubigung dauert der gesamte Vorgang typischerweise 1–3 Wochen."
+    a: "Die Registrierung beim Öffentlichen Register dauert in der Regel 1–5 Arbeitstage nach Eingang der Unterlagen in Georgien. Einschließlich Kurierversand der Originale, Übersetzung und notarieller Beglaubigung dauert der gesamte Vorgang typischerweise 1–3 Wochen."
   - q: "Was kostet das?"
-    a: "Die Registrierung ist nicht kostenlos. Die staatliche Gebühr des öffentlichen Registers beträgt 26 GEL für die Registrierung innerhalb eines Werktags oder 75 GEL am Tag der Einreichung. Ein englischsprachiger Auszug — den Banken und ausländische Geschäftspartner verlangen — kostet 26 GEL zusätzlich. Mit Auszug und den üblichen Schaltergebühren zahlen Menschen üblicherweise rund 60 GEL zum nächsten Werktag und rund 110 GEL am selben Tag. Gesondert anfallen: notarielle Beglaubigung und Apostille in Ihrem Land, internationaler Kurierversand sowie Übersetzung und Beglaubigung in Georgien. Prüfen Sie die aktuellen Zahlen im Gebührenverzeichnis des öffentlichen Registers."
-  - q: "Kann ich den Einzelunternehmer nach der Registrierung aus dem Ausland führen?"
-    a: "Nur teilweise — und daran scheitern viele. Ein Vertreter mit Vollmacht kann die Registrierung abschließen, aber der laufende Betrieb erfordert eine georgische Mobilfunknummer: Behörden und Finanzdienstleister authentifizieren Sie mit einem Einmalcode per SMS an eine lokale Nummer. Davon hängen ab: das Portal der Steuerbehörde (rs.ge) — wo Sie das Steuerkonto aktivieren, den Small-Business-Status beantragen und die monatliche Erklärung einreichen, die auch in Monaten ohne Einnahmen fällig ist —, die E-Services des Public Service Hall und Ihr Geschäftskonto. Besorgen Sie sich eine lokale SIM oder eSIM, bevor Sie das Steuerkonto aktivieren oder ein Konto eröffnen."
-  - q: "Kann ich den Small-Business-Status aus der Ferne beantragen?"
-    a: "Ja. Nach der Registrierung des IE kann der Antrag auf Small-Business-Status über die Steuerbehörde Georgiens gestellt werden. Wird er gewährt, gilt ein Steuersatz von 1 % auf den Umsatz bis 500.000 GEL pro Jahr, nach Maßgabe des Steuergesetzbuchs."
+    a: "Die Registrierung ist nicht kostenlos. Die staatliche Gebühr des Öffentlichen Registers beträgt 26 GEL für eine Registrierung innerhalb eines Arbeitstages oder 75 GEL für eine Registrierung am Tag der Antragstellung. Ein englischsprachiger Auszug — den Banken und ausländische Geschäftspartner verlangen werden — kostet zusätzlich 26 GEL. Mit dem Auszug und den üblichen Schaltergebühren zahlt man meist rund 60 GEL für die Registrierung zum nächsten Arbeitstag und rund 110 GEL für die Registrierung am selben Tag. Gesondert fallen Kosten für notarielle Beglaubigung und Apostille in Ihrem Land, den internationalen Kurierversand sowie Übersetzung und notarielle Beglaubigung in Georgien an. Prüfen Sie die aktuellen Beträge vor der Antragstellung in der Gebührenordnung des Öffentlichen Registers."
+  - q: "Kann ich den Einzelunternehmer nach der Registrierung vom Ausland aus führen?"
+    a: "Nur teilweise — und genau daran scheitern viele. Ein bevollmächtigter Vertreter kann die Registrierung abschließen, für die anschließende Geschäftsführung brauchen Sie jedoch eine georgische Mobilfunknummer: Behörden und Finanzdienstleister authentifizieren Sie mit einem Einmalcode, der per SMS an eine lokale Nummer gesendet wird. Davon hängt der Zugang zum Portal der Finanzverwaltung (rs.ge) ab — wo Sie das Steuerkonto aktivieren, den Kleinunternehmerstatus beantragen und die monatliche Erklärung einreichen, die auch in Monaten ohne Einnahmen fällig ist —, ebenso zu den elektronischen Diensten des Hauses der Justiz und zu Ihrem Geschäftskonto. Besorgen Sie sich eine lokale SIM- oder eSIM-Karte, bevor Sie versuchen, das Steuerkonto zu aktivieren oder das Bankkonto zu eröffnen."
+  - q: "Kann ich den Kleinunternehmerstatus aus der Ferne beantragen?"
+    a: "Ja. Nach der Registrierung des Einzelunternehmers kann der Antrag auf den Kleinunternehmerstatus über die Finanzverwaltung Georgiens gestellt werden. Wird er gewährt, gilt unter den Voraussetzungen des Steuergesetzbuchs eine 1 % Steuer auf den Umsatz bis zu 500.000 GEL pro Jahr."
   - q: "Brauche ich als ausländischer Unternehmer eine Arbeitserlaubnis?"
-    a: "In der Regel ja. Seit dem 1. März 2026 erfordert unternehmerische Tätigkeit in Georgien das Arbeitsrecht, sofern keine Ausnahme greift. Verordnung Nr. 321 vom 9. Juli 2026 hat den Weg für Selbständige verschärft: Der Antrag ist persönlich zu stellen, nicht über einen Vertreter; ein obligatorisches Video-Interview mit der Agentur auf Georgisch oder Englisch ist zu absolvieren, mit dem Originalpass in der Hand; und ein Jahresumsatz von mindestens 50.000 GEL je Antragsteller ist nachzuweisen — wobei ein neu registrierter IE in den ersten drei Monaten von der Umsatzbescheinigung befreit ist. Dienstleistungen für gebietsfremde Kunden im Zusammenhang mit deren Tätigkeit außerhalb Georgiens bleiben ausgenommen, auch über einen Einzelunternehmer. Siehe den Leitfaden zum Arbeitsrecht."
+    a: "In der Regel ja. Seit dem 1. März 2026 setzt eine unternehmerische Tätigkeit in Georgien das Recht auf Arbeitstätigkeit voraus, sofern keine Ausnahme greift. Die Verordnung Nr. 321 vom 9. Juli 2026 hat den Weg für Selbstständige verschärft: Der Antrag muss persönlich statt über einen Vertreter gestellt werden, Sie müssen ein verpflichtendes Videointerview mit der Agentur auf Georgisch oder Englisch absolvieren und dabei Ihren Originalreisepass vorzeigen, und Sie müssen einen Jahresumsatz von mindestens 50.000 GEL pro Antragsteller nachweisen — ein neu registrierter Einzelunternehmer ist allerdings in den ersten drei Monaten von der Vorlage der Umsatzbescheinigung befreit. Die Betreuung gebietsfremder Kunden im Zusammenhang mit deren Tätigkeit außerhalb Georgiens bleibt davon ausgenommen, auch über einen Einzelunternehmer. Siehe den Leitfaden zum Recht auf Arbeitstätigkeit in Georgien."
+order: 1
 ---
 
-Georgien erlaubt es Ausländern, einen **Einzelunternehmer (Individual Entrepreneur, IE)** aus der Ferne über eine **Vollmacht** zu registrieren. Sie müssen also nicht einreisen, um als Einzelunternehmer tätig zu werden. Dieser Leitfaden beschreibt den Ablauf Schritt für Schritt und die erforderlichen Unterlagen.
+Georgien ermöglicht es ausländischen Staatsangehörigen, einen **Einzelunternehmer (IE)** per **Vollmacht** aus der Ferne zu registrieren. Sie müssen für die Registrierung also nicht nach Georgien reisen.
 
-Die Fernregistrierung nutzen vor allem Freiberufler, IT-Fachleute, Berater, Online-Unternehmer und andere Anbieter von Remote-Dienstleistungen. Siehe auch die Leitfäden zu [Geschäftstätigkeit in Georgien](/en/run-a-business-in-georgia) und [Unternehmensstatus](/en/business-statuses-georgia).
+Die Registrierung aus der Ferne nutzen vor allem Freelancer, IT-Fachleute, Berater, Online-Unternehmer und andere Anbieter von Fernleistungen. Siehe auch die Leitfäden zur [Unternehmensführung in Georgien](/de/run-a-business-in-georgia) und zu den [Unternehmensstatus in Georgien](/en/business-statuses-georgia).
 
-## So funktioniert die Fernregistrierung
+Sie sind nicht sicher, ob ein Einzelunternehmer die richtige Rechtsform ist? Vergleichen Sie ihn mit einer Gesellschaft unter **[Einzelunternehmer oder LLC](/de/run-a-business-in-georgia/)**. Wenn Sie in Georgien sind, können Sie sich auch [persönlich im Haus der Justiz registrieren](/de/register-individual-entrepreneur-in-person-georgia/).
 
-Die Registrierung übernimmt ein **Vertreter in Georgien** — etwa ein Anwalt oder ein Rechtsdienstleister — auf Grundlage einer Vollmacht. Der Vertreter reicht die Unterlagen bei der **Nationalen Agentur des öffentlichen Registers** im **Public Service Hall** ein und erhält den Registerauszug in Ihrem Namen.
+## So funktioniert die Registrierung aus der Ferne
 
-| Schritt | Handlung | Wo |
-| --- | --- | --- |
-| 1 | Vertreter in Georgien bestellen | — |
-| 2 | Vollmacht vorbereiten (Vorlage vom Vertreter) | Ihr Land |
-| 3 | Vollmacht und Passkopie notariell beglaubigen; ggf. apostillieren oder legalisieren | Ihr Land |
-| 4 | Georgische Telefonnummer oder eSIM für Behörden und Banken besorgen | — |
-| 5 | Originale per internationalem Kurier an den Vertreter senden | Ihr Land → Tiflis |
-| 6 | Unterlagen ins Georgische übersetzen und Übersetzung beglaubigen lassen | Georgien |
-| 7 | Unterlagen einreichen und IE registrieren | Public Service Hall |
-| 8 | Offiziellen Registerauszug erhalten (Georgisch und Englisch) | Public Service Hall |
+Die Registrierung aus der Ferne erfolgt über einen **Vertreter in Georgien**, der auf Grundlage einer Vollmacht handelt. Der Vertreter reicht die Unterlagen bei der **Nationalen Agentur des Öffentlichen Registers** im **Haus der Justiz (Public Service Hall)** ein und schließt das Registrierungsverfahren in Ihrem Namen ab.
 
-## Die Vollmacht
+| Schritt | Vorgang                                                                                                             | Wo                         |
+| ------- | ------------------------------------------------------------------------------------------------------------------- | -------------------------- |
+| 1       | Einen Vertreter in Georgien bestimmen                                                                               | —                          |
+| 2       | Die Vollmacht vorbereiten und unterzeichnen                                                                         | Ihr Land                   |
+| 3       | Die Vollmacht und eine Kopie Ihres Reisepasses notariell beglaubigen lassen; falls erforderlich eine **Apostille oder Legalisation** einholen | Ihr Land |
+| 4       | Eine georgische Telefonnummer oder eSIM besorgen                                                                    | Mobilfunkanbieter in Georgien |
+| 5       | Die Originalunterlagen per internationalem Kurier an den Vertreter senden                                           | Ihr Land → Georgien        |
+| 6       | Die Unterlagen werden ins Georgische übersetzt, und die Übersetzung wird notariell beglaubigt                       | Georgien                   |
+| 7       | Der Registrierungsantrag wird **im Haus der Justiz eingereicht**.                                                    | Haus der Justiz            |
+| 8       | Den **Auszug über die Registrierung als Einzelunternehmer** erhalten (auf Georgisch und Englisch erhältlich)        | Haus der Justiz            |
 
-Die Vollmacht ermächtigt Ihren Vertreter:
+**Georgische Nummer**
+Georgische Behörden und Finanzdienstleister authentifizieren Sie per **SMS-Einmalcode, der an eine georgische Nummer gesendet wird**. In der Praxis ist eine lokale Nummer daher die Voraussetzung für den Zugang zu:
+
+- dem **Portal der Finanzverwaltung (rs.ge)** — dort aktivieren Sie Ihr Steuerkonto, beantragen den [Kleinunternehmerstatus](/en/small-business-status-georgia) und reichen die **monatliche Erklärung** ein, die auch in Monaten ohne Einnahmen fällig ist;
+- dem **Haus der Justiz** und den elektronischen Behördendiensten, die dasselbe Verifizierungsverfahren nutzen;
+- Ihrem **Geschäftskonto** — Banken senden Transaktionsbestätigungen und Anmeldecodes an eine lokale Nummer.
+
+Eine **eSIM** lässt sich oft ohne Besuch in einem Laden einrichten — der übliche Weg für alle, die sich noch im Ausland befinden. Die Möglichkeiten finden Sie im **[Leitfaden zu Mobilfunk und Internet](/en/mobile-and-internet-in-georgia)**.
+
+## Vollmacht
+
+Um einen Einzelunternehmer aus der Ferne zu registrieren, benötigt Ihr Vertreter in Georgien eine Vollmacht, die ihn ermächtigt, in Ihrem Namen zu handeln. Die Vollmacht kann den Vertreter ermächtigen:
 
 - den Einzelunternehmer zu registrieren;
-- Unterlagen in Ihrem Namen bei Behörden einzureichen;
-- Registerauszüge und zugehörige Dokumente entgegenzunehmen.
+- in Ihrem Namen Unterlagen zu unterzeichnen und bei Behörden einzureichen;
+- Registrierungsauszüge und andere Unterlagen im Zusammenhang mit der Registrierung entgegenzunehmen;
+- weitere Handlungen vorzunehmen, die zum Abschluss der Registrierung erforderlich sind.
 
-Die Vorlage stellt in der Regel der Vertreter. Sie unterzeichnen sie vor einem **Notar in Ihrem Land**, zusammen mit einer **notariell beglaubigten Kopie der Hauptseite Ihres Reisepasses**.
+Die Vollmacht wird in der Regel von dem Vertreter oder dem Rechtsdienstleister vorbereitet, der die Registrierung übernimmt. Sie muss vor einem **Notar** in Ihrem Land unterzeichnet werden.
 
 ## Apostille, Legalisation und Übersetzung
 
-Je nach Land müssen die beglaubigte Vollmacht und die Passkopie **apostilliert** (für Vertragsstaaten des Haager Apostille-Übereinkommens) oder anderweitig **legalisiert** werden, damit sie in Georgien anerkannt werden.
+Je nach Land müssen die notariell beglaubigte Vollmacht und die Passkopie mit einer **Apostille** versehen (für Vertragsstaaten des Haager Apostille-Übereinkommens) oder auf anderem Weg **legalisiert** werden, bevor sie in Georgien verwendet werden können.
 
-Sobald die Originale in Georgien eintreffen, veranlasst der Vertreter eine **offizielle Übersetzung ins Georgische** und die **notarielle Beglaubigung der Übersetzung**. Dieser beglaubigte Satz wird beim öffentlichen Register eingereicht.
+Sobald die Originale in Georgien eintreffen, veranlasst der Vertreter eine **amtliche Übersetzung ins Georgische** und die **notarielle Beglaubigung der Übersetzung**. Die ausländischen Originaldokumente werden dann zusammen mit ihren notariell beglaubigten georgischen Übersetzungen als Teil des Registrierungsantrags eingereicht.
 
-## Registrierung und Registerauszug
+## Registrierung und Registrierungsauszug
 
-Der Vertreter reicht die Unterlagen bei der **Nationalen Agentur des öffentlichen Registers** im **Public Service Hall** ein. Die Registrierung eines Einzelunternehmers dauert in der Regel **1–5 Werktage**.
+Der Vertreter reicht den Registrierungsantrag über das **Haus der Justiz** bei der **Nationalen Agentur des Öffentlichen Registers** ein. Die Registrierung wird innerhalb der gewählten **Standard- oder beschleunigten Bearbeitungsfrist** abgeschlossen.
 
-Nach der Registrierung erhalten Sie einen **offiziellen Registerauszug** auf **Georgisch und Englisch**, der die Registrierung und die Identifikationsnummer bestätigt.
-
-## Zeitrahmen
-
-| Phase | Übliche Dauer |
-| --- | --- |
-| Registrierung im öffentlichen Register (sobald die Unterlagen in Georgien sind) | 1–5 Werktage |
-| Gesamter Vorgang inkl. Kurierversand, Übersetzung und Beglaubigung | 1–3 Wochen |
-
-Die Gesamtdauer hängt vor allem davon ab, wie schnell die Originale per Kurier in Georgien eintreffen.
+Nach Abschluss der Registrierung stellt die **Nationale Agentur des Öffentlichen Registers** einen **Auszug über die Registrierung als Einzelunternehmer** aus, der die Registrierung und die Identifikationsnummer des Einzelunternehmers bestätigt. Der Auszug ist auf **Georgisch** und auf Wunsch auf **Englisch** erhältlich.
 
 ## Staatliche Gebühren und Kosten
 
-**Die Registrierung ist nicht kostenlos.** Das Gegenteil steht auf vielen Seiten — und stand auch hier, bis ein Leser uns korrigierte.
+| Leistung                                                          | Gebühr     |
+| ----------------------------------------------------------------- | ---------- |
+| Registrierung als Einzelunternehmer (nächster Arbeitstag)         | **26 GEL** |
+| Registrierung als Einzelunternehmer (am selben Tag)               | **75 GEL** |
+| Registrierungsauszug auf **Englisch** (optional)                  | **26 GEL** |
+| Beglaubigung von Unterschriften auf einem eingereichten Dokument  | 7 GEL      |
 
-Die **staatliche Gebühr** nach dem veröffentlichten Tarif der **Nationalen Agentur des öffentlichen Registers**:
+Zusätzlich zur staatlichen Gebühr und gesondert davon fallen an:
 
-| Leistung | Gebühr |
-| --- | --- |
-| Registrierung eines Einzelunternehmers — **1 Werktag** | **26 GEL** |
-| Registrierung **am Tag der Einreichung** | **75 GEL** |
-| **Englischsprachiger Auszug** — wird zusammen mit jeder Leistung erstellt | **+ 26 GEL** |
-| Beglaubigung von Unterschriften auf einem eingereichten Dokument | 7 GEL |
+- notarielle Beglaubigung und Apostille oder Legalisation in Ihrem Land;
+- internationaler Kurierversand der Originalunterlagen nach Georgien;
+- Übersetzung ins Georgische und notarielle Beglaubigung der Übersetzung in Georgien.
 
-**Am Schalter zahlen Sie mehr als die Tarifzahl.** Nahezu jeder ausländische Gründer braucht den **englischsprachigen Auszug** — genau ihn verlangen Banken und ausländische Geschäftspartner —, und das sind 26 GEL zusätzlich. Mit Auszug und den üblichen Schaltergebühren zahlen Menschen üblicherweise rund **60 GEL** für die Registrierung zum nächsten Werktag und **110 GEL** für die Registrierung am selben Tag. Betrachten Sie die Tabelle als gesetzliche Untergrenze und diese Summen als das, was tatsächlich Ihr Portemonnaie verlässt.
+Gebühren und Fristen werden von der Nationalen Agentur des Öffentlichen Registers festgelegt und regelmäßig angepasst. Prüfen Sie die aktuellen Beträge daher vor der Antragstellung beim **Haus der Justiz** oder bei der **Nationalen Agentur des Öffentlichen Registers**.
 
-Zusätzlich zur staatlichen Gebühr und davon getrennt:
+## Ihren Einzelunternehmer nutzen
 
-- notarielle Beglaubigung und Apostille bzw. Legalisation in Ihrem Land;
-- internationalen Kurierversand der Originale nach Georgien;
-- Übersetzung ins Georgische und Beglaubigung der Übersetzung in Georgien.
+Sobald der Einzelunternehmer registriert ist, erhalten Sie eine Identifikationsnummer und können [ein Geschäftskonto eröffnen](/en/banking-in-georgia), Rechnungen stellen, Verträge unterzeichnen, Zahlungen empfangen und Ihre unternehmerische Tätigkeit in Georgien ausüben — vorbehaltlich der jeweils geltenden einwanderungs- und arbeitsmigrationsrechtlichen Anforderungen.
 
-Gebühren und Fristen setzt die Nationale Agentur des öffentlichen Registers fest und aktualisiert sie regelmäßig; bestätigen Sie die aktuellen Angaben daher vor der Antragstellung beim **Public Service Hall** oder bei der **Nationalen Agentur des öffentlichen Registers**.
+Wenn Sie die Voraussetzungen des **Steuergesetzbuchs Georgiens** erfüllen, können Sie außerdem gesondert bei der **Finanzverwaltung Georgiens (Revenue Service)** den **Kleinunternehmerstatus (Small Business)** beantragen. Dieses Regime sieht unter den gesetzlichen Voraussetzungen eine **1 % Steuer auf den Umsatz bei einem Jahresumsatz von bis zu 500.000 GEL** vor. Weitere Einzelheiten finden Sie unter [[small-business-status-georgia]].
 
-## Nach der Registrierung
+## Das Recht auf Arbeitstätigkeit für selbstständige Ausländer
 
-Nach der Registrierung erhalten Sie eine Identifikationsnummer und können ein [Geschäftskonto eröffnen](/en/banking-in-georgia), Rechnungen stellen, Verträge unterzeichnen und Zahlungen empfangen.
+Die Registrierung eines **Einzelunternehmers (IE)** berechtigt **nicht** automatisch jeden ausländischen Staatsangehörigen, in Georgien unternehmerisch tätig zu sein.
 
-Die meisten ausländischen Unternehmer beantragen anschließend den **Small-Business-Status** bei der **Steuerbehörde Georgiens**, sofern sie die Voraussetzungen erfüllen. Dieses Regime besteuert **1 % des Umsatzes bis 500.000 GEL pro Jahr**, nach Maßgabe des Steuergesetzbuchs. Siehe [Einkommensteuer in Georgien](/en/personal-income-tax-georgia).
+In manchen Fällen müssen ausländische Staatsangehörige, die in Georgien unternehmerisch tätig sein wollen, zunächst das **[Recht auf Arbeitstätigkeit](/de/right-to-work-georgia)** erlangen. Der Antrag muss **persönlich** bei der **Staatlichen Agentur zur Beschäftigungsförderung** gestellt werden.
 
-## Ohne georgische Telefonnummer können Sie das Unternehmen nicht wirklich führen
+Für ausländische Staatsangehörige, deren Tätigkeit nicht in den Anwendungsbereich des **Gesetzes über die Arbeitsmigration** fällt, können in den gesetzlich vorgesehenen Fällen andere Regeln gelten. Diese Ausnahmen sind jedoch eng begrenzt und sollten sorgfältig geprüft werden. Insbesondere sollte ein **Einzelunternehmer** nicht davon ausgehen, dass die Registrierung allein die Pflicht aufhebt, das Recht auf Arbeitstätigkeit oder einen passenden Migrationsstatus zu erlangen.
 
-Die Fernregistrierung ist der einfache Teil. **Der laufende Betrieb hängt an einer georgischen Mobilfunknummer** — und genau daran scheitern viele: Das Unternehmen existiert, aber der Inhaber kann nichts damit anfangen.
-
-Georgische Behörden und Finanzdienstleister authentifizieren Sie mit einem **Einmalcode per SMS an eine georgische Nummer**. In der Praxis steht die lokale Nummer zwischen Ihnen und:
-
-- dem **Portal der Steuerbehörde (rs.ge)** — wo Sie Ihr Steuerkonto aktivieren, den [Small-Business-Status](/en/small-business-status-georgia) beantragen und die **monatliche Erklärung** einreichen, die auch in Monaten ohne Einnahmen fällig ist;
-- dem **Public Service Hall** und den staatlichen E-Services, die dasselbe Verfahren nutzen;
-- Ihrem **Geschäftskonto** — Banken senden Login-Codes und Transaktionsbestätigungen an eine lokale Nummer; ausländische Nummern werden häufig gar nicht akzeptiert.
-
-Ein Vertreter mit Vollmacht kann die **Registrierung** abschließen. Was er nicht dauerhaft für Sie tun kann, ist, **Sie zu sein** — in diesen Systemen: Erklärungen, Steuerkonto und Bankzugang gehören Ihnen, und jedes davon verlangt eine georgische Nummer.
-
-Behandeln Sie die Nummer daher als Teil des Setups, nicht als Nebensache. Wenn Sie aus der Ferne registriert haben und noch nicht in Georgien waren, planen Sie, **beim ersten Besuch eine lokale SIM oder eSIM zu holen** — bevor Sie das Steuerkonto aktivieren oder ein Konto eröffnen. Eine **eSIM** lässt sich oft ohne Ladenbesuch einrichten, was der übliche Weg für Personen im Ausland ist. Die Optionen finden Sie im Leitfaden **[Mobilfunk & Internet](/en/mobile-and-internet-in-georgia)**.
-
-## Arbeitsrecht: Was sich für Selbständige geändert hat
-
-Seit dem 1. März 2026 erfordert unternehmerische Tätigkeit in Georgien in der Regel ein gesondertes **[Arbeitsrecht](/en/right-to-work-georgia)** — und die **Regierungsverordnung Nr. 321 vom 9. Juli 2026** hat neu geregelt, wie ein selbständiger Ausländer es erhält. Vier Punkte sollten Sie vor der Registrierung kennen.
-
-**Der Antrag ist persönlich zu stellen.** Er muss **direkt von Ihnen** kommen, nicht über einen Vertreter oder Bevollmächtigten.
-
-**Es gibt ein obligatorisches Video-Interview.** Nach der Einreichung müssen Sie ein **Video-Interview** mit der Agentur bestehen, auf **Georgisch oder Englisch** — ein **Dolmetscher** ist zulässig — und dabei das **Original des Reisepasses** vorzeigen, mit dem Sie den Antrag gestellt haben. Am Ende bestätigen Sie den elektronischen Antrag. Nichterscheinen, fehlende Bestätigung oder ein nicht vorgelegter Originalpass sind ausdrückliche **Ablehnungsgründe**.
-
-**Der Umsatz wird geprüft.** Nachzuweisen ist ein **Jahresumsatz von mindestens 50.000 GEL** je Ausländer, der das Arbeitsrecht beantragt (**35.000 GEL** bei Bildungs- und medizinischen Einrichtungen). Ein **neu registrierter IE ist befreit**: Eine Umsatzbescheinigung ist nicht erforderlich, wenn seit der Registrierung **nicht mehr als drei Monate** vergangen sind. Als Einzelunternehmer müssen Sie zudem einen Nachweis über Ihr **Tätigkeitsfeld** einreichen — einen Auszug aus dem Register der wirtschaftlichen Tätigkeiten oder eine Tätigkeitsbescheinigung der Steuerbehörde. Ihr Reisepass muss bei Antragstellung noch **mindestens sechs Monate** gültig sein.
-
-**Wichtig zu ausländischen Kunden.** Die Ausnahme für Dienstleistungen an **Gebietsfremde** im Zusammenhang mit deren Tätigkeit **außerhalb Georgiens** hängt davon ab, wer der Kunde ist und wo er tätig ist – nicht von der Registrierung als IE oder von einer Aufenthaltserlaubnis. Arbeit für Kunden in Georgien fällt nicht unter die Ausnahme und erfordert das Arbeitsrecht — siehe die Leitfäden zum [Arbeitsrecht](/en/right-to-work-georgia) und zu [digitalen Nomaden](/en/georgia-for-digital-nomads).
-
-Für Verordnung Nr. 321 existiert **keine offizielle englische Übersetzung**; das Obige ist unsere Lesart des georgischen Originals. Klären Sie Ihre eigene Lage, bevor Sie hier Einkünfte erzielen.
-
-## Rechtsquellen
-
-Dieser Leitfaden stützt sich auf folgende Rechtsakte Georgiens:
-
-- **Steuergesetzbuch Georgiens**;
-- **Gesetz Georgiens über Unternehmer**;
-- **Gesetz Georgiens über das öffentliche Register**;
-- **Gesetz Georgiens über den Rechtsstatus von Ausländern und Staatenlosen**;
-- **Gesetz Georgiens über Arbeitsmigration**;
-- **Regierungsverordnung Nr. 415** über besondere Besteuerungsregime (29. Dezember 2010);
-- **Regierungsverordnung Nr. 509** über Gebühren, Zahlungsverfahren und Fristen der Nationalen Agentur des öffentlichen Registers (29. Dezember 2011).
-
-Die amtlichen Fassungen veröffentlicht das **Gesetzblatt Georgiens (Matsne)** unter [matsne.gov.ge](https://www.matsne.gov.ge/en). Verfahren, Gebühren und Fristen werden regelmäßig aktualisiert; bestätigen Sie die aktuellen Anforderungen daher vor der Antragstellung beim **Public Service Hall**, der **Nationalen Agentur des öffentlichen Registers** oder der **Steuerbehörde**.
+Eine ausführliche Erläuterung der geltenden Anforderungen, Nachweise und gesetzlichen Ausnahmen finden Sie in unserem Leitfaden **[Recht auf Arbeitstätigkeit in Georgien](/de/right-to-work-georgia)**.
