@@ -1,0 +1,24 @@
+---
+// Full-screen AI assistant (hybrid with the floating widget: same conversation).
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import AssistantChat from '../../components/AssistantChat.astro';
+import { LANGS } from '../../i18n/ui';
+const translations = LANGS.map((l) => ({ code: l.code, native: l.native, href: `/${l.code}/ask/`, active: l.code === 'ar' }));
+---
+<BaseLayout title={"مساعد ذكي للانتقال إلى جورجيا"} description={"مساعد ذكاء اصطناعي مجاني للانتقال إلى جورجيا: التأشيرات وتصاريح الإقامة وحق العمل والضرائب وتسجيل رائد الأعمال الفردي والبنوك. إجابات من أدلة relocation.ge مع المصادر."} lang="ar" dir="rtl" translations={translations} assistant="page">
+  <main id="main" class="ask-page">
+    <div class="ask-intro">
+      <h1>اسأل الذكاء الاصطناعي عن الانتقال إلى جورجيا</h1>
+      <p>التأشيرات والإقامة والعمل والضرائب ورائد الأعمال الفردي والبنوك — إجابات من أدلتنا مع المصادر.</p>
+    </div>
+    <AssistantChat lang="ar" mode="page" />
+  </main>
+</BaseLayout>
+
+<style>
+  .ask-page { padding: 16px 0 24px; }
+  .ask-intro { max-width: 860px; margin: 0 auto 12px; padding: 0 16px; }
+  .ask-intro h1 { font-size: calc(26px * var(--fs, 1)); margin: 0 0 4px; }
+  .ask-intro p { margin: 0; color: var(--grey-1, #505a5f); font-size: calc(16px * var(--fs, 1)); }
+  @media (max-width: 520px) { .ask-intro h1 { font-size: calc(21px * var(--fs, 1)); } .ask-intro p { display: none; } }
+</style>

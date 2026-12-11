@@ -8,7 +8,7 @@
 // To add a language: add it to LANGS, add a UI block below, add a routing page
 // src/pages/<lang>/[...slug].astro, and add translated content files.
 
-export type LangCode = 'en' | 'ka' | 'ru' | 'uk' | 'de' | 'fr' | 'he' | 'zh' | 'ja' | 'ko' | 'tr';
+export type LangCode = 'en' | 'ka' | 'ru' | 'uk' | 'de' | 'fr' | 'he' | 'zh' | 'ja' | 'ko' | 'tr' | 'ar';
 
 export interface LangMeta {
   code: LangCode;
@@ -33,6 +33,7 @@ export const LANGS: LangMeta[] = [
   { code: 'ja', native: '日本語', dir: 'ltr', locale: 'ja-JP' },
   { code: 'ko', native: '한국어', dir: 'ltr', locale: 'ko-KR' },
   { code: 'tr', native: 'Türkçe', dir: 'ltr', locale: 'tr-TR' },
+  { code: 'ar', native: 'العربية', dir: 'rtl', locale: 'ar' },
 ];
 
 export const LANG_MAP: Record<string, LangMeta> = Object.fromEntries(
@@ -461,6 +462,41 @@ export const UI: Record<LangCode, UIStrings> = {
     developedBy: "Geliştiren",
     emblemAlt: "Gürcistan devlet arması",
     homeAria: "Relocation.ge — ana sayfa",
+  },
+  ar: {
+    home: "الرئيسية",
+    contents: "المحتويات",
+    inThisSection: "في هذا القسم",
+    faqHeading: "الأسئلة الشائعة",
+    sources: "المصادر",
+    usefulHeading: "هل كانت هذه الصفحة مفيدة؟",
+    yes: "نعم",
+    no: "لا",
+    reviewed: "آخر مراجعة",
+    checked: "آخر تحقق",
+    language: "اللغة",
+    categories: {
+      immigration: "الهجرة والتأشيرات",
+      work: "العمل والأعمال",
+      tax: "الضرائب",
+      students: "الدراسة في جورجيا",
+      live: "الحياة في جورجيا",
+      about: "من نحن",
+    },
+    askAi: "اسأل الذكاء الاصطناعي",
+    primaryNav: "القائمة الرئيسية",
+    supportLinks: "روابط مفيدة",
+    methodology: "المنهجية",
+    dataIntegrity: "معيار سلامة البيانات",
+    useOfMaterials: "استخدام المحتوى",
+    aiDisclosure: "إفصاح عن استخدام الذكاء الاصطناعي",
+    sitemap: "خريطة الموقع",
+    sourceCode: "الشيفرة المصدرية (AGPL-3.0)",
+    nonGov: "Relocation.ge <strong>مبادرة خاصة غير حكومية</strong>.",
+    disclaimer: "Relocation.ge مشروع مستقل مفتوح المصدر تديره جهة خاصة. لا يرتبط بأي جهة حكومية ولا يحظى بتأييدها. المعلومات منظّمة استنادًا إلى منشورات رسمية متاحة للعموم. © Relocation.ge.",
+    developedBy: "من تطوير",
+    emblemAlt: "شعار دولة جورجيا",
+    homeAria: "Relocation.ge — الرئيسية",
   },
 };
 

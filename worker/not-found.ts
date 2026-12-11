@@ -12,7 +12,7 @@
  * Files (anything with an extension) and non-GET requests keep a plain 404.
  */
 
-const LOCALES = ["en", "ka", "ru", "uk", "de", "fr", "he", "zh", "ja", "ko", "tr"];
+const LOCALES = ["en", "ka", "ru", "uk", "de", "fr", "he", "zh", "ja", "ko", "tr", "ar"];
 const DEFAULT_HOME = "/en/";
 
 /** Old or mistyped slugs → correct slug. Applies in every language. */
