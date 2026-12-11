@@ -1,155 +1,156 @@
 ---
-title: IT-Aufenthaltstitel in Georgien (2026)
+title: "IT-Aufenthaltserlaubnis in Georgien (2026)"
 category: immigration
+parent: guide-to-residence-permits
 lang: de
-summary: Der IT-Aufenthaltstitel Georgiens ist ein eigener Weg für ausländische IT-Fachkräfte, Gründer und Unternehmensvertreter sowie deren Familienangehörige. Er wird für drei Jahre erteilt und ist verlängerbar. Drei Kategorien sind berechtigt — IT-Migranten, IT-Unternehmer mit Kleinunternehmerstatus und Vertreter internationaler IT-Unternehmen. Dieser Leitfaden erläutert die Kategorien, die Voraussetzungen, die erforderlichen Dokumente, die Definition des IT-Sektors, die Gebühren und das Antragsverfahren.
+summary: "Die IT-Aufenthaltserlaubnis Georgiens ist ein eigener Weg für ausländische IT-Fachkräfte, Gründer und Unternehmensvertreter sowie ihre Familienangehörigen. Sie wird für drei Jahre erteilt und ist verlängerbar. Drei Kategorien kommen infrage – IT-Arbeitsmigranten, IT-Unternehmer mit Kleinunternehmerstatus (Small Business) und Vertreter internationaler IT-Unternehmen. Dieser Leitfaden erläutert die Kategorien, die Voraussetzungen, die erforderlichen Unterlagen, die Definition des IT-Sektors, die Gebühren und die Antragstellung."
 reviewed: 2026-08-31
 checked: 2026-12-11
 order: 10
 sources:
-  - name: Gesetz Georgiens über den Rechtsstatus von Ausländern und Staatenlosen — Gesetzblatt (matsne)
+  - name: "Gesetz Georgiens über die Rechtsstellung von Ausländern und Staatenlosen – Gesetzesanzeiger (Matsne)"
     url: https://www.matsne.gov.ge/en/document/view/2278806
-  - name: Verordnung der Regierung Georgiens Nr. 520 vom 1. September 2014 — Verfahren zur Erteilung von Aufenthaltstiteln (matsne)
+  - name: "Verordnung der Regierung Georgiens Nr. 520 vom 1. September 2014 – Verfahren zur Erteilung von Aufenthaltserlaubnissen (Matsne)"
     url: https://www.matsne.gov.ge/en/document/view/2483468
-  - name: Agentur für die Entwicklung öffentlicher Dienstleistungen — Migration / Aufenthaltstitel
+  - name: "Agentur für die Entwicklung staatlicher Dienstleistungen (Public Service Development Agency) – Migration / Aufenthaltserlaubnisse"
     url: https://sda.gov.ge/en/products/migration-residence-permits/
 faq:
-  - q: Wie lange ist der IT-Aufenthaltstitel gültig?
-    a: Er wird für drei Jahre erteilt und kann in Dreijahresschritten verlängert werden (bis zu einer Gesamtdauer von höchstens zwölf Jahren), sofern die Voraussetzungen weiterhin erfüllt sind. Danach können Inhaber, die die Voraussetzungen erfüllen, auf einer anderen Grundlage zu einem dauerhaften oder unbefristeten Aufenthaltstitel wechseln.
-  - q: Wer kann den IT-Aufenthaltstitel beantragen?
-    a: "Drei Kategorien: ausländische IT-Beschäftigte, die in der Arbeitsmigrations-Datenbank des Arbeitsministeriums erfasst sind; IT-Unternehmer, die als Einzelunternehmer mit Kleinunternehmerstatus registriert sind und deren Tätigkeit im IT-Bereich liegt; sowie Geschäftsführer oder bevollmächtigte Vertreter internationaler IT-Unternehmen, die in Georgien tätig sind. Ihre Familienangehörigen können auf derselben Grundlage einen Antrag stellen."
-  - q: Welches Einkommen muss ich nachweisen?
-    a: Mindestens 25.000 USD pro Jahr im georgischen Lari-Gegenwert (für die Kategorien Beschäftigter und Unternehmer). Das Einkommen muss im Vorjahr in mindestens zwei Zahlungen mit Abständen von mindestens 30 Tagen erhalten worden sein, sodass eine einmalige Pauschalzahlung nicht ausreicht. Sie benötigen außerdem mindestens zwei Jahre IT-bezogener Berufs- oder Wirtschaftstätigkeit.
-  - q: Welche Dokumente benötige ich?
-    a: Das hängt von Ihrer Kategorie ab, in der Regel jedoch ein Antrag (gegebenenfalls mit Ihrem Registrierungscode als Arbeitsmigrant), eine Passkopie, ein Nachweis des rechtmäßigen Aufenthalts, ein Nachweis über zwei Jahre IT-Erfahrung, eine Einkommensbescheinigung, ein 3×4-Foto und der Gebührenbeleg. Unternehmensvertreter reichen einen Vollmachtsnachweis ein; Familienangehörige reichen den Aufenthaltstitel des Hauptinhabers und einen Verwandtschaftsnachweis ein. Ausländische Dokumente müssen in der Regel mit Apostille versehen/legalisiert, ins Georgische übersetzt und notariell beglaubigt werden.
-  - q: Kann ich den Aufenthaltstitel verlieren, wenn ich Georgien verlasse?
-    a: Ja. Der Aufenthaltstitel erlischt, wenn Sie sich innerhalb eines beliebigen Zeitraums von 12 Monaten 183 Tage oder länger außerhalb Georgiens aufhalten, sofern keine Ausnahme greift. Der IT-Aufenthaltstitel ist auf einen tatsächlichen Wohnsitz ausgelegt, daher gefährden lange ununterbrochene Abwesenheiten ihn.
-  - q: Wie viel kostet es und wie lange dauert es?
-    a: Die Standardbearbeitung dauert 90 Tage bei einer Gebühr von 500 GEL; eine beschleunigte 60-Tage-Bearbeitung kostet 750 GEL. Eine georgische ID-Karte (Aufenthaltskarte) wird gesondert ausgestellt, ab 60 GEL (10 Arbeitstage) bis 150 GEL (am selben Tag). Bestätigen Sie die aktuellen Gebühren bei der Agentur für die Entwicklung öffentlicher Dienstleistungen.
+  - q: "Wie lange ist die IT-Aufenthaltserlaubnis gültig?"
+    a: "Sie wird für drei Jahre erteilt und kann jeweils um drei Jahre verlängert werden (bis zu insgesamt höchstens zwölf Jahren), sofern die Voraussetzungen weiterhin erfüllt sind. Danach können Inhaber, die die Voraussetzungen erfüllen, auf anderer Grundlage zu einer dauerhaften oder unbefristeten Erlaubnis wechseln."
+  - q: "Wer kann die IT-Aufenthaltserlaubnis beantragen?"
+    a: "Drei Kategorien: ausländische IT-Beschäftigte, die in der Arbeitsmigrationsdatenbank des Arbeitsministeriums erfasst sind; IT-Unternehmer, die als Einzelunternehmer (IE) mit Kleinunternehmerstatus (Small Business) registriert sind und im IT-Bereich tätig sind; sowie Geschäftsführer oder bevollmächtigte Vertreter internationaler IT-Unternehmen, die in Georgien tätig sind. Ihre Familienangehörigen können auf derselben Grundlage einen Antrag stellen."
+  - q: "Welches Einkommen muss ich nachweisen?"
+    a: "Mindestens 25.000 USD pro Jahr im Gegenwert in georgischen Lari (für die Kategorien Beschäftigte und Unternehmer). Das Einkommen muss im Vorjahr in mindestens zwei Zahlungen im Abstand von jeweils mindestens 30 Tagen eingegangen sein – eine einzelne Pauschalzahlung reicht also nicht aus. Außerdem benötigen Sie mindestens zwei Jahre Arbeits- oder wirtschaftliche Tätigkeit im IT-Bereich."
+  - q: "Welche Unterlagen brauche ich?"
+    a: "Das hängt von Ihrer Kategorie ab, in der Regel aber einen Antrag (gegebenenfalls mit Ihrem Registrierungscode als Arbeitsmigrant), eine Kopie des Reisepasses, einen Nachweis über den rechtmäßigen Aufenthalt, einen Nachweis über zwei Jahre IT-Erfahrung, eine Einkommensbescheinigung, ein Foto im Format 3×4 und den Zahlungsbeleg für die Gebühr. Unternehmensvertreter weisen ihre Vertretungsbefugnis nach; Familienangehörige legen die Erlaubnis des Hauptinhabers und einen Nachweis des Verwandtschaftsverhältnisses vor. Ausländische Dokumente müssen in der Regel mit einer Apostille versehen bzw. legalisiert sowie ins Georgische übersetzt und notariell beglaubigt werden."
+  - q: "Kann ich die Erlaubnis verlieren, wenn ich Georgien verlasse?"
+    a: "Ja. Die Erlaubnis erlischt, wenn Sie innerhalb eines beliebigen Zeitraums von 12 Monaten 183 Tage oder länger von Georgien abwesend sind, sofern keine Ausnahme greift. Die IT-Erlaubnis setzt einen tatsächlichen Aufenthalt voraus, lange ununterbrochene Abwesenheiten gefährden sie daher."
+  - q: "Was kostet sie und wie lange dauert das Verfahren?"
+    a: "Die reguläre Prüfung dauert 90 Tage und kostet 500 GEL; eine beschleunigte Prüfung innerhalb von 60 Tagen kostet 750 GEL. Die georgische ID-Karte (Aufenthaltskarte) wird gesondert ausgestellt und kostet von 60 GEL (10 Arbeitstage) bis 150 GEL (am selben Tag). Prüfen Sie die aktuellen Gebühren bei der Agentur für die Entwicklung staatlicher Dienstleistungen."
 tags:
   - RP
 ---
 
-Ein **IT-Aufenthaltstitel** ist der Aufenthaltstitel, der einem **ausländischen Staatsbürger — und dessen Familienangehörigen — erteilt wird, der im Sektor der Informationstechnologie** in Georgien tätig ist. Georgien schuf ihn, um ausländische Softwareentwickler, IT-Gründer und Mitarbeiter internationaler Technologieunternehmen anzuziehen, und er ist bei der Remote-Tech-Gemeinschaft beliebt, weil er für einen relativ langen Zeitraum von **drei Jahren** erteilt wird und sowohl Beschäftigte als auch Unternehmer anerkennt.
+Die **IT-Aufenthaltserlaubnis** wird **ausländischen Staatsangehörigen – und ihren Familienangehörigen – erteilt, die in Georgien im Bereich der Informationstechnologie tätig sind**. Georgien hat sie geschaffen, um ausländische Softwareentwickler, IT-Gründer und Mitarbeitende internationaler Technologieunternehmen anzuziehen. Bei remote arbeitenden Tech-Fachkräften ist sie beliebt, weil sie für vergleichsweise lange **drei Jahre** erteilt wird und sowohl Angestellte als auch Unternehmer berücksichtigt.
 
 ## Gültigkeit
 
-Der IT-Aufenthaltstitel wird für **3 Jahre** erteilt und kann um weitere Dreijahreszeiträume verlängert werden, sofern der Antragsteller weiterhin die gesetzlichen Voraussetzungen für die jeweilige IT-Kategorie erfüllt (bis zu einer Höchstdauer von zwölf Jahren). Nach Erreichen der Obergrenze von zwölf Jahren kann ein ausländischer Staatsangehöriger einen anderen Aufenthaltstitel beantragen, einschließlich einer **[Daueraufenthaltsgenehmigung](/en/permanent-residence-permit-georgia)** oder einer anderen langfristigen Grundlage, sofern die gesetzlichen Voraussetzungen für diesen Titel erfüllt sind.
+Die IT-Aufenthaltserlaubnis wird für **3 Jahre** erteilt und kann um weitere Zeiträume von jeweils drei Jahren verlängert werden, sofern die antragstellende Person die gesetzlichen Voraussetzungen der jeweiligen IT-Kategorie weiterhin erfüllt (bis zu höchstens zwölf Jahren). Nach Erreichen der Obergrenze von zwölf Jahren kann die ausländische Person eine andere Art von Aufenthaltserlaubnis beantragen, etwa eine **[Daueraufenthaltserlaubnis](/de/permanent-residence-permit-georgia)** oder eine andere langfristige Grundlage, sofern die gesetzlichen Voraussetzungen für diese Erlaubnis erfüllt sind. 
 
 ## Wer ist berechtigt
 
-Der IT-Aufenthaltstitel steht den folgenden Kategorien ausländischer Staatsangehöriger und deren Familienangehörigen offen:
+Die IT-Aufenthaltserlaubnis steht folgenden Kategorien ausländischer Staatsangehöriger und ihren Familienangehörigen offen: 
 
-**A. IT-Arbeitsmigranten.**
-Ein ausländischer Staatsbürger, der **im IT-Sektor beschäftigt** und in der einheitlichen Datenbank des **Ministeriums für Binnenvertriebene aus den besetzten Gebieten, Arbeit, Gesundheit und Soziales** als Arbeitsimmigrant registriert ist. Antragsteller dieser Kategorie müssen zunächst das **[Recht auf Arbeit](/en/right-to-work-georgia)** erlangen, bevor sie einen IT-Aufenthaltstitel beantragen.
+**A. IT-Arbeitsmigranten.** 
+Ausländische Staatsangehörige, die **im IT-Sektor beschäftigt** und in der einheitlichen Datenbank des **Ministeriums für Binnenvertriebene aus den besetzten Gebieten, Arbeit, Gesundheit und Soziales** als Arbeitsmigranten registriert sind. Antragsteller dieser Kategorie müssen zunächst das **[Recht auf Arbeitstätigkeit](/de/right-to-work-georgia)** erhalten, bevor sie eine IT-Aufenthaltserlaubnis beantragen. 
 
-**B. IT-Unternehmer.**
-Ein Ausländer, der in Georgien als **[Einzelunternehmer](/en/register-individual-entrepreneur-remotely) mit Kleinunternehmerstatus** registriert ist und Tätigkeiten im IT-Sektor gemäß der Definition der Regierung (siehe unten) ausübt.
+**B. IT-Unternehmer.** 
+Ausländische Staatsangehörige, die in Georgien als **[Einzelunternehmer (IE)](/de/register-individual-entrepreneur-remotely) mit Kleinunternehmerstatus (Small Business)** registriert sind und Tätigkeiten im IT-Sektor im Sinne der Definition der Regierung ausüben (siehe unten). 
 
-**C. Geschäftsführer und Vertreter internationaler IT-Unternehmen.**
-Ausländische Staatsangehörige, die bevollmächtigt sind, eine Organisation mit **Status eines internationalen Unternehmens** im Sektor der Informationstechnologie zu leiten oder zu vertreten.
+**C. Geschäftsführer und Vertreter internationaler IT-Unternehmen.** 
+Ausländische Staatsangehörige, die befugt sind, eine Organisation mit **Status eines internationalen Unternehmens** im Bereich der Informationstechnologie zu leiten oder zu vertreten.
 
 
 ## Einkommens- und Erfahrungsvoraussetzungen
 
-Für Antragsteller der Kategorien **A** und **B** gelten die folgenden zusätzlichen Anforderungen:
+Für Antragsteller der Kategorien **A** und **B** gelten zusätzlich folgende Voraussetzungen:
 
-- mindestens **zwei Jahre** Erfahrung in Berufs- oder Wirtschaftstätigkeit im IT-Sektor;
-- eine Jahresvergütung von mindestens dem **GEL-Gegenwert von 25.000 USD** in den vorangegangenen 12 Monaten;
-- die Vergütung muss durch **mindestens zwei Zahlungen** nachgewiesen werden, die in Abständen von **nicht weniger als 30 Tagen** erhalten wurden.
+- mindestens **zwei Jahre** Erfahrung in Arbeits- oder wirtschaftlicher Tätigkeit im IT-Sektor;
+- eine jährliche Vergütung von mindestens dem **GEL-Gegenwert von 25.000 USD** in den vorangegangenen 12 Monaten;
+- die Vergütung muss durch **mindestens zwei Zahlungen** belegt sein, die im Abstand von **mindestens 30 Tagen** eingegangen sind.
 
-Antragsteller der Kategorie C müssen Dokumente vorlegen, die ihre Befugnis zur Leitung oder Vertretung des internationalen Unternehmens bestätigen (anstelle der Einkommens- und Erfahrungsvoraussetzungen).
+Antragsteller der Kategorie C müssen (anstelle der Einkommens- und Erfahrungsvoraussetzungen) Unterlagen vorlegen, die ihre Befugnis zur Leitung oder Vertretung des internationalen Unternehmens belegen.
 
-## Was als „IT-Sektor" gilt
+## Was als „IT-Sektor“ gilt
 
-Für die Zwecke des IT-Aufenthaltstitels ist eine im Sektor der Informationstechnologie tätige Person:
+Im Sinne der IT-Aufenthaltserlaubnis ist eine im Bereich der Informationstechnologie tätige Person:
 
-- ein ausländischer Staatsangehöriger, dessen **Beruf** unter **ISCO-08 Hauptgruppe 25** (Fachkräfte der Informations- und Kommunikationstechnologie) und deren entsprechende Untercodes fällt; oder
-- ein in Georgien als **Einzelunternehmer mit Kleinunternehmerstatus** registrierter ausländischer Staatsangehöriger, der eine der folgenden **Wirtschaftstätigkeiten** nach der georgischen Nationalen Klassifikation der Wirtschaftstätigkeiten ausübt:
+- eine ausländische Person, deren **Beruf** unter die **ISCO-08-Berufshauptgruppe 25** (Akademische und vergleichbare Fachkräfte in der Informations- und Kommunikationstechnologie) und deren entsprechende Untergruppen fällt; oder
+- eine ausländische Person, die in Georgien als **Einzelunternehmer (IE) mit Kleinunternehmerstatus (Small Business)** registriert ist und eine der folgenden **Wirtschaftstätigkeiten** nach der georgischen nationalen Klassifikation der Wirtschaftszweige ausübt:
 
 | Code | Tätigkeit |
 | --- | --- |
 | 58.21 | Verlegen von Computerspielen |
 | 58.29 | Verlegen von sonstiger Software |
-| 62.01 | Computerprogrammierung |
-| 62.02 | Computerberatung |
-| 62.03 | Betrieb von Datenverarbeitungseinrichtungen |
-| 62.09 | Sonstige IT- und Computerdienstleistungen |
+| 62.01 | Programmierungstätigkeiten |
+| 62.02 | Erbringung von Beratungsleistungen auf dem Gebiet der Informationstechnologie |
+| 62.03 | Betrieb von Datenverarbeitungseinrichtungen für Dritte |
+| 62.09 | Erbringung von sonstigen Dienstleistungen der Informationstechnologie |
 | 63.1 | Datenverarbeitung, Hosting und damit verbundene Tätigkeiten; Webportale |
 | 63.12 | Webportale |
 
-Wenn Ihre Tätigkeit außerhalb dieser Klassifikationen fällt, prüfen Sie dies vor der Antragstellung sorgfältig.
+Wenn Ihre Tätigkeit nicht unter diese Klassifikationen fällt, prüfen Sie dies vor der Antragstellung sorgfältig.
 
-## Erforderliche Dokumente
+## Erforderliche Unterlagen
 
-Anträge werden bei der **Agentur für die Entwicklung öffentlicher Dienstleistungen Georgiens** eingereicht. Der Dokumentensatz hängt von Ihrer Kategorie ab.
+Anträge werden bei der **Agentur für die Entwicklung staatlicher Dienstleistungen Georgiens (Public Service Development Agency)** eingereicht. Welche Unterlagen erforderlich sind, hängt von Ihrer Kategorie ab.
 
-**A. Im Ministeriumssystem registrierter IT-Arbeitsmigrant:**
-- Antrag (einschließlich des von der Staatlichen Agentur zur Förderung der Beschäftigung zugewiesenen eindeutigen Registrierungscodes);
-- Passkopie;
-- Nachweis des rechtmäßigen Aufenthalts in Georgien;
-- Dokument zum Nachweis von **mindestens zwei Jahren Berufs- oder Wirtschaftstätigkeit im IT-Sektor**;
-- Dokument zum Nachweis einer Jahresvergütung von mindestens dem **GEL-Gegenwert von 25.000 USD** in den vorangegangenen 12 Monaten (belegt durch mindestens zwei Zahlungen, die in Abständen von nicht weniger als 30 Tagen erhalten wurden);
-- Entscheidung über die Erteilung des Rechts auf Arbeit in Georgien;
-- farbiges Foto 3×4 cm (in elektronischem Format);
-- Beleg über die Zahlung der staatlichen Gebühr.
+**A. Im System des Ministeriums registrierter IT-Arbeitsmigrant:** 
+- Antrag (einschließlich des eindeutigen Registrierungscodes, den die Staatliche Agentur zur Beschäftigungsförderung vergeben hat); 
+- Kopie des Reisepasses; 
+- Nachweis über den rechtmäßigen Aufenthalt in Georgien; 
+- Nachweis über **mindestens zwei Jahre Arbeits- oder wirtschaftliche Tätigkeit im IT-Sektor**; 
+- Nachweis über eine jährliche Vergütung von mindestens dem **GEL-Gegenwert von 25.000 USD** in den vorangegangenen 12 Monaten (belegt durch mindestens zwei Zahlungen, die im Abstand von mindestens 30 Tagen eingegangen sind);
+- Entscheidung über die Gewährung des Rechts auf Arbeitstätigkeit in Georgien; 
+- Farbfoto 3×4 cm (in elektronischer Form); 
+- Zahlungsbeleg über die staatliche Gebühr.
 
-**B. IT-Unternehmer mit Kleinunternehmerstatus:**
-- Antrag (einschließlich des **von der Staatlichen Agentur zur Förderung der Beschäftigung zugewiesenen eindeutigen Codes**);
-- Dokumente zum Nachweis des **Kleinunternehmerstatus und der Ausübung einer qualifizierenden Berufs- oder Wirtschaftstätigkeit im IT-Sektor**;
-- Passkopie;
-- Nachweis des rechtmäßigen Aufenthalts in Georgien;
-- Dokument zum Nachweis von **mindestens zwei Jahren Berufs- oder Wirtschaftstätigkeit im IT-Sektor**;
-- Dokument zum Nachweis einer Jahresvergütung von mindestens dem GEL-Gegenwert von 25.000 USD in den vorangegangenen 12 Monaten (belegt durch mindestens zwei Zahlungen, die in Abständen von nicht weniger als 30 Tagen erhalten wurden);
-- Entscheidung über die Erteilung des Rechts auf Arbeit in Georgien;
-- farbiges Foto 3×4 cm (in elektronischem Format);
-- Beleg über die Zahlung der staatlichen Gebühr.
+**B. IT-Unternehmer mit Kleinunternehmerstatus (Small Business):** 
+- Antrag (einschließlich des **eindeutigen Codes, den die Staatliche Agentur zur Beschäftigungsförderung vergeben hat**); 
+- Unterlagen, die den **Kleinunternehmerstatus und die Ausübung einer qualifizierenden Arbeits- oder wirtschaftlichen Tätigkeit im IT-Sektor** belegen; 
+- Kopie des Reisepasses; 
+- Nachweis über den rechtmäßigen Aufenthalt in Georgien; 
+- Nachweis über **mindestens zwei Jahre Arbeits- oder wirtschaftliche Tätigkeit im IT-Sektor**; 
+- Nachweis über eine jährliche Vergütung von mindestens dem GEL-Gegenwert von 25.000 USD in den vorangegangenen 12 Monaten (belegt durch mindestens zwei Zahlungen, die im Abstand von mindestens 30 Tagen eingegangen sind); 
+- Entscheidung über die Gewährung des Rechts auf Arbeitstätigkeit in Georgien; 
+- Farbfoto 3×4 cm (in elektronischer Form); 
+- Zahlungsbeleg über die staatliche Gebühr.
 
-**C. Vertreter oder Geschäftsführer eines internationalen IT-Unternehmens:**
-- Antrag (einschließlich des **von der Staatlichen Agentur zur Förderung der Beschäftigung zugewiesenen eindeutigen Codes**);
-- Passkopie;
-- Nachweis des rechtmäßigen Aufenthalts in Georgien;
-- Dokument zum Nachweis der Befugnis zur Leitung oder Vertretung des internationalen IT-Unternehmens;
-- **Entscheidung über die Erteilung des Rechts auf Arbeit in Georgien**;
-- farbiges Foto 3×4 cm (in elektronischem Format);
-- Beleg über die Zahlung der staatlichen Gebühr.
+**C. Vertreter oder Geschäftsführer eines internationalen IT-Unternehmens:** 
+- Antrag (einschließlich des **eindeutigen Codes, den die Staatliche Agentur zur Beschäftigungsförderung vergeben hat**); 
+- Kopie des Reisepasses; 
+- Nachweis über den rechtmäßigen Aufenthalt in Georgien; 
+- Nachweis über die Befugnis zur Leitung oder Vertretung des internationalen IT-Unternehmens; 
+- **Entscheidung über die Gewährung des Rechts auf Arbeitstätigkeit in Georgien**; 
+- Farbfoto 3×4 cm (in elektronischer Form); 
+- Zahlungsbeleg über die staatliche Gebühr.
 
-**D. Familienangehörige** eines Inhabers eines IT-Aufenthaltstitels:
-- Antrag;
-- Passkopie;
-- Nachweis des rechtmäßigen Aufenthalts in Georgien;
-- eine **Kopie des IT-Aufenthaltstitels des Hauptantragstellers**;
-- ein Dokument zum Nachweis der **familiären Beziehung**;
-- farbiges Foto 3×4 cm (in elektronischem Format);
-- Beleg über die Zahlung der staatlichen Gebühr.
+**D. Familienangehörige** des Inhabers einer IT-Aufenthaltserlaubnis: 
+- Antrag; 
+- Kopie des Reisepasses; 
+- Nachweis über den rechtmäßigen Aufenthalt in Georgien; 
+- eine **Kopie der IT-Aufenthaltserlaubnis des Hauptantragstellers**; 
+- ein Nachweis über das **Verwandtschaftsverhältnis**; 
+- Farbfoto 3×4 cm (in elektronischer Form); 
+- Zahlungsbeleg über die staatliche Gebühr. 
 
-Siehe den Leitfaden **[Aufenthaltstitel zur Familienzusammenführung](/en/family-reunification-residence-permit-georgia)** dazu, wie der Familienstatus allgemein funktioniert.
+Wie der Familienstatus allgemein geregelt ist, erfahren Sie im Leitfaden zur **[Aufenthaltserlaubnis zur Familienzusammenführung](/de/family-reunification-residence-permit-georgia)**.
 
 
-Im Ausland ausgestellte Dokumente müssen in der Regel legalisiert oder mit Apostille versehen (sofern ein anwendbarer internationaler Vertrag nichts anderes vorsieht), ins Georgische übersetzt und notariell beglaubigt werden. Ausländische Dokumente können auch elektronisch, ohne das Original, eingereicht werden, wenn die Echtheit der Apostille oder Legalisierung über ein amtliches elektronisches Register oder eine andere anerkannte Überprüfungsmethode verifiziert werden kann.
+Im Ausland ausgestellte Dokumente müssen in der Regel legalisiert oder mit einer Apostille versehen werden (sofern ein anwendbarer völkerrechtlicher Vertrag nichts anderes vorsieht) sowie ins Georgische übersetzt und notariell beglaubigt werden. Ausländische Dokumente können auch elektronisch und ohne Original eingereicht werden, wenn die Echtheit der Apostille oder Legalisation über ein amtliches elektronisches Register oder eine andere anerkannte Prüfmethode überprüft werden kann.
 
 
 ## Die Abwesenheitsregel
 
-Der IT-Aufenthaltstitel kann **erlöschen, wenn sich der Inhaber innerhalb eines beliebigen Zeitraums von 12 Monaten 183 Tage oder länger außerhalb Georgiens aufhält**, sofern keine im georgischen Recht vorgesehene Ausnahme greift. Wenn Ihre Tätigkeit längere Auslandsaufenthalte umfasst, empfiehlt es sich, einen Nachweis über Ihre Ein- und Ausreisen nach bzw. aus Georgien zu führen, da dies auch für die Bestimmung der [steuerlichen Ansässigkeit](/en/tax-residency-georgia) relevant sein kann.
+Die IT-Erlaubnis kann **erlöschen, wenn sich der Inhaber innerhalb eines beliebigen Zeitraums von 12 Monaten 183 Tage oder länger außerhalb Georgiens aufhält**, sofern keine im georgischen Recht vorgesehene Ausnahme greift. Wenn Ihre Arbeit längere Auslandsaufenthalte mit sich bringt, empfiehlt es sich, Ihre Ein- und Ausreisen nach bzw. aus Georgien zu dokumentieren, da dies auch für die Bestimmung der [Steueransässigkeit](/de/tax-residency-georgia) relevant sein kann. 
 
-## Bearbeitungszeit und staatliche Gebühren
+## Bearbeitungsdauer und staatliche Gebühren
 
-| Bearbeitungszeit | Staatliche Gebühr |
+| Bearbeitungsdauer | Staatliche Gebühr |
 | --- | --- |
 | 90 Kalendertage | 500 GEL |
 | 60 Kalendertage | 750 GEL |
 
-## Georgische ID-Karte (Aufenthaltskarte)
+## Georgische Aufenthaltskarte (ID-Karte)
 
-Nach Erhalt des IT-Aufenthaltstitels muss ein ausländischer Staatsangehöriger innerhalb eines Monats eine **georgische ID-Karte (Aufenthaltskarte)** beantragen. Anträge können über das Haus der Justiz oder eine Gebietsstelle der Agentur für die Entwicklung öffentlicher Dienstleistungen eingereicht werden.
+Nach Erhalt der IT-Aufenthaltserlaubnis muss die ausländische Person innerhalb eines Monats eine **georgische Aufenthaltskarte (ID-Karte)** beantragen. Der Antrag kann im Haus der Justiz (Public Service Hall) oder in einer Gebietsstelle der Agentur für die Entwicklung staatlicher Dienstleistungen gestellt werden. 
 
-Die Gebühr richtet sich nach der Bearbeitungszeit:
+Die Gebühr hängt von der Bearbeitungsdauer ab:
 
-| Ausstellungszeit   | Gebühr     |
-| --------------- | ------- |
-| 10 Arbeitstage | 60 GEL  |
-| 5 Arbeitstage  | 80 GEL  |
-| 3 Arbeitstage  | 100 GEL |
-| 2 Arbeitstage  | 120 GEL |
-| Am selben Tag        | 150 GEL |
+| Ausstellungsdauer | Gebühr |
+| --- | --- |
+| 10 Arbeitstage | 60 GEL |
+| 5 Arbeitstage | 80 GEL |
+| 3 Arbeitstage | 100 GEL |
+| 2 Arbeitstage | 120 GEL |
+| Am selben Tag | 150 GEL |
