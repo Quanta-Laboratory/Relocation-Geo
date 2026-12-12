@@ -33,7 +33,7 @@ tags:
 
 **家庭团聚居留许可**签发给**格鲁吉亚公民**或**持有格鲁吉亚居留许可的外国公民**的**家庭成员**，使他们能够基于家庭团聚原则在该国共同生活。对于没有独立依据取得居留许可的配偶、子女及其他符合条件的家庭成员来说，这是可获得的居留身份。
 ## 谁符合条件
-该许可适用于**格鲁吉亚公民**或**持有有效格鲁吉亚居留许可或永久居留许可的外国公民**（即“担保人”或主许可持有人）的**家庭成员**。担保人可以持有例如**[工作居留许可](/en/work-residence-permit-georgia)**、**[投资居留许可](/en/investment-residence-permit-georgia)**、**[学习居留许可](/en/student-visa-and-residence-georgia)**或其他类型的格鲁吉亚居留许可。
+该许可适用于**格鲁吉亚公民**或**持有有效格鲁吉亚居留许可或永久居留许可的外国公民**（即“担保人”或主许可持有人）的**家庭成员**。担保人可以持有例如<strong>[工作居留许可](/en/work-residence-permit-georgia)</strong>、**[投资居留许可](/en/investment-residence-permit-georgia)**、<strong>[学习居留许可](/en/student-visa-and-residence-georgia)</strong>或其他类型的格鲁吉亚居留许可。
 
 
 **A. 在格鲁吉亚拥有身份的外国人或无国籍人的家庭成员。** 
@@ -92,7 +92,7 @@ tags:
 
 只要家庭团聚的法律依据继续存在，该许可**可以续期**。特别是，担保人必须继续持有有效的居留许可（如适用），且符合条件的家庭关系必须继续存在。
 
-在满足法定条件的前提下，在符合条件的临时居留许可下于格鲁吉亚合法居留的时间，可计入申请**[永久居留许可](/en/permanent-residence-permit-georgia)**所需的**十年居留要求**。关于所有居留许可类别的概览，请参阅我们的**[居留许可指南](/en/guide-to-residence-permits)**。
+在满足法定条件的前提下，在符合条件的临时居留许可下于格鲁吉亚合法居留的时间，可计入申请<strong>[永久居留许可](/en/permanent-residence-permit-georgia)</strong>所需的**十年居留要求**。关于所有居留许可类别的概览，请参阅我们的<strong>[居留许可指南](/en/guide-to-residence-permits)</strong>。
 
 ## 办理时间与国家规费
 

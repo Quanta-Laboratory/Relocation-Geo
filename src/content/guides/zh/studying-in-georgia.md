@@ -83,4 +83,4 @@ tags:
 - **[学生签证与居留（D3）](/en/student-visa-and-residence-georgia)**——D3 签证及其如何转换为学习居留许可。
 - **[边学习边工作](/en/working-while-studying-georgia)**——在 2026 年劳动移民改革之后，学习居留许可允许和不允许做什么。
 
-专门想了解医学？请参阅专门的**[在格鲁吉亚学医（MD/MBBS）](/zh/studying-medicine-in-georgia)**指南。
+专门想了解医学？请参阅专门的<strong>[在格鲁吉亚学医（MD/MBBS）](/zh/studying-medicine-in-georgia)</strong>指南。

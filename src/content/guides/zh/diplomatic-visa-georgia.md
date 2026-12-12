@@ -22,9 +22,9 @@ faq:
 tags:
   - visa
 ---
-**外交签证（A 类）**是一种**格鲁吉亚短期签证**，专门用于外交和公务出行。它是**《格鲁吉亚外国人和无国籍人法律地位法》第 7 条**所设立的签证类别之一。
+<strong>外交签证（A 类）</strong>是一种**格鲁吉亚短期签证**，专门用于外交和公务出行。它是<strong>《格鲁吉亚外国人和无国籍人法律地位法》第 7 条</strong>所设立的签证类别之一。
 
-如果您前往格鲁吉亚是为了旅游、商务、远程工作或移居，这**不是**合适的签证类别。请改为参阅**[免签入境](/en/visa-free-entry-georgia)**、**[普通（C）签证](/en/ordinary-visa-georgia)**或**[移民（D）签证](/en/immigration-visa-georgia)**。
+如果您前往格鲁吉亚是为了旅游、商务、远程工作或移居，这**不是**合适的签证类别。请改为参阅<strong>[免签入境](/en/visa-free-entry-georgia)</strong>、<strong>[普通（C）签证](/en/ordinary-visa-georgia)</strong>或<strong>[移民（D）签证](/en/immigration-visa-georgia)</strong>。
 
 ## 五个子类别
 
