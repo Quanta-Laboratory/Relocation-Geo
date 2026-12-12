@@ -7,7 +7,7 @@ summary: "Les citoyens de plus de 90 pays peuvent entrer en Géorgie sans visa e
 seoTitle: "Pays exemptés de visa pour la Géorgie 2026 : jusqu’à 365 jours"
 seoDescription: "Les citoyens de plus de 90 pays (UE, Royaume-Uni, États-Unis, Canada, Australie, Golfe) restent un an en Géorgie sans visa. Cartes d’identité UE/UK acceptées."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources:
   - name: "Ordonnance du gouvernement de Géorgie n° 255 (5 juin 2015) — portant approbation de la liste des pays dont les citoyens peuvent entrer en Géorgie sans visa (Journal législatif)"

@@ -6,7 +6,7 @@ lang: "de"
 notice: 'Ab dem 1. September 2026 teilt Georgien das Studentenvisum nach Alter auf: Volljährige Studierende und Forschende nutzen das D3-Visum, während <strong>minderjährige Studierende</strong> – sowie ihre begleitenden Eltern und minderjährigen Geschwister – das neue <a href="/de/d6-visa-georgia">D6-Visum</a> nutzen. Prüfen Sie, welches für Sie gilt.'
 summary: "Internationale Studierende reisen mit dem Einwanderungsvisum D3, das für Studium oder Forschung an einer autorisierten Einrichtung erteilt wird, nach Georgien ein und wandeln es anschließend in eine Aufenthaltserlaubnis zu Studienzwecken (befristet) um, um für die Dauer ihres Studiengangs zu bleiben. Die Aufenthaltserlaubnis zu Studienzwecken wird von der Agentur für die Entwicklung staatlicher Dienstleistungen (PSDA) erteilt, in der Regel für 6 Monate bis 1 Jahr, und kann für die Dauer des Studiums verlängert werden. Antragsteller müssen die Einschreibung an einer autorisierten Einrichtung sowie legales Einkommen oder Bankguthaben in Höhe von mindestens dem Doppelten des Existenzminimums pro Monat nachweisen. Viele Staatsangehörige können zudem zunächst visumfrei einreisen und ihren Status von Georgien aus regeln."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Gesetz Georgiens über die Rechtsstellung von Ausländern und Staatenlosen (Gesetzesanzeiger)"
     url: https://matsne.gov.ge/en/document/view/2278806

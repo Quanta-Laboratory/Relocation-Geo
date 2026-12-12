@@ -5,7 +5,7 @@ parent: "about"
 lang: "zh"
 summary: "Relocation.ge 的资料可以如何使用——在支持公开获取法律信息的同时，保护本平台所开发的知识结构、方法论和分析处理成果。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 3
 sources: []
 faq: []

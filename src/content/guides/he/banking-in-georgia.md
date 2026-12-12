@@ -5,7 +5,7 @@ parent: everyday-essentials-georgia
 lang: "he"
 summary: "זרים יכולים לפתוח חשבונות בבנקים הגאורגיים הגדולים כגון Bank of Georgia, TBC ו-Liberty. הדרישות, המסמכים והאפשרויות מרחוק משתנים לפי הבנק ולפי מעמד התושבות."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "הבנק הלאומי של גאורגיה"
     url: https://nbg.gov.ge/en

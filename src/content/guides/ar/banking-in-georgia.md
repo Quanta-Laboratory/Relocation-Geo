@@ -5,7 +5,7 @@ parent: everyday-essentials-georgia
 lang: "ar"
 summary: "يمكن للأجانب فتح حسابات لدى البنوك الجورجية الكبرى مثل Bank of Georgia وTBC وLiberty. وتختلف المتطلبات والمستندات وخيارات الفتح عن بُعد باختلاف البنك ووضع الإقامة."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "البنك الوطني الجورجي"
     url: https://nbg.gov.ge/en

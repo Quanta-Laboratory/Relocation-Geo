@@ -5,7 +5,7 @@ parent: business-statuses-georgia
 lang: "tr"
 summary: "1 Ocak 2023'ten bu yana Gürcistan'da sanal varlık (kripto) hizmeti sunan herkes Gürcistan Ulusal Bankası'na kaydolmak ve uygunluk (Fit-and-Proper) ile AML/CFT gerekliliklerini karşılamak zorundadır. Bu çerçeve, neyin sanal varlık hizmeti sayıldığını, kimin kayıt yaptırması gerektiğini ve diğer finans kuruluşlarının neleri de sunabileceğini tanımlar. Kripto yasal ödeme aracı değildir ve dar istisnalar dışında mal veya hizmet bedelinin kriptoyla ödenmesi yasaktır."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Gürcistan Ulusal Bankası — Sanal Varlık Hizmet Sağlayıcıları (VASP'ler)"
     url: https://nbg.gov.ge/en/page/virtual-asset-service-providers-vasps

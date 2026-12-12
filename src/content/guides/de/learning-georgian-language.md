@@ -5,7 +5,7 @@ parent: everyday-essentials-georgia
 lang: "de"
 summary: "Eine Orientierung zur georgischen Sprache für Menschen, die sich in Georgien niederlassen. Georgisch (kartuli) ist die Staatssprache und wird in einem eigenen Alphabet mit 33 Buchstaben, Mchedruli, geschrieben – ohne Großbuchstaben und mit einer engen Entsprechung zwischen Buchstaben und Lauten. Der Alltag in Tiflis und Batumi lässt sich weitgehend mit Englisch und Russisch bewältigen, doch Georgisch ist für eine tiefere Integration wichtig und eine formale Voraussetzung für die Einbürgerung: Antragsteller müssen eine staatliche Prüfung zur georgischen Sprache (zusammen mit Geschichte und Grundlagen des Rechts) bestehen."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 9
 sources:
   - name: "Ministerium für Bildung, Wissenschaft und Jugend Georgiens"

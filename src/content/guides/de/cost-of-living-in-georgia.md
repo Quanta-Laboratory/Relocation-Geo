@@ -7,7 +7,7 @@ summary: "Georgien ist nach europäischen Maßstäben günstig. In Tiflis plant 
 seoTitle: "Lebenshaltungskosten in Georgien (Land) 2026: Budget Tiflis"
 seoDescription: "Monatsbudgets in Tiflis in USD: Single ~900–1.200, Paar ~1.300–1.800, Familie ~1.650–2.500. Miete, Lebensmittel, Verkehr und Nebenkosten im Vergleich."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Nationales Statistikamt Georgiens (Geostat) – Preise und Inflation"
     url: https://www.geostat.ge/en/modules/categories/25/price

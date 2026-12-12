@@ -5,7 +5,7 @@ parent: business-statuses-georgia
 lang: "zh"
 summary: "虚拟区域人身份是面向格鲁吉亚IT公司的一项税收制度。向格鲁吉亚境外客户提供公司自行创造的信息技术所获利润免征利润税，该项供应免征增值税，且IT出口不征收出口关税。该身份由政府指定的机构（财政部金融分析局）依据《信息技术区法》和税法典在10个工作日内授予。免税仅涵盖向格鲁吉亚境外提供的IT——境内销售和员工工资照常纳税。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "格鲁吉亚《信息技术区法》（第4064-RS号，2010年12月15日）"
     url: https://matsne.gov.ge/en/document/view/1152405

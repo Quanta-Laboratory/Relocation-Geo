@@ -5,7 +5,7 @@ parent: everyday-essentials-georgia
 lang: "zh"
 summary: "外国人可以在Bank of Georgia、TBC和Liberty等格鲁吉亚主要银行开立账户。具体要求、所需文件以及能否远程办理，因银行和居留身份而异。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "格鲁吉亚国家银行"
     url: https://nbg.gov.ge/en

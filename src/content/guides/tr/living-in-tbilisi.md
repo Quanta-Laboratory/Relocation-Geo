@@ -6,7 +6,7 @@ lang: "tr"
 order: 1
 summary: "Taşınanlar için Tiflis'e dair olgulara dayalı bir genel bakış: başkentin büyüklüğü ve konumu, nemli subtropikal iklimi, yeni gelenlerin en sık tercih ettiği semtler, metro, otobüs ve havayoluyla bağlantıları ve kimlere uygun olduğu. Tiflis, Gürcistan'ın iş, kültür ve yönetim merkezidir ve ülke nüfusunun yaklaşık üçte birine ev sahipliği yapar."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Gürcistan Ulusal İstatistik Ofisi (Geostat) — 2024 Nüfus Sayımı"
     url: "https://www.geostat.ge/en/modules/categories/316/population-and-demography"

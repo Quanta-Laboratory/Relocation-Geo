@@ -7,7 +7,7 @@ summary: "Gürcistan, Avrupa standartlarına göre ucuz bir ülkedir. Tiflis'te 
 seoTitle: "Gürcistan'da Yaşam Maliyeti 2026: Tiflis Bütçesi"
 seoDescription: "Tiflis'te aylık bütçeler (USD): bekâr ~900–1.200, çift ~1.300–1.800, aile ~1.650–2.500. Kira, gıda, ulaşım ve faturaların karşılaştırması."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Gürcistan Ulusal İstatistik Ofisi (Geostat) — Fiyatlar ve enflasyon"
     url: https://www.geostat.ge/en/modules/categories/25/price

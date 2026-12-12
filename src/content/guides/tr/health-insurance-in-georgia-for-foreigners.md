@@ -7,7 +7,7 @@ summary: "1 Ocak 2026'dan itibaren Gürcistan'a giren turistlerin — uyrukları
 seoTitle: "Gürcistan Sigortası 2026: 30.000 GEL Kuralı ve 6–12 Aylık Teminat"
 seoDescription: "Ziyaretçiler, bir yıla kadar tüm kalış süresi için en az 30.000 GEL'lik sağlık ve kaza teminatına ihtiyaç duyar. 6 veya 12 aylık poliçede neler olmalı, kimler muaf."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Gürcistan Hükümeti, 26 Aralık 2025 tarihli ve 602 sayılı Kararname (ülkeye gelen turistler için zorunlu sigorta)"
     url: https://matsne.gov.ge/ka/document/view/6728816

@@ -7,7 +7,7 @@ summary: "La Géorgie permet aux citoyens de plus de 90 pays d’entrer sans vis
 seoTitle: "La Géorgie pour les nomades numériques 2026 : un an sans visa, 1 %"
 seoDescription: "Séjournez jusqu’à un an sans visa, ne payez l’impôt que sur vos revenus géorgiens ou optez pour le régime à 1 %. Ce que changent les règles 2026 du droit de travailler."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 2
 sources:
   - name: "Loi de Géorgie sur le statut juridique des étrangers et des apatrides (Journal législatif)"

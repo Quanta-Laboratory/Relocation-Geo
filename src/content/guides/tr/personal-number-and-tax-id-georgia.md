@@ -7,7 +7,7 @@ summary: "Yabancı mukimler, oturma izni gerektiren ve Devlet Hizmetlerini Geli�
 seoTitle: "Yabancılar İçin Gürcistan Kişisel Numara ve Vergi No (TIN)"
 seoDescription: "11 haneli kişisel numara, oturma izinli kimlik kartıyla verilir; 9 haneli TIN için yalnızca pasaport yeterlidir ve genellikle aynı gün verilir. Her biri nasıl alınır."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Devlet Hizmetlerini Geliştirme Ajansı (PSDA)"
     url: https://sda.gov.ge/en

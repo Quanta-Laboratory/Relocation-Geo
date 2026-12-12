@@ -7,7 +7,7 @@ summary: "Gürcistan'da İş Kanunu'nun 30. maddesiyle belirlenen 14 sabit resm�
 seoTitle: "Gürcistan Resmî Tatilleri 2026: 18 Günün Tamamı ve Paskalya"
 seoDescription: "İş Kanunu'na göre Gürcistan'ın (ülke) 2026 yılı resmî tatillerinin tamamı: 14 sabit tarih ve 10–13 Nisan 2026'daki Ortodoks Paskalya bloğu."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 10
 sources:
   - name: "Gürcistan Organik Kanunu — Gürcistan İş Kanunu, 30. madde (Tatiller), konsolide İngilizce metin"

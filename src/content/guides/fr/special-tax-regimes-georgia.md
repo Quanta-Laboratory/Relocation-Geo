@@ -4,7 +4,7 @@ category: tax
 lang: "fr"
 summary: "La Géorgie propose trois régimes fiscaux simplifiés pour les particuliers et les petits entrepreneurs, en lieu et place du système normal. Le statut de micro-entreprise impose l’activité éligible à 0 % jusqu’à 30 000 GEL de chiffre d’affaires annuel. Le statut de petite entreprise impose le chiffre d’affaires à 1 % (porté à 3 % au-delà de 500 000 GEL). Le statut de contribuable forfaitaire remplace l’impôt calculé sur le revenu par un montant mensuel fixe pour une courte liste d’activités précises, comme les boulangeries, la coiffure et la réparation automobile. Chaque régime est accordé par le Service des recettes sur demande, conserve ses propres conditions et activités exclues, et ne supprime pas les obligations en matière de TVA. Cette présentation décrit les trois régimes et renvoie au guide détaillé de chacun."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 5
 sources:
   - name: "Code des impôts de Géorgie (Journal législatif)"

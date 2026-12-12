@@ -5,7 +5,7 @@ parent: mobile-and-internet-in-georgia
 lang: "zh"
 summary: "格鲁吉亚有三家移动网络运营商：Magti（Magticom）、Silknet——其移动品牌为Geocell——以及前身为Beeline的Cellfie Mobile。三家均运营4G和5G网络并支持eSIM，因此刚抵达的旅客几分钟内就能上网。Magti宣传其覆盖范围最广，并在机场出售Welcome SIM卡；Magti和Silknet还提供固定家庭宽带，而Cellfie仅提供移动业务。通常凭护照登记SIM卡；格鲁吉亚自2011年起实行携号转网，因此更换运营商时可以保留号码。本指南对三家运营商进行比较，并说明如何选择、购买和登记——内容已与官方来源核对。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 4
 sources:
   - name: "Magticom（Magti）——官方网站"

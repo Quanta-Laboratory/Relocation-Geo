@@ -7,7 +7,7 @@ summary: "Olağan vize (C kategorisi), Gürcistan'ı ziyaret etmek için vizeye 
 seoTitle: "Gürcistan C1–C5 Vizesi 2026: Turist, İş ve Uzaktan Çalışma"
 seoDescription: "C1 turizm, C2 aile ziyareti, C3 iş, C4 tıbbi/insani, C5 uzaktan çalışanlar (5 yıla kadar geçerlilik, 1 yıl kalış). Kimlerin ihtiyacı var ve nasıl başvurulur."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 4
 sources:
   - name: "Gürcistan Yabancıların ve Vatansızların Hukuki Statüsü Hakkında Kanun, Madde 7 (Mevzuat Bülteni)"

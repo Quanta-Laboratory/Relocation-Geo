@@ -6,7 +6,7 @@ lang: "zh"
 notice: '自雇外国人：<strong>2026 年 7 月 9 日第 321 号政府令</strong>改变了取得<strong>工作权</strong>的方式——现在您必须<strong>亲自</strong>申请并通过<strong>强制视频面试</strong>，并须满足营业额要求。为非居民客户提供与其在格鲁吉亚境外活动相关的服务仍属豁免情形，通过个人企业家（IE）提供服务亦然。<a href="/zh/right-to-work-georgia">了解更多</a>。'
 summary: "格鲁吉亚允许外国公民无需前往该国即可注册个人企业家（IE）：只需向代理人出具经公证并办理海牙认证（Apostille）的授权委托书，由代理人在司法之家（Public Service Hall）完成注册。文件抵达格鲁吉亚后，注册本身通常需要 1–5 个工作日；包括快递寄送、翻译和公证在内的整个流程通常需要 1–3 周。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "国家公共登记署——企业注册官方收费标准"
     url: "https://www.napr.gov.ge/en/page/fees-and-terms/business-registration-fee"

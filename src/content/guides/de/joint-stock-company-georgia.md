@@ -5,7 +5,7 @@ parent: run-a-business-in-georgia
 lang: "de"
 summary: "Eine Aktiengesellschaft (Joint-Stock Company, JSC) ist eine Gesellschaft, deren Kapital in Aktien aufgeteilt ist; sie unterliegt dem Gesetz Georgiens über Unternehmer. Die Aktionäre haften beschränkt, nur bis zum Wert ihrer Aktien, und Aktien können übertragen, verkauft und in manchen Fällen öffentlich gehandelt werden. Daher eignet sich diese Form für größere Unternehmen, Investitionsprojekte und Gesellschaften, die Kapital aufnehmen wollen. Eine JSC hat eine formellere Leitungsstruktur als eine Gesellschaft mit beschränkter Haftung (LLC) – eine Hauptversammlung der Aktionäre, einen optionalen Aufsichtsrat und einen Vorstand – und muss eine Satzung haben. Die Registrierung erfolgt bei der Nationalen Agentur des öffentlichen Registers; die staatliche Gebühr beträgt 200 GEL für eine Registrierung am nächsten Werktag oder 400 GEL für eine Registrierung am selben Tag."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 9
 sources:
   - name: "Gesetz Georgiens über Unternehmer (Gesetzesanzeiger)"

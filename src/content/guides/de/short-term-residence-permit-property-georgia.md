@@ -5,7 +5,7 @@ parent: guide-to-residence-permits
 lang: "de"
 summary: "Die kurzfristige Aufenthaltserlaubnis Georgiens ermöglicht es Eigentümern georgischer Immobilien, auf Grundlage ihres Eigentums im Land zu leben. Voraussetzung ist, dass eine ausländische Person in Georgien nicht landwirtschaftlich genutztes unbewegliches Vermögen besitzt, dessen Marktwert den Gegenwert von 150.000 USD in GEL übersteigt, bestätigt durch einen zertifizierten Gutachter. Die Erlaubnis wird jeweils für ein Jahr erteilt, ist verlängerbar, solange das maßgebliche Eigentum fortbesteht, und kann auf Ehegatten und minderjährige Kinder des Inhabers erstreckt werden. Der Wert wird durch eine akkreditierte Marktbewertung bestimmt, nicht durch den Kaufpreis, und mehrere Immobilien können zusammengerechnet werden, um die Schwelle zu erreichen. Dieser Leitfaden erläutert Voraussetzungen, erforderliche Unterlagen, Gebühren und den Unterschied zur Aufenthaltserlaubnis für Investoren, geprüft anhand der Primärgesetzgebung."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 12
 sources:
   - name: "Gesetz Georgiens über die Rechtsstellung von Ausländern und Staatenlosen – Gesetzesanzeiger (Matsne)"

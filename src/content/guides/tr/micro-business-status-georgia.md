@@ -5,7 +5,7 @@ parent: special-tax-regimes-georgia
 lang: "tr"
 summary: "Mikro İşletme Statüsü, küçük ölçekli ekonomik faaliyeti ücretli çalışan istihdam etmeden bizzat yürüten ve nitelikli brüt geliri bir takvim yılında 30.000 GEL'i aşmayan bireyler için özel bir vergi rejimidir. Nitelikli gelir gelir vergisinden muaftır (%0). KDV mükellefi bu statüye sahip olamaz ve ticaret, lisanslı faaliyetler ile tıbbi, hukuki, denetim veya danışmanlık işleri dahil bir yasaklı faaliyetler listesi kapsam dışındadır. Bazı gelir türleri (kira, faiz, temettü, gayrimaddi hak bedelleri, mülk kazançları ve benzerleri) her zaman olağan kurallara göre vergilendirilir ve 30.000 GEL sınırına dahil edilmez."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 2
 sources:
   - name: "Gürcistan Vergi Kanunu (Mevzuat Bülteni)"

@@ -7,7 +7,7 @@ summary: "Georgien erlaubt Staatsangehörigen von über 90 Ländern die visumfre
 seoTitle: "Georgien für digitale Nomaden 2026: visumfreies Jahr, 1 % Steuer"
 seoDescription: "Bis zu einem Jahr visumfrei, Steuern nur auf georgische Einkünfte oder 1 % als Kleinunternehmer. Was die Regeln zum Recht auf Arbeit 2026 für Remote-Arbeit bedeuten."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 2
 sources:
   - name: "Gesetz Georgiens über die Rechtsstellung von Ausländern und Staatenlosen (Gesetzesanzeiger)"

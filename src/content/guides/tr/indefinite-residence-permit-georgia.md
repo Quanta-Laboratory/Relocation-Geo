@@ -5,7 +5,7 @@ parent: guide-to-residence-permits
 lang: "tr"
 summary: "Gürcistan'ın Süresiz Oturma İzni, yatırımcılar için bir sonraki adımdır. Beş yıl boyunca Yatırım Oturma İzni sahibi olmuş bir yabancıya verilir: izin ya 300.000 USD'lik bir yatırıma dayanmış ve beşinci yıl cirosu en az 120.000 USD'nin GEL karşılığına ulaşmış olmalı ya da Gürcistan'da değeri 300.000 USD'nin üzerinde olan bir gayrimenkulün toplam beş yıl boyunca sahipliğine dayanmış olmalıdır. Verildiğinde yenileme döngüsünü ortadan kaldırır ve sahibinin ve ailesinin Gürcistan'da süresiz olarak yaşamasını sağlar. Başvurunun, yatırım izninin süresi dolmadan yapılması gerekir."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 14
 sources:
   - name: "Gürcistan Yabancıların ve Vatansızların Hukuki Statüsü Hakkında Kanun — Mevzuat Bülteni (Matsne)"

@@ -4,7 +4,7 @@ category: "immigration"
 lang: "de"
 summary: "Die offiziellen Zahlen zeigen zwei gegenläufige Trends: Georgische Staatsbürger sind im vergangenen Jahrzehnt überwiegend netto abgewandert, während ausländische Staatsangehörige beständig zugezogen sind. Russlands Überfall auf die Ukraine 2022 löste einen starken Anstieg der Zuzüge aus Russland, der Ukraine und Belarus aus, der sich 2023–2024 wieder abschwächte."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 3
 sources:
   - name: "Nationales Statistikamt Georgiens (Geostat) – Internationale Migration"

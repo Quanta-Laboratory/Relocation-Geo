@@ -6,7 +6,7 @@ lang: "fr"
 notice: "Étrangers exerçant une activité indépendante : l’<strong>ordonnance n° 321 du 9 juillet 2026</strong> a modifié les modalités d’obtention du <strong>droit de travailler</strong> — vous devez désormais déposer votre demande <strong>en personne</strong> et passer un <strong>entretien vidéo obligatoire</strong>, et un critère de chiffre d’affaires s’applique. Le fait de servir des clients non résidents dans le cadre de leur activité hors de Géorgie reste exempté, y compris par l’intermédiaire d’un IE. <a href=\"/fr/right-to-work-georgia\">En savoir plus</a>."
 summary: "Le statut de petite entreprise est un régime fiscal spécial destiné à l’entrepreneur individuel, qui impose le chiffre d’affaires éligible à 1 %, taux porté à 3 % lorsque les revenus dépassent 500 000 GEL au cours d’une année civile (700 000 GEL pour l’œnotourisme et l’agritourisme). L’enregistrement de l’IE et l’obtention du statut sont deux démarches distinctes : vous déposez une demande auprès de l’administration fiscale, qui délivre le certificat dans un délai de 2 jours ouvrables, et le statut court ensuite sans date d’expiration. Il n’est pas accessible pour une liste d’activités interdites — qui comprend le conseil — et certains revenus, comme les loyers, les intérêts, les dividendes, les redevances et les plus-values sur biens, sont toujours imposés selon les règles ordinaires. Les titulaires tiennent un journal spécial des dépenses et déposent des déclarations mensuelles au plus tard le 15."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources:
   - name: "Ordonnance du gouvernement n° 321 du 9 juillet 2026 — procédure relative au droit de travailler (original géorgien)"

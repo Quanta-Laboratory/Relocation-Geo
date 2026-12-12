@@ -7,7 +7,7 @@ summary: "기업인에 관한 조지아 법률에 따라 외국인은 현지인�
 seoTitle: "조지아 회사(LLC) 설립 방법 2026: 절차와 수수료"
 seoDescription: "최소 자본금 없이 조지아 LLC 설립하기: 사업 형태 비교, 정관, 필요 서류와 수수료(영업일 기준 1일 GEL 200, 당일 GEL 400)를 안내합니다."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "기업인에 관한 조지아 법률(법령 공보)"
     url: https://matsne.gov.ge/en/document/view/5230186

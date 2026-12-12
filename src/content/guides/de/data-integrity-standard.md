@@ -5,7 +5,7 @@ parent: "about"
 lang: "de"
 summary: "Wie Relocation.ge rechtliche und regulatorische Informationen erhebt, strukturiert, prüft und pflegt, damit Informationen zu Migration und Unternehmen auf Dauer korrekt, nachvollziehbar und verlässlich bleiben."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 2
 sources:
   - name: "Matsne – Gesetzesanzeiger Georgiens"

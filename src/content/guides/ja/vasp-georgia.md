@@ -5,7 +5,7 @@ parent: business-statuses-georgia
 lang: "ja"
 summary: "2023年1月1日以降、ジョージアで仮想資産（暗号資産）サービスを提供する者は、ジョージア国立銀行に登録し、適格性（Fit-and-Proper）要件およびAML/CFT要件を満たさなければなりません。この枠組みは、何が仮想資産サービスに該当するか、誰が登録しなければならないか、そして他の金融機関が何を提供できるかを定めています。暗号資産は法定通貨ではなく、限られた場合を除き、商品やサービスの代金を暗号資産で支払うことは禁止されています。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "ジョージア国立銀行 — 仮想資産サービスプロバイダー（VASPs）"
     url: https://nbg.gov.ge/en/page/virtual-asset-service-providers-vasps

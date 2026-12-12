@@ -5,7 +5,7 @@ parent: mobile-and-internet-in-georgia
 lang: "ja"
 summary: "ジョージアには3つの携帯電話事業者があります。Magti（Magticom）、モバイルブランドがGeocellであるSilknet、そして旧BeelineのCellfie Mobileです。3社とも4Gと5Gを運用し、eSIMに対応しているため、到着した旅行者は数分でインターネットにつながります。Magtiは最も広い通信エリアをうたい、空港でWelcome SIMを販売しています。MagtiとSilknetは固定の家庭用インターネットも提供していますが、Cellfieはモバイル専業です。SIMは通常パスポートで登録し、ジョージアでは2011年から番号ポータビリティが導入されているため、事業者を乗り換えても番号を維持できます。本ガイドでは、公式情報源に照らして確認したうえで3社を比較し、選び方、購入方法、登録方法を説明します。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 4
 sources:
   - name: "Magticom（Magti） — 公式サイト"

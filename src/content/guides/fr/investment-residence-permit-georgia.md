@@ -5,7 +5,7 @@ parent: guide-to-residence-permits
 lang: "fr"
 summary: "Le permis de séjour d’investissement est la voie réservée aux investisseurs en Géorgie (de type « visa doré »). Il est accordé pour une durée maximale de cinq ans aux étrangers qui investissent au moins 300 000 USD (en équivalent GEL) en Géorgie, ou qui possèdent un bien immobilier non agricole d’une valeur marchande supérieure à 300 000 USD. La voie de l’investissement est assortie de conditions de chiffre d’affaires annuel qui augmentent au fil de la validité du permis — au moins 50 000 USD la première année, 100 000 USD la deuxième année et 120 000 USD de la troisième à la cinquième année —, tandis que la voie immobilière exige que le bien éligible soit détenu pendant au moins cinq ans. Les investisseurs qui maintiennent leur investissement peuvent ensuite passer à la résidence permanente. Les frais d’État vont de 300 GEL (30 jours) à 600 GEL (10 jours), auxquels s’ajoutent des frais distincts pour la carte de résident. Les membres de la famille peuvent être inclus sur la même base."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 11
 sources:
   - name: "Loi de Géorgie sur le statut juridique des étrangers et des apatrides — Journal législatif (Matsne)"

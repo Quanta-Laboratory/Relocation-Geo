@@ -6,7 +6,7 @@ lang: "fr"
 notice: 'Étrangers travaillant à leur compte : l’<strong>ordonnance n° 321 du 9 juillet 2026</strong> a modifié les modalités d’obtention du <strong>droit d’exercer une activité professionnelle</strong> — vous devez désormais déposer la demande <strong>en personne</strong> et passer un <strong>entretien vidéo obligatoire</strong>, et un critère de chiffre d’affaires s’applique. Le fait de servir des clients non résidents dans le cadre de leur activité hors de Géorgie reste exempté, y compris via un IE. <a href="/fr/right-to-work-georgia">En savoir plus</a>.'
 summary: "La Géorgie permet à un ressortissant étranger d’enregistrer un entrepreneur individuel (IE) sans se rendre dans le pays, en délivrant une procuration notariée et apostillée à un représentant qui effectue l’enregistrement à la Maison de la Justice (Public Service Hall). L’enregistrement lui-même prend généralement 1 à 5 jours ouvrables une fois les documents arrivés en Géorgie ; l’ensemble de la procédure, y compris l’envoi par coursier, la traduction et la certification notariale, prend en général 1 à 3 semaines."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Agence nationale du registre public — barème officiel des frais d’enregistrement des entreprises"
     url: "https://www.napr.gov.ge/en/page/fees-and-terms/business-registration-fee"

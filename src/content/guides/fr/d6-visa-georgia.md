@@ -7,7 +7,7 @@ summary: "Le D6 est une nouvelle sous-catégorie de visa d’immigration (D) ajo
 seoTitle: "Visa D6 Géorgie : élèves mineurs et parents (dès le 1er sept. 2026)"
 seoDescription: "Le nouveau visa d’immigration D6, en vigueur dès le 1er septembre 2026, pour les élèves étrangers mineurs en Géorgie et leurs parents. Qui peut en bénéficier."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 7
 sources:
   - name: "Loi géorgienne sur le statut juridique des étrangers et des apatrides, article 7 (Journal législatif)"

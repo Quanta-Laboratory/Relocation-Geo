@@ -5,7 +5,7 @@ parent: run-a-business-in-georgia
 lang: "fr"
 summary: "En droit géorgien, toute entreprise enregistrée doit avoir une adresse juridique — le point de communication officiel entre l’entreprise et les autorités publiques, les tribunaux et les tiers. Cette obligation s’applique aussi bien aux sociétés qu’aux entrepreneurs individuels ; l’adresse est inscrite au Registre des entrepreneurs tenu par l’Agence nationale du registre public et est accessible au public. L’adresse ne doit pas nécessairement être le lieu d’exercice de l’activité, mais elle doit être réelle, identifiable et dûment enregistrée."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 7
 sources:
   - name: "Agence nationale du registre public"

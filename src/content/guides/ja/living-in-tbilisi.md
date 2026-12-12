@@ -6,7 +6,7 @@ lang: "ja"
 order: 1
 summary: "移住を考えている人のためのトビリシの客観的な概要です。首都の規模と立地、温暖湿潤な亜熱帯気候、新しく来た人がよく選ぶ地区、地下鉄・バス・空路での交通、そしてどんな人に向いているかを紹介します。トビリシはジョージアのビジネス、文化、行政の中心地で、国の人口の約3分の1が暮らしています。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "ジョージア国家統計局（Geostat） — 2024年人口センサス"
     url: "https://www.geostat.ge/en/modules/categories/316/population-and-demography"

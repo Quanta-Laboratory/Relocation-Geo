@@ -5,7 +5,7 @@ parent: guide-to-georgian-visas
 lang: "fr"
 summary: "Le visa diplomatique (catégorie A) est un visa géorgien de court séjour destiné aux visiteurs officiels : chefs d’État et délégations de haut niveau (A1), diplomates accrédités et leurs familles (A2), courriers diplomatiques et missions spéciales (A3), consuls honoraires de Géorgie de nationalité étrangère (A4), et autres visites relevant de l’intérêt national ou effectuées sous passeport diplomatique (A5). Il est défini à l’article 7 de la loi sur le statut juridique des étrangers et des apatrides. Les titulaires d’un visa A1 bénéficient de l’immunité diplomatique pendant toute la durée de validité du visa. Les visas diplomatiques et spéciaux peuvent être prolongés par le ministère des Affaires étrangères. Cette catégorie n’est pas utilisée par les voyageurs ordinaires, les personnes qui s’installent en Géorgie ni les travailleurs à distance — si c’est votre cas, consultez plutôt le visa ordinaire (C) ou l’entrée sans visa."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 2
 sources:
   - name: "Loi géorgienne sur le statut juridique des étrangers et des apatrides, article 7 (Journal législatif)"

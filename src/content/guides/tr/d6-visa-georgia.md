@@ -7,7 +7,7 @@ summary: "D6, Yabancıların ve Vatansızların Hukuki Statüsü Hakkında Kanun
 seoTitle: "Gürcistan D6 Vizesi: Reşit Olmayan Öğrenciler ve Ebeveynleri (2026)"
 seoDescription: "1 Eylül 2026'dan itibaren geçerli yeni D6 göçmen vizesi: Gürcistan'daki okul ve kolejlerde okuyan reşit olmayan yabancı öğrenciler ve ebeveynleri için; kimler uygun?"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 7
 sources:
   - name: "Gürcistan Yabancıların ve Vatansızların Hukuki Statüsü Hakkında Kanun, Madde 7 (Mevzuat Bülteni)"

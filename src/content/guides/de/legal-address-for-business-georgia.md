@@ -5,7 +5,7 @@ parent: run-a-business-in-georgia
 lang: "de"
 summary: "Nach georgischem Recht muss jedes registrierte Unternehmen eine Geschäftsadresse (Legal Address) haben – die offizielle Kontaktstelle zwischen dem Unternehmen und Behörden, Gerichten und Dritten. Sie gilt gleichermaßen für Gesellschaften und für Einzelunternehmer, wird im Unternehmerregister der Nationalen Agentur des öffentlichen Registers eingetragen und ist öffentlich einsehbar. Die Adresse muss nicht der Ort sein, an dem das Unternehmen tätig ist, sie muss aber real, identifizierbar und ordnungsgemäß eingetragen sein."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 7
 sources:
   - name: "Nationale Agentur des öffentlichen Registers"

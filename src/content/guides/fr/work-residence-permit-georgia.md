@@ -6,7 +6,7 @@ lang: "fr"
 notice: "Deux changements sont intervenus le <strong>9 juillet 2026</strong> (ordonnance n° 317, entrée en vigueur le lendemain) : une société nouvellement enregistrée comptant <strong>au plus trois salariés étrangers</strong> peut se dispenser de l’attestation de chiffre d’affaires pour un premier permis de séjour de travail — mais ce permis n’est alors délivré que pour <strong>six mois</strong>. Par ailleurs, la plupart des ressortissants étrangers doivent d’abord obtenir le <strong>droit de travailler</strong> auprès du ministère du Travail. <a href=\"/fr/right-to-work-georgia\">Vérifiez si cela vous concerne</a>."
 summary: "Le permis de séjour de travail permet à un ressortissant étranger de vivre en Géorgie sur la base d’une activité professionnelle exercée dans le pays — un emploi auprès d’un employeur géorgien ou une activité indépendante/entrepreneuriale. Le demandeur doit justifier d’un revenu mensuel suffisant. Les membres de la famille peuvent le rejoindre au titre du regroupement familial."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 4
 sources:
   - name: "Loi de Géorgie sur le statut juridique des étrangers et des apatrides"

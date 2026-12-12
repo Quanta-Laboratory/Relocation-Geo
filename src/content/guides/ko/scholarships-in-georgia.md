@@ -6,7 +6,7 @@ lang: "ko"
 notice: "2026년 9월 1일부터 조지아는 학생 비자를 연령에 따라 나눕니다. 성인 학생과 연구자는 D3 비자를, <strong>미성년 학생</strong>과 동반하는 부모 및 미성년 형제자매는 새로운 <a href=\"/ko/d6-visa-georgia\">D6 비자</a>를 이용합니다. 어느 비자가 해당되는지 확인하세요."
 summary: "조지아의 외국인 유학생을 위한 재정 지원은 주로 EU Erasmus+ 프로그램, 소수의 조지아 정부 및 양자 간 장학금, 대학 차원의 등록금 할인에서 나옵니다. 그래도 대부분의 외국인 유학생은 조지아의 낮은 등록금과 생활비 덕분에 대체로 자비로 공부합니다."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Erasmus+(유럽연합)"
     url: https://erasmus-plus.ec.europa.eu/

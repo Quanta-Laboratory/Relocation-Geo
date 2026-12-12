@@ -5,7 +5,7 @@ parent: guide-to-residence-permits
 lang: "tr"
 summary: "Gürcistan'ın Daimi Oturma İzni, yabancılara ülkede süresiz olarak yaşama hakkı verir. İki yol vardır: bir Gürcistan vatandaşının yakın aile üyesi olmak (eş, reşit olmayan çocuk veya reşit olmayan bir Gürcistan vatandaşının ebeveyni) ya da son on yıl boyunca geçici oturma izinleriyle Gürcistan'da yasal olarak yaşamış olmak. Başvurular Devlet Hizmetlerini Geliştirme Ajansı'na yapılır ve hak kazandıran dayanağın (aile bağı ve yasal gelir ya da on yıllık ikamet kaydı) kanıtlanmasını gerektirir."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 13
 sources:
   - name: "Gürcistan Yabancıların ve Vatansızların Hukuki Statüsü Hakkında Kanun — Mevzuat Bülteni (Matsne)"

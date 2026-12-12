@@ -6,7 +6,7 @@ lang: "tr"
 notice: '1 Eylül 2026''dan itibaren Gürcistan öğrenci vizesini yaşa göre ikiye ayırıyor: yetişkin öğrenciler ve araştırmacılar D3 vizesini kullanırken <strong>reşit olmayan öğrenciler</strong> — ve onlara eşlik eden ebeveynleri ile reşit olmayan kardeşleri — yeni <a href="/tr/d6-visa-georgia">D6 vizesini</a> kullanır. Hangisinin sizin için geçerli olduğunu kontrol edin.'
 summary: "Uluslararası öğrenci olarak bir Gürcü üniversitesine başvurmak; yetkilendirilmiş bir kurum ve akredite bir program seçmeyi, önceki yeterliliğinizi NCEQE'ye tanıtmayı ve apostilli veya tasdikli belgeleri onaylı tercümeleriyle hazırlamayı gerektirir. İngilizce eğitim veren programlar kendi dil şartlarını belirler."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Ulusal Eğitim Kalitesini Geliştirme Merkezi (NCEQE)"
     url: https://eqe.ge/en

@@ -7,7 +7,7 @@ summary: "Depuis le 1er janvier 2026, les touristes qui entrent en Géorgie — 
 seoTitle: "Assurance pour la Géorgie 2026 : règle des 30 000 GEL, 6–12 mois"
 seoDescription: "Les visiteurs doivent avoir une assurance santé et accidents d’au moins 30 000 GEL pour tout le séjour, jusqu’à un an. Polices de 6 ou 12 mois, exemptions."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Gouvernement de Géorgie, décret n° 602 du 26 décembre 2025 (assurance obligatoire pour les touristes entrants)"
     url: https://matsne.gov.ge/ka/document/view/6728816

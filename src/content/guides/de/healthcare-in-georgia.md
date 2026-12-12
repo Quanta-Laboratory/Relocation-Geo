@@ -5,7 +5,7 @@ parent: health-in-georgia
 lang: "de"
 summary: "Georgien verfügt über gut zugängliche Privatkliniken und gut sortierte Apotheken, die sich auf Tiflis und Batumi konzentrieren; die Notrufnummer ist 112. Die meisten Ausländer zahlen selbst oder nutzen eine private Versicherung, da der staatliche Versicherungsschutz für Nicht-Staatsbürger begrenzt ist – die Versicherung ist hier daher das praktische Rückgrat der Gesundheitsversorgung."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Ministerium für Binnenvertriebene aus den besetzten Gebieten, Arbeit, Gesundheit und Soziales Georgiens"
     url: https://www.moh.gov.ge/en

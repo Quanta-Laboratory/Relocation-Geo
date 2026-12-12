@@ -5,7 +5,7 @@ parent: guide-to-residence-permits
 lang: "fr"
 summary: "Le permis de séjour pour regroupement familial permet aux membres de la famille d’un ressortissant étranger résidant légalement en Géorgie — ou d’un citoyen géorgien — de vivre dans le pays au titre de l’unité familiale. Il est généralement délivré pour une durée de 6 mois à 1 an et est renouvelable tant que le statut du garant (regroupant) et le lien familial restent valables. Les demandeurs doivent justifier d’un revenu légal mensuel d’au moins deux fois le minimum vital (ou de fonds équivalents sur un compte bancaire) et apporter la preuve du lien familial ouvrant droit au permis."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 15
 sources:
   - name: "Loi géorgienne sur le statut juridique des étrangers et des apatrides — Journal législatif (matsne)"

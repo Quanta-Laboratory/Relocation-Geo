@@ -7,7 +7,7 @@ summary: "La Géorgie est bon marché selon les standards européens. À Tbiliss
 seoTitle: "Coût de la vie en Géorgie (le pays) 2026 : budget à Tbilissi"
 seoDescription: "Budgets mensuels à Tbilissi en USD : seul ~900–1 200, couple ~1 300–1 800, famille ~1 650–2 500. Loyer, alimentation, transports et charges comparés."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Office national des statistiques de Géorgie (Geostat) — prix et inflation"
     url: https://www.geostat.ge/en/modules/categories/25/price

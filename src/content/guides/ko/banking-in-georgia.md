@@ -5,7 +5,7 @@ parent: everyday-essentials-georgia
 lang: "ko"
 summary: "외국인은 Bank of Georgia, TBC, Liberty 등 조지아 주요 은행에서 계좌를 개설할 수 있습니다. 요건, 서류, 비대면 개설 가능 여부는 은행과 거주 지위에 따라 다릅니다."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "조지아 국립은행"
     url: https://nbg.gov.ge/en

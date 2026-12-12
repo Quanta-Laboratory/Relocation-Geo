@@ -4,7 +4,7 @@ category: live
 lang: "fr"
 summary: "Un aperçu bref et factuel des lieux où s’installent les nouveaux arrivants en Géorgie. La plupart des résidents étrangers choisissent entre Tbilissi — la capitale et le centre économique, culturel et administratif du pays — et Batoumi, station balnéaire et port de la mer Noire."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 4
 sources:
   - name: "Office national des statistiques de Géorgie (Geostat) — recensement de la population 2024"

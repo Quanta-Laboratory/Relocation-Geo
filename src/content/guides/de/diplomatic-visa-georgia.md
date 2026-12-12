@@ -5,7 +5,7 @@ parent: guide-to-georgian-visas
 lang: "de"
 summary: "Das Diplomatenvisum (Kategorie A) ist ein georgisches Kurzzeitvisum für offizielle Besucher: Staatsoberhäupter und hochrangige Delegationen (A1), akkreditierte Diplomaten und ihre Familien (A2), diplomatische Kuriere und Sondermissionen (A3), Honorarkonsuln Georgiens mit ausländischer Staatsangehörigkeit (A4) sowie sonstige Besuche im nationalen Interesse oder mit Diplomatenpass (A5). Es ist in Artikel 7 des Gesetzes über die Rechtsstellung von Ausländern und Staatenlosen geregelt. Inhaber eines A1-Visums genießen während der Gültigkeit des Visums diplomatische Immunität. Diplomaten- und Sondervisa können vom Außenministerium verlängert werden. Gewöhnliche Reisende, Umziehende oder Remote-Arbeitende nutzen diese Kategorie nicht – wenn das auf Sie zutrifft, lesen Sie stattdessen zum gewöhnlichen Visum (C) oder zur visumfreien Einreise."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 2
 sources:
   - name: "Gesetz Georgiens über die Rechtsstellung von Ausländern und Staatenlosen, Artikel 7 (Gesetzesanzeiger)"

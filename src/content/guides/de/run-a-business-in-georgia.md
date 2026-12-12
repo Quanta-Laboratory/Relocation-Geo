@@ -6,7 +6,7 @@ summary: "Ein kurzer Überblick darüber, wie man in Georgien geschäftlich tät
 seoTitle: "Einzelunternehmer oder LLC in Georgien 2026: Was passt zu Ihnen?"
 seoDescription: "IE oder LLC in Georgien? IE: 1 % Steuer auf den Umsatz bis 500.000 GEL, persönliche Haftung, 26 GEL Gebühr. LLC: beschränkte Haftung, 15 % auf ausgeschüttete Gewinne."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources:
   - name: "Gesetz Georgiens über Unternehmer (Gesetzesanzeiger)"

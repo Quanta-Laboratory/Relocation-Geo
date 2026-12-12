@@ -7,7 +7,7 @@ summary: "Gürcistan, 90'dan fazla ülkenin vatandaşlarının vizesiz girip bir
 seoTitle: "Dijital Göçebeler İçin Gürcistan 2026: Vizesiz Bir Yıl, %1 Vergi"
 seoDescription: "Bir yıla kadar vizesiz kalın, yalnızca Gürcistan kaynaklı gelirden vergi ödeyin veya %1 küçük işletme rejimini kullanın. 2026 çalışma hakkı kuralları ne anlama geliyor."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 2
 sources:
   - name: "Gürcistan Yabancıların ve Vatansızların Hukuki Statüsü Hakkında Kanun (Mevzuat Bülteni)"

@@ -5,7 +5,7 @@ parent: about
 lang: "zh"
 summary: "Relocation.ge 为何存在：一篇关于消除移居过程中不确定性的简短宣言。我们相信，可信的信息创造机会，透明建立信心，知识赋予自由——边界绝不应因为信息缺失而成为人类潜能的障碍。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources: []
 ---

@@ -5,7 +5,7 @@ parent: everyday-essentials-georgia
 lang: "de"
 summary: "Wie Ehen und Geburten in Georgien über die Agentur für die Entwicklung staatlicher Dienstleistungen (PSDA) und das Haus der Justiz (Public Service Hall) registriert werden. Eine Ehe kann zwischen zwei ausländischen Staatsangehörigen ebenso wie zwischen einem Ausländer und einem georgischen Staatsbürger registriert werden: Das Paar stellt einen gemeinsamen Antrag, legt Ausweisdokumente vor und – wer bereits verheiratet war – einen Nachweis über die Beendigung der früheren Ehe; zwei volljährige Zeugen sind anwesend. Die Ehe ist ab 18 Jahren zulässig, und die Registrierung in einem Büro der PSDA oder einer Filiale des Hauses der Justiz ist kostenlos (besondere Zeremonieleistungen kosten extra). Eine Geburt in Georgien unterliegt der Registrierungspflicht: Die Geburtsklinik meldet sie der PSDA elektronisch, die Geburt wird spätestens am nächsten Arbeitstag registriert, und die Geburtsurkunde wird kostenlos ausgestellt. Die Geburt in Georgien verleiht nicht von selbst die georgische Staatsangehörigkeit – diese ergibt sich hauptsächlich aus der Abstammung von einem Elternteil mit georgischer Staatsangehörigkeit (ius sanguinis), mit nur begrenzten Ausnahmen. Ausländische Dokumente benötigen in der Regel eine Apostille oder Legalisation und eine notariell beglaubigte georgische Übersetzung. Diese Seite enthält allgemeine Informationen, keine Rechtsberatung; prüfen Sie die aktuellen Anforderungen beim Haus der Justiz oder bei der PSDA (Personenstandsregister)."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 8
 sources:
   - name: "Gesetz Georgiens über Personenstandsakte – Gesetzesanzeiger Georgiens (Matsne), konsolidierte englische Fassung"

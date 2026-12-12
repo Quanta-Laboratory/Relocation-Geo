@@ -8,7 +8,7 @@ summary: "Gürcistan Ulusal Bankası 17 ticari bankayı lisanslamaktadır. Piyas
 seoTitle: "Gürcistan'da Bankalar 2026: Lisanslı 17 Bankanın Karşılaştırması"
 seoDescription: "Bank of Georgia, TBC, Liberty, Basisbank, ProCredit, Credo ile dijital bankalar Paysera, Hash ve Pave — lisanslı 17 bankanın tamamı ve her birinin sundukları."
 reviewed: 2026-11-25
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Mevduat Sigortası Ajansı'nın 25 Eylül 2026 tarihli ve 35/ნ sayılı, Sigortalı Mevduatlar için Azami Tazminat Limitinin Belirlenmesine İlişkin Emri"
     url: https://www.matsne.gov.ge/ka/document/view/7008577

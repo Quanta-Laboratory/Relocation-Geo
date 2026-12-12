@@ -7,7 +7,7 @@ summary: "外国人可在最后一次入境格鲁吉亚后最长一年内凭有�
 seoTitle: "持外国驾照在格鲁吉亚驾车（2026年规定）"
 seoDescription: "入境后最长一年内可凭外国驾照驾车，之后可免试换领格鲁吉亚驾照。外国牌照车辆：可使用90天，须投保MTPL。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "格鲁吉亚内务部服务署"
     url: "https://sa.gov.ge/en"

@@ -5,7 +5,7 @@ parent: guide-to-residence-permits
 lang: "fr"
 summary: "Le permis de séjour permanent de la Géorgie donne aux étrangers le droit de vivre dans le pays pour une durée indéterminée. Il existe deux voies : être un proche parent d’un citoyen géorgien — conjoint, enfant mineur ou parent d’un citoyen géorgien mineur — ou avoir vécu légalement en Géorgie au cours des dix dernières années sous des permis de séjour temporaires. Les demandes sont déposées auprès de l’Agence de développement des services publics et exigent la preuve du fondement de l’éligibilité (lien familial et revenus légaux, ou historique de dix ans de résidence)."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 13
 sources:
   - name: "Loi de Géorgie sur le statut juridique des étrangers et des apatrides — Journal législatif (Matsne)"

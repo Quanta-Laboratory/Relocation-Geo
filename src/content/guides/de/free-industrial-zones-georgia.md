@@ -5,7 +5,7 @@ parent: run-a-business-in-georgia
 lang: "de"
 summary: "Eine Freie Industriezone (FIZ) ist ein abgegrenzter Teil Georgiens mit einer besonderen Steuer- und Zollregelung. Ein in einer FIZ registriertes Unternehmen ist für seine zulässigen Tätigkeiten innerhalb der Zone von der Gewinnsteuer (Körperschaftsteuer) befreit, von der Mehrwertsteuer auf Umsätze innerhalb der Zone und auf eingeführte ausländische Waren, von der Vermögensteuer auf in der Zone belegenes Vermögen sowie vom Einfuhrzoll auf ausländische Waren, die in die Zone gelangen. Im Gegenzug zahlt es die Einkommensteuer für Arbeitnehmer per Erklärung und – wenn es Waren an eine Person im übrigen Georgien liefert, die kein anderes FIZ-Unternehmen ist – eine Abgabe von 4 % auf den Wert dieser Lieferung. FIZ eignen sich eher für Herstellung, Verarbeitung, Montage und Reexport als für lokale Dienstleistungen."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 11
 sources:
   - name: "Gesetz Georgiens über Freie Industriezonen (Gesetzesanzeiger)"

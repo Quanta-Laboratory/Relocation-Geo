@@ -7,7 +7,7 @@ summary: "Georgien hat 14 feste gesetzliche Feiertage und dazu einen viertägige
 seoTitle: "Feiertage in Georgien 2026: alle 18 Tage und Osterdaten"
 seoDescription: "Alle gesetzlichen Feiertage in Georgien (Land) 2026 nach dem Arbeitsgesetzbuch: 14 feste Daten plus der orthodoxe Osterblock vom 10. bis 13. April 2026."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 10
 sources:
   - name: "Organgesetz Georgiens – Arbeitsgesetzbuch Georgiens, Artikel 30 (Feiertage), konsolidierte englische Fassung"

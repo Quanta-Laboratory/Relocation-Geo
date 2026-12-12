@@ -5,7 +5,7 @@ parent: housing-in-georgia
 lang: "zh"
 summary: "格鲁吉亚的住宅租赁由《民法典》（第 531–575 条）调整。租金和押金可自由协商；未约定期限的租约视为无固定期限租约，可提前三个月通知终止；任何终止都必须以书面形式作出。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "《格鲁吉亚民法典》第 531–575 条（立法公报，Matsne）"
     url: https://matsne.gov.ge/en/document/view/31702

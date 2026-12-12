@@ -8,7 +8,7 @@ summary: "საქართველოს ეროვნული ბან�
 seoTitle: "ბანკები საქართველოში 2026: 17 ლიცენზირებული ბანკის შედარება"
 seoDescription: "Bank of Georgia, TBC, Liberty, Basisbank, ProCredit, Credo და ციფრული ბანკები Paysera, Hash და Pave — 17 ლიცენზირებული ბანკი და მათი შეთავაზებები."
 reviewed: 2026-11-25
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "სადეპოზიტო დაზღვევის სააგენტოს 2026 წლის 25 სექტემბრის ბრძანება No. 35/ნ დაზღვეული დეპოზიტების ანაზღაურების მაქსიმალური ლიმიტის დადგენის შესახებ"
     url: https://www.matsne.gov.ge/ka/document/view/7008577

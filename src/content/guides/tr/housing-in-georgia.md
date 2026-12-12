@@ -4,7 +4,7 @@ category: live
 lang: "tr"
 summary: "Yabancılar için Gürcistan'da konuta kısa bir genel bakış: Kiralamak hızlı ve esnektir; satın alma ise tarım arazisi dışındaki neredeyse tüm mülkler için yabancılara açıktır. Bu sayfa hangi yolun kime uygun olduğunu açıklar ve kiralama ile mülk satın alma hakkındaki ayrıntılı rehberlere bağlantı verir."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources:
   - name: "Gürcistan Medeni Kanunu (Mevzuat Bülteni)"

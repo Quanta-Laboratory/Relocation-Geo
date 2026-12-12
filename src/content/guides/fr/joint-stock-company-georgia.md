@@ -5,7 +5,7 @@ parent: run-a-business-in-georgia
 lang: "fr"
 summary: "Une société par actions (JSC) est une société dont le capital est divisé en actions, régie par la loi géorgienne sur les entrepreneurs. La responsabilité des actionnaires est limitée à la valeur de leurs actions, et les actions peuvent être cédées, vendues et, dans certains cas, négociées publiquement, ce qui rend cette forme adaptée aux grandes entreprises, aux projets d’investissement et aux sociétés qui lèvent des capitaux. Une JSC a une structure de gouvernance plus formelle qu’une SARL (LLC) — une assemblée générale des actionnaires, un conseil de surveillance facultatif et un directoire — et doit disposer de statuts (Charter). L’enregistrement est assuré par l’Agence nationale du registre public ; la taxe d’État est de 200 GEL pour un enregistrement le jour ouvrable suivant ou de 400 GEL pour un enregistrement le jour même."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 9
 sources:
   - name: "Loi géorgienne sur les entrepreneurs (Journal législatif)"

@@ -7,7 +7,7 @@ summary: "Ausländische Einwohner erhalten mit ihrem georgischen Ausweis eine 11
 seoTitle: "Personennummer und Steuernummer (TIN) in Georgien für Ausländer"
 seoDescription: "Die 11-stellige Personennummer gibt es mit der Aufenthaltskarte; für die 9-stellige TIN genügt der Reisepass, meist am selben Tag. So erhalten Sie beide."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Agentur für die Entwicklung staatlicher Dienstleistungen (PSDA)"
     url: https://sda.gov.ge/en

@@ -5,7 +5,7 @@ parent: business-statuses-georgia
 lang: "tr"
 summary: "Gürcistan, startup desteklerini 2025 ortasında köklü biçimde yeniledi. İnovasyon Hakkında Kanun'da yapılan reform (24 Haziran 2025 tarihli ve 718 sayılı Kanun, Eylül 2025 sonundan itibaren yürürlükte), GITA'nın İnovasyon Sicili aracılığıyla yönetilen üç yeni vergi avantajlı statü oluşturdu: İnovatif Startup, İnovatif KOBİ ve Ar-Ge Hizmet Sağlayıcısı. İnovatif Startup Statüsü, nitelikli maaşlarda gelir vergisinden tam muafiyetle başlayan ve ardından maaş ile kâr üzerinde %5 ve %10'luk indirimli oranlarla devam eden, on yıla kadar süren bir avantaj sağlar. Bu statülerin yanında GITA hibeleri ve 500 Global hızlandırma programı, Enterprise Georgia'nın iş geliştirme ve ihracat destekleri ile köklü Sanal Bölge, Uluslararası Şirket ve Küçük İşletme rejimleri yer alır. Bu rehber, araçları, eşiklerini ve birbirleriyle nasıl uyum sağladıklarını haritalandırır; tüm bilgiler Gürcistan'ın birincil mevzuatıyla karşılaştırılarak kontrol edilmiştir."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "24 Haziran 2025 tarihli ve 718 sayılı Gürcistan Kanunu — İnovasyon Hakkında Kanun'da yapılan değişiklikler (Mevzuat Bülteni, Gürcüce)"
     url: https://matsne.gov.ge/ka/document/view/6531883

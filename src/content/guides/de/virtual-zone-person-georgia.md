@@ -5,7 +5,7 @@ parent: business-statuses-georgia
 lang: "de"
 summary: "Der Status einer Virtual-Zone-Person ist ein Steuerregime für georgische IT-Unternehmen. Gewinne aus der Lieferung selbst entwickelter Informationstechnologien an Kunden außerhalb Georgiens sind von der Gewinnsteuer befreit, diese Lieferung ist von der Mehrwertsteuer befreit, und auf den Export der IT werden keine Ausfuhrzölle erhoben. Der Status wird innerhalb von 10 Arbeitstagen von einer von der Regierung bestimmten Stelle (dem Finanzanalytischen Dienst des Finanzministeriums) auf Grundlage des Gesetzes über Informationstechnologiezonen und des Steuergesetzbuchs erteilt. Die Befreiung gilt nur für IT, die außerhalb Georgiens geliefert wird – Inlandsumsätze und Gehälter der Mitarbeiter werden regulär besteuert."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Gesetz Georgiens über Informationstechnologiezonen (Nr. 4064-RS, 15. Dezember 2010)"
     url: https://matsne.gov.ge/en/document/view/1152405

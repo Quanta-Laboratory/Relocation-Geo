@@ -5,7 +5,7 @@ parent: run-a-business-in-georgia
 lang: "ko"
 summary: "등록된 조지아 회사는 주주총회와 경영 기관을 통해 운영되며, 감독이사회는 법률이나 정관에서 요구하는 경우에만 둡니다. 정기 주주총회는 최소 1년에 한 번 개최해야 하고, 등기 정보는 항상 최신 상태로 유지해야 하며, 기업인에 관한 법률은 조직 재편과 채권자 보호에 관한 명확한 규칙을 정하고 있습니다."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "기업인에 관한 조지아 법률(법령 공보)"
     url: https://matsne.gov.ge/en/document/view/5230186

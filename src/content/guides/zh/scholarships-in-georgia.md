@@ -6,7 +6,7 @@ lang: "zh"
 notice: '自 2026 年 9 月 1 日起，格鲁吉亚按年龄划分学生签证：成年学生和研究人员使用 D3 签证，而<strong>未成年学生</strong>及其随行的父母和未成年兄弟姐妹使用新的 <a href="/zh/d6-visa-georgia">D6 签证</a>。请确认哪一种适用于您。'
 summary: "格鲁吉亚国际学生的资助主要来自欧盟 Erasmus+ 项目、数量有限的格鲁吉亚政府奖学金和双边奖学金，以及大学层面的学费减免。大多数国际学生仍主要自费，好在格鲁吉亚的学费和生活成本较低。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Erasmus+（欧盟）"
     url: https://erasmus-plus.ec.europa.eu/

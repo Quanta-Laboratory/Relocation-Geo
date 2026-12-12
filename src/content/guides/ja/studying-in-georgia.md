@@ -5,7 +5,7 @@ lang: ja
 notice: "2026年9月1日から、ジョージアは学生ビザを年齢で区分します。成人の学生と研究者はD3ビザを利用し、<strong>未成年の学生</strong>とその同行する両親および未成年のきょうだいは、新しい<a href=\"/ja/d6-visa-georgia\">D6ビザ</a>を利用します。どちらが該当するか確認してください。"
 summary: "留学生としてジョージアで学ぶための簡単な概要：認可を受けた大学と認定プログラムの選び方、入学（および以前の学位のNCEQEによる承認）、授業料と奨学金による学費の工面、そして滞在を可能にするD3学生ビザと就学目的の在留許可について。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources:
   - name: "NCEQE — 国立教育質向上センター（National Center for Educational Quality Enhancement）"

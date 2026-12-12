@@ -4,7 +4,7 @@ category: "tax"
 lang: "fr"
 summary: "Depuis le 1er janvier 2017, la Géorgie impose la plupart des sociétés selon un impôt sur les bénéfices « estonien », fondé sur la distribution : les bénéfices conservés ou réinvestis ne sont pas imposés, et l’impôt n’est dû que lorsque les bénéfices sont distribués ou réputés distribués. Le taux normal est de 15 %, appliqué à la valeur brute (après majoration) de quatre faits générateurs — distributions de dividendes, dépenses sans lien avec l’activité économique, livraisons à titre gratuit et frais de représentation dépassant la limite légale. Un taux plus élevé de 20 % s’applique aux banques commerciales, aux coopératives de crédit, aux organismes de microfinance et aux prêteurs. Les sociétés déposent une déclaration mensuelle d’impôt sur les bénéfices, en général avant le 15 du mois suivant, uniquement pour les mois où survient un fait générateur. Ce guide explique le mécanisme, le taux, l’assiette et les déclarations, vérifiés au regard du Code des impôts et du Service des recettes."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 6
 sources:
   - name: "Code des impôts de Géorgie — traduction anglaise officielle (PDF, Journal législatif)"

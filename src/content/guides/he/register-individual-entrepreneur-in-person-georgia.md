@@ -8,7 +8,7 @@ summary: "אזרח זר הנמצא פיזית בגאורגיה יכול לרשו
 seoTitle: "רישום עוסק יחיד בגאורגיה באופן אישי 2026"
 seoDescription: "רישום כעוסק יחיד בבית הצדק: מסמכים, אגרה של 26 GEL ליום העסקים הבא או 75 GEL באותו יום, רישום ברשות ההכנסות ומעמד של 1%."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "הסוכנות הלאומית למרשם הציבורי — לוח האגרות הרשמי לרישום עסקים"
     url: "https://www.napr.gov.ge/en/page/fees-and-terms/business-registration-fee"

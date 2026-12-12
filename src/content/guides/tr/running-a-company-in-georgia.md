@@ -5,7 +5,7 @@ parent: run-a-business-in-georgia
 lang: "tr"
 summary: "Kaydedildikten sonra bir Gürcü şirketi genel kurulu ve yönetim organı aracılığıyla yönetilir; denetim kurulu yalnızca kanun veya ana sözleşme gerektiriyorsa bulunur. Olağan genel kurulun yılda en az bir kez toplanması, sicil bilgilerinin güncel tutulması gerekir ve Girişimciler Hakkında Kanun, yeniden yapılanma ve alacaklıların korunması konusunda açık kurallar koyar."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Gürcistan Girişimciler Hakkında Kanun (Mevzuat Bülteni)"
     url: https://matsne.gov.ge/en/document/view/5230186

@@ -4,7 +4,7 @@ category: live
 lang: "de"
 summary: "Ein kurzer Überblick über die praktischen Grundlagen für das Ankommen in Georgien: eine Mobilfunk-SIM und Internet besorgen, ein Bankkonto eröffnen, mit der Aufenthaltserlaubnis eine Personennummer und Steuernummer erhalten, mit einem ausländischen oder georgischen Führerschein fahren und die niedrigen Lebenshaltungskosten einplanen."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 3
 sources:
   - name: "Haus der Justiz (Public Service Hall)"

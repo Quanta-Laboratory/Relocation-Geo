@@ -7,7 +7,7 @@ summary: "Ausländer dürfen in Georgien bis zu einem Jahr nach ihrer letzten Ei
 seoTitle: "Autofahren in Georgien mit ausländischem Führerschein (2026)"
 seoDescription: "Bis zu ein Jahr nach der Einreise mit dem ausländischen Führerschein fahren, dann ohne Prüfung umtauschen. Ausländische Kennzeichen: 90 Tage, MTPL Pflicht."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Agentur für Dienstleistungen (Service Agency) des Innenministeriums Georgiens"
     url: "https://sa.gov.ge/en"

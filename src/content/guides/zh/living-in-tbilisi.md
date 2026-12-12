@@ -6,7 +6,7 @@ lang: "zh"
 order: 1
 summary: "为移居者提供的第比利斯客观概览：首都的规模和地理环境、湿润亚热带气候、新来者最常选择的街区、通过地铁、公交和航空的交通连接，以及适合哪些人。第比利斯是格鲁吉亚的商业、文化和行政中心，居住着全国约三分之一的人口。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "格鲁吉亚国家统计局（Geostat）——2024年人口普查"
     url: "https://www.geostat.ge/en/modules/categories/316/population-and-demography"

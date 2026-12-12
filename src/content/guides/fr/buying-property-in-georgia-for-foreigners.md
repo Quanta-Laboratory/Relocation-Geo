@@ -5,7 +5,7 @@ parent: housing-in-georgia
 lang: "fr"
 summary: "Les étrangers peuvent acheter et posséder presque tout type de bien immobilier en Géorgie — appartements, locaux commerciaux, hôtels et terrains non agricoles — aux mêmes conditions que les citoyens, sans obligation de résidence. La propriété n’est transférée qu’une fois le droit de l’acquéreur inscrit au Registre public. Les terres agricoles constituent la principale exception."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Code civil de Géorgie (Journal législatif)"
     url: https://matsne.gov.ge/en/document/view/31702

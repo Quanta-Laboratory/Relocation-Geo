@@ -5,7 +5,7 @@ parent: mobile-and-internet-in-georgia
 lang: "fr"
 summary: "La Géorgie compte trois opérateurs de réseau mobile : Magti (Magticom), Silknet — dont la marque mobile est Geocell — et Cellfie Mobile, anciennement Beeline. Tous trois exploitent la 4G et la 5G et prennent en charge l’eSIM, de sorte qu’un voyageur peut être connecté en quelques minutes à son arrivée. Magti met en avant la couverture la plus étendue et vend une Welcome SIM à l’aéroport ; Magti et Silknet fournissent aussi Internet fixe à domicile, tandis que Cellfie ne propose que du mobile. Une SIM s’enregistre normalement avec votre passeport, et la Géorgie pratique la portabilité des numéros mobiles depuis 2011 : vous pouvez donc conserver votre numéro en changeant d’opérateur. Ce guide compare les trois opérateurs et explique comment choisir, acheter et enregistrer une ligne — vérifié à partir de sources officielles."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 4
 sources:
   - name: "Magticom (Magti) — site officiel"

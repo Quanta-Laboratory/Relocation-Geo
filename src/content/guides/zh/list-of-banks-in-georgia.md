@@ -8,7 +8,7 @@ summary: "格鲁吉亚国家银行共向17家商业银行颁发了牌照。市�
 seoTitle: "格鲁吉亚银行2026：全部17家持牌银行对比"
 seoDescription: "Bank of Georgia、TBC、Liberty、Basisbank、ProCredit、Credo以及数字银行Paysera、Hash和Pave——全部17家持牌银行及各自提供的服务。"
 reviewed: 2026-11-25
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "存款保险机构2026年9月25日第35/ნ号关于设定受保存款最高赔付限额的命令"
     url: https://www.matsne.gov.ge/ka/document/view/7008577

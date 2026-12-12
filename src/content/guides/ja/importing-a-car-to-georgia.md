@@ -7,7 +7,7 @@ summary: "ジョージアに車を輸入するには、歳入庁で通関手続�
 seoTitle: "ジョージアへの車の輸入2026年：物品税、通関、ナンバープレート"
 seoDescription: "物品税は車齢6年以下で1 cm³あたり1.5 GEL、それより古い車は4.5 GELで、関税とVATが加わります。登録は検査20 GEL、ナンバー80 GEL、証明書100 GEL。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 7
 sources:
   - name: "ジョージア歳入庁 — 税関と輸入"

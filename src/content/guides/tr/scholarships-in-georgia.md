@@ -6,7 +6,7 @@ lang: "tr"
 notice: '1 Eylül 2026''dan itibaren Gürcistan öğrenci vizesini yaşa göre ikiye ayırıyor: yetişkin öğrenciler ve araştırmacılar D3 vizesini kullanırken <strong>reşit olmayan öğrenciler</strong> — ve onlara eşlik eden ebeveynleri ile reşit olmayan kardeşleri — yeni <a href="/tr/d6-visa-georgia">D6 vizesini</a> kullanır. Hangisinin sizin için geçerli olduğunu kontrol edin.'
 summary: "Gürcistan'daki uluslararası öğrenciler için finansman başlıca AB'nin Erasmus+ programlarından, sınırlı sayıda Gürcistan hükümeti ve ikili anlaşma burslarından ve üniversitelerin sunduğu öğrenim ücreti indirimlerinden gelir. Uluslararası öğrencilerin çoğu, Gürcistan'ın düşük öğrenim ücretleri ve yaşam maliyetlerinin de yardımıyla, eğitimlerini büyük ölçüde kendileri finanse eder."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Erasmus+ (Avrupa Birliği)"
     url: https://erasmus-plus.ec.europa.eu/

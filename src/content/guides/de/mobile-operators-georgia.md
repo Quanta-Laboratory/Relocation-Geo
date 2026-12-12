@@ -5,7 +5,7 @@ parent: mobile-and-internet-in-georgia
 lang: "de"
 summary: "Georgien hat drei Mobilfunknetzbetreiber: Magti (Magticom), Silknet – dessen Mobilfunkmarke Geocell ist – und Cellfie Mobile, ehemals Beeline. Alle drei betreiben 4G und 5G und unterstützen eSIM, sodass Reisende nach der Ankunft innerhalb von Minuten online sein können. Magti wirbt mit der größten Netzabdeckung und verkauft am Flughafen eine Welcome SIM; Magti und Silknet bieten auch Festnetz-Internet für zu Hause an, während Cellfie reiner Mobilfunkanbieter ist. Eine SIM-Karte wird in der Regel mit dem Reisepass registriert, und seit 2011 gibt es in Georgien die Mobilfunk-Rufnummernmitnahme, sodass Sie Ihre Nummer bei einem Wechsel behalten können. Dieser Leitfaden vergleicht die drei Anbieter und erklärt, wie Sie wählen, kaufen und registrieren – geprüft anhand offizieller Quellen."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 4
 sources:
   - name: "Magticom (Magti) – offizielle Website"

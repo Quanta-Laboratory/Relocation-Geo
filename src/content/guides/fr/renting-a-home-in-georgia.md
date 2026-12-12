@@ -5,7 +5,7 @@ parent: housing-in-georgia
 lang: "fr"
 summary: "Les baux d’habitation en Géorgie sont régis par le Code civil (articles 531 à 575). Le loyer et le dépôt de garantie se négocient librement, un bail sans durée stipulée est réputé à durée indéterminée et peut être résilié moyennant un préavis de trois mois, et toute résiliation doit être faite par écrit."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Code civil de Géorgie, articles 531 à 575 (Journal législatif)"
     url: https://matsne.gov.ge/en/document/view/31702

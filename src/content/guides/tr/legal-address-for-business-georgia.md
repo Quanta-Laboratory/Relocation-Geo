@@ -5,7 +5,7 @@ parent: run-a-business-in-georgia
 lang: "tr"
 summary: "Gürcistan mevzuatına göre kayıtlı her işletmenin bir yasal adresi olmalıdır — bu adres, işletme ile kamu makamları, mahkemeler ve üçüncü kişiler arasındaki resmî iletişim noktasıdır. Şirketler ve şahıs şirketleri (bireysel girişimci, IE) için eşit şekilde geçerlidir, Ulusal Kamu Sicili Ajansı tarafından tutulan Girişimciler Siciline kaydedilir ve kamuya açıktır. Adresin işletmenin faaliyet gösterdiği yer olması gerekmez, ancak gerçek, tanımlanabilir ve usulüne uygun olarak kayıtlı olmalıdır."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 7
 sources:
   - name: "Ulusal Kamu Sicili Ajansı"

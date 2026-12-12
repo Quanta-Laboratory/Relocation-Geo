@@ -5,7 +5,7 @@ parent: guide-to-georgian-visas
 lang: "tr"
 summary: "Transit vize (T kategorisi), üçüncü bir ülkeye giderken Gürcistan'dan geçmek için verilen, 10 güne kadar kalış sağlayan kısa süreli bir Gürcistan vizesidir. Beş vize kategorisinden biridir. Buna yalnızca vatandaşı olduğunuz ülke vize gerektiriyorsa ve ülkeyi ziyaret etmek yerine gerçekten transit geçiyorsanız ihtiyacınız olur; vizesiz giriş listesindeki yolcuların transit vizeye ihtiyacı yoktur. Gerçek bir kalış için bunun yerine olağan (C) vizeyi veya vizesiz girişi kullanın."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 6
 sources:
   - name: "Gürcistan Yabancıların ve Vatansızların Hukuki Statüsü Hakkında Kanun, Madde 7 (Mevzuat Bülteni)"

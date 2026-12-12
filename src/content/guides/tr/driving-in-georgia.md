@@ -7,7 +7,7 @@ summary: "Yabancılar Gürcistan'da son girişlerinden itibaren bir yıla kadar 
 seoTitle: "Gürcistan'da Yabancı Ehliyetle Araç Kullanma (2026 Kuralları)"
 seoDescription: "Girişten sonra bir yıla kadar yabancı ehliyetinizle araç kullanın, ardından sınavsız Gürcü ehliyetiyle değiştirin. Yabancı plakalı araçlar: 90 gün, MTPL zorunlu."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Gürcistan İçişleri Bakanlığı Hizmet Ajansı"
     url: "https://sa.gov.ge/en"

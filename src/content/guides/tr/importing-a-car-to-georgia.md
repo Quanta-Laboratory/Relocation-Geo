@@ -7,7 +7,7 @@ summary: "Gürcistan'a araç ithal etmek, aracı Gelir İdaresi nezdinde gümrü
 seoTitle: "Gürcistan'a Araç İthalatı 2026: ÖTV, Gümrük ve Plaka"
 seoDescription: "ÖTV, 6 yaşa kadar araçlarda cm³ başına 1,5 GEL, daha eskilerde 4,5 GEL; ayrıca gümrük vergisi ve KDV. Tescil: muayene 20 GEL, plaka 80 GEL, ruhsat 100 GEL."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 7
 sources:
   - name: "Gürcistan Gelir İdaresi — gümrük ve ithalat"

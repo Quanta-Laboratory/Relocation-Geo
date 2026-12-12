@@ -5,7 +5,7 @@ parent: run-a-business-in-georgia
 lang: "ja"
 summary: "登録後のジョージアの会社は、総会と経営機関によって運営され、監査役会は法律または定款で求められる場合にのみ置かれます。定時総会は少なくとも年1回開催しなければならず、登記簿の情報は常に最新の状態に保つ必要があります。また、起業家法は組織再編と債権者保護について明確な規則を定めています。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "ジョージア起業家法（法令官報）"
     url: https://matsne.gov.ge/en/document/view/5230186

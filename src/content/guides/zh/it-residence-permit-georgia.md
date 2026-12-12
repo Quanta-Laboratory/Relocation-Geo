@@ -5,7 +5,7 @@ parent: guide-to-residence-permits
 lang: zh
 summary: "格鲁吉亚 IT 居留许可是专为外国 IT 专业人员、创业者和公司代表及其家庭成员设立的途径。该许可签发三年，可以续期。符合条件的有三类人员——IT 劳动移民、拥有小企业身份的 IT 企业家，以及国际 IT 公司的代表。本指南介绍各类别、审核标准、所需文件、IT 行业的定义、费用以及申请方式。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 10
 sources:
   - name: "《格鲁吉亚外国人和无国籍人法律地位法》——立法公报（matsne）"

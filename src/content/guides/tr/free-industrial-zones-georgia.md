@@ -5,7 +5,7 @@ parent: run-a-business-in-georgia
 lang: "tr"
 summary: "Serbest Sanayi Bölgesi (FIZ), Gürcistan'ın özel bir vergi ve gümrük rejimine tabi, sınırları belirlenmiş bir bölümüdür. FIZ içinde kayıtlı bir şirket, bölge içindeki izin verilen faaliyetlerinden elde ettiği kâr üzerinden kâr (kurumlar) vergisinden, bölge içindeki işlemler ve bölgeye getirilen yabancı mallar için KDV'den, bölgede bulunan mülkler için emlak vergisinden ve bölgeye giren yabancı mallar için ithalat vergisinden muaftır. Buna karşılık çalışanların gelir vergisini beyan usulüyle öder ve Gürcistan'ın geri kalanında başka bir FIZ işletmesi olmayan bir kişiye mal teslim ettiğinde bu teslimin değeri üzerinden %4 ödeme yapar. FIZ'ler yerel hizmetlerden çok imalat, işleme, montaj ve yeniden ihracat işletmelerine uygundur."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 11
 sources:
   - name: "Gürcistan Serbest Sanayi Bölgeleri Hakkında Kanun (Mevzuat Bülteni)"

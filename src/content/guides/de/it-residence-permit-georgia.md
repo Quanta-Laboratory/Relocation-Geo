@@ -5,7 +5,7 @@ parent: guide-to-residence-permits
 lang: de
 summary: "Die IT-Aufenthaltserlaubnis Georgiens ist ein eigener Weg für ausländische IT-Fachkräfte, Gründer und Unternehmensvertreter sowie ihre Familienangehörigen. Sie wird für drei Jahre erteilt und ist verlängerbar. Drei Kategorien kommen infrage – IT-Arbeitsmigranten, IT-Unternehmer mit Kleinunternehmerstatus (Small Business) und Vertreter internationaler IT-Unternehmen. Dieser Leitfaden erläutert die Kategorien, die Voraussetzungen, die erforderlichen Unterlagen, die Definition des IT-Sektors, die Gebühren und die Antragstellung."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 10
 sources:
   - name: "Gesetz Georgiens über die Rechtsstellung von Ausländern und Staatenlosen – Gesetzesanzeiger (Matsne)"

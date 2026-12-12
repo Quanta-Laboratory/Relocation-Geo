@@ -4,7 +4,7 @@ category: "about"
 lang: "ja"
 summary: "Relocation.ge が公式の法令規定をわかりやすいガイドに整理する方法：情報源、レビューの流れ、バージョン管理、対象範囲。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources:
   - name: "Matsne — ジョージア法令官報（Legislative Herald of Georgia）"

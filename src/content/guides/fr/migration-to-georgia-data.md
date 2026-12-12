@@ -4,7 +4,7 @@ category: "immigration"
 lang: "fr"
 summary: "Les chiffres officiels révèlent deux tendances opposées : les citoyens géorgiens sont partis en termes nets pendant la majeure partie de la dernière décennie, tandis que les citoyens étrangers n’ont cessé de s’installer. L’invasion de l’Ukraine par la Russie en 2022 a provoqué un afflux marqué d’arrivées depuis la Russie, l’Ukraine et la Biélorussie, qui s’est atténué en 2023–2024."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 3
 sources:
   - name: "Office national des statistiques de Géorgie (Geostat) — Migrations internationales"

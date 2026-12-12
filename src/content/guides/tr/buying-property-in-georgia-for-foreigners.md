@@ -5,7 +5,7 @@ parent: housing-in-georgia
 lang: "tr"
 summary: "Yabancılar Gürcistan'da hemen hemen her türlü gayrimenkulü — daireler, ticari alanlar, oteller ve tarım dışı araziler — vatandaşlarla aynı koşullarda, oturma izni gerekmeksizin satın alabilir ve sahip olabilir. Mülkiyet, yalnızca alıcının hakkı Kamu Siciline tescil edildiğinde devredilir. Tarım arazisi başlıca istisnadır."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Gürcistan Medeni Kanunu (Mevzuat Bülteni)"
     url: https://matsne.gov.ge/en/document/view/31702

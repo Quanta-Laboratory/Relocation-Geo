@@ -7,7 +7,7 @@ summary: "Georgien ist ein wichtiges Ziel für internationale Medizinstudierende
 seoTitle: "Medizinstudium in Georgien (MD/MBBS): Gebühren & Unis 2026"
 seoDescription: "Sechsjähriges MD/MBBS auf Englisch, Studiengebühren um 4.000–8.000 USD pro Jahr, WDOMS-gelistete Hochschulen – und wie die Anerkennung im Heimatland funktioniert."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 2
 sources:
   - name: "Nationales Zentrum für Qualitätsentwicklung in der Bildung (NCEQE)"

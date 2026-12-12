@@ -7,7 +7,7 @@ summary: "La Géorgie compte 14 jours fériés fixes plus un bloc pascal de quat
 seoTitle: "Jours fériés en Géorgie 2026 : les 18 jours et dates de Pâques"
 seoDescription: "Tous les jours fériés en Géorgie (pays) en 2026 selon le Code du travail : 14 dates fixes plus le bloc de Pâques orthodoxe du 10 au 13 avril 2026."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 10
 sources:
   - name: "Loi organique de Géorgie — Code du travail de Géorgie, article 30 (Jours fériés), texte anglais consolidé"

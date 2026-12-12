@@ -8,7 +8,7 @@ summary: "Le « droit de travailler » est l’autorisation dont un ressortissan
 seoTitle: "Permis de travail en Géorgie 2026 : le droit de travailler expliqué"
 seoDescription: "Depuis la réforme de 2026, un étranger a besoin d’un droit de travailler distinct du ministère du Travail pour un emploi ou une entreprise. Qui est concerné."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 5
 sources:
   - name: "Loi de Géorgie sur la migration de travail (version consolidée, en anglais)"

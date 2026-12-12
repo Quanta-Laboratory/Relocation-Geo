@@ -5,7 +5,7 @@ parent: everyday-essentials-georgia
 lang: "tr"
 summary: "Gürcistan'da yalnızca tek bir zorunlu motorlu taşıt sigortası vardır: yabancı plakalı araçlar için 1 Mart 2018'den bu yana tüm kalış süresi boyunca zorunlu olan üçüncü şahıs mali sorumluluk sigortası (MTPL). Bir otomobil için 15 günlük poliçe 30 GEL, 30 günlük 50 GEL, 90 günlük 90 GEL ve bir yıllık 295 GEL'dir; teminat, yaralanan kişi başına 30.000 GEL'e (kaza başına 300.000 GEL) ve mal hasarı için zarar gören taraf başına 25.000 GEL'e (kaza başına 50.000 GEL) kadardır. Bu sigorta olmadan yabancı plakalı araç kullanmanın cezası 100–200 GEL'dir. Gürcistan'da tescilli araçlar için henüz sigorta gerekmez: MTPL'yi her araç sahibi için zorunlu kılan bir tasarı 2025'ten bu yana hükümetin yasama planında yer alıyor, ancak Kasım 2026 itibarıyla kabul edilmemişti. Gürcü plakalı araçlar için üçüncü şahıs mali sorumluluk sigortası ve kasko isteğe bağlıdır ve özel sigorta şirketleri tarafından satılır."
 reviewed: 2026-11-25
-checked: 2026-12-11
+checked: 2026-12-12
 notice: "Gürcistan'da tescilli tüm araçlar için zorunlu MTPL planlanıyor, ancak henüz yasalaşmadı. Hükümet tasarıyı 2026 sonbahar yasama planına aldı; Parlamento kabul edene kadar yerel tescilli araçların sigortası isteğe bağlı kalmaya devam ediyor."
 sources:
   - name: "Yabancı Ülkede Tescilli Motorlu Taşıt Sahibinin Zorunlu Hukuki Sorumluluk Sigortası Hakkında Gürcistan Kanunu (matsne)"

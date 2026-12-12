@@ -4,7 +4,7 @@ category: live
 lang: "tr"
 summary: "Gürcistan'a yeni gelenlerin nereye yerleştiğine dair kısa ve olgusal bir genel bakış. Yabancı mukimlerin çoğu, başkent ve ülkenin iş, kültür ve idare merkezi olan Tiflis ile Karadeniz'deki tatil şehri ve liman kenti Batum arasında seçim yapar."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 4
 sources:
   - name: "Gürcistan Ulusal İstatistik Ofisi (Geostat) — 2024 Nüfus Sayımı"

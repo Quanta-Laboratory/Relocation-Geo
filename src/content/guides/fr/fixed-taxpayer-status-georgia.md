@@ -5,7 +5,7 @@ parent: special-tax-regimes-georgia
 lang: "fr"
 summary: "Le statut de contribuable à impôt fixe est un régime fiscal spécial destiné à une personne qui n’est pas assujettie à la TVA et qui exerce une ou plusieurs activités déterminées définies par le gouvernement — comme les fours à pain (tone), la coiffure, la manucure et la pédicure, le solarium et la réparation automobile. Au lieu d’un impôt sur le revenu ou sur les bénéfices, le contribuable paie un montant mensuel fixe par poste de travail ou par unité (par exemple 50 GEL par tone ou par fauteuil de coiffure, 30 GEL par poste de manucure, 70 GEL par cabine de solarium, 100 GEL par poste de réparation automobile). Une personne physique doit être enregistrée en tant qu’entrepreneur individuel pour obtenir ce statut. Les revenus soumis à l’impôt fixe sont exclus du revenu total, ne font l’objet d’aucune autre imposition et ne sont pas pris en compte pour l’assujettissement obligatoire à la TVA. Le statut est accordé par le Service des recettes sur demande, avec un certificat distinct pour chaque lieu d’activité."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 3
 sources:
   - name: "Code des impôts de Géorgie (Journal législatif)"

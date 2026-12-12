@@ -8,7 +8,7 @@ summary: "Être titulaire d’un permis de séjour pour études ne donne pas à 
 seoTitle: "Les étudiants étrangers peuvent-ils travailler en Géorgie ? (2026)"
 seoDescription: "Un permis de séjour pour études n’est pas un permis de travail. Depuis le 1er mars 2026, il faut une autorisation distincte pour un emploi ou une activité."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Loi de Géorgie sur le statut juridique des étrangers et des apatrides (Journal législatif)"
     url: https://matsne.gov.ge/en/document/view/2278806

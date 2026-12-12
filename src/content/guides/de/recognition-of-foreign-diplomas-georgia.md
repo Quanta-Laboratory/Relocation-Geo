@@ -8,7 +8,7 @@ summary: "Das NCEQE ist die offizielle georgische Stelle für die Anerkennung au
 seoTitle: "Anerkennung von Abschlüssen in Georgien (NCEQE): So geht’s"
 seoDescription: "Wie das NCEQE ausländische Abschlüsse anerkennt und georgische Abschlüsse für das Ausland legalisiert oder apostilliert: Unterlagen, Schritte und Bedeutung."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Nationales Zentrum für die Verbesserung der Bildungsqualität (NCEQE)"
     url: https://eqe.ge/en

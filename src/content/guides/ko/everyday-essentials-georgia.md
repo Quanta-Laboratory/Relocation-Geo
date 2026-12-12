@@ -4,7 +4,7 @@ category: live
 lang: ko
 summary: "조지아에 정착하기 위한 실질적인 기본 사항을 간략히 정리합니다. 휴대전화 SIM과 인터넷 개통, 은행 계좌 개설, 체류 허가와 함께 받는 개인 번호와 납세자 번호, 외국 면허 또는 조지아 면허로 운전하기, 그리고 저렴한 생활비에 맞춘 예산 계획을 다룹니다."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 3
 sources:
   - name: "법무의 집(Public Service Hall)"

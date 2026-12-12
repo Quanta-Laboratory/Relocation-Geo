@@ -5,7 +5,7 @@ parent: "about"
 lang: "ko"
 summary: "이민 및 비즈니스 안내를 시간이 지나도 정확하고 추적 가능하며 신뢰할 수 있게 유지하기 위해 Relocation.ge가 법률 및 규제 정보를 어떻게 수집하고 구조화하고 검증하고 관리하는지 설명합니다."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 2
 sources:
   - name: "Matsne — 조지아 법령 공보"

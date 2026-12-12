@@ -6,7 +6,7 @@ lang: "zh"
 order: 2
 summary: "为移居者提供的巴统客观概览：格鲁吉亚主要的黑海度假城市和港口，气候温和但非常潮湿的亚热带气候，紧凑的滨海城区，公路、铁路和航空交通连接，以及适合哪些人。巴统比第比利斯更小、季节性更强，城市围绕海岸和旅游业发展。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "格鲁吉亚国家统计局（Geostat）——2024年人口普查"
     url: "https://www.geostat.ge/en/modules/categories/316/population-and-demography"

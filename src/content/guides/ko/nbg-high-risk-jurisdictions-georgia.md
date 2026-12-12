@@ -6,7 +6,7 @@ lang: "ko"
 summary: "조지아 국립은행은 금융정보분석원(Financial Monitoring Service)의 권고에 따라 자금세탁방지·테러자금조달방지(AML/CFT)법 제19조에 따른 고위험 관할 지역 목록을 승인합니다. 현행 목록은 2026년 1월 21일자 명령 제12/04호로, 33개 국가 및 지역이 포함되어 있습니다. 러시아, 벨라루스 및 기타 CIS 국가는 포함되어 있지 않습니다. 은행은 목록에 오른 관할 지역과 연관된 고객 및 거래에 강화된 고객 확인 의무를 적용해야 하며, 조지아 국민과 조지아 체류 허가를 보유한 외국인은 거주지 기준 적용 사유에서 면제됩니다."
 notice: '조지아 국립은행은 총재 명령으로 목록을 개정하며, 개정은 공포와 동시에 효력이 발생합니다. 기계 판독용 버전: <a href="/nbg-high-risk-jurisdictions.json">/nbg-high-risk-jurisdictions.json</a>.'
 reviewed: 2026-11-23
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "자금세탁 및 테러자금조달 방지 촉진에 관한 조지아 법률, 제5226-Iს호(통합본)"
     url: "https://matsne.gov.ge/ka/document/view/4690334"

@@ -8,7 +8,7 @@ summary: "Ausländische Staatsangehörige, die sich physisch in Georgien aufhalt
 seoTitle: "Einzelunternehmer in Georgien persönlich registrieren 2026"
 seoDescription: "Einzelunternehmer im Haus der Justiz registrieren: Unterlagen, Gebühr 26 GEL (nächster Tag) oder 75 GEL (gleicher Tag), Finanzverwaltung und 1-%-Status."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Nationale Agentur des Öffentlichen Registers — offizielle Gebührenordnung für die Unternehmensregistrierung"
     url: "https://www.napr.gov.ge/en/page/fees-and-terms/business-registration-fee"

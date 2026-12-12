@@ -5,7 +5,7 @@ parent: business-statuses-georgia
 lang: "fr"
 summary: "Le droit géorgien garantit aux investisseurs étrangers des droits au moins égaux à ceux des investisseurs locaux, le libre rapatriement des bénéfices à l’étranger et une protection contre l’expropriation, sauf par décision de justice moyennant une indemnisation à la valeur de marché."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Loi géorgienne sur la promotion et les garanties de l’activité d’investissement (Journal législatif)"
     url: "https://matsne.gov.ge/en/document/view/33304?publication=15"

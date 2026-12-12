@@ -5,7 +5,7 @@ parent: guide-to-residence-permits
 lang: "tr"
 summary: "Gürcistan'ın Kısa Süreli Oturma İzni, Gürcistan'da gayrimenkul sahibi olanların mülkleri sayesinde ülkede yaşamasına olanak tanır. Hak kazanmak için bir yabancının, Gürcistan'da piyasa değeri 150.000 ABD dolarının GEL karşılığını aşan ve bu değeri sertifikalı bir değerleme uzmanınca teyit edilmiş, tarım arazisi niteliğinde olmayan bir taşınmaza sahip olması gerekir. İzin her seferinde bir yıllığına verilir, şartları karşılayan mülkiyet devam ettiği sürece yenilenebilir ve izin sahibinin eşini ve reşit olmayan çocuklarını da kapsayabilir. Değer, satın alma fiyatına göre değil, akredite piyasa değerlemesine göre belirlenir ve eşiğe ulaşmak için birden fazla mülk birleştirilebilir. Bu rehber, birincil mevzuatla karşılaştırılarak kontrol edilmiş şekilde uygunluk koşullarını, gerekli belgeleri, harçları ve iznin Yatırım Oturma İzni'nden farkını açıklar."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 12
 sources:
   - name: "Gürcistan Yabancıların ve Vatansızların Hukuki Statüsü Hakkında Kanun — Mevzuat Bülteni (matsne)"

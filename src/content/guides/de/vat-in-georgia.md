@@ -6,7 +6,7 @@ summary: "Der reguläre Mehrwertsteuersatz in Georgien beträgt 18 %. Eine Perso
 seoTitle: "Mehrwertsteuer in Georgien 2026: 18 %, Schwelle 100.000 GEL"
 seoDescription: "Die Mehrwertsteuer in Georgien: 18 %. Registrierungspflicht ab 100.000 GEL Umsatz in 12 Monaten. Befreite vs. Nullsatz-Leistungen, Reverse-Charge auf Auslandsdienste."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 7
 sources:
   - name: "Steuergesetzbuch Georgiens – offizielle englische Übersetzung (PDF, Gesetzesanzeiger)"

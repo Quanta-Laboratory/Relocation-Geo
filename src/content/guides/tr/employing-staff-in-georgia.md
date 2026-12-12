@@ -6,7 +6,7 @@ lang: "tr"
 notice: '<strong>Yabancı uyruklu</strong> çalışan mı işe alıyorsunuz? 9 Temmuz 2026 tarihli 321 sayılı Kararname işverene yeni yükümlülükler getirdi: yılda beşten fazla yabancı uyruklu çalıştırıyorsanız (veya bunlar toplam çalışan sayısının %5''ini aşıyorsa) bir <strong>yıllık kota</strong> üzerinde mutabakat sağlanmalı, <strong>her yabancı çalışan için 50.000 GEL ciro</strong> belgelemeli ve her türlü <strong>kısa süreli mesleki faaliyet</strong> başlamadan önce kaydettirilmelidir. Bkz. <a href="/en/right-to-work-georgia">çalışma hakkı</a>.'
 summary: "Gürcistan'daki bir işveren, Gürcistan Organik Kanunu – Gürcistan İş Kanunu kapsamında işe alım yapar: iş sözleşmesi sözlü veya yazılı olabilir, ancak iş ilişkisi üç aydan uzun sürüyorsa yazılı olmalıdır; deneme süresi en fazla altı ay olabilir; haftalık çalışma süresi 40 saati aşmamalıdır; ücretli yıllık izin en az 24 iş günüdür; işverenin sözleşmeyi feshetmesi yazılı bildirim ve kıdem tazminatı gerektirir. Bordroda işveren, gelir vergisini sabit %20 oranında keser ve zorunlu fonlu emeklilik sistemini %2 + %2 + %2 ilkesine göre işletir (çalışan %2, işveren %2, devlet %2'ye kadar); her ikisini de Gelir İdaresi'ne (RS) beyan eder ve öder, bu genellikle izleyen ayın 15'ine kadar yapılır. Gürcistan'da daimi oturma izni olmayan yabancı uyruklular genellikle zorunlu emeklilik sisteminin dışındadır."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 10
 sources:
   - name: "Gürcistan Organik Kanunu – Gürcistan İş Kanunu (Mevzuat Bülteni)"

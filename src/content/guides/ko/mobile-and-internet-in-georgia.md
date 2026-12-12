@@ -7,7 +7,7 @@ summary: "조지아는 저렴하고 빠르며 어디서나 쓸 수 있는 통신
 seoTitle: "조지아 SIM 카드와 인터넷: Magti, Silknet, Cellfie"
 seoDescription: "공항이나 지점에서 여권으로 선불 SIM을 구입하세요. 은행과 정부 서비스에 조지아 번호가 중요한 이유와 가정용 광섬유 인터넷 선택지를 안내합니다."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "조지아 국가통신위원회(ComCom)"
     url: https://comcom.ge/en/

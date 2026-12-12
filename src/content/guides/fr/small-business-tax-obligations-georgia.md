@@ -5,7 +5,7 @@ parent: small-business-status-georgia
 lang: "fr"
 summary: "Dès qu’un entrepreneur individuel bénéficiant du statut de petite entreprise commence son activité économique, une série d’obligations récurrentes se met en place. La principale est une déclaration mensuelle du chiffre d’affaires, déposée avant le 15 du mois suivant, l’impôt de 1 % étant payé à la même date (3 % au-delà de 500 000 GEL sur une année civile). Vous tenez en parallèle un registre spécial des dépenses, et trois obligations se situent entièrement en dehors du régime à 1 % : l’immatriculation à la TVA devient obligatoire dès que le chiffre d’affaires dépasse 100 000 GEL sur toute période continue de 12 mois — le statut de petite entreprise ne vous en exonère pas —, et si vous embauchez du personnel, vous devez retenir l’impôt sur le revenu de 20 % en tant qu’agent fiscal et le déclarer chaque mois. Les cotisations de retraite obligatoires ne s’appliquent généralement pas aux ressortissants étrangers sans permis de séjour permanent. Ce guide expose ce qui commence, et à quel moment, vérifié au regard de la législation géorgienne primaire."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 2
 sources:
   - name: "Code des impôts de Géorgie — chapitre XII (régimes spéciaux), TVA (art. 157, 169), imposition à la source (art. 154) — Journal législatif"

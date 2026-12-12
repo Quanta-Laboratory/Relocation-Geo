@@ -5,7 +5,7 @@ parent: business-statuses-georgia
 lang: "tr"
 summary: "Gürcistan mevzuatı yabancı yatırımcılara yerel yatırımcıların haklarından az olmayan haklar, kârların serbestçe yurt dışına transferi ve piyasa değerinde tazminat ödenerek mahkeme kararıyla yapılanlar dışında kamulaştırmaya karşı koruma güvencesi verir."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Gürcistan Yatırım Faaliyetinin Teşviki ve Güvenceleri Hakkında Kanun (Mevzuat Bülteni)"
     url: "https://matsne.gov.ge/en/document/view/33304?publication=15"

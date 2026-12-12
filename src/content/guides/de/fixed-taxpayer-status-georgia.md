@@ -5,7 +5,7 @@ parent: special-tax-regimes-georgia
 lang: "de"
 summary: "Der Status eines Festbetragssteuerzahlers ist ein besonderes Steuerregime für Personen, die nicht mehrwertsteuerpflichtig sind und eine oder mehrere bestimmte, von der Regierung festgelegte Tätigkeiten ausüben – etwa Brotbacköfen (Tone), Friseurdienstleistungen, Maniküre und Pediküre, Solarium und Kfz-Reparatur. Statt einer Steuer auf Einkommen oder Gewinn zahlt der Steuerpflichtige einen festen Monatsbetrag pro Arbeitsplatz oder Einheit (zum Beispiel 50 GEL pro Tone oder Friseurstuhl, 30 GEL pro Maniküreplatz, 70 GEL pro Solariumkabine, 100 GEL pro Kfz-Reparaturplatz). Eine natürliche Person muss als Einzelunternehmer (IE) registriert sein, um den Status zu erhalten. Einkünfte aus Festbetragstätigkeiten werden nicht in das Gesamteinkommen einbezogen, nicht weiter besteuert und bei der Pflicht zur Mehrwertsteuerregistrierung nicht berücksichtigt. Der Status wird von der Finanzverwaltung (Revenue Service, RS) auf Antrag erteilt, mit einem gesonderten Zertifikat für jeden Standort."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 3
 sources:
   - name: "Steuergesetzbuch Georgiens (Gesetzesanzeiger)"

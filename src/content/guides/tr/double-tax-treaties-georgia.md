@@ -4,7 +4,7 @@ category: tax
 lang: "tr"
 summary: "Gürcistan'ın yürürlükte olan ve tamamı OECD Model Anlaşması'na dayanan 58 çifte vergilendirmeyi önleme anlaşması vardır. Bu anlaşmalar, vergilendirme yetkisini Gürcistan ile akit ülke arasında paylaştırarak, temettü, faiz ve gayrimaddi hak bedelleri üzerindeki stopaj vergisine üst sınır getirerek ve bir kişinin her iki ülkede de mukim olduğu durumlar için belirleyici (tie-breaker) kurallar öngörerek aynı gelirin iki kez vergilendirilmesini önler. Bir anlaşmadan yararlanmak için genellikle Gürcistan vergi mukimliği belgesine ihtiyacınız vardır ve avantajlar Maliye Bakanı Kararnamesi'ndeki usule göre talep edilir. 58 anlaşmanın 34'ü ayrıca kötüye kullanımı önleme kuralları ekleyen çok taraflı BEPS sözleşmesiyle (MLI) değiştirilmiştir."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 4
 sources:
   - name: "Gürcistan Maliye Bakanlığı — Çifte Vergilendirmeyi Önleme Anlaşmaları (resmî liste, stopaj oranları tablosu ve anlaşma metinleri)"

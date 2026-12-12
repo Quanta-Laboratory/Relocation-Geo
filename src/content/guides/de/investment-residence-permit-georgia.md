@@ -5,7 +5,7 @@ parent: guide-to-residence-permits
 lang: "de"
 summary: "Die Aufenthaltserlaubnis aus Investitionsgründen ist der Weg Georgiens für Investoren (vergleichbar mit einem „Golden Visa“). Sie wird für bis zu fünf Jahre ausländischen Staatsangehörigen erteilt, die mindestens 300.000 USD (im GEL-Gegenwert) in Georgien investieren oder eine nicht landwirtschaftliche Immobilie mit einem Marktwert von über 300.000 USD besitzen. Für den Investitionsweg gelten jährliche Umsatzvoraussetzungen, die während der Laufzeit steigen – mindestens 50.000 USD im ersten Jahr, 100.000 USD im zweiten Jahr und 120.000 USD im dritten bis fünften Jahr –, während beim Immobilienweg die qualifizierende Immobilie mindestens fünf Jahre gehalten werden muss. Investoren, die ihre Investition aufrechterhalten, können später zum Daueraufenthalt wechseln. Die staatlichen Gebühren reichen von 300 GEL (30 Tage) bis 600 GEL (10 Tage), zuzüglich einer gesonderten Gebühr für die Aufenthaltskarte. Familienangehörige können auf derselben Grundlage einbezogen werden."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 11
 sources:
   - name: "Gesetz Georgiens über die Rechtsstellung von Ausländern und Staatenlosen – Gesetzesanzeiger (Matsne)"

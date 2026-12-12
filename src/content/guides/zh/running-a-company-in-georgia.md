@@ -5,7 +5,7 @@ parent: run-a-business-in-georgia
 lang: "zh"
 summary: "格鲁吉亚公司注册后，通过其股东大会和管理机构运作，只有在法律或章程有要求时才设立监事会。定期股东大会每年至少须召开一次，登记簿数据必须保持最新，《企业家法》还对重组和债权人保护作出了明确规定。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "《格鲁吉亚企业家法》（立法公报）"
     url: https://matsne.gov.ge/en/document/view/5230186

@@ -5,7 +5,7 @@ parent: guide-to-georgian-visas
 lang: "tr"
 summary: "Özel vize (B kategorisi), yarı resmî seyahatler için verilen kısa süreli bir Gürcistan vizesidir: yabancı heyet üyeleri ile hizmet/resmî pasaport sahipleri (B1), diplomatik misyonların ve uluslararası kuruluş ofislerinin idari, teknik ve hizmet personeli ile aileleri (B2), Gürcistan'ın uluslararası antlaşmaları kapsamında gelen kişiler ile barışı koruma veya askerî birlikler (B3) ve ulusal çıkara hizmet eden diğer görevler (B4). Yabancıların ve Vatansızların Hukuki Statüsü Hakkında Kanun'un 7. maddesinde tanımlanmıştır. Diplomatik vize gibi, Dışişleri Bakanlığı tarafından uzatılabilir. Sıradan yolcular, Gürcistan'a taşınanlar ve uzaktan çalışanlar B kategorisini kullanmaz — bunun yerine olağan (C) vizeye veya vizesiz girişe bakın."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 3
 sources:
   - name: "Gürcistan Yabancıların ve Vatansızların Hukuki Statüsü Hakkında Kanun, Madde 7 (Mevzuat Bülteni)"

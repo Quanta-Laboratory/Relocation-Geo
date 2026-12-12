@@ -7,7 +7,7 @@ summary: "Les étrangers peuvent conduire en Géorgie avec un permis étranger v
 seoTitle: "Conduire en Géorgie avec un permis étranger (règles 2026)"
 seoDescription: "Conduisez avec votre permis étranger jusqu’à un an après l’entrée, puis échangez-le sans examen. Plaques étrangères : 90 jours, assurance MTPL obligatoire."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Agence des services du ministère de l’Intérieur de Géorgie"
     url: "https://sa.gov.ge/en"

@@ -5,7 +5,7 @@ parent: "about"
 lang: "ja"
 summary: "移住やビジネスに関する案内を長期にわたって正確で、追跡可能で、信頼できるものに保つために、Relocation.geが法令・規制に関する情報をどのように収集、構造化、検証、維持しているかについて説明します。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 2
 sources:
   - name: "Matsne — ジョージア法令官報"

@@ -7,7 +7,7 @@ summary: "90'dan fazla ülkenin vatandaşları, Gürcistan Hükümeti'nin 255 sa
 seoTitle: "Gürcistan'a Vizesiz Giriş 2026: 365 Güne Kadar Kalış"
 seoDescription: "AB, Birleşik Krallık, ABD, Kanada, Avustralya ve Körfez dahil 90+ ülkenin vatandaşları Gürcistan'da vizesiz bir yıl kalabilir. AB/BK kimlik kartı geçerli."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources:
   - name: "Gürcistan Hükümeti'nin 255 sayılı Kararnamesi (5 Haziran 2015) — Vatandaşları Gürcistan'a Vizesiz Girebilecek Ülkeler Listesinin Onaylanması Hakkında (Mevzuat Bülteni)"

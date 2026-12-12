@@ -6,7 +6,7 @@ lang: "de"
 notice: 'Ab dem 1. September 2026 teilt Georgien das Studentenvisum nach Alter auf: Volljährige Studierende und Forschende nutzen das D3-Visum, während <strong>minderjährige Studierende</strong> – sowie ihre begleitenden Eltern und minderjährigen Geschwister – das neue <a href="/de/d6-visa-georgia">D6-Visum</a> nutzen. Prüfen Sie, welches für Sie gilt.'
 summary: "Finanzierung für internationale Studierende in Georgien stammt vor allem aus den Erasmus+-Programmen der EU, aus einer begrenzten Zahl georgischer Regierungs- und bilateraler Stipendien sowie aus Studiengebührenermäßigungen der Hochschulen. Die meisten internationalen Studierenden finanzieren sich dennoch weitgehend selbst – unterstützt durch die niedrigen Studiengebühren und Lebenshaltungskosten in Georgien."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Erasmus+ (Europäische Union)"
     url: https://erasmus-plus.ec.europa.eu/

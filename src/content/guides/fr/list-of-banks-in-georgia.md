@@ -8,7 +8,7 @@ summary: "La Banque nationale de Géorgie agrée 17 banques commerciales. Le mar
 seoTitle: "Banques en Géorgie 2026 : les 17 banques agréées comparées"
 seoDescription: "Bank of Georgia, TBC, Liberty, Basisbank, ProCredit, Credo et les banques numériques Paysera, Hash et Pave — les 17 banques agréées et leurs offres."
 reviewed: 2026-11-25
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Arrêté de l’Agence d’assurance des dépôts n° 35/ნ du 25 septembre 2026 fixant le plafond d’indemnisation des dépôts assurés"
     url: https://www.matsne.gov.ge/ka/document/view/7008577

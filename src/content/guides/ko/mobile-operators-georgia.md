@@ -5,7 +5,7 @@ parent: mobile-and-internet-in-georgia
 lang: "ko"
 summary: "조지아에는 세 곳의 이동통신망 사업자가 있습니다. Magti(Magticom), 모바일 브랜드가 Geocell인 Silknet, 그리고 옛 Beeline인 Cellfie Mobile입니다. 세 곳 모두 4G와 5G를 운영하고 eSIM을 지원하므로, 막 도착한 여행자도 몇 분 만에 인터넷에 연결할 수 있습니다. Magti는 가장 넓은 커버리지를 내세우며 공항에서 Welcome SIM을 판매합니다. Magti와 Silknet은 유선 가정용 인터넷도 제공하지만 Cellfie는 모바일 전용입니다. SIM은 보통 여권으로 등록하며, 조지아는 2011년부터 번호이동 제도를 운영하고 있어 통신사를 바꿔도 번호를 유지할 수 있습니다. 이 가이드는 세 통신사를 비교하고 선택, 구입, 등록 방법을 설명하며, 공식 자료와 대조해 확인했습니다."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 4
 sources:
   - name: "Magticom(Magti) — 공식 사이트"

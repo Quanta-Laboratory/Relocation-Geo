@@ -4,7 +4,7 @@ category: "about"
 lang: "ko"
 summary: "조지아는 남캅카스에 위치한 작고 개방적인 중상위 소득 경제국입니다. 2024년 센서스 기준 인구는 약 390만 명이었고(Geostat), 2024년 명목 GDP는 약 930억 GEL(약 340억 USD)에 달했으며, 같은 해 실질 경제성장률은 9.7%로 더 넓은 지역에서 가장 빠른 수준에 속했습니다(Geostat, 2024)."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 5
 sources:
   - name: "조지아 국가통계청(Geostat) — 국내총생산"

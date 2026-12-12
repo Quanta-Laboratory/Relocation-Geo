@@ -6,7 +6,7 @@ lang: "ko"
 order: 2
 summary: "이주를 준비하는 사람들을 위한 바투미의 사실 중심 개요입니다. 조지아의 대표적인 흑해 휴양 도시이자 항구인 바투미의 온화하지만 매우 습한 아열대 기후, 해안을 따라 모여 있는 구역들, 도로·철도·항공 교통편, 그리고 어떤 사람에게 잘 맞는지를 다룹니다. 바투미는 트빌리시보다 작고 계절에 따른 변화가 크며, 해안과 관광을 중심으로 형성된 도시입니다."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "조지아 국가통계청(Geostat) — 2024년 인구 센서스"
     url: "https://www.geostat.ge/en/modules/categories/316/population-and-demography"

@@ -4,7 +4,7 @@ category: tax
 lang: "tr"
 summary: "Gürcistan, bireyler için kripto para satışından elde edilen kârı vergilendirmez. Bu tutum, Maliye Bakanı'nın 28 Haziran 2019 tarihli N201 sayılı Kamuya Açık Mukteza'sına (public ruling) dayanır: gerçek kişiler kripto varlık satışından elde edilen kazançlar üzerinden gelir vergisinden muaftır ve kripto paranın ulusal para birimine çevrilmesi hem bireyler hem de şirketler için KDV'den muaftır. Hesaplama (hash) gücünün yurt dışına satışı da indirilecek KDV hakkı korunarak KDV'den muaftır; Gürcistan içinde mukimden mukime hash gücü satışı ise KDV'ye tabidir. Bu muafiyet, kripto elden çıkarılmasına ilişkin sermaye kazancı niteliğinde bir istisnadır; Gürcistan'da yapılan iş karşılığında kriptoyla alınan ödemeyi vergisiz gelire dönüştürmez ve şirketler farklı şekilde vergilendirilir. Bu rehber, birincil kaynakla karşılaştırılarak kontrol edilmiş olup muktezayı, sınırlarını ve Gürcistan'ın VASP rejimiyle ilişkisini açıklar."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 3
 sources:
   - name: "Gürcistan Maliye Bakanı'nın 28 Haziran 2019 tarihli N201 sayılı Kamuya Açık Muktezası (kripto varlıkların vergilendirilmesi) — Mevzuat Bülteni (Matsne) kamuya açık muktezalar"

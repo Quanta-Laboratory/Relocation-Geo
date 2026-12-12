@@ -7,7 +7,7 @@ summary: "ジョージアの通信環境は安く、速く、広く利用でき�
 seoTitle: "ジョージアのSIMカードとインターネット：Magti、Silknet、Cellfie"
 seoDescription: "空港や各店舗でパスポートを使ってプリペイドSIMを購入できます。銀行や行政サービスにジョージアの電話番号が重要な理由と、家庭用光回線の選択肢を紹介します。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "ジョージア国家通信委員会（ComCom）"
     url: https://comcom.ge/en/

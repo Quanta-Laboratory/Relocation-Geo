@@ -6,7 +6,7 @@ lang: "tr"
 notice: "2026 dönemi için bireylere yönelik gelir eşiği 40.000 GEL'den 100.000 GEL'e yükseltildi (Vergi Kanunu md. 206.1.a): bir önceki yıldaki geliri 100.000 GEL'i aşmayan yerleşik (mukim) bir aile, arazi dışındaki vergiye tabi mülkleri için emlak vergisinden muaftır ve eski %0,05–0,2 oran dilimi kaldırıldı. Arazi vergisi ayrıdır ve bu muafiyetin kapsamında değildir."
 summary: "2026'da Gürcistan'da yerleşik (mukim) bir birey, emlak vergisini yalnızca ailenin bir önceki takvim yılındaki geliri 100.000 GEL'i aştıysa beyan etmek ve ödemek zorundadır; bu tutarın altında arazi dışındaki vergiye tabi mülkler muaftır (Vergi Kanunu md. 206.1.a). Beyanname 1 Kasım'a kadar Gelir İdaresi'ne (RS) verilir ve vergi 15 Kasım'a kadar ödenir. Bireyler için vergiye tabi mülkler taşınmazları, binek otomobilleri (GTİP 8703), yatları, motorlu tekneleri, uçakları ve helikopterleri kapsar. Gelir testi açısından küçük işletme statüsüne (%1) sahip bir şahıs şirketi, bu rejim kapsamında vergilendirilen gelirinin yalnızca %25'ini, rejim dışındaki gelirinin ise tamamını hesaba katar — dolayısıyla yalnızca %1'lik geliri olan bir şahıs şirketi sahibi yaklaşık 400.000 GEL cironun üzerinde vergi yükümlüsü olur. Arazi vergisi ayrıdır ve gelir muafiyetinin kapsamında değildir. Bu, hukuki veya vergisel danışmanlık değil, genel bilgidir."
 reviewed: 2026-10-16
-checked: 2026-12-11
+checked: 2026-12-12
 order: 9
 sources:
   - name: "Gürcistan Vergi Kanunu — md. 206 (emlak vergisi muafiyetleri) ve md. 202 (oran ve aile geliri tanımı); belge 1043717"

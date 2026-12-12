@@ -5,7 +5,7 @@ parent: business-statuses-georgia
 lang: "zh"
 summary: "自2023年1月1日起，在格鲁吉亚提供虚拟资产（加密货币）服务的任何人都必须在格鲁吉亚国家银行登记，并满足适当人选（Fit-and-Proper）要求以及反洗钱/反恐怖融资（AML/CFT）要求。该框架界定了何为虚拟资产服务、谁必须登记，以及其他金融机构还可以提供哪些服务。加密货币不是法定货币，除少数情形外，禁止用其支付商品或服务。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "格鲁吉亚国家银行——虚拟资产服务提供商（VASP）"
     url: https://nbg.gov.ge/en/page/virtual-asset-service-providers-vasps

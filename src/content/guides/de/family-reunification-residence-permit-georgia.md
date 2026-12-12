@@ -5,7 +5,7 @@ parent: guide-to-residence-permits
 lang: "de"
 summary: "Die Aufenthaltserlaubnis zur Familienzusammenführung ermöglicht es den Familienangehörigen eines ausländischen Staatsangehörigen, der sich rechtmäßig in Georgien aufhält – oder eines georgischen Staatsbürgers –, auf Grundlage der Familieneinheit im Land zu leben. Sie wird in der Regel für 6 Monate bis 1 Jahr erteilt und ist verlängerbar, solange der Status des Zusammenführenden und das Familienverhältnis fortbestehen. Antragsteller müssen ein legales Einkommen von mindestens dem Doppelten des Existenzminimums pro Monat (oder gleichwertige Mittel auf einem Bankkonto) sowie das berechtigende Verwandtschaftsverhältnis nachweisen."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 15
 sources:
   - name: "Gesetz Georgiens über die Rechtsstellung von Ausländern und Staatenlosen – Gesetzesanzeiger (matsne)"

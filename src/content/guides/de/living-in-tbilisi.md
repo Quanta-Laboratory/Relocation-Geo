@@ -6,7 +6,7 @@ lang: "de"
 order: 1
 summary: "Ein sachlicher Überblick über Tiflis für Menschen, die umziehen: Größe und Lage der Hauptstadt, ihr feuchtes subtropisches Klima, die Viertel, die Neuankömmlinge am häufigsten wählen, die Verbindungen per U-Bahn, Bus und Flugzeug und für wen sich die Stadt eignet. Tiflis ist das wirtschaftliche, kulturelle und administrative Zentrum Georgiens und Heimat von etwa einem Drittel der Bevölkerung des Landes."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Nationales Statistikamt Georgiens (Geostat) – Volkszählung 2024"
     url: "https://www.geostat.ge/en/modules/categories/316/population-and-demography"

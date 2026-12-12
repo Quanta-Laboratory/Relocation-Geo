@@ -5,7 +5,7 @@ parent: business-statuses-georgia
 lang: "tr"
 summary: "Uluslararası Şirket statüsü, uygun BT ve denizcilik hizmetleri faaliyetlerinde bulunan Gürcü şirketleri için tercihli bir vergi rejimidir. Kâr (kurumlar) vergisini %5'e, maaşlardaki gelir vergisini %5'e indirir, işletme mülklerinin çoğunu emlak vergisinden muaf tutar ve dağıtılan temettüleri vergiden muaf kılar. Statü, Gelir İdaresi aracılığıyla yapılan başvuru üzerine Gürcistan Hükümeti tarafından verilir; izin verilen faaliyette en az iki yıllık deneyim ve Gürcistan'da gerçek ekonomik varlık gerektirir."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Gürcistan Hükümeti — 619 sayılı Kararname (8 Ekim 2020): Uluslararası Şirket Statüsünün Belirlenmesi ve İzin Verilen Faaliyetler ile Belirli Giderlerin Listesinin Onaylanması Hakkında"
     url: https://matsne.gov.ge/en/document/view/5012362

@@ -5,7 +5,7 @@ parent: business-statuses-georgia
 lang: "tr"
 summary: "Sanal Bölge Kişisi statüsü, Gürcistan'daki BT şirketlerine yönelik bir vergi rejimidir. Şirketin kendi geliştirdiği bilgi teknolojilerini Gürcistan dışındaki müşterilere tedarik etmesinden elde edilen kâr kurumlar vergisinden, bu tedarik KDV'den muaftır ve BT ihracatına ihracat vergisi uygulanmaz. Statü, Bilgi Teknolojisi Bölgeleri Hakkında Kanun ve Vergi Kanunu uyarınca Hükümet tarafından belirlenen bir kurum (Maliye Bakanlığı Mali-Analitik Hizmeti) tarafından 10 iş günü içinde verilir. Muafiyet yalnızca Gürcistan dışına tedarik edilen BT'yi kapsar — yurt içi satışlar ve çalışan maaşları olağan şekilde vergilendirilir."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Gürcistan Bilgi Teknolojisi Bölgeleri Hakkında Kanun (No 4064-RS, 15 Aralık 2010)"
     url: https://matsne.gov.ge/en/document/view/1152405

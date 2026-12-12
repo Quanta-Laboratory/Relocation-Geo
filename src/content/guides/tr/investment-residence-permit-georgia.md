@@ -5,7 +5,7 @@ parent: guide-to-residence-permits
 lang: "tr"
 summary: "Gürcistan'ın Yatırım Oturma İzni, ülkenin yatırımcı yoludur (\"altın vize\" benzeri). Gürcistan'a en az 300.000 USD (GEL karşılığı) yatırım yapan veya piyasa değeri 300.000 USD'nin üzerinde olan tarım dışı bir gayrimenkule sahip yabancılara beş yıla kadar verilir. Yatırım yolu, izin süresi boyunca artan yıllık ciro koşulları içerir: birinci yılda en az 50.000 USD, ikinci yılda 100.000 USD ve üçüncü ila beşinci yıllarda 120.000 USD. Mülk yolu ise söz konusu gayrimenkulün en az beş yıl elde tutulmasını gerektirir. Yatırımını sürdüren yatırımcılar daha sonra daimi ikamete geçebilir. Devlet harçları 300 GEL (30 gün) ile 600 GEL (10 gün) arasındadır; buna ayrıca oturma kartı ücreti eklenir. Aile üyeleri de aynı dayanakla başvuruya dahil edilebilir."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 11
 sources:
   - name: "Gürcistan Yabancıların ve Vatansızların Hukuki Statüsü Hakkında Kanun — Mevzuat Bülteni (Matsne)"

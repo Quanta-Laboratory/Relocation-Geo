@@ -5,7 +5,7 @@ parent: "about"
 lang: "fr"
 summary: "Comment les contenus de Relocation.ge peuvent être utilisés — en soutenant le libre accès à l’information juridique tout en protégeant la structure intellectuelle, la méthodologie et le travail d’analyse développés au sein de la plateforme."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 3
 sources: []
 faq: []

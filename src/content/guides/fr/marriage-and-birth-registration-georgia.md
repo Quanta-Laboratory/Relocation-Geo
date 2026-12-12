@@ -5,7 +5,7 @@ parent: everyday-essentials-georgia
 lang: "fr"
 summary: "Comment les mariages et les naissances sont enregistrés en Géorgie par l’Agence de développement des services publics (PSDA) et la Maison de la Justice (Public Service Hall). Un mariage peut être enregistré entre deux ressortissants étrangers comme entre un étranger et un citoyen géorgien : le couple dépose une demande conjointe, présente ses pièces d’identité et — pour toute personne déjà mariée auparavant — la preuve de la dissolution du mariage précédent, et deux témoins majeurs sont présents. Le mariage est autorisé à partir de 18 ans, et l’enregistrement dans un bureau de la PSDA ou une antenne de la Maison de la Justice est gratuit (les services de cérémonie spéciaux sont payants). En Géorgie, la naissance fait l’objet d’un enregistrement obligatoire : la maternité en informe la PSDA par voie électronique, la naissance est enregistrée au plus tard le jour ouvrable suivant et l’acte de naissance est délivré gratuitement. La naissance en Géorgie ne confère pas à elle seule la citoyenneté géorgienne — la citoyenneté découle principalement du fait d’avoir un parent citoyen géorgien (jus sanguinis), avec seulement des exceptions limitées. Les documents étrangers nécessitent généralement une apostille ou une légalisation et une traduction notariée en géorgien. Cette page fournit des informations générales et non des conseils juridiques ; vérifiez les exigences en vigueur auprès de la Maison de la Justice ou de la PSDA (état civil)."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 8
 sources:
   - name: "Loi de Géorgie sur les actes d’état civil — Journal législatif de Géorgie (Matsne), texte anglais consolidé"

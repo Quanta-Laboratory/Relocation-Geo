@@ -8,7 +8,7 @@ summary: "持有学习居留许可本身并不赋予在格鲁吉亚工作的权�
 seoTitle: "国际学生可以在格鲁吉亚工作吗？（2026 年规则）"
 seoDescription: "学习居留许可不是工作许可。自 2026 年 3 月 1 日起，学生从事有偿工作或经营业务须另行取得工作权许可。本文介绍如何取得。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "《格鲁吉亚外国人和无国籍人法律地位法》（立法公报，Matsne）"
     url: https://matsne.gov.ge/en/document/view/2278806

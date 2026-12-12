@@ -6,7 +6,7 @@ lang: "zh"
 notice: '自 2026 年 9 月 1 日起，格鲁吉亚按年龄划分学生签证：成年学生和研究人员使用 D3 签证，而<strong>未成年学生</strong>及其随行的父母和未成年兄弟姐妹使用新的 <a href="/zh/d6-visa-georgia">D6 签证</a>。请确认哪一种适用于您。'
 summary: "格鲁吉亚高等教育采用博洛尼亚三级学位体系，由 NCEQE 监管，该机构负责院校授权和专业认证。许多大学以英语授课——尤其是医学、牙医学、商科和 IT——但学位能否获得国际认可，取决于大学是否获得授权以及您的专业是否经过认证。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "《格鲁吉亚高等教育法》（立法公报，Matsne）"
     url: https://matsne.gov.ge/en/document/view/32830

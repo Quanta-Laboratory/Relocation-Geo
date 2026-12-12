@@ -8,7 +8,7 @@ summary: "身处格鲁吉亚境内的外国公民可以在司法之家（Public 
 seoTitle: "格鲁吉亚个人企业家注册：2026 年现场办理指南"
 seoDescription: "在司法之家注册个人企业家：所需文件、次个工作日办结 26 拉里或当日办结 75 拉里的费用、税务局登记以及 1% 税率身份。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "国家公共登记署——企业注册官方收费标准"
     url: "https://www.napr.gov.ge/en/page/fees-and-terms/business-registration-fee"

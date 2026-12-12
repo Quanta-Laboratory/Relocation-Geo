@@ -6,7 +6,7 @@ summary: "Gürcistan'a taşınan aileler için K-12 okul eğitimine pratik bir g
 seoTitle: "Gürcistan'da Okullar: Devlet, Özel ve Uluslararası Okullar"
 seoDescription: "Okul yılı 15 Eylül–15 Haziran arasıdır. Yabancı çocuklar devlet okuluna girebilir mi, hangi müfredatlar (Gürcü, İngiliz, IB, ABD) var, yurt dışından nasıl geçilir."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 3
 sources:
   - name: "NCEQE — Eğitim Sistemi (genel eğitimin yapısı)"

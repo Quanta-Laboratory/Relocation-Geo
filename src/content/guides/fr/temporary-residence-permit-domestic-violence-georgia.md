@@ -5,7 +5,7 @@ parent: guide-to-residence-permits
 lang: "fr"
 summary: "La Géorgie prévoit un permis de séjour temporaire spécifique pour les victimes étrangères de violences domestiques et de violences à l’égard des femmes, délivré dans le cadre de la loi sur l’élimination de la violence à l’égard des femmes et/ou de la violence domestique. Il est ouvert à tout étranger reconnu comme victime — par exemple au moyen d’une ordonnance restrictive ou de protection, de poursuites pénales en cours ou du recours à un refuge public — et il écarte délibérément les obstacles habituels : la condition ordinaire de séjour régulier et la règle de dépôt 40 jours avant l’expiration ne s’appliquent pas, de sorte qu’une victime dont le statut migratoire a expiré peut tout de même obtenir une protection."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 18
 sources:
   - name: "Loi de Géorgie sur le statut juridique des étrangers et des apatrides — Journal législatif (matsne)"

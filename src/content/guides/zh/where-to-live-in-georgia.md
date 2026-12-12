@@ -4,7 +4,7 @@ category: live
 lang: zh
 summary: "简明、客观地概述新移居者在格鲁吉亚的定居地点。大多数外国居民在第比利斯与巴统之间选择——前者是首都，也是全国的商业、文化和行政中心；后者是黑海度假城市和港口。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 4
 sources:
   - name: "格鲁吉亚国家统计局（Geostat）——2024 年人口普查"

@@ -6,7 +6,7 @@ lang: "tr"
 order: 2
 summary: "Taşınanlar için Batum'a dair olgulara dayalı bir genel bakış: Gürcistan'ın Karadeniz kıyısındaki başlıca tatil kenti ve limanı; ılıman ama çok yağışlı subtropikal iklimi, deniz kıyısındaki derli toplu semtleri, karayolu, demiryolu ve havayoluyla bağlantıları ve kimlere uygun olduğu. Batum, Tiflis'ten daha küçük ve daha mevsimseldir; hayat kıyı ve turizm etrafında şekillenir."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Gürcistan Ulusal İstatistik Ofisi (Geostat) — 2024 Nüfus Sayımı"
     url: "https://www.geostat.ge/en/modules/categories/316/population-and-demography"

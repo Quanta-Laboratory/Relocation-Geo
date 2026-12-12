@@ -8,7 +8,7 @@ summary: "Öğrenim amaçlı oturma iznine sahip olmak tek başına Gürcistan'd
 seoTitle: "Uluslararası Öğrenciler Gürcistan'da Çalışabilir mi? (2026)"
 seoDescription: "Öğrenim amaçlı oturma izni bir çalışma izni değildir. 1 Mart 2026'dan bu yana ücretli iş veya işletme için ayrı bir çalışma hakkı izni gerekir. Nasıl alınır?"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Yabancıların ve Vatansızların Hukuki Statüsü Hakkında Gürcistan Kanunu (Mevzuat Bülteni)"
     url: https://matsne.gov.ge/en/document/view/2278806

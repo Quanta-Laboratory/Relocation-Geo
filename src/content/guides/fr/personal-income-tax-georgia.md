@@ -4,7 +4,7 @@ category: tax
 lang: "fr"
 summary: "La Géorgie impose le revenu des personnes physiques au taux unique de 20 % et applique aux particuliers un système territorial : un résident n’est en règle générale imposé que sur ses revenus de source géorgienne, les revenus de source étrangère d’une personne physique résidente étant exonérés en vertu de l’article 82 du Code des impôts, et les non-résidents ne sont imposés que sur leurs revenus de source géorgienne en vertu de l’article 79. L’article 104 fixe la manière de déterminer la source des revenus — et le piège pratique est qu’un travail physiquement effectué en Géorgie est généralement de source géorgienne, même si le client et l’argent sont à l’étranger. Ce guide explique le taux de 20 %, le principe de territorialité, la détermination de la source des revenus et l’articulation des régimes à taux réduit de petite entreprise pour les entrepreneurs individuels avec le taux normal, le tout vérifié au regard de la loi géorgienne primaire."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 2
 sources:
   - name: "Code des impôts de Géorgie, articles 79 à 82 (impôt sur le revenu, exonérations) et 104 (source des revenus) — Journal législatif, texte géorgien consolidé"

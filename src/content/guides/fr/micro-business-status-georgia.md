@@ -5,7 +5,7 @@ parent: special-tax-regimes-georgia
 lang: "fr"
 summary: "Le statut de micro-entreprise est un régime fiscal spécial destiné à une personne physique qui exerce personnellement une activité économique à petite échelle, sans main-d’œuvre salariée, et dont le revenu brut éligible ne dépasse pas 30 000 GEL par année civile. Le revenu éligible est exonéré de l’impôt sur le revenu des personnes physiques (0 %). Une personne assujettie à la TVA ne peut pas bénéficier du statut, et une liste d’activités interdites — notamment le commerce, les activités soumises à licence ainsi que les activités médicales, juridiques, d’audit ou de conseil — en est exclue. Certains types de revenus (loyers, intérêts, dividendes, redevances, plus-values sur biens et revenus similaires) sont toujours imposés selon les règles ordinaires et ne sont pas pris en compte dans le plafond de 30 000 GEL."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 2
 sources:
   - name: "Code des impôts de Géorgie (Journal législatif)"

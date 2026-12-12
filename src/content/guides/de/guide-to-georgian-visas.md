@@ -4,7 +4,7 @@ category: immigration
 lang: "de"
 summary: "Viele Staatsangehörige können bis zu einem Jahr visumfrei nach Georgien einreisen. Wer ein Visum benötigt, wählt zwischen kurzfristigen Kategorien (Diplomatenvisum A, Sondervisum B, gewöhnliches Visum C, Transitvisum) und langfristigen Einwanderungsvisa (D1–D6, wobei D6 ab dem 1. September 2026 gilt)."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources:
   - name: "Gesetz Georgiens über die Rechtsstellung von Ausländern und Staatenlosen (Gesetzesanzeiger)"

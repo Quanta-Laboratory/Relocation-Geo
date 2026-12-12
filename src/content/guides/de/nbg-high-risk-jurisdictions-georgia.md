@@ -6,7 +6,7 @@ lang: "de"
 summary: "Auf Empfehlung des Finanzmonitoringdienstes genehmigt die Nationalbank Georgiens die Liste der Hochrisiko-Jurisdiktionen nach Artikel 19 des Gesetzes zur Bekämpfung von Geldwäsche und Terrorismusfinanzierung (AML/CFT). Die aktuelle Fassung ist die Anordnung Nr. 12/04 vom 21. Januar 2026: 33 Länder und Gebiete. Russland, Belarus und andere GUS-Staaten stehen nicht darauf. Banken müssen bei Kunden und Transaktionen mit Bezug zu gelisteten Jurisdiktionen verstärkte Sorgfaltspflichten anwenden; georgische Staatsbürger und Ausländer mit georgischer Aufenthaltserlaubnis sind von dem wohnsitzbezogenen Auslöser ausgenommen."
 notice: "Die NBG ändert die Liste per Anordnung ihres Präsidenten, wirksam mit der Veröffentlichung. Maschinenlesbare Fassung: <a href=\"/nbg-high-risk-jurisdictions.json\">/nbg-high-risk-jurisdictions.json</a>."
 reviewed: 2026-11-23
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Gesetz Georgiens zur Förderung der Verhinderung von Geldwäsche und Terrorismusfinanzierung, Nr. 5226-Iს (konsolidierte Fassung)"
     url: "https://matsne.gov.ge/ka/document/view/4690334"

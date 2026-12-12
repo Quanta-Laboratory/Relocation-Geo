@@ -6,7 +6,7 @@ lang: "de"
 notice: 'Ab dem 1. September 2026 teilt Georgien das Studentenvisum nach Alter auf: Volljährige Studierende und Forschende nutzen das D3-Visum, während <strong>minderjährige Studierende</strong> – sowie ihre begleitenden Eltern und minderjährigen Geschwister – das neue <a href="/de/d6-visa-georgia">D6-Visum</a> nutzen. Prüfen Sie, welches für Sie gilt.'
 summary: "Die georgische Hochschulbildung folgt dem dreistufigen Bologna-System und wird vom NCEQE beaufsichtigt, das Einrichtungen autorisiert und Studiengänge akkreditiert. Viele Hochschulen bieten Studiengänge auf Englisch an – vor allem Medizin, Zahnmedizin, Wirtschaft und IT –, die internationale Anerkennung hängt jedoch davon ab, dass die Hochschule autorisiert und Ihr Studiengang akkreditiert ist."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Gesetz Georgiens über die Hochschulbildung (Gesetzesanzeiger)"
     url: https://matsne.gov.ge/en/document/view/32830

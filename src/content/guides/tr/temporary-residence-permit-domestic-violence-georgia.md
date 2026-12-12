@@ -5,7 +5,7 @@ parent: guide-to-residence-permits
 lang: "tr"
 summary: "Gürcistan, aile içi şiddet ve kadına yönelik şiddet mağduru yabancılara, Kadına Yönelik Şiddetin ve/veya Aile İçi Şiddetin Önlenmesi Hakkında Kanun çerçevesinde verilen özel bir geçici oturma izni sağlar. Bu izin, örneğin uzaklaştırma kararı veya koruma kararı, devam eden bir ceza kovuşturması ya da devlet sığınma evinden yararlanma yoluyla mağdur olarak tanınan yabancılara açıktır ve olağan engelleri bilinçli olarak devre dışı bırakır: olağan yasal kalış şartı ve süre bitiminden önceki 40 günlük başvuru kuralı uygulanmaz; böylece göç statüsü sona ermiş bir mağdur da koruma elde edebilir."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 18
 sources:
   - name: "Gürcistan Yabancıların ve Vatansızların Hukuki Statüsü Hakkında Kanun — Mevzuat Bülteni (matsne)"

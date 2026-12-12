@@ -5,7 +5,7 @@ parent: housing-in-georgia
 lang: "ko"
 summary: "외국인은 아파트, 상업 공간, 호텔, 비농업용 토지 등 조지아의 거의 모든 부동산을 시민과 같은 조건으로 구입하고 소유할 수 있으며, 체류 허가가 필요하지 않습니다. 소유권은 구매자의 권리가 공공등기부에 등기될 때에만 이전됩니다. 농지가 주요 예외입니다."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "조지아 민법(법령 공보)"
     url: https://matsne.gov.ge/en/document/view/31702

@@ -6,7 +6,7 @@ summary: "Ein praktischer Überblick über die Schulbildung (Klassen 1–12) in 
 seoTitle: "Schulen in Georgien: staatlich, privat und international"
 seoDescription: "Das Schuljahr läuft vom 15. Sept. bis 15. Juni. Öffentliche Schulen für ausländische Kinder, Lehrpläne (georgisch, britisch, IB, US) und Wechsel aus dem Ausland."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 3
 sources:
   - name: "NCEQE – Bildungssystem (Aufbau der Allgemeinbildung)"

@@ -6,7 +6,7 @@ summary: "Un bref aperçu de la manière d’exercer une activité en Géorgie :
 seoTitle: "Entrepreneur individuel ou SARL en Géorgie 2026 : que choisir"
 seoDescription: "IE ou SARL en Géorgie ? IE : 1 % du CA jusqu’à 500 000 GEL, responsabilité personnelle, frais de 26 GEL. SARL : responsabilité limitée, 15 % sur les bénéfices distribués."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources:
   - name: "Loi de Géorgie sur les entrepreneurs (Journal législatif)"

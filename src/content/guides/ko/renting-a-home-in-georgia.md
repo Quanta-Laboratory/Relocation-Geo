@@ -5,7 +5,7 @@ parent: housing-in-georgia
 lang: "ko"
 summary: "조지아의 주거용 임대차는 민법(제531–575조)이 규율합니다. 임대료와 보증금은 자유롭게 협상하며, 기간을 정하지 않은 임대차는 기간의 정함이 없는 것으로 보아 3개월 전 통지로 종료할 수 있고, 모든 해지는 서면으로 해야 합니다."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "조지아 민법 제531–575조(법령 공보)"
     url: https://matsne.gov.ge/en/document/view/31702

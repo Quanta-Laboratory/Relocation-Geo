@@ -4,7 +4,7 @@ category: tax
 lang: "fr"
 summary: "Pour les particuliers, la Géorgie n’impose pas le bénéfice tiré de la vente de cryptomonnaies. Cette position découle du rescrit public (Public Ruling) N201 du ministre des Finances, publié le 28 juin 2019 : une personne physique est exonérée de l’impôt sur le revenu des personnes physiques sur les plus-values de cession de crypto-actifs, et l’échange de cryptomonnaie contre une monnaie nationale est exonéré de TVA, tant pour les particuliers que pour les sociétés. La vente de puissance de calcul (hashrate) à l’étranger est également exonérée de TVA, avec maintien du droit à déduction de la TVA d’amont, tandis qu’une vente de puissance de calcul entre résidents en Géorgie est soumise à la TVA. L’exonération est un allègement de type plus-values portant sur la cession de cryptomonnaies — elle ne transforme pas en revenu exonéré les cryptomonnaies reçues en paiement d’un travail effectué en Géorgie, et les sociétés sont imposées différemment. Ce guide explique le rescrit, ses limites et son articulation avec le régime géorgien des VASP, vérifiés au regard de la source primaire."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 3
 sources:
   - name: "Rescrit public N201 du ministre des Finances de Géorgie, 28 juin 2019 (imposition des crypto-actifs) — rescrits publics du Journal législatif (Matsne)"

@@ -8,7 +8,7 @@ summary: "Le NCEQE est l’organisme officiel géorgien chargé de reconnaître 
 seoTitle: "Reconnaissance des diplômes en Géorgie (NCEQE) : mode d’emploi"
 seoDescription: "Comment le NCEQE reconnaît les diplômes étrangers et légalise ou apostille les diplômes géorgiens pour l’étranger : documents, étapes et portée de la décision."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Centre national pour l’amélioration de la qualité de l’éducation (NCEQE)"
     url: https://eqe.ge/en

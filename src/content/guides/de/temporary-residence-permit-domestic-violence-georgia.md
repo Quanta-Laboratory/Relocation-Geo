@@ -5,7 +5,7 @@ parent: guide-to-residence-permits
 lang: "de"
 summary: "Georgien sieht eine eigene befristete Aufenthaltserlaubnis für ausländische Opfer häuslicher Gewalt und von Gewalt gegen Frauen vor, die im Rahmen des Gesetzes über die Beseitigung von Gewalt gegen Frauen und/oder häuslicher Gewalt erteilt wird. Sie steht Ausländerinnen und Ausländern offen, die als Opfer anerkannt sind – etwa durch eine Unterlassungs- oder Schutzanordnung, ein laufendes Strafverfahren oder die Inanspruchnahme eines staatlichen Frauenhauses –, und setzt die üblichen Hürden bewusst außer Kraft: Die gewöhnliche Voraussetzung des rechtmäßigen Aufenthalts und die 40-Tage-Frist zur Antragstellung vor Ablauf gelten nicht, sodass auch ein Opfer, dessen aufenthaltsrechtlicher Status erloschen ist, Schutz erhalten kann."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 18
 sources:
   - name: "Gesetz Georgiens über die Rechtsstellung von Ausländern und Staatenlosen – Gesetzesanzeiger (Matsne)"

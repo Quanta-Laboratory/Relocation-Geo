@@ -7,7 +7,7 @@ summary: "ジョージアは留学生にとって主要な医学留学先です�
 seoTitle: "ジョージアで医学を学ぶ（MD/MBBS）：学費と大学 2026年版"
 seoDescription: "英語で学ぶ6年制のMD/MBBS、年間約4,000〜8,000米ドルの授業料、WDOMS掲載の大学、そして母国での承認の仕組みを解説します。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 2
 sources:
   - name: "国立教育質向上センター（NCEQE）"

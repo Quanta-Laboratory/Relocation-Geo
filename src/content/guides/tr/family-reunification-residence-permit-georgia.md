@@ -5,7 +5,7 @@ parent: guide-to-residence-permits
 lang: "tr"
 summary: "Aile birleşimi amaçlı oturma izni, Gürcistan'da yasal olarak ikamet eden bir yabancının — veya bir Gürcistan vatandaşının — aile üyelerinin aile bütünlüğü temelinde ülkede yaşamasına olanak tanır. Genellikle 6 aydan 1 yıla kadar verilir ve sponsorun statüsü ile aile ilişkisi geçerli kaldığı sürece yenilenebilir. Başvuru sahipleri, aylık asgari geçim düzeyinin en az iki katı yasal gelire (veya bir banka hesabında buna eşdeğer fona) ve aranan aile ilişkisinin kanıtına sahip olduklarını göstermelidir."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 15
 sources:
   - name: "Gürcistan Yabancıların ve Vatansızların Hukuki Statüsü Hakkında Kanun — Mevzuat Bülteni (matsne)"

@@ -6,7 +6,7 @@ lang: "ja"
 notice: '自営業の外国人の方へ：<strong>2026年7月9日付政令第321号</strong>により、<strong>就労権</strong>の取得方法が変わりました。現在は<strong>本人が対面で</strong>申請し、<strong>必須のビデオ面接</strong>を受ける必要があり、売上要件も適用されます。ジョージア国外での活動に関連して非居住者の顧客にサービスを提供する場合は、個人事業主（IE）を通じて行うものも含め、引き続き適用除外です。<a href="/ja/right-to-work-georgia">詳しくはこちら</a>。'
 summary: "ジョージアでは、外国人が入国することなく個人事業主（IE）を登録できます。公証とアポスティーユを受けた委任状を代理人に交付し、代理人が司法の家（Public Service Hall）で登録を行います。書類がジョージアに届いてからの登録自体は通常1〜5営業日で、国際宅配便での送付、翻訳、公証を含めた全体の手続きには通常1〜3週間かかります。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "国家公共登記庁 — 事業登録の公式手数料表"
     url: "https://www.napr.gov.ge/en/page/fees-and-terms/business-registration-fee"

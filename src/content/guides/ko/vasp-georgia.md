@@ -5,7 +5,7 @@ parent: business-statuses-georgia
 lang: ko
 summary: "2023년 1월 1일부터 조지아에서 가상자산(암호화폐) 서비스를 제공하는 사람은 누구나 조지아 국립은행에 등록하고 적격성(Fit-and-Proper) 및 AML/CFT 요건을 충족해야 합니다. 이 제도는 무엇이 가상자산 서비스에 해당하는지, 누가 등록해야 하는지, 그리고 다른 금융기관이 어떤 서비스를 함께 제공할 수 있는지를 규정합니다. 암호화폐는 법정 통화가 아니며, 좁은 예외를 제외하고 상품이나 서비스 대금을 암호화폐로 지급하는 것은 금지됩니다."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "조지아 국립은행 — 가상자산 서비스 제공자(VASP)"
     url: https://nbg.gov.ge/en/page/virtual-asset-service-providers-vasps

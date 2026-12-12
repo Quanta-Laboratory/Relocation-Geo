@@ -6,7 +6,7 @@ lang: "de"
 order: 2
 summary: "Ein sachlicher Überblick über Batumi für Menschen, die umziehen: Georgiens wichtigster Badeort und Hafen am Schwarzen Meer, sein mildes, aber sehr regenreiches subtropisches Klima, seine kompakten Viertel am Meer, seine Straßen-, Bahn- und Flugverbindungen und für wen sich die Stadt eignet. Batumi ist kleiner und stärker saisonabhängig als Tiflis und ganz auf die Küste und den Tourismus ausgerichtet."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Nationales Statistikamt Georgiens (Geostat) – Volkszählung 2024"
     url: "https://www.geostat.ge/en/modules/categories/316/population-and-demography"

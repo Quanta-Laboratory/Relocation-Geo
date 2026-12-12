@@ -5,7 +5,7 @@ parent: everyday-essentials-georgia
 lang: "tr"
 summary: "Yabancılar Bank of Georgia, TBC ve Liberty gibi büyük Gürcü bankalarında hesap açabilir. Gereklilikler, belgeler ve uzaktan açılış seçenekleri bankaya ve oturma durumunuza göre değişir."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Gürcistan Ulusal Bankası"
     url: https://nbg.gov.ge/en

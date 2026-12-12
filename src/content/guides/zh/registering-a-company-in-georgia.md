@@ -7,7 +7,7 @@ summary: "根据《格鲁吉亚企业家法》，外国人可以与本国人在�
 seoTitle: "2026 年如何在格鲁吉亚注册公司（LLC）：步骤与费用"
 seoDescription: "在格鲁吉亚注册无最低资本要求的有限责任公司：各企业形式对比、公司章程、所需文件及费用——一个工作日内办结 200 拉里，当日办结 400 拉里。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "《格鲁吉亚企业家法》（立法公报）"
     url: https://matsne.gov.ge/en/document/view/5230186

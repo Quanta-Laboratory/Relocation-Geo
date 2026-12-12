@@ -6,7 +6,7 @@ summary: "Gürcistan'da standart KDV oranı %18'dir. Herhangi bir kesintisiz 12 
 seoTitle: "Gürcistan'da KDV 2026: %18 Oran, 100.000 GEL Eşiği"
 seoDescription: "Gürcistan'da KDV %18'dir. 12 aylık ciro 100.000 GEL'i geçince kayıt zorunlu. Muaf ve sıfır oranlı teslimler, yurt dışı hizmetlerde sorumlu sıfatıyla beyan."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 7
 sources:
   - name: "Gürcistan Vergi Kanunu — resmî İngilizce çeviri (PDF, Mevzuat Bülteni)"

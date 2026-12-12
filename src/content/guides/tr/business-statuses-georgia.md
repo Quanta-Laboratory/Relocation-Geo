@@ -5,7 +5,7 @@ parent: run-a-business-in-georgia
 lang: "tr"
 summary: "Gürcistan'da kaydedilen bir işletme, vergisini düşüren veya basitleştiren özel bir statüye hak kazanabilir. Bu genel bakış başlıca statüleri açıklar — şahıs şirketleri (bireysel girişimci, IE) için küçük işletme statüsü; şirketler için ise Uluslararası Şirket, Sanal Bölge Kişisi, VASP kaydı ve inovasyon/startup statüleri — her birinin kime yönelik olduğunu gösteren basit bir harita sunar ve her biri için ayrıntılı rehbere bağlantı verir."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 4
 sources:
   - name: "Gürcistan Vergi Kanunu (Mevzuat Bülteni)"

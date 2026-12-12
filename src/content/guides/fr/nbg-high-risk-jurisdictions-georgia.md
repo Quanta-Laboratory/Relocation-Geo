@@ -6,7 +6,7 @@ lang: "fr"
 summary: "Sur recommandation du Service de surveillance financière, la Banque nationale de Géorgie approuve la liste des juridictions à haut risque au titre de l’article 19 de la loi LBC/FT. La version en vigueur est l’arrêté n° 12/04 du 21 janvier 2026 : 33 pays et territoires. La Russie, la Biélorussie et les autres États de la CEI n’y figurent pas. Les banques doivent appliquer des mesures de vigilance renforcées aux clients et aux opérations liés aux juridictions de la liste ; les citoyens géorgiens et les étrangers titulaires d’un permis de séjour géorgien sont exemptés du critère fondé sur la résidence."
 notice: "La BNG modifie la liste par arrêté de son président, avec effet dès la publication. Version lisible par machine : <a href=\"/nbg-high-risk-jurisdictions.json\">/nbg-high-risk-jurisdictions.json</a>."
 reviewed: 2026-11-23
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Loi de Géorgie visant à faciliter la prévention du blanchiment de capitaux et du financement du terrorisme, n° 5226-Iს (version consolidée)"
     url: "https://matsne.gov.ge/ka/document/view/4690334"

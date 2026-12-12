@@ -8,7 +8,7 @@ summary: "就学目的の在留許可を持っているだけでは、ジョー�
 seoTitle: "留学生はジョージアで働けるか？（2026年のルール）"
 seoDescription: "就学目的の在留許可は労働許可ではありません。2026年3月1日以降、学生が有償の仕事や事業を行うには別途就労権の許可が必要です。取得方法を解説します。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "外国人及び無国籍者の法的地位に関するジョージア法（法令官報（Matsne））"
     url: https://matsne.gov.ge/en/document/view/2278806

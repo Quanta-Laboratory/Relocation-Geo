@@ -5,7 +5,7 @@ parent: business-statuses-georgia
 lang: "ko"
 summary: "조지아 법률은 외국인 투자자에게 국내 투자자보다 적지 않은 권리, 이익의 자유로운 해외 송금, 그리고 시장가치에 따른 보상과 법원 결정이 있는 경우를 제외한 수용으로부터의 보호를 보장합니다."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "투자 활동의 촉진 및 보장에 관한 조지아 법률(법령 공보)"
     url: "https://matsne.gov.ge/en/document/view/33304?publication=15"

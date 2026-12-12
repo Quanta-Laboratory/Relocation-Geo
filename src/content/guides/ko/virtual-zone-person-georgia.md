@@ -5,7 +5,7 @@ parent: business-statuses-georgia
 lang: ko
 summary: "가상구역 법인(Virtual Zone Person) 지위는 조지아 IT 기업을 위한 세제입니다. 회사가 직접 개발한 정보기술을 조지아 밖의 고객에게 공급하여 얻은 이익은 이익세가 면제되고, 그 공급은 VAT가 면제되며, 해당 IT의 수출에는 수출 관세가 부과되지 않습니다. 이 지위는 정보기술구역법과 세법에 따라 정부가 지정한 기관(재무부 산하 금융분석청)이 10영업일 이내에 부여합니다. 면제는 조지아 밖으로 공급된 IT에만 적용되며, 국내 매출과 직원 급여는 통상적으로 과세됩니다."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "조지아 정보기술구역법(No 4064-RS, 2010년 12월 15일)"
     url: https://matsne.gov.ge/en/document/view/1152405

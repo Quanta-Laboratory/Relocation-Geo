@@ -5,7 +5,7 @@ parent: small-business-status-georgia
 lang: "de"
 summary: "Sobald ein Einzelunternehmer mit Kleinunternehmerstatus (Small Business) eine wirtschaftliche Tätigkeit aufnimmt, beginnt eine Reihe wiederkehrender Pflichten. Die wichtigste ist eine monatliche Umsatzerklärung, die bis zum 15. des Folgemonats abzugeben ist; die 1 % Steuer auf den Umsatz wird am selben Tag gezahlt (3 % oberhalb von 500.000 GEL im Kalenderjahr). Daneben führen Sie ein besonderes Ausgabenjournal, und drei Pflichten liegen vollständig außerhalb der 1-%-Regelung: Die Mehrwertsteuerregistrierung wird verpflichtend, sobald der Umsatz in beliebigen zusammenhängenden 12 Monaten 100.000 GEL übersteigt – der Kleinunternehmerstatus befreit Sie nicht davon –, und wenn Sie Personal einstellen, müssen Sie als Steuerabzugsverpflichteter 20 % Einkommensteuer einbehalten und monatlich dazu Erklärungen abgeben. Pflichtbeiträge zur Rentenversicherung gelten für ausländische Staatsangehörige ohne Daueraufenthalt in der Regel nicht. Dieser Leitfaden zeigt, was wann beginnt – geprüft anhand des georgischen Primärrechts."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 2
 sources:
   - name: "Steuergesetzbuch Georgiens – Kapitel XII (Sonderregelungen), Mehrwertsteuer (Art. 157, 169), Besteuerung an der Quelle (Art. 154) – Gesetzesanzeiger (Matsne)"

@@ -5,7 +5,7 @@ parent: housing-in-georgia
 lang: "ja"
 summary: "ジョージアの住宅賃貸借は民法典（第531〜575条）によって規律されています。賃料と敷金は自由に交渉でき、期間の定めのない賃貸借契約は無期限の契約として扱われ、3か月前の予告で終了させることができます。また、解約はすべて書面で行わなければなりません。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "ジョージア民法典 第531〜575条（法令官報（Matsne））"
     url: https://matsne.gov.ge/en/document/view/31702

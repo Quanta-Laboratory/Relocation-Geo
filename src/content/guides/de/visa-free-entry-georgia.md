@@ -7,7 +7,7 @@ summary: "Staatsangehörige von mehr als 90 Ländern können ohne Visum nach Geo
 seoTitle: "Visumfreie Länder für Georgien 2026: bis zu 365 Tage"
 seoDescription: "Bürger aus über 90 Ländern – EU, UK, USA, Kanada, Australien, Golfstaaten – bleiben ein ganzes Jahr visumfrei in Georgien. EU/UK-Ausweis genügt. Zur Liste."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources:
   - name: "Verordnung der Regierung Georgiens Nr. 255 (5. Juni 2015) – Über die Genehmigung der Liste der Länder, deren Staatsangehörige ohne Visum nach Georgien einreisen dürfen (Gesetzesanzeiger)"

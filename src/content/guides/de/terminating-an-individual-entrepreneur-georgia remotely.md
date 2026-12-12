@@ -5,7 +5,7 @@ parent: run-a-business-in-georgia
 lang: "de"
 summary: "Wenn Sie Ihren Status als Einzelunternehmer (IE) in Georgien nicht mehr benötigen, müssen Sie ihn förmlich über die Nationale Agentur des Öffentlichen Registers beenden und Ihre steuerlichen Pflichten bei der Finanzverwaltung (Revenue Service, RS) abschließen. Ein Einzelunternehmer bleibt aktiv, bis er gelöscht wird; die Tätigkeit einfach einzustellen genügt nicht. Die Abmeldung kann persönlich oder aus der Ferne über eine notariell beglaubigte und mit Apostille versehene Vollmacht erfolgen; die staatliche Gebühr des Öffentlichen Registers beträgt 26 GEL (ein Arbeitstag) oder 75 GEL (am selben Tag)."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 6
 sources:
   - name: "Nationale Agentur des Öffentlichen Registers — offizielle Gebührenordnung für die Unternehmensregistrierung"

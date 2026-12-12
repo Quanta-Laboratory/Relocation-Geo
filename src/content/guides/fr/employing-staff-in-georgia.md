@@ -6,7 +6,7 @@ lang: "fr"
 notice: "Vous embauchez des <strong>ressortissants étrangers</strong> ? L’ordonnance n° 321 du 9 juillet 2026 a ajouté des obligations à la charge de l’employeur : un <strong>quota annuel</strong> doit être convenu si vous embauchez plus de cinq ressortissants étrangers par an (ou s’ils dépassent 5 % des effectifs), vous devez justifier d’un <strong>chiffre d’affaires de 50 000 GEL par recrutement étranger</strong>, et toute <strong>activité professionnelle de courte durée</strong> doit être enregistrée avant son début. Voir <a href=\"/fr/right-to-work-georgia\">le droit de travailler</a>."
 summary: "Un employeur géorgien embauche en vertu de la loi organique – Code du travail de Géorgie : un contrat de travail peut être oral ou écrit, mais doit être écrit lorsque la relation dure plus de trois mois ; une période d’essai ne peut excéder six mois ; la semaine de travail ne doit pas dépasser 40 heures ; les congés annuels payés sont d’au moins 24 jours ouvrables ; et la rupture à l’initiative de l’employeur exige un préavis écrit et une indemnité de licenciement. Pour la paie, l’employeur retient l’impôt sur le revenu des personnes physiques au taux unique de 20 % et applique le régime obligatoire de retraite par capitalisation selon le principe 2 % + 2 % + 2 % (salarié 2 %, employeur 2 %, État jusqu’à 2 %), en déclarant et en versant les deux au Service des recettes, normalement au plus tard le 15 du mois suivant. Les ressortissants étrangers sans résidence permanente en Géorgie sont en général exclus du régime de retraite obligatoire."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 10
 sources:
   - name: "Loi organique de Géorgie – Code du travail de Géorgie (Journal législatif)"

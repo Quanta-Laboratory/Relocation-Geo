@@ -7,7 +7,7 @@ summary: "Die Vermögensteuer (Property Tax) ist in Georgien eine kommunale Steu
 seoTitle: "Vermögensteuer in Georgien 2026: Befreiung bis 100.000 GEL, Sätze"
 seoDescription: "Keine Vermögensteuer für Privatpersonen bei Familieneinkommen im Vorjahr unter 100.000 GEL (ab 1.10.2026); darüber 0,8–1 % des Marktwerts. Auch für Firmen erklärt."
 reviewed: 2026-10-09
-checked: 2026-12-11
+checked: 2026-12-12
 order: 8
 sources:
   - name: "Steuergesetzbuch Georgiens (Gesetzesanzeiger, Dok. 1043717)"

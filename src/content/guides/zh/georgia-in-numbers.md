@@ -4,7 +4,7 @@ category: "about"
 lang: "zh"
 summary: "格鲁吉亚是南高加索地区一个规模较小、开放的中等偏上收入经济体。2024 年人口普查时人口约为 390 万（Geostat），2024 年名义 GDP 约为 930 亿拉里（约 340 亿美元），当年经济实际增长 9.7%——在更广泛的区域内属于增速最快之列（Geostat，2024）。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 5
 sources:
   - name: "格鲁吉亚国家统计局（Geostat）——国内生产总值"

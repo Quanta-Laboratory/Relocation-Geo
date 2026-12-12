@@ -8,7 +8,7 @@ summary: "הבנק הלאומי של גאורגיה מעניק רישיון ל-1
 seoTitle: "בנקים בגאורגיה 2026: השוואה בין כל 17 הבנקים המורשים"
 seoDescription: "Bank of Georgia, TBC, Liberty, Basisbank, ProCredit, Credo והבנקים הדיגיטליים Paysera, Hash ו-Pave — כל 17 הבנקים המורשים ומה כל אחד מהם מציע."
 reviewed: 2026-11-25
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "צו הסוכנות לביטוח פיקדונות מס' 35/ნ מיום 25 בספטמבר 2026 בדבר קביעת תקרת הפיצוי המרבית לפיקדונות מבוטחים"
     url: https://www.matsne.gov.ge/ka/document/view/7008577

@@ -7,7 +7,7 @@ summary: "外国人居住者は、ジョージアのIDカードとともに11桁
 seoTitle: "ジョージアの個人番号と納税者番号（TIN）：外国人向け"
 seoDescription: "11桁の個人番号は在留許可のIDカードとともに発行されます。9桁のTINはパスポートだけで取得でき、通常は即日発行されます。それぞれの取得方法を解説します。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "国家サービス開発庁（PSDA）"
     url: https://sda.gov.ge/en

@@ -7,7 +7,7 @@ summary: "Le visa ordinaire (catégorie C) est le visa géorgien de court séjou
 seoTitle: "Visa C1–C5 pour la Géorgie 2026 : tourisme, affaires, télétravail"
 seoDescription: "C1 tourisme, C2 visites familiales, C3 affaires, C4 soins ou humanitaire, C5 travail à distance (validité 5 ans, séjour 1 an). Qui en a besoin, comment le demander."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 4
 sources:
   - name: "Loi de Géorgie sur le statut juridique des étrangers et des apatrides, article 7 (Journal législatif)"

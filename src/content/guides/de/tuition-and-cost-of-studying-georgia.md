@@ -6,7 +6,7 @@ lang: "de"
 notice: 'Ab dem 1. September 2026 teilt Georgien das Studentenvisum nach Alter auf: Volljährige Studierende und Forschende nutzen das D3-Visum, während <strong>minderjährige Studierende</strong> – sowie ihre begleitenden Eltern und minderjährigen Geschwister – das neue <a href="/de/d6-visa-georgia">D6-Visum</a> nutzen. Prüfen Sie, welches für Sie gilt.'
 summary: "Ein Studium in Georgien ist im internationalen Vergleich günstig. Englischsprachige Studiengänge kosten üblicherweise etwa 3.000–8.000 USD pro Jahr, wobei Medizin am oberen Ende liegt, und Studierende planen in der Regel weitere 400–700 USD pro Monat für den Lebensunterhalt ein. Die Beträge unterscheiden sich je nach Hochschule und Stadt – klären Sie die aktuellen Gebühren immer direkt."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Nationales Zentrum für die Verbesserung der Bildungsqualität (NCEQE)"
     url: https://eqe.ge/en

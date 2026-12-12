@@ -5,7 +5,7 @@ parent: guide-to-residence-permits
 lang: "fr"
 summary: "Le permis de séjour à durée indéterminée de la Géorgie est l’étape suivante pour les investisseurs. Il est accessible à l’étranger qui a détenu un permis de séjour d’investissement pendant cinq ans — soit sur la base d’un investissement de 300 000 USD, avec un chiffre d’affaires d’au moins l’équivalent en GEL de 120 000 USD la cinquième année, soit sur la base de la propriété d’un bien immobilier en Géorgie d’une valeur supérieure à 300 000 USD pendant une durée totale de cinq ans. Une fois accordé, il met fin au cycle de renouvellement et permet au titulaire et à sa famille de vivre en Géorgie pour une durée indéterminée. La demande doit être déposée avant l’expiration du permis d’investissement."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 14
 sources:
   - name: "Loi de Géorgie sur le statut juridique des étrangers et des apatrides — Journal législatif (Matsne)"

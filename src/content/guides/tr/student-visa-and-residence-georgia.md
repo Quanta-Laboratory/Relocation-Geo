@@ -6,7 +6,7 @@ lang: "tr"
 notice: '1 Eylül 2026''dan itibaren Gürcistan öğrenci vizesini yaşa göre ikiye ayırıyor: yetişkin öğrenciler ve araştırmacılar D3 vizesini kullanırken <strong>reşit olmayan öğrenciler</strong> — ve onlara eşlik eden ebeveynleri ile reşit olmayan kardeşleri — yeni <a href="/tr/d6-visa-georgia">D6 vizesini</a> kullanır. Hangisinin sizin için geçerli olduğunu kontrol edin.'
 summary: "Uluslararası öğrenciler Gürcistan'a, yetkilendirilmiş bir kurumda öğrenim veya araştırma için verilen D3 göçmen vizesiyle girer ve ardından program süresince kalabilmek için bunu öğrenim amaçlı (geçici) oturma iznine dönüştürür. Öğrenim amaçlı oturma izni Devlet Hizmetlerini Geliştirme Ajansı (PSDA) tarafından genellikle 6 ay ile 1 yıl arasında bir süre için verilir ve öğrenim süresince yenilenebilir. Başvuru sahipleri yetkilendirilmiş bir kuruma kayıtlı olduklarını ve aylık en az geçim asgarisinin iki katı tutarında yasal gelir veya banka mevduatı bulunduğunu göstermelidir. Birçok ülkenin vatandaşları önce vizesiz girip statülerini Gürcistan içinden de düzenleyebilir."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Yabancıların ve Vatansızların Hukuki Statüsü Hakkında Gürcistan Kanunu (Mevzuat Bülteni)"
     url: https://matsne.gov.ge/en/document/view/2278806

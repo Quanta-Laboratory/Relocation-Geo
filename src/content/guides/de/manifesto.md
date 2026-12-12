@@ -5,7 +5,7 @@ parent: about
 lang: "de"
 summary: "Warum es Relocation.ge gibt: ein kurzes Manifest darüber, die Ungewissheit aus dem Umzug in ein anderes Land zu nehmen. Wir glauben, dass verlässliche Informationen Chancen schaffen, Transparenz Vertrauen aufbaut und Wissen Freiheit ermöglicht – und dass Grenzen niemals wegen fehlender Informationen zu Barrieren für menschliches Potenzial werden sollten."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources: []
 ---

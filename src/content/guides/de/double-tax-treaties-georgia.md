@@ -4,7 +4,7 @@ category: tax
 lang: "de"
 summary: "Georgien hat 58 Doppelbesteuerungsabkommen in Kraft, die alle auf dem OECD-Musterabkommen beruhen. Sie verhindern, dass dasselbe Einkommen zweimal besteuert wird, indem sie die Besteuerungsrechte zwischen Georgien und dem Vertragsstaat aufteilen, die Quellensteuer auf Dividenden, Zinsen und Lizenzgebühren begrenzen und Kollisionsregeln (Tie-Breaker-Regeln) für Personen vorsehen, die in beiden Staaten ansässig sind. Um ein Abkommen zu nutzen, benötigen Sie in der Regel eine georgische Ansässigkeitsbescheinigung, und die Vergünstigungen werden nach dem im Erlass des Finanzministers festgelegten Verfahren geltend gemacht. 34 der 58 Abkommen werden zudem durch das multilaterale BEPS-Übereinkommen (MLI) geändert, das Regeln zur Missbrauchsbekämpfung hinzufügt."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 4
 sources:
   - name: "Finanzministerium Georgiens – Abkommen zur Vermeidung der Doppelbesteuerung (offizielle Liste, Tabelle der Quellensteuersätze und Abkommenstexte)"

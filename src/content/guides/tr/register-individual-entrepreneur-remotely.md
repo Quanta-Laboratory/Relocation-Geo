@@ -6,7 +6,7 @@ lang: "tr"
 notice: "Serbest çalışan yabancılar: <strong>9 Temmuz 2026 tarihli ve 321 sayılı Kararname</strong>, <strong>çalışma hakkının</strong> elde edilme şeklini değiştirdi — artık başvuruyu <strong>şahsen</strong> yapmanız ve <strong>zorunlu bir video mülakattan</strong> geçmeniz gerekiyor; ayrıca bir ciro şartı uygulanıyor. Yerleşik olmayan müşterilere Gürcistan dışındaki faaliyetleriyle bağlantılı olarak hizmet vermek, şahıs şirketi aracılığıyla da olsa muafiyet kapsamında kalmaya devam ediyor. <a href=\"/tr/right-to-work-georgia\">Devamını okuyun</a>."
 summary: "Gürcistan, yabancı bir kişinin ülkeye gitmeden şahıs şirketi (bireysel girişimci, IE) kaydı yaptırmasına olanak tanır: noter onaylı ve apostilli bir vekâletnameyle yetkilendirilen bir temsilci, kaydı Adalet Evi'nde (Public Service Hall) tamamlar. Belgeler Gürcistan'a ulaştıktan sonra kaydın kendisi genellikle 1–5 iş günü sürer; kurye gönderimi, tercüme ve noter onayı dahil tüm süreç genellikle 1–3 hafta sürer."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Ulusal Kamu Sicili Ajansı — işletme kaydına ilişkin resmî harç tarifesi"
     url: "https://www.napr.gov.ge/en/page/fees-and-terms/business-registration-fee"

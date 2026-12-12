@@ -4,7 +4,7 @@ category: live
 lang: "de"
 summary: "Ein kurzer Überblick über das Wohnen in Georgien für Ausländer: Mieten geht schnell und ist flexibel, während Ausländer fast alle Immobilien kaufen können, mit Ausnahme landwirtschaftlicher Flächen. Diese Seite erklärt, welcher Weg zu wem passt, und verweist auf die ausführlichen Leitfäden zum Mieten und zum Immobilienkauf."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources:
   - name: "Zivilgesetzbuch Georgiens (Gesetzesanzeiger)"

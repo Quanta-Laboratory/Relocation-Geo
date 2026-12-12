@@ -5,7 +5,7 @@ parent: run-a-business-in-georgia
 lang: "de"
 summary: "Das Register der wirtschaftlichen Tätigkeiten ist ein zentrales Verzeichnis der in Georgien ausgeübten wirtschaftlichen Tätigkeiten und wird von der Nationalen Agentur des öffentlichen Registers geführt. Die Eintragung ist grundsätzlich freiwillig, wird aber verpflichtend, wo branchenspezifische Gesetze sie vorschreiben, und ist in der Praxis erforderlich, um eine Tätigkeit für andere Verfahren nachzuweisen, etwa für einen Antrag auf Arbeitserlaubnis. Eingetragen werden können nur Tätigkeiten, die im Klassifikator des Nationalen Statistikamts (Geostat) aufgeführt sind, jeweils mit Code und Beschreibung."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 8
 sources:
   - name: "Gesetz Georgiens über das öffentliche Register (Gesetzesanzeiger)"

@@ -8,7 +8,7 @@ summary: "NCEQE 是格鲁吉亚负责认可外国学历、并为格鲁吉亚教�
 seoTitle: "格鲁吉亚文凭认可（NCEQE）：流程详解"
 seoDescription: "NCEQE 如何认可外国文凭，以及如何为格鲁吉亚学位办理领事认证或海牙认证以便在国外使用：所需文件、步骤以及认可决定的含义。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "国家教育质量提升中心（NCEQE）"
     url: https://eqe.ge/en

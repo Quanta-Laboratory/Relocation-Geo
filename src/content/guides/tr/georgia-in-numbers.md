@@ -4,7 +4,7 @@ category: "about"
 lang: "tr"
 summary: "Gürcistan, Güney Kafkasya'da küçük, dışa açık, üst-orta gelirli bir ekonomidir. 2024 nüfus sayımında nüfusu yaklaşık 3,9 milyondu (Geostat), nominal GSYH 2024'te kabaca 93 milyar GEL'e (yaklaşık 34 milyar USD) ulaştı ve ekonomi o yıl reel olarak %9,7 büyüdü — geniş bölgedeki en hızlı oranlardan biri (Geostat, 2024)."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 5
 sources:
   - name: "Gürcistan Ulusal İstatistik Ofisi (Geostat) — Gayri Safi Yurt İçi Hasıla"

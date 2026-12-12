@@ -5,7 +5,7 @@ parent: run-a-business-in-georgia
 lang: "tr"
 summary: "Gürcistan'da markalar, Gürcistan Markalar Hakkında Kanun uyarınca Ulusal Fikri Mülkiyet Merkezi Sakpatenti tarafından tescil edilir. Standart bir tescil yaklaşık bir yıl sürer: şekli inceleme (1 ay), esasa ilişkin inceleme (6 aya kadar), yayım ve 3 aylık itiraz süresi. Hızlandırılmış yol yaklaşık 7 iş gününde karar verilmesini sağlar. Resmî ücretler ABD doları olarak belirlenir ve lari ile ödenir: bir sınıf için standart yolda yaklaşık 420 USD, hızlandırılmış yolda 840 USD; elektronik başvuruda %20 indirim uygulanır; her ek sınıf 50 USD (hızlandırılmış yolda 300 USD) ekler. Koruma tescilden itibaren 10 yıl sürer ve 6 aylık ek süreyle sınırsız olarak yenilenebilir. Başvurular Gürcüce yapılır. Gürcistan'da ikameti veya Gürcü şirketi olmayan yabancı başvuru sahipleri genellikle Gürcistan'daki bir patent vekili aracılığıyla başvurur. Gürcistan Madrid Sistemi'ne dahildir; bu nedenle uluslararası bir tescil Gürcistan'a genişletilebilir."
 reviewed: 2026-11-25
-checked: 2026-12-11
+checked: 2026-12-12
 notice: "Markalar Hakkında Kanun'da yapılan değişiklikler 1 Ocak 2027'de yürürlüğe giriyor: ret veya tescil kararlarına karşı o tarihten itibaren doğrudan mahkemede itiraz edilebilecek, mal listesinin Gürcüce tercümesi için süre bir aydan 15 güne inecek ve kullanmama \"gerçek kullanım\" ölçütüne göre Gürcistan'da değerlendirilecek."
 sources:
   - name: "Gürcistan Markalar Hakkında Kanun — konsolide metin (matsne)"

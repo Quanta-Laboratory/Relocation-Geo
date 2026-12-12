@@ -7,7 +7,7 @@ summary: "格鲁吉亚是国际医学生的主要留学目的地：六年制英�
 seoTitle: "在格鲁吉亚学医（MD/MBBS）：2026 年学费与大学"
 seoDescription: "六年制英语授课 MD/MBBS，学费每年约 4,000–8,000 美元，大学列入 WDOMS——以及回国后的学历认可如何运作。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 2
 sources:
   - name: "国家教育质量提升中心（NCEQE）"

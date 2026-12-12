@@ -5,7 +5,7 @@ parent: "about"
 lang: "ja"
 summary: "Relocation.geが規制に関する情報を構造化して提示するために人工知能をどのように使用しているか、そして人による監督と公式の情報源によって法的な信頼性をどのように保っているかについて説明します。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 4
 sources: []
 faq: []

@@ -5,7 +5,7 @@ parent: guide-to-georgian-visas
 lang: "de"
 summary: "Das Sondervisum (Kategorie B) ist ein georgisches Kurzzeitvisum für halboffizielle Reisen: Mitglieder ausländischer Delegationen und Inhaber von Dienst- oder Amtspässen (B1), Verwaltungs-, technisches und dienstliches Personal diplomatischer Vertretungen und von Büros internationaler Organisationen sowie deren Familien (B2), Personen, die auf Grundlage internationaler Verträge Georgiens einreisen, sowie Friedens- oder Militärkontingente (B3) und sonstige Missionen im nationalen Interesse (B4). Es ist in Artikel 7 des Gesetzes über die Rechtsstellung von Ausländern und Staatenlosen geregelt. Wie das Diplomatenvisum kann es vom Außenministerium verlängert werden. Gewöhnliche Reisende, Umziehende und Remote-Arbeitende nutzen die Kategorie B nicht – lesen Sie stattdessen zum gewöhnlichen Visum (C) oder zur visumfreien Einreise."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 3
 sources:
   - name: "Gesetz Georgiens über die Rechtsstellung von Ausländern und Staatenlosen, Artikel 7 (Gesetzesanzeiger)"

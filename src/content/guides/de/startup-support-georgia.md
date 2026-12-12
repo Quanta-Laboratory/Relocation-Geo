@@ -5,7 +5,7 @@ parent: business-statuses-georgia
 lang: "de"
 summary: "Georgien hat seine Startup-Förderung Mitte 2025 grundlegend neu geordnet. Eine Reform des Gesetzes über Innovationen (Gesetz Nr. 718 vom 24. Juni 2025, in Kraft seit Ende September 2025) hat drei neue steuerlich begünstigte Status geschaffen — Innovatives Startup, Innovatives KMU und Anbieter von F&E-Dienstleistungen —, die über das Innovationsregister von GITA verwaltet werden. Der Status „Innovatives Startup“ gewährt bis zu zehn Jahre lang Vergünstigungen: zunächst eine vollständige Befreiung qualifizierender Gehälter von der Einkommensteuer, später ermäßigte Sätze von 5 % und 10 % auf Gehälter und Gewinne. Daneben gibt es die Zuschüsse von GITA und das Acceleratorprogramm mit 500 Global, die Unternehmens- und Exportförderung von Enterprise Georgia sowie die etablierten Regime Virtuelle Zone, Internationale Gesellschaft und Kleinunternehmerstatus (Small Business). Dieser Leitfaden stellt die Instrumente, ihre Schwellenwerte und ihr Zusammenspiel dar, jeweils geprüft anhand des georgischen Primärrechts."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Gesetz Georgiens Nr. 718 vom 24. Juni 2025 — Änderungen des Gesetzes über Innovationen (Gesetzesanzeiger, georgisch)"
     url: https://matsne.gov.ge/ka/document/view/6531883

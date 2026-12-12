@@ -6,7 +6,7 @@ lang: "tr"
 notice: "Serbest çalışan yabancılar: <strong>9 Temmuz 2026 tarihli ve 321 sayılı Kararname</strong>, <strong>çalışma hakkının</strong> nasıl elde edildiğini değiştirdi — artık <strong>şahsen</strong> başvurmanız ve <strong>zorunlu bir video mülakatı</strong> geçmeniz gerekiyor; ayrıca bir ciro testi uygulanıyor. Gürcistan dışındaki faaliyetleriyle bağlantılı olarak yerleşik olmayan müşterilere hizmet vermek, şahıs şirketi (IE) aracılığıyla da dahil olmak üzere muaf olmaya devam ediyor. <a href=\"/tr/right-to-work-georgia\">Devamını okuyun</a>."
 summary: "Küçük işletme statüsü, bir şahıs şirketine (bireysel girişimci, IE) yönelik özel bir vergi rejimidir; nitelikli ciroyu %1 oranında vergilendirir, gelir bir takvim yılında 500.000 GEL'i (şarap turizmi ve agroturizm için 700.000 GEL) aştığında oran %3'e yükselir. Şahıs şirketinin kaydı ve statünün alınması iki ayrı adımdır: vergi idaresine başvurursunuz, idare sertifikayı 2 iş günü içinde düzenler ve statü bundan sonra herhangi bir bitiş tarihi olmaksızın devam eder. Statü, danışmanlığın da yer aldığı bir yasaklı faaliyetler listesi için geçerli değildir ve kira, faiz, temettü, gayrimaddi hak bedelleri ve mülk kazançları gibi bazı gelirler her zaman olağan kurallara göre vergilendirilir. Statü sahipleri özel bir gider defteri tutar ve her ayın 15'ine kadar aylık beyanname verir."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources:
   - name: "9 Temmuz 2026 tarihli ve 321 sayılı Hükümet Kararnamesi — çalışma hakkı usulü (Gürcüce orijinal)"

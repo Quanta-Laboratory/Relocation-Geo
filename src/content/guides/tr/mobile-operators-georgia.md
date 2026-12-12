@@ -5,7 +5,7 @@ parent: mobile-and-internet-in-georgia
 lang: "tr"
 summary: "Gürcistan'da üç mobil şebeke operatörü vardır: Magti (Magticom), mobil markası Geocell olan Silknet ve eski adı Beeline olan Cellfie Mobile. Üçü de 4G ve 5G şebekesi işletir ve eSIM'i destekler; böylece yeni gelen bir yolcu birkaç dakika içinde internete bağlanabilir. Magti en geniş kapsamayı vaat eder ve havalimanında Welcome SIM satar; Magti ve Silknet ayrıca sabit ev interneti sunarken Cellfie yalnızca mobil hizmet verir. SIM kartınızı normalde pasaportunuzla kaydettirirsiniz; Gürcistan 2011'den bu yana mobil numara taşınabilirliği uyguladığından operatör değiştirdiğinizde numaranızı koruyabilirsiniz. Bu rehber üç operatörü karşılaştırır ve nasıl seçim yapılacağını, SIM'in nasıl satın alınıp kaydettirileceğini resmi kaynaklarla kontrol edilmiş şekilde açıklar."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 4
 sources:
   - name: "Magticom (Magti) — resmi site"

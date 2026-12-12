@@ -6,7 +6,7 @@ lang: "fr"
 order: 1
 summary: "Un aperçu factuel de Tbilissi pour les personnes qui s’y installent : la taille et le cadre de la capitale, son climat subtropical humide, les quartiers que choisissent le plus souvent les nouveaux arrivants, ses liaisons en métro, en bus et par avion, et à qui elle convient. Tbilissi est le centre économique, culturel et administratif de la Géorgie et abrite environ un tiers de la population du pays."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Office national des statistiques de Géorgie (Geostat) — recensement de la population de 2024"
     url: "https://www.geostat.ge/en/modules/categories/316/population-and-demography"

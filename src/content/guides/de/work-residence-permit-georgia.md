@@ -6,7 +6,7 @@ lang: "de"
 notice: "Am <strong>9. Juli 2026</strong> haben sich zwei Dinge geändert (Verordnung Nr. 317, in Kraft ab dem Folgetag): Ein neu registriertes Unternehmen mit <strong>höchstens drei ausländischen Beschäftigten</strong> kann bei einer ersten Aufenthaltserlaubnis zu Arbeitszwecken auf die Umsatzbescheinigung verzichten – diese Erlaubnis wird dann jedoch nur für <strong>sechs Monate</strong> erteilt. Unabhängig davon müssen die meisten ausländischen Staatsangehörigen zuerst beim Arbeitsministerium das <strong>Recht auf Arbeitstätigkeit</strong> erhalten. <a href=\"/de/right-to-work-georgia\">Prüfen Sie, ob das für Sie gilt</a>."
 summary: "Die Aufenthaltserlaubnis zu Arbeitszwecken ermöglicht es ausländischen Staatsangehörigen, auf Grundlage einer Arbeitstätigkeit in Georgien zu leben – einer Beschäftigung bei einem georgischen Arbeitgeber oder einer selbstständigen bzw. unternehmerischen Tätigkeit. Der Antragsteller muss ein ausreichendes monatliches Einkommen nachweisen. Familienangehörige können im Wege der Familienzusammenführung nachziehen."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 4
 sources:
   - name: "Gesetz Georgiens über die Rechtsstellung von Ausländern und Staatenlosen"

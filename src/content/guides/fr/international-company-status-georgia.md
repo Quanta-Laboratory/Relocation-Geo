@@ -5,7 +5,7 @@ parent: business-statuses-georgia
 lang: "fr"
 summary: "Le statut de société internationale est un régime fiscal préférentiel destiné aux sociétés géorgiennes exerçant des activités éligibles dans l’informatique et les services maritimes. Il ramène l’impôt sur les bénéfices (impôt sur les sociétés) à 5 % et l’impôt sur le revenu des salaires à 5 %, exonère la plupart des biens professionnels de l’impôt foncier et exonère les dividendes distribués. Le statut est accordé par le gouvernement de Géorgie sur demande déposée auprès du Service des recettes ; il exige au moins deux ans d’expérience dans l’activité autorisée et une présence réelle en Géorgie."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Gouvernement de Géorgie — ordonnance n° 619 (8 octobre 2020) : sur la détermination du statut de société internationale et l’approbation de la liste des activités autorisées et de certaines dépenses"
     url: https://matsne.gov.ge/en/document/view/5012362

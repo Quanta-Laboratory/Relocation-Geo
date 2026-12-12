@@ -6,7 +6,7 @@ summary: "La Géorgie détermine la résidence fiscale des particuliers principa
 seoTitle: "Résidence fiscale en Géorgie 2026 : 183 jours, HNWI et certificat"
 seoDescription: "Résidence fiscale en Géorgie : 183 jours sur 12 mois — ou aucun via la voie HNWI (3 M GEL d’actifs ou 200 000 GEL de revenu). Comment obtenir le certificat."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources:
   - name: "Code des impôts de Géorgie, article 34 (résidence) — Journal législatif, texte géorgien consolidé"

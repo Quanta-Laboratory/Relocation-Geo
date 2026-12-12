@@ -5,7 +5,7 @@ parent: run-a-business-in-georgia
 lang: "de"
 summary: "Nach der Registrierung wird eine georgische Gesellschaft über ihre Gesellschafterversammlung und ihr Geschäftsführungsorgan geleitet; einen Aufsichtsrat gibt es nur, wenn Gesetz oder Satzung ihn vorschreiben. Mindestens einmal im Jahr muss eine ordentliche Gesellschafterversammlung stattfinden, die Registerdaten müssen aktuell gehalten werden, und das Gesetz über Unternehmer enthält klare Regeln zu Umwandlung und Gläubigerschutz."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Gesetz Georgiens über Unternehmer (Gesetzesanzeiger)"
     url: https://matsne.gov.ge/en/document/view/5230186

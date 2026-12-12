@@ -5,7 +5,7 @@ parent: everyday-essentials-georgia
 lang: "de"
 summary: "In Georgien gibt es nur eine Pflichtversicherung für Kraftfahrzeuge: die Kfz-Haftpflichtversicherung (MTPL) für im Ausland zugelassene Fahrzeuge, die seit dem 1. März 2018 für den gesamten Aufenthalt vorgeschrieben ist. Eine Police für einen Pkw kostet für 15 Tage 30 GEL, für 30 Tage 50 GEL, für 90 Tage 90 GEL und für ein Jahr 295 GEL; die Deckung beträgt bis zu 30.000 GEL je verletzter Person (300.000 GEL je Unfall) und für Sachschäden 25.000 GEL je Geschädigtem (50.000 GEL je Unfall). Wer ein ausländisches Fahrzeug ohne diese Versicherung fährt, muss mit einer Geldbuße von 100–200 GEL rechnen. In Georgien zugelassene Fahrzeuge benötigen noch keine Versicherung: Ein Gesetzentwurf, der die MTPL für jeden Fahrzeughalter verpflichtend machen soll, steht seit 2025 auf dem Gesetzgebungsplan der Regierung, war aber bis November 2026 nicht verabschiedet. Haftpflicht und CASCO (Kasko) für Fahrzeuge mit georgischem Kennzeichen sind freiwillig und werden von privaten Versicherern angeboten."
 reviewed: 2026-11-25
-checked: 2026-12-11
+checked: 2026-12-12
 notice: "Eine Pflicht-Haftpflichtversicherung (MTPL) für alle in Georgien zugelassenen Fahrzeuge ist geplant, aber noch nicht Gesetz. Die Regierung hat den Gesetzentwurf in ihren Gesetzgebungsplan für den Herbst 2026 aufgenommen; bis das Parlament ihn verabschiedet, bleibt die Versicherung für im Inland zugelassene Fahrzeuge freiwillig."
 sources:
   - name: "Gesetz Georgiens über die Pflichtversicherung der zivilrechtlichen Haftung des Halters eines im Ausland zugelassenen Kraftfahrzeugs (matsne)"

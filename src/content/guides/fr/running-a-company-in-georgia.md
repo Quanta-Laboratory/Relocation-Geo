@@ -5,7 +5,7 @@ parent: run-a-business-in-georgia
 lang: "fr"
 summary: "Une fois enregistrée, une société géorgienne fonctionne au moyen de son assemblée générale et de son organe de direction, un conseil de surveillance n’existant que lorsque la loi ou les statuts l’exigent. Une assemblée générale ordinaire doit se tenir au moins une fois par an, les données du registre doivent être tenues à jour, et la loi sur les entrepreneurs fixe des règles claires en matière de réorganisation et de protection des créanciers."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Loi géorgienne sur les entrepreneurs (Journal législatif)"
     url: https://matsne.gov.ge/en/document/view/5230186

@@ -4,7 +4,7 @@ category: "about"
 lang: "ko"
 summary: "Relocation.ge가 공식 법률 규정을 명확한 안내로 정리하는 방법: 출처, 검토 절차, 버전 관리 및 범위."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources:
   - name: "Matsne — 조지아 법령 공보"

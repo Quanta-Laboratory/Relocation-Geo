@@ -5,7 +5,7 @@ parent: run-a-business-in-georgia
 lang: "de"
 summary: "Ist ein Unternehmen in Georgien registriert, kann es für einen besonderen Status in Frage kommen, der die Besteuerung senkt oder vereinfacht. Dieser Überblick erklärt die wichtigsten Status – den Kleinunternehmerstatus (Small Business) für Einzelunternehmer sowie für Gesellschaften den Status als International Company, als Virtual Zone Person, die VASP-Registrierung und die Innovations- und Startup-Status – mit einer einfachen Übersicht, für wen sich welcher eignet, und Links zum ausführlichen Leitfaden für jeden einzelnen."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 4
 sources:
   - name: "Steuergesetzbuch Georgiens (Gesetzesanzeiger)"

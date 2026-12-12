@@ -5,7 +5,7 @@ parent: guide-to-georgian-visas
 lang: "de"
 summary: "Das Transitvisum (Kategorie T) ist ein georgisches Kurzzeitvisum für die Durchreise durch Georgien – bis zu 10 Tage – auf dem Weg in ein Drittland. Es ist eine der fünf Visumkategorien. Sie benötigen es nur, wenn Ihre Staatsangehörigkeit visumpflichtig ist und Sie tatsächlich nur durchreisen und nicht zu Besuch kommen; Reisende von der Liste der visumfreien Staaten brauchen kein Transitvisum. Für einen echten Aufenthalt nutzen Sie stattdessen das gewöhnliche Visum (C) oder die visumfreie Einreise."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 6
 sources:
   - name: "Gesetz Georgiens über die Rechtsstellung von Ausländern und Staatenlosen, Artikel 7 (Gesetzesanzeiger)"

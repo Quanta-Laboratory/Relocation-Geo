@@ -5,7 +5,7 @@ parent: run-a-business-in-georgia
 lang: "fr"
 summary: "Si vous n’avez plus besoin de votre statut d’entrepreneur individuel (IE) en Géorgie, vous devez le radier officiellement auprès de l’Agence nationale du registre public et clôturer vos obligations fiscales auprès du Service des recettes (RS). Un IE reste actif tant qu’il n’est pas radié ; cesser l’activité ne suffit donc pas. La radiation peut être effectuée en personne ou à distance au moyen d’une procuration notariée et apostillée ; les frais d’État du Registre public sont de 26 GEL (un jour ouvrable) ou de 75 GEL (le jour même)."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 6
 sources:
   - name: "Agence nationale du registre public — barème officiel des frais d’enregistrement des entreprises"

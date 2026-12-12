@@ -5,7 +5,7 @@ parent: business-statuses-georgia
 lang: "ja"
 summary: "ジョージアの法律は、外国投資家に対して、国内投資家の権利を下回らない権利、利益の国外への自由な本国送金、そして市場価格による補償を伴う裁判所の決定による場合を除く収用からの保護を保証しています。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "投資活動の促進及び保証に関するジョージア法（法令官報（Matsne））"
     url: "https://matsne.gov.ge/en/document/view/33304?publication=15"

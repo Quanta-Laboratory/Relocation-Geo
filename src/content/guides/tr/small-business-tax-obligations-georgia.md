@@ -5,7 +5,7 @@ parent: small-business-status-georgia
 lang: "tr"
 summary: "Küçük işletme statüsüne sahip bir şahıs şirketi (bireysel girişimci, IE) ekonomik faaliyete başladığında, bir dizi düzenli yükümlülük işlemeye başlar. Bunların temeli, izleyen ayın 15'ine kadar verilen aylık ciro beyannamesidir; %1 vergi de aynı tarihte ödenir (bir takvim yılında 500.000 GEL'in üzerinde %3). Bunun yanında özel bir gider defteri tutarsınız ve üç yükümlülük %1 rejiminin tamamen dışında kalır: ciro herhangi bir kesintisiz 12 aylık dönemde 100.000 GEL'i aştığında KDV kaydı zorunlu hale gelir — küçük işletme statüsü sizi bundan muaf tutmaz — ve personel çalıştırırsanız vergi sorumlusu olarak %20 gelir vergisi kesintisi yapmanız ve bunu her ay beyan etmeniz gerekir. Zorunlu emeklilik katkıları, daimi oturma izni olmayan yabancı uyruklular için genellikle uygulanmaz. Bu rehber, birincil Gürcü mevzuatıyla karşılaştırılarak neyin ve ne zaman başladığını açıklar."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 2
 sources:
   - name: "Gürcistan Vergi Kanunu — XII. Bölüm (özel rejimler), KDV (Madde 157, 169), kaynakta vergilendirme (Madde 154) — Mevzuat Bülteni"

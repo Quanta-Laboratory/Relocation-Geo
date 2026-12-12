@@ -5,7 +5,7 @@ parent: special-tax-regimes-georgia
 lang: "de"
 summary: "Der Mikrounternehmerstatus (Micro Business) ist ein besonderes Steuerregime für natürliche Personen, die eine kleine wirtschaftliche Tätigkeit persönlich und ohne angestellte Arbeitskräfte ausüben und deren begünstigtes Bruttoeinkommen 30.000 GEL im Kalenderjahr nicht übersteigt. Begünstigte Einkünfte sind von der Einkommensteuer befreit (0 %). Ein Mehrwertsteuerzahler kann den Status nicht innehaben, und eine Liste verbotener Tätigkeiten – darunter Handel, lizenzpflichtige Tätigkeiten sowie medizinische, juristische, Wirtschaftsprüfungs- oder Beratungstätigkeiten – ist ausgeschlossen. Bestimmte Einkunftsarten (Miete, Zinsen, Dividenden, Lizenzgebühren, Veräußerungsgewinne aus Vermögen und Ähnliches) werden stets nach den allgemeinen Regeln besteuert und nicht auf die Grenze von 30.000 GEL angerechnet."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 2
 sources:
   - name: "Steuergesetzbuch Georgiens (Gesetzesanzeiger)"

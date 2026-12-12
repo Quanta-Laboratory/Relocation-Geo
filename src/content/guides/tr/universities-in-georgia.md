@@ -6,7 +6,7 @@ lang: "tr"
 notice: '1 Eylül 2026''dan itibaren Gürcistan öğrenci vizesini yaşa göre ikiye ayırıyor: yetişkin öğrenciler ve araştırmacılar D3 vizesini kullanırken <strong>reşit olmayan öğrenciler</strong> — ve onlara eşlik eden ebeveynleri ile reşit olmayan kardeşleri — yeni <a href="/tr/d6-visa-georgia">D6 vizesini</a> kullanır. Hangisinin sizin için geçerli olduğunu kontrol edin.'
 summary: "Gürcistan'daki yükseköğretim Bologna'nın üç aşamalı sistemini izler ve kurumları yetkilendiren, programları akredite eden NCEQE tarafından denetlenir. Birçok üniversite — özellikle tıp, diş hekimliği, işletme ve bilişim alanlarında — İngilizce lisans programları sunar; ancak uluslararası tanınma, üniversitenin yetkilendirmeye sahip olmasına ve programınızın akredite olmasına bağlıdır."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Gürcistan Yükseköğretim Kanunu (Mevzuat Bülteni)"
     url: https://matsne.gov.ge/en/document/view/32830

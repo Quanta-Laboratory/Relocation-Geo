@@ -6,7 +6,7 @@ lang: "zh"
 notice: '自 2026 年 9 月 1 日起，格鲁吉亚按年龄划分学生签证：成年学生和研究人员使用 D3 签证，而<strong>未成年学生</strong>及其随行的父母和未成年兄弟姐妹使用新的 <a href="/zh/d6-visa-georgia">D6 签证</a>。请确认哪一种适用于您。'
 summary: "国际学生申请格鲁吉亚大学，需要选择一所获授权的院校和经认证的专业，由 NCEQE 认可您此前的学历，并准备经海牙认证（Apostille）或领事认证、附经认证翻译件的文件。英语授课专业自行设定语言要求。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "国家教育质量提升中心（NCEQE）"
     url: https://eqe.ge/en

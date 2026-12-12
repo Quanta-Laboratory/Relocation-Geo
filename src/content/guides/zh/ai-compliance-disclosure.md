@@ -5,7 +5,7 @@ parent: "about"
 lang: "zh"
 summary: "Relocation.ge 如何使用人工智能来整理和呈现法规信息，以及人工监督和官方来源如何确保法律信息的可靠性。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 4
 sources: []
 faq: []

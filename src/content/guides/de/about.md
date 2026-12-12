@@ -4,7 +4,7 @@ category: about
 lang: "de"
 summary: "Relocation.ge ist ein unabhängiges, nichtkommerzielles Open-Source-Projekt, das Menschen hilft, mit Zuversicht nach Georgien umzuziehen – mit genauen, transparenten und laufend aktualisierten Informationen über Leben, Arbeiten, Investieren und Unternehmertum im Land."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 0
 sources:
   - name: "Matsne – Gesetzesanzeiger Georgiens (Legislative Herald)"

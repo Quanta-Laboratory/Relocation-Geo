@@ -8,7 +8,7 @@ summary: "NCEQE는 외국 학력을 인정하고 조지아 교육 서류를 영�
 seoTitle: "조지아의 학위 인정(NCEQE): 절차 안내"
 seoDescription: "NCEQE가 외국 학위를 인정하고 해외에서 쓸 조지아 학위를 영사 인증하거나 아포스티유를 발급하는 방법: 서류, 단계, 결정의 의미."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "국가교육품질향상센터(NCEQE)"
     url: https://eqe.ge/en

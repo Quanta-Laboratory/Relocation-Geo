@@ -6,7 +6,7 @@ lang: "de"
 notice: "Selbstständig tätige Ausländer: Die <strong>Verordnung Nr. 321 vom 9. Juli 2026</strong> hat geändert, wie das <strong>Recht auf Arbeitstätigkeit (Arbeitserlaubnis)</strong> erlangt wird – Sie müssen jetzt <strong>persönlich</strong> einen Antrag stellen und ein <strong>verpflichtendes Videointerview</strong> absolvieren, außerdem gilt eine Umsatzprüfung. Die Betreuung nicht ansässiger Kunden im Zusammenhang mit deren Tätigkeit außerhalb Georgiens bleibt weiterhin ausgenommen, auch über einen Einzelunternehmer (IE). <a href=\"/de/right-to-work-georgia\">Mehr erfahren</a>."
 summary: "Der Kleinunternehmerstatus (Small Business) ist ein besonderes Steuerregime für Einzelunternehmer (IE), bei dem der begünstigte Umsatz mit 1 % besteuert wird; der Satz steigt auf 3 %, sobald die Einkünfte in einem Kalenderjahr 500.000 GEL übersteigen (700.000 GEL bei Weintourismus und Agrotourismus). Die Registrierung als Einzelunternehmer und der Erhalt des Status sind zwei getrennte Schritte: Sie stellen einen Antrag bei der Steuerbehörde, die das Zertifikat innerhalb von 2 Arbeitstagen ausstellt, und der Status gilt danach ohne Ablaufdatum. Für eine Liste verbotener Tätigkeiten – darunter Beratung – steht er nicht zur Verfügung, und bestimmte Einkünfte wie Miete, Zinsen, Dividenden, Lizenzgebühren und Veräußerungsgewinne aus Vermögen werden stets nach den allgemeinen Regeln besteuert. Inhaber führen ein besonderes Ausgabenjournal und reichen bis zum 15. monatliche Erklärungen ein."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources:
   - name: "Verordnung der Regierung Nr. 321 vom 9. Juli 2026 – Verfahren zum Recht auf Arbeitstätigkeit (georgisches Original)"

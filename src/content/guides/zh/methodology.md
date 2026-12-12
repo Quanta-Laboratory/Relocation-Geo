@@ -4,7 +4,7 @@ category: "about"
 lang: "zh"
 summary: "Relocation.ge 如何将官方法律条文整理为清晰的指南：信息来源、审核流程、版本管理与适用范围。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources:
   - name: "Matsne——格鲁吉亚立法公报"

@@ -5,7 +5,7 @@ parent: "about"
 lang: "ko"
 summary: "Relocation.ge가 규제 정보를 구조화하고 제시하는 데 인공지능을 어떻게 사용하는지, 그리고 사람의 감독과 공식 출처를 통해 법적 신뢰성을 어떻게 유지하는지 설명합니다."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 4
 sources: []
 faq: []

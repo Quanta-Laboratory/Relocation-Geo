@@ -5,7 +5,7 @@ parent: everyday-essentials-georgia
 lang: "ja"
 summary: "外国人は、Bank of Georgia、TBC、Libertyなどジョージアの主要銀行で口座を開設できます。要件、必要書類、リモートでの手続きの可否は、銀行や在留資格によって異なります。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "ジョージア国立銀行"
     url: https://nbg.gov.ge/en

@@ -4,7 +4,7 @@ category: live
 lang: "fr"
 summary: "Un bref aperçu des démarches pratiques pour s’installer en Géorgie : obtenir une carte SIM et Internet, ouvrir un compte bancaire, recevoir un numéro personnel et un identifiant fiscal avec votre permis de séjour, conduire avec un permis étranger ou géorgien, et prévoir un budget pour un coût de la vie peu élevé."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 3
 sources:
   - name: "Maison de la Justice (Public Service Hall)"

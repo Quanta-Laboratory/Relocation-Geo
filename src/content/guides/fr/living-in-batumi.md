@@ -6,7 +6,7 @@ lang: "fr"
 order: 2
 summary: "Un aperçu factuel de Batoumi pour les personnes qui s’y installent : principale station balnéaire et principal port de Géorgie sur la mer Noire, son climat subtropical doux mais très humide, ses quartiers compacts en bord de mer, ses liaisons routières, ferroviaires et aériennes, et à qui elle convient. Batoumi est plus petite et plus saisonnière que Tbilissi, organisée autour du littoral et du tourisme."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Office national des statistiques de Géorgie (Geostat) — recensement de la population de 2024"
     url: "https://www.geostat.ge/en/modules/categories/316/population-and-demography"

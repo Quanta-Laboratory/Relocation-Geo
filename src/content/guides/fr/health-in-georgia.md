@@ -6,7 +6,7 @@ summary: "Un bref aperçu de la santé en Géorgie pour les étrangers : des cli
 seoTitle: "Se soigner en Géorgie pour les étrangers : cliniques, 112, assurance"
 seoDescription: "Le système de santé géorgien pour expatriés et visiteurs : cliniques privées, pharmacies, numéro d’urgence 112 et assurance exigée des touristes et des résidents."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 2
 sources:
   - name: "Ministère des Personnes déplacées internes, du Travail, de la Santé et des Affaires sociales de Géorgie"

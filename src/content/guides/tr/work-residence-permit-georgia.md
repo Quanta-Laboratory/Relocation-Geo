@@ -6,7 +6,7 @@ lang: "tr"
 notice: "<strong>9 Temmuz 2026</strong> tarihinde iki şey değişti (317 sayılı Kararname, ertesi gün yürürlüğe girdi): <strong>en fazla üç yabancı çalışanı</strong> olan yeni tescil edilmiş bir şirket, ilk çalışma amaçlı oturma izni için ciro belgesini sunmak zorunda değildir — ancak bu durumda izin yalnızca <strong>altı aylığına</strong> verilir. Ayrıca yabancı uyrukluların çoğunun önce Çalışma Bakanlığı'ndan <strong>çalışma hakkı</strong> alması gerekir. <a href=\"/tr/right-to-work-georgia\">Bunun sizin için geçerli olup olmadığını kontrol edin</a>."
 summary: "Çalışma amaçlı oturma izni, yabancı uyruklu bir kişinin Gürcistan'daki çalışma faaliyetine — bir Gürcistan işvereninde istihdam veya serbest meslek/girişimcilik faaliyeti — dayanarak ülkede yaşamasına olanak tanır. Başvuru sahibinin yeterli aylık gelire sahip olduğunu göstermesi gerekir. Aile üyeleri aile birleşimi yoluyla katılabilir."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 4
 sources:
   - name: "Gürcistan Yabancıların ve Vatansızların Hukuki Statüsü Hakkında Kanun"

@@ -5,7 +5,7 @@ parent: health-in-georgia
 lang: "tr"
 summary: "Gürcistan'da, Tiflis ve Batum'da yoğunlaşan, erişilebilir özel klinikler ve iyi donanımlı eczaneler bulunur; acil durum numarası 112'dir. Devlet teminatı vatandaş olmayanlar için sınırlı olduğundan yabancıların çoğu masrafları cebinden öder veya özel sigorta kullanır — bu nedenle burada sağlık hizmetlerinin pratikteki dayanağı sigortadır."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Gürcistan İşgal Altındaki Topraklardan Yerinden Edilmiş Kişiler, Çalışma, Sağlık ve Sosyal İşler Bakanlığı"
     url: https://www.moh.gov.ge/en

@@ -7,7 +7,7 @@ summary: "외국인은 마지막 입국 후 최대 1년 동안 유효한 외국 
 seoTitle: "외국 면허로 조지아에서 운전하기(2026년 규정)"
 seoDescription: "입국 후 최대 1년간 외국 면허로 운전하고, 이후 시험 없이 조지아 면허로 교환할 수 있습니다. 외국 번호판 차량: 90일, MTPL 의무."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "조지아 내무부 서비스청"
     url: "https://sa.gov.ge/en"

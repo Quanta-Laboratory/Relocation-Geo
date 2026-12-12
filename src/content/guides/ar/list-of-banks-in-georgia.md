@@ -8,7 +8,7 @@ summary: "يرخّص البنك الوطني الجورجي 17 بنكًا تجا
 seoTitle: "البنوك في جورجيا 2026: مقارنة بين البنوك الـ17 المرخّصة"
 seoDescription: "Bank of Georgia وTBC وLiberty وBasisbank وProCredit وCredo والبنوك الرقمية Paysera وHash وPave — كل البنوك الـ17 المرخّصة وما يقدّمه كل منها."
 reviewed: 2026-11-25
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "أمر وكالة التأمين على الودائع رقم 35/ნ المؤرخ 25 سبتمبر 2026 بشأن تحديد الحد الأقصى للتعويض عن الودائع المؤمَّن عليها"
     url: https://www.matsne.gov.ge/ka/document/view/7008577

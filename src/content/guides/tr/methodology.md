@@ -4,7 +4,7 @@ category: "about"
 lang: "tr"
 summary: "Relocation.ge'nin resmî yasal hükümleri nasıl açık rehberlere dönüştürdüğü: kaynaklar, inceleme süreci, sürüm yönetimi ve kapsam."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources:
   - name: "Matsne — Gürcistan Mevzuat Bülteni"

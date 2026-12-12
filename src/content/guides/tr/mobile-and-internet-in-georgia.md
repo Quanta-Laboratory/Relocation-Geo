@@ -7,7 +7,7 @@ summary: "Gürcistan'da bağlantı ucuz, hızlı ve yaygındır. Üç ana operat
 seoTitle: "Gürcistan'da SIM Kart ve İnternet: Magti, Silknet, Cellfie"
 seoDescription: "Havalimanında veya herhangi bir şubede pasaportunuzla ön ödemeli SIM alın. Gürcistan numarası bankalar ve devlet hizmetleri için neden önemli; ev fiber seçenekleri."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Gürcistan Ulusal İletişim Komisyonu (ComCom)"
     url: https://comcom.ge/en/

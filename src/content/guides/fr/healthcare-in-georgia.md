@@ -5,7 +5,7 @@ parent: health-in-georgia
 lang: "fr"
 summary: "La Géorgie dispose de cliniques privées accessibles et de pharmacies bien approvisionnées, concentrées à Tbilissi et à Batoumi, et du numéro d’urgence 112. La plupart des étrangers paient de leur poche ou recourent à une assurance privée, la couverture publique étant limitée pour les non-citoyens — l’assurance est donc, en pratique, le pilier des soins de santé ici."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Ministère des Personnes déplacées internes, du Travail, de la Santé et des Affaires sociales de Géorgie"
     url: https://www.moh.gov.ge/en

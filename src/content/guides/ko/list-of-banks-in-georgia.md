@@ -8,7 +8,7 @@ summary: "조지아 국립은행은 17개의 상업은행을 인가하고 있습
 seoTitle: "조지아의 은행 2026: 인가 은행 17곳 비교"
 seoDescription: "Bank of Georgia, TBC, Liberty, Basisbank, ProCredit, Credo와 디지털 은행 Paysera, Hash, Pave까지 — 인가 은행 17곳 전체와 각 은행의 서비스."
 reviewed: 2026-11-25
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "부보예금 최대 보상 한도 설정에 관한 예금보험청 2026년 9월 25일자 명령 제35/ნ호"
     url: https://www.matsne.gov.ge/ka/document/view/7008577

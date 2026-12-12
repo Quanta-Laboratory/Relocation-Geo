@@ -6,7 +6,7 @@ summary: "조지아에서 사업하는 방법에 대한 간단한 개요입니�
 seoTitle: "조지아 개인사업자(IE) vs LLC 2026: 무엇을 선택할까"
 seoDescription: "조지아에서 개인사업자(IE)일까, LLC일까? IE: GEL 500,000까지 매출액의 1% 세금, 개인 책임, 수수료 GEL 26. LLC: 유한책임, 배당된 이익에 15% 과세."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources:
   - name: "기업인에 관한 조지아 법률(법령 공보)"

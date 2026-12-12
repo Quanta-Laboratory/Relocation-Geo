@@ -5,7 +5,7 @@ parent: everyday-essentials-georgia
 lang: "tr"
 summary: "Gürcistan'da evliliklerin ve doğumların Devlet Hizmetlerini Geliştirme Ajansı (PSDA) ve Adalet Evi (Public Service Hall) aracılığıyla nasıl kayıt altına alındığı. Evlilik, iki yabancı uyruklu arasında da, bir yabancı ile bir Gürcistan vatandaşı arasında da kayıt altına alınabilir: çift ortak bir başvuru yapar, kimlik belgelerini ibraz eder ve — daha önce evlenmiş olan taraf için — önceki evliliğin sona erdiğine dair belge sunar; ayrıca iki reşit tanık hazır bulunur. Evlilik 18 yaşından itibaren mümkündür ve PSDA ofisinde veya Adalet Evi şubesinde yapılan kayıt ücretsizdir (özel tören hizmetleri ayrıca ücretlendirilir). Gürcistan'da gerçekleşen doğumun kaydı zorunludur: doğumevi PSDA'ya elektronik bildirimde bulunur, doğum en geç bir sonraki iş günü kayıt altına alınır ve doğum belgesi ücretsiz düzenlenir. Gürcistan'da doğmak tek başına Gürcistan vatandaşlığı kazandırmaz — vatandaşlık esas olarak Gürcistan vatandaşı bir ebeveyne sahip olmaktan (soy esası, jus sanguinis) doğar; yalnızca sınırlı istisnalar vardır. Yabancı belgeler genellikle apostil veya konsolosluk tasdiki ile noter onaylı Gürcüce tercüme gerektirir. Bu sayfa genel bilgi niteliğindedir, hukuki tavsiye değildir; güncel şartları Adalet Evi veya PSDA (Nüfus Kayıt) ile teyit edin."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 8
 sources:
   - name: "Gürcistan Medeni Hal Kayıtları Hakkında Kanun — Gürcistan Mevzuat Bülteni (matsne), konsolide İngilizce metin"

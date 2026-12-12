@@ -5,7 +5,7 @@ parent: everyday-essentials-georgia
 lang: "fr"
 summary: "Vous pouvez faire entrer des chats, des chiens et des furets en Géorgie dans le cadre d’un mouvement non commercial si chaque animal est identifié par une puce électronique ISO, est valablement vacciné contre la rage, a fait l’objet d’un titrage des anticorps antirabiques, a été traité contre les parasites et voyage avec un certificat sanitaire vétérinaire dûment rempli (un passeport européen pour animaux de compagnie ou un document équivalent est accepté). Un même propriétaire peut être accompagné de cinq animaux au maximum. Les règles sont fixées par la résolution du gouvernement n° 551 (2018) et appliquées à la frontière par le Service des recettes, sous le contrôle vétérinaire de l’Agence nationale de l’alimentation."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 6
 sources:
   - name: "Agence nationale de l’alimentation de Géorgie (autorité vétérinaire compétente)"

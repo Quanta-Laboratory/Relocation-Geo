@@ -5,7 +5,7 @@ parent: "about"
 lang: "ko"
 summary: "Relocation.ge 자료를 어떻게 이용할 수 있는지 설명합니다. 법률 정보에 대한 공개 접근을 지원하면서도, 플랫폼 안에서 개발한 지적 구조, 방법론, 분석적 가공은 보호합니다."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 3
 sources: []
 faq: []

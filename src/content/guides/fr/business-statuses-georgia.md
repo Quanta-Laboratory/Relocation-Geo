@@ -5,7 +5,7 @@ parent: run-a-business-in-georgia
 lang: "fr"
 summary: "Une fois enregistrée en Géorgie, une entreprise peut bénéficier d’un statut spécial qui réduit ou simplifie son imposition. Cette présentation explique les principaux statuts — le statut de petite entreprise pour les entrepreneurs individuels, et, pour les sociétés, le statut de société internationale, le statut de personne de zone virtuelle, l’enregistrement VASP et les statuts d’innovation/de startup — avec une carte simple indiquant à qui s’adresse chacun d’eux, et des liens vers le guide détaillé de chaque statut."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 4
 sources:
   - name: "Code des impôts de Géorgie (Journal législatif)"

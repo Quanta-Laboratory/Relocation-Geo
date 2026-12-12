@@ -6,7 +6,7 @@ summary: "조지아는 개인의 조세 거주자 지위를 주로 물리적 체
 seoTitle: "조지아 조세 거주자 2026: 183일 규칙, HNWI, 증명서"
 seoDescription: "조지아 조세 거주자 지위: 12개월 중 183일 체류, 또는 HNWI 경로로 체류 요건 없이(자산 300만 GEL 또는 소득 20만 GEL). 증명서 발급 방법도 안내합니다."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources:
   - name: "조지아 세법 제34조(거주) — 법령 공보(Matsne), 조지아어 통합본"

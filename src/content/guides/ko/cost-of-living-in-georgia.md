@@ -7,7 +7,7 @@ summary: "조지아는 유럽 기준으로 생활비가 저렴합니다. 트빌�
 seoTitle: "조지아(국가) 생활비 2026: 트빌리시 생활 예산"
 seoDescription: "트빌리시의 월 예산(USD): 1인 약 900–1,200, 부부 약 1,300–1,800, 가족 약 1,650–2,500. 월세, 식비, 교통비, 공과금 비교."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "조지아 국가통계청(Geostat) — 물가 및 인플레이션"
     url: https://www.geostat.ge/en/modules/categories/25/price

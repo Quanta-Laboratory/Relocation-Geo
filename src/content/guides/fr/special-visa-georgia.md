@@ -5,7 +5,7 @@ parent: guide-to-georgian-visas
 lang: "fr"
 summary: "Le visa spécial (catégorie B) est un visa géorgien de court séjour destiné aux déplacements semi-officiels : membres de délégations étrangères et titulaires de passeports de service ou officiels (B1), personnel administratif, technique et de service des missions diplomatiques et des bureaux d’organisations internationales et leurs familles (B2), personnes arrivant en vertu des traités internationaux de la Géorgie et contingents de maintien de la paix ou militaires (B3), et autres missions d’intérêt national (B4). Il est défini à l’article 7 de la loi sur le statut juridique des étrangers et des apatrides. Comme le visa diplomatique, il peut être prolongé par le ministère des Affaires étrangères. Les voyageurs ordinaires, les personnes qui s’installent en Géorgie et les travailleurs à distance n’utilisent pas la catégorie B — voir plutôt le visa ordinaire (C) ou l’entrée sans visa."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 3
 sources:
   - name: "Loi de Géorgie sur le statut juridique des étrangers et des apatrides, article 7 (Journal législatif)"

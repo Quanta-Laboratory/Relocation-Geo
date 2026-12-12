@@ -6,7 +6,7 @@ lang: "ko"
 notice: '자영업 외국인: <strong>2026년 7월 9일 자 정부령 제321호</strong>로 <strong>취업 권리</strong>를 취득하는 방식이 바뀌었습니다. 이제 <strong>직접 방문</strong>해 신청하고 <strong>의무 화상 인터뷰</strong>를 통과해야 하며, 매출액 요건도 적용됩니다. 조지아 밖에서의 활동과 관련해 비거주자 고객에게 서비스를 제공하는 경우는 개인사업자(IE)를 통한 경우를 포함해 여전히 면제됩니다. <a href="/ko/right-to-work-georgia">자세히 보기</a>.'
 summary: "조지아에서는 외국인이 조지아에 오지 않고도 개인사업자(IE)를 등록할 수 있습니다. 공증과 아포스티유를 받은 위임장을 대리인에게 발급하면, 대리인이 법무의 집(Public Service Hall)에서 등록을 완료합니다. 서류가 조지아에 도착한 후 등록 자체는 보통 영업일 기준 1–5일이 걸리며, 국제 택배 배송, 번역 및 공증을 포함한 전체 절차는 보통 1–3주가 걸립니다."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "국가공공등기청 — 사업자 등록 공식 수수료표"
     url: "https://www.napr.gov.ge/en/page/fees-and-terms/business-registration-fee"

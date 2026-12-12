@@ -6,7 +6,7 @@ summary: "Gürcistan'da nasıl iş yapılacağına dair kısa bir genel bakış:
 seoTitle: "Gürcistan'da Şahıs Şirketi mi LLC mi? 2026'da Hangisini Seçmeli"
 seoDescription: "Gürcistan'da IE mi LLC mi? IE: 500.000 GEL'e kadar ciroda %1 vergi, kişisel sorumluluk, 26 GEL harç. LLC: sınırlı sorumluluk, dağıtılan kârda %15 vergi."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources:
   - name: "Gürcistan Girişimciler Hakkında Kanun (Mevzuat Bülteni)"

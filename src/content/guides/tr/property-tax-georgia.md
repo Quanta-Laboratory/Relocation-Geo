@@ -7,7 +7,7 @@ summary: "Gürcistan'da emlak vergisi, Vergi Kanunu kapsamında yerel bir vergid
 seoTitle: "Gürcistan'da Emlak Vergisi 2026: 100.000 GEL Muafiyeti ve Oranlar"
 seoDescription: "Geçen yılki aile geliri 100.000 GEL'in altındaysa bireyler emlak vergisi ödemez (1 Ekim 2026'dan); üstünde piyasa değerinin %0,8–1'i. Şirketler de açıklanıyor."
 reviewed: 2026-10-09
-checked: 2026-12-11
+checked: 2026-12-12
 order: 8
 sources:
   - name: "Gürcistan Vergi Kanunu (Mevzuat Bülteni, belge 1043717)"

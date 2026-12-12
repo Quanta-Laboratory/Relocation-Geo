@@ -7,7 +7,7 @@ summary: "조지아는 국제 의대생들이 많이 찾는 주요 유학지입�
 seoTitle: "조지아 의학 유학(MD/MBBS): 2026년 학비와 대학"
 seoDescription: "영어로 진행되는 6년제 MD/MBBS, 연간 약 4,000~8,000 USD의 수업료, WDOMS 등재 대학, 그리고 본국에서의 학위 인정 방식을 안내합니다."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 2
 sources:
   - name: "국립교육질향상센터(NCEQE)"

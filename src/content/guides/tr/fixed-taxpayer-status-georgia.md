@@ -5,7 +5,7 @@ parent: special-tax-regimes-georgia
 lang: "tr"
 summary: "Sabit Vergi Mükellefi Statüsü, KDV mükellefi olmayan ve Hükümet tarafından belirlenen belirli bir veya birden fazla faaliyeti — örneğin ekmek pişirme fırınları (tone), kuaförlük, manikür ve pedikür, solaryum ve oto tamiri — yürüten kişiler için özel bir vergi rejimidir. Mükellef, gelir veya kâr üzerinden vergi yerine her çalışma yeri veya birim için belirlenmiş aylık bir tutar öder (örneğin tone veya kuaför koltuğu başına 50 GEL, manikür masası başına 30 GEL, solaryum kabini başına 70 GEL, oto tamir yeri başına 100 GEL). Statüyü alabilmek için gerçek kişinin şahıs şirketi (bireysel girişimci, IE) olarak kayıtlı olması gerekir. Sabit vergiye tabi gelir toplam gelire dahil edilmez, ayrıca vergilendirilmez ve zorunlu KDV kaydı açısından hesaba katılmaz. Statü, başvuru üzerine Gelir İdaresi (RS) tarafından verilir ve her işyeri için ayrı bir sertifika düzenlenir."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 3
 sources:
   - name: "Gürcistan Vergi Kanunu (Mevzuat Bülteni)"

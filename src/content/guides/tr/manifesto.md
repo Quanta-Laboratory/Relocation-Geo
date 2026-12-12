@@ -5,7 +5,7 @@ parent: about
 lang: "tr"
 summary: "Relocation.ge neden var: taşınmadaki belirsizliği ortadan kaldırmaya dair kısa bir manifesto. Güvenilir bilginin fırsat yarattığına, şeffaflığın güven inşa ettiğine ve bilginin özgürleştirdiğine inanıyoruz — ve sınırların, eksik bilgi yüzünden asla insan potansiyelinin önünde bir engele dönüşmemesi gerektiğine."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources: []
 ---

@@ -6,7 +6,7 @@ lang: "ko"
 order: 1
 summary: "이주를 준비하는 사람들을 위한 트빌리시의 사실 중심 개요입니다. 수도의 규모와 지리적 환경, 습윤 아열대 기후, 새 정착자들이 가장 많이 선택하는 동네, 지하철·버스·항공 교통편, 그리고 어떤 사람에게 잘 맞는지를 다룹니다. 트빌리시는 조지아의 비즈니스·문화·행정 중심지이며 국민의 약 3분의 1이 살고 있습니다."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "조지아 국가통계청(Geostat) — 2024년 인구 센서스"
     url: "https://www.geostat.ge/en/modules/categories/316/population-and-demography"

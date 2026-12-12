@@ -8,7 +8,7 @@ summary: "Gürcistan'da fiziksel olarak bulunan bir yabancı, Adalet Evi'nde (Pu
 seoTitle: "Gürcistan'da Şahıs Şirketi Kaydı: Şahsen Başvuru 2026"
 seoDescription: "Adalet Evi'nde şahıs şirketi kaydı: belgeler, ertesi gün için 26 GEL veya aynı gün için 75 GEL harç, Gelir İdaresi kaydı ve %1 statüsü."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Ulusal Kamu Sicili Ajansı — işletme kaydına ilişkin resmî harç tarifesi"
     url: "https://www.napr.gov.ge/en/page/fees-and-terms/business-registration-fee"

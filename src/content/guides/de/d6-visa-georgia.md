@@ -7,7 +7,7 @@ summary: "D6 ist eine neue Unterkategorie des Einwanderungsvisums (D), die in da
 seoTitle: "D6-Visum Georgien: Minderjährige Lernende & Eltern (ab 1.9.2026)"
 seoDescription: "Das neue Einwanderungsvisum D6, gültig ab 1. September 2026, für minderjährige ausländische Schüler und Studierende in Georgien und ihre Eltern. Wer es erhält."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 7
 sources:
   - name: "Gesetz Georgiens über die Rechtsstellung von Ausländern und Staatenlosen, Artikel 7 (Gesetzesanzeiger)"

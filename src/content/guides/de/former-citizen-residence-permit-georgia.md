@@ -5,7 +5,7 @@ parent: guide-to-residence-permits
 lang: de
 summary: "Die Aufenthaltserlaubnis für ehemalige Staatsbürger wird ausländischen Staatsangehörigen erteilt, die früher die georgische Staatsbürgerschaft besaßen, diese aber inzwischen nicht mehr haben – meist weil sie darauf verzichtet haben oder sie beim Erwerb einer anderen Staatsangehörigkeit beendet wurde. Sie wird in der Regel für sechs Jahre erteilt und ist verlängerbar. So erhalten ehemalige Staatsbürger eine langfristige Grundlage für ein Leben in Georgien, ohne die Voraussetzungen der Arbeits-, Investitions- oder Familienwege erfüllen zu müssen."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 16
 sources:
   - name: "Gesetz Georgiens über die Rechtsstellung von Ausländern und Staatenlosen – Gesetzesanzeiger (Matsne)"

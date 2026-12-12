@@ -4,7 +4,7 @@ category: live
 lang: "tr"
 summary: "Gürcistan'a yerleşmenin pratik temellerine kısa bir genel bakış: mobil SIM kart ve internet edinmek, banka hesabı açmak, oturma izninizle birlikte kişisel numara ve vergi kimlik numarası almak, yabancı veya Gürcistan ehliyetiyle araç kullanmak ve düşük yaşam maliyetine göre bütçe yapmak."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 3
 sources:
   - name: "Adalet Evi (Public Service Hall)"

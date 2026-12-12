@@ -5,7 +5,7 @@ parent: business-statuses-georgia
 lang: "fr"
 summary: "La Géorgie a refondu son dispositif de soutien aux startups à la mi-2025. Une réforme de la loi sur les innovations (loi n° 718 du 24 juin 2025, en vigueur depuis fin septembre 2025) a créé trois nouveaux statuts fiscalement avantageux — Startup innovante, PME innovante et Prestataire de services de R&D — administrés via le Registre des innovations de la GITA. Le statut de startup innovante offre jusqu’à dix ans d’allègements, en commençant par une exonération totale de l’impôt sur le revenu sur les salaires éligibles, puis des taux réduits de 5 % et 10 % sur les salaires et les bénéfices. À côté de ces statuts figurent les subventions de la GITA et le programme d’accélération 500 Global, le soutien aux entreprises et à l’exportation d’Enterprise Georgia, ainsi que les régimes établis de la Zone virtuelle, de la société internationale et du statut de petite entreprise. Ce guide présente ces outils, leurs seuils et leur articulation, le tout vérifié au regard de la législation géorgienne primaire."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Loi géorgienne n° 718 du 24 juin 2025 — modifications de la loi sur les innovations (Journal législatif, en géorgien)"
     url: https://matsne.gov.ge/ka/document/view/6531883

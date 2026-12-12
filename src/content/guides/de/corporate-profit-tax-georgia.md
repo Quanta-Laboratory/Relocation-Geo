@@ -4,7 +4,7 @@ category: "tax"
 lang: "de"
 summary: "Seit dem 1. Januar 2017 besteuert Georgien die meisten Gesellschaften nach einer ausschüttungsbasierten „estnischen“ Gewinnsteuer: Einbehaltene oder reinvestierte Gewinne werden nicht besteuert, und die Steuer wird erst fällig, wenn Gewinne ausgeschüttet werden oder als ausgeschüttet gelten. Der Regelsatz beträgt 15 % und wird auf den hochgerechneten (Brutto-)Wert von vier steuerpflichtigen Vorgängen angewendet – Dividendenausschüttungen, nicht mit der wirtschaftlichen Tätigkeit zusammenhängende Aufwendungen, unentgeltliche Lieferungen und Repräsentationsaufwendungen oberhalb der gesetzlichen Grenze. Ein höherer Satz von 20 % gilt für Geschäftsbanken, Kreditgenossenschaften, Mikrofinanzorganisationen und Kreditgeber. Gesellschaften reichen eine monatliche Gewinnsteuererklärung ein, in der Regel bis zum 15. des Folgemonats, und zwar nur in Monaten, in denen ein steuerpflichtiger Vorgang eintritt. Dieser Leitfaden erläutert den Mechanismus, den Steuersatz, die Bemessungsgrundlage und die Erklärungspflichten, geprüft anhand des Steuergesetzbuchs und der Finanzverwaltung."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 6
 sources:
   - name: "Steuergesetzbuch Georgiens – offizielle englische Übersetzung (PDF, Gesetzesanzeiger)"

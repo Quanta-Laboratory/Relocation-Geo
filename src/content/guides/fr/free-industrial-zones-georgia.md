@@ -5,7 +5,7 @@ parent: run-a-business-in-georgia
 lang: "fr"
 summary: "Une zone industrielle franche (FIZ) est une partie délimitée du territoire géorgien dotée d’un régime fiscal et douanier spécial. Une société enregistrée dans une FIZ est exonérée de l’impôt sur les bénéfices (impôt sur les sociétés) pour ses activités autorisées dans la zone, de la TVA sur les opérations réalisées dans la zone et sur les marchandises étrangères qui y sont introduites, de l’impôt foncier sur les biens situés dans la zone et des droits d’importation sur les marchandises étrangères qui y entrent. En contrepartie, elle paie l’impôt sur le revenu des salariés par voie de déclaration et — lorsqu’elle livre des marchandises à une personne du reste de la Géorgie qui n’est pas une autre entreprise de FIZ — un prélèvement de 4 % sur la valeur de cette livraison. Les FIZ conviennent aux activités de fabrication, de transformation, d’assemblage et de réexportation plutôt qu’aux services locaux."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 11
 sources:
   - name: "Loi géorgienne sur les zones industrielles franches (Journal législatif)"

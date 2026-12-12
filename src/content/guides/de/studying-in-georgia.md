@@ -5,7 +5,7 @@ lang: "de"
 notice: 'Ab dem 1. September 2026 teilt Georgien das Studentenvisum nach Alter auf: Erwachsene Studierende und Forschende nutzen das D3-Visum, während <strong>minderjährige Schüler und Studierende</strong> – sowie ihre begleitenden Eltern und minderjährigen Geschwister – das neue <a href="/de/d6-visa-georgia">D6-Visum</a> nutzen. Prüfen Sie, welches für Sie gilt.'
 summary: "Ein kurzer Überblick über das Studium in Georgien als internationaler Studierender: Wahl einer autorisierten Hochschule und eines akkreditierten Studiengangs, Zulassung (einschließlich Anerkennung eines früheren Abschlusses durch das NCEQE), Finanzierung über Studiengebühren und Stipendien sowie das D3-Studentenvisum und die Aufenthaltserlaubnis zu Studienzwecken, mit denen Sie bleiben können."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources:
   - name: "NCEQE – Nationales Zentrum für Qualitätsentwicklung in der Bildung"

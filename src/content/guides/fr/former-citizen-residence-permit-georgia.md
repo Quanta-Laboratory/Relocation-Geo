@@ -5,7 +5,7 @@ parent: guide-to-residence-permits
 lang: "fr"
 summary: "Le permis de séjour pour anciens citoyens est accordé à un ressortissant étranger qui a possédé la nationalité géorgienne et l’a depuis perdue — le plus souvent par renonciation ou par cessation lors de l’acquisition d’une autre nationalité. Il est généralement délivré pour six ans et est renouvelable, ce qui offre aux anciens citoyens une base de long terme pour vivre en Géorgie sans devoir remplir les conditions des voies liées au travail, à l’investissement ou à la famille."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 16
 sources:
   - name: "Loi de Géorgie sur le statut juridique des étrangers et des apatrides — Journal législatif (Matsne)"

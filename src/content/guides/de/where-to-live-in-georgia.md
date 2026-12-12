@@ -4,7 +4,7 @@ category: live
 lang: "de"
 summary: "Ein kurzer, sachlicher Überblick darüber, wo sich Neuankömmlinge in Georgien niederlassen. Die meisten ausländischen Einwohner wählen zwischen Tiflis – der Hauptstadt und dem wirtschaftlichen, kulturellen und administrativen Zentrum des Landes – und Batumi, dem Badeort und Hafen am Schwarzen Meer."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 4
 sources:
   - name: "Nationales Statistikamt Georgiens (Geostat) – Volkszählung 2024"

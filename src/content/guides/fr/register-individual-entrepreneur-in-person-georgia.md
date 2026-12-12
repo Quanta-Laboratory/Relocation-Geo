@@ -8,7 +8,7 @@ summary: "Un ressortissant étranger physiquement présent en Géorgie peut enre
 seoTitle: "Entrepreneur individuel en Géorgie : enregistrement en personne 2026"
 seoDescription: "Enregistrez-vous comme entrepreneur individuel à la Maison de la Justice : documents, frais de 26 GEL (lendemain) ou 75 GEL (jour même), RS et statut à 1 %."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Agence nationale du registre public — barème officiel des frais d’enregistrement des entreprises"
     url: "https://www.napr.gov.ge/en/page/fees-and-terms/business-registration-fee"

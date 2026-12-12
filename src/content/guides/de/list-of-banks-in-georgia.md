@@ -8,7 +8,7 @@ summary: "Die Nationalbank Georgiens lizenziert 17 Geschäftsbanken. Der Markt w
 seoTitle: "Banken in Georgien 2026: alle 17 lizenzierten Banken im Vergleich"
 seoDescription: "Bank of Georgia, TBC, Liberty, Basisbank, ProCredit, Credo und die Digitalbanken Paysera, Hash und Pave – alle 17 lizenzierten Banken und ihre Angebote."
 reviewed: 2026-11-25
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Anordnung der Einlagensicherungsagentur Nr. 35/ნ vom 25. September 2026 über die Festlegung der Höchstentschädigungsgrenze für versicherte Einlagen"
     url: https://www.matsne.gov.ge/ka/document/view/7008577

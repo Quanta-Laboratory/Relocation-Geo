@@ -6,7 +6,7 @@ summary: "Le taux normal de TVA en Géorgie est de 18 %. Une personne doit s’i
 seoTitle: "La TVA en Géorgie 2026 : taux de 18 %, seuil de 100 000 GEL"
 seoDescription: "La TVA géorgienne est de 18 %. Immatriculation obligatoire au-delà de 100 000 GEL de chiffre d’affaires sur 12 mois. Exonération, taux zéro et autoliquidation."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 7
 sources:
   - name: "Code des impôts de Géorgie — traduction anglaise officielle (PDF, Journal législatif)"

@@ -5,7 +5,7 @@ parent: guide-to-residence-permits
 lang: "fr"
 summary: "Le permis de séjour IT de la Géorgie est une voie dédiée aux professionnels étrangers de l’informatique, aux fondateurs et aux représentants d’entreprises, ainsi qu’aux membres de leur famille. Il est délivré pour trois ans et est renouvelable. Trois catégories sont éligibles : les migrants IT, les entrepreneurs IT bénéficiant du statut de petite entreprise et les représentants d’entreprises IT internationales. Ce guide présente les catégories, les critères, les documents requis, la définition du secteur IT, les frais et la procédure de demande."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 10
 sources:
   - name: "Loi de Géorgie sur le statut juridique des étrangers et des apatrides — Journal législatif (Matsne)"

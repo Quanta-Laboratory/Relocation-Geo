@@ -5,7 +5,7 @@ parent: business-statuses-georgia
 lang: "de"
 summary: "Der International Company Status ist ein steuerliches Vorzugsregime für georgische Gesellschaften mit qualifizierten Tätigkeiten im IT-Bereich und bei Schifffahrtsdienstleistungen. Er senkt die Gewinnsteuer (Körperschaftsteuer) auf 5 % und die Einkommensteuer auf Gehälter auf 5 %, befreit den Großteil des betrieblichen Vermögens von der Vermögensteuer und stellt ausgeschüttete Dividenden steuerfrei. Der Status wird von der Regierung Georgiens auf Antrag über die Finanzverwaltung (Revenue Service) gewährt und setzt mindestens zwei Jahre Erfahrung in der zulässigen Tätigkeit sowie tatsächliche Substanz in Georgien voraus."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Regierung Georgiens – Verordnung Nr. 619 (8. Oktober 2020): Über die Bestimmung des Status einer International Company sowie die Genehmigung der Liste zulässiger Tätigkeiten und bestimmter Aufwendungen"
     url: https://matsne.gov.ge/en/document/view/5012362

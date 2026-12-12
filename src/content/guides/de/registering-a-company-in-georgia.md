@@ -7,7 +7,7 @@ summary: "Nach dem Gesetz Georgiens über Unternehmer können Ausländer zu dens
 seoTitle: "Gesellschaft (LLC) in Georgien gründen 2026: Schritte & Gebühren"
 seoDescription: "LLC in Georgien ohne Mindestkapital gründen: Rechtsformen im Vergleich, Satzung, Unterlagen und Gebühr — 200 GEL in einem Arbeitstag, 400 GEL am selben Tag."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Gesetz Georgiens über Unternehmer (Gesetzesanzeiger)"
     url: https://matsne.gov.ge/en/document/view/5230186

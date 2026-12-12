@@ -5,7 +5,7 @@ parent: guide-to-residence-permits
 lang: "tr"
 summary: "Eski Vatandaş Oturma İzni, daha önce Gürcistan vatandaşlığına sahip olan ve bu vatandaşlığı sona ermiş bir yabancıya verilir; vatandaşlık çoğunlukla kişi başka bir ülkenin vatandaşlığını aldığında bırakılmış veya sona erdirilmiştir. İzin genellikle altı yıllığına verilir ve yenilenebilir; böylece eski vatandaşlar çalışma, yatırım veya aile yollarından birine uymak zorunda kalmadan Gürcistan'da uzun süreli yaşamak için bir dayanak elde eder."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 16
 sources:
   - name: "Gürcistan Yabancıların ve Vatansızların Hukuki Statüsü Hakkında Kanun — Mevzuat Bülteni (Matsne)"

@@ -4,7 +4,7 @@ category: "immigration"
 lang: "tr"
 summary: "Resmî rakamlar iki zıt eğilim ortaya koyuyor: Gürcistan vatandaşları son on yılın büyük bölümünde net olarak ülkeyi terk ederken, yabancı vatandaşlar sürekli olarak ülkeye geldi. Rusya'nın 2022'de Ukrayna'yı işgali Rusya, Ukrayna ve Belarus'tan gelişlerde keskin bir artışa yol açtı; bu artış 2023–2024 boyunca azaldı."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 3
 sources:
   - name: "Gürcistan Ulusal İstatistik Ofisi (Geostat) — Uluslararası Göç"

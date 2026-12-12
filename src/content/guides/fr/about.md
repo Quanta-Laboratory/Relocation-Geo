@@ -4,7 +4,7 @@ category: about
 lang: "fr"
 summary: "Relocation.ge est un projet indépendant, non commercial et open source qui aide les personnes à s’installer en Géorgie en toute confiance — en fournissant des informations exactes, transparentes et constamment mises à jour sur la vie, le travail, l’investissement et les affaires dans le pays."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 0
 sources:
   - name: "Matsne — Journal législatif de Géorgie"

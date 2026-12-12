@@ -5,7 +5,7 @@ parent: guide-to-residence-permits
 lang: "fr"
 summary: "Le permis de séjour spécial est une catégorie discrétionnaire et protectrice accordée aux étrangers dans des circonstances précises. Il couvre quatre situations : le séjour initié par écrit par un membre du gouvernement de Géorgie ; les victimes et personnes lésées de la traite des êtres humains ; les personnes ayant précédemment bénéficié du droit de séjour temporaire en vertu de la loi sur le statut juridique des étrangers et des apatrides ; et les ressortissants étrangers ayant le statut de compatriote vivant à l’étranger."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 17
 sources:
   - name: "Loi de Géorgie sur le statut juridique des étrangers et des apatrides — Journal législatif (matsne)"

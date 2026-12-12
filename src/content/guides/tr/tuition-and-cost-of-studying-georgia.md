@@ -6,7 +6,7 @@ lang: "tr"
 notice: '1 Eylül 2026''dan itibaren Gürcistan öğrenci vizesini yaşa göre ikiye ayırıyor: yetişkin öğrenciler ve araştırmacılar D3 vizesini kullanırken <strong>reşit olmayan öğrenciler</strong> — ve onlara eşlik eden ebeveynleri ile reşit olmayan kardeşleri — yeni <a href="/tr/d6-visa-georgia">D6 vizesini</a> kullanır. Hangisinin sizin için geçerli olduğunu kontrol edin.'
 summary: "Gürcistan'da öğrenim uluslararası standartlara göre uygun maliyetlidir. İngilizce eğitim veren lisans programları genellikle yılda yaklaşık 3.000–8.000 USD tutar, tıp bu aralığın üst ucundadır; öğrenciler yaşam giderleri için genellikle ayda ayrıca 400–700 USD bütçe ayırır. Rakamlar üniversiteye ve şehre göre değişir — güncel ücretleri her zaman doğrudan teyit edin."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Ulusal Eğitim Kalitesini Geliştirme Merkezi (NCEQE)"
     url: https://eqe.ge/en

@@ -6,7 +6,7 @@ summary: "Ein kurzer Überblick über das Thema Gesundheit in Georgien für Ausl
 seoTitle: "Gesundheitsversorgung in Georgien für Ausländer: Kliniken, 112"
 seoDescription: "Gesundheitsversorgung in Georgien für Expats und Besucher: Privatkliniken, Apotheken, Notruf 112 und die nötige Versicherung für Touristen und Einwohner."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 2
 sources:
   - name: "Ministerium für Binnenvertriebene, Arbeit, Gesundheit und Soziales Georgiens"

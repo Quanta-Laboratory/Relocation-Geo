@@ -5,7 +5,7 @@ parent: business-statuses-georgia
 lang: "zh"
 summary: "格鲁吉亚法律保障外国投资者享有不低于本国投资者的权利、将利润自由汇回境外的权利，以及免受征收的保护——除非依据法院判决并按市场价值给予补偿。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "《格鲁吉亚促进和保障投资活动法》（立法公报）"
     url: "https://matsne.gov.ge/en/document/view/33304?publication=15"

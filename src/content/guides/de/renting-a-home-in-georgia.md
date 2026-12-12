@@ -5,7 +5,7 @@ parent: housing-in-georgia
 lang: "de"
 summary: "Wohnraummietverhältnisse in Georgien richten sich nach dem Zivilgesetzbuch (Artikel 531–575). Miete und Kaution werden frei vereinbart, ein Mietvertrag ohne vereinbarte Laufzeit gilt als unbefristet und kann mit einer Frist von drei Monaten beendet werden, und jede Kündigung muss schriftlich erfolgen."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Zivilgesetzbuch Georgiens, Artikel 531–575 (Gesetzesanzeiger)"
     url: https://matsne.gov.ge/en/document/view/31702

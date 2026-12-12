@@ -6,7 +6,7 @@ lang: "fr"
 notice: "À compter du 1er septembre 2026, la Géorgie scinde le visa étudiant selon l’âge : les étudiants majeurs et les chercheurs relèvent du visa D3, tandis que les <strong>étudiants mineurs</strong> — ainsi que leurs parents accompagnateurs et leurs frères et sœurs mineurs — relèvent du nouveau <a href=\"/fr/d6-visa-georgia\">visa D6</a>. Vérifiez celui qui vous concerne."
 summary: "Pour postuler dans une université géorgienne en tant qu’étudiant international, il faut choisir un établissement autorisé et un programme accrédité, faire reconnaître son diplôme antérieur par le NCEQE et préparer des documents apostillés ou légalisés accompagnés de traductions certifiées. Les programmes enseignés en anglais fixent leurs propres exigences linguistiques."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Centre national pour l’amélioration de la qualité de l’éducation (NCEQE)"
     url: https://eqe.ge/en

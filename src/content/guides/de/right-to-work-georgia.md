@@ -8,7 +8,7 @@ summary: "Das „Recht auf Arbeitstätigkeit“ ist die Erlaubnis, die ausländi
 seoTitle: "Arbeitserlaubnis Georgien 2026: Recht auf Arbeitstätigkeit"
 seoDescription: "Seit der Arbeitsmigrationsreform 2026 brauchen Ausländer für Job oder Unternehmen eine eigene Arbeitserlaubnis des Arbeitsministeriums. Wer sie braucht."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 5
 sources:
   - name: "Gesetz Georgiens über die Arbeitsmigration (konsolidierte Fassung, Englisch)"

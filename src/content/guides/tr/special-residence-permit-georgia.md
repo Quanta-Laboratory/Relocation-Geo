@@ -5,7 +5,7 @@ parent: guide-to-residence-permits
 lang: "tr"
 summary: "Özel Oturma İzni, belirli durumlarda yabancılara verilen, takdire bağlı ve koruyucu nitelikte bir kategoridir. Dört durumu kapsar: Gürcistan Hükümeti üyesinin yazılı girişimiyle başlatılan oturma; insan ticareti mağdurları ve bu suçtan zarar görenler; daha önce Yabancıların ve Vatansızların Hukuki Statüsü Hakkında Kanun uyarınca geçici kalış hakkına sahip olan kişiler; ve yurt dışında yaşayan soydaş statüsüne sahip yabancı uyruklular."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 17
 sources:
   - name: "Gürcistan Yabancıların ve Vatansızların Hukuki Statüsü Hakkında Kanun — Mevzuat Bülteni (matsne)"

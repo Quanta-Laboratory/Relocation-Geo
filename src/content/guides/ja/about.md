@@ -4,7 +4,7 @@ category: about
 lang: ja
 summary: "Relocation.ge は、人々が安心してジョージアに移住できるよう支援する、独立した非営利のオープンソースプロジェクトです。ジョージアでの生活、就労、投資、ビジネスについて、正確で透明性が高く、継続的に更新される情報を提供しています。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 0
 sources:
   - name: "Matsne — ジョージア法令官報（Legislative Herald of Georgia）"

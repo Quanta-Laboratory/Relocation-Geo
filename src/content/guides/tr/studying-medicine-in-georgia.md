@@ -7,7 +7,7 @@ summary: "Gürcistan, uluslararası tıp öğrencileri için önemli bir destina
 seoTitle: "Gürcistan'da Tıp Eğitimi (MD/MBBS): Ücretler ve Üniversiteler 2026"
 seoDescription: "Altı yıllık İngilizce MD/MBBS, yılda yaklaşık 4.000–8.000 USD öğrenim ücreti, WDOMS'ta listelenen üniversiteler — ve kendi ülkenizde tanınmanın nasıl işlediği."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 2
 sources:
   - name: "Ulusal Eğitim Kalitesini Geliştirme Merkezi (NCEQE)"

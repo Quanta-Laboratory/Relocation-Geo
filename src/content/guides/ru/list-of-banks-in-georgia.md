@@ -8,7 +8,7 @@ summary: "Национальный банк Грузии лицензирует 
 seoTitle: "Банки Грузии 2026: сравнение всех 17 лицензированных банков"
 seoDescription: "Bank of Georgia, TBC, Liberty, Basisbank, ProCredit, Credo и цифровые банки Paysera, Hash и Pave — все 17 лицензированных банков и что предлагает каждый."
 reviewed: 2026-11-25
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Приказ Агентства по страхованию депозитов № 35/ნ от 25 сентября 2026 года об установлении максимального лимита возмещения по застрахованным депозитам"
     url: https://www.matsne.gov.ge/ka/document/view/7008577

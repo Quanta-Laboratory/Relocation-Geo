@@ -5,7 +5,7 @@ parent: business-statuses-georgia
 lang: "fr"
 summary: "Depuis le 1er janvier 2023, toute personne qui fournit des services sur actifs virtuels (crypto) en Géorgie doit s’enregistrer auprès de la Banque nationale de Géorgie et satisfaire aux exigences d’honorabilité et de compétence (Fit-and-Proper) ainsi qu’aux exigences de LBC/FT. Le cadre définit ce qui constitue un service sur actifs virtuels, qui doit s’enregistrer et ce que d’autres institutions financières peuvent également proposer. La crypto n’a pas cours légal, et il est interdit de l’utiliser pour payer des biens ou des services, sauf dans des cas restreints."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Banque nationale de Géorgie — Prestataires de services sur actifs virtuels (VASP)"
     url: https://nbg.gov.ge/en/page/virtual-asset-service-providers-vasps

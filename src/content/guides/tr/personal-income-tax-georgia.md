@@ -4,7 +4,7 @@ category: tax
 lang: "tr"
 summary: "Gürcistan, kişisel geliri düz %20 oranında vergilendirir ve bireylere mülkilik esasına dayalı bir sistem uygular: Mukim kişi genellikle yalnızca Gürcistan kaynaklı gelir üzerinden vergilendirilir; mukim gerçek kişinin yabancı kaynaklı geliri Vergi Kanunu'nun 82. maddesi uyarınca muaftır ve mukim olmayanlar 79. madde uyarınca yalnızca Gürcistan kaynaklı gelir üzerinden vergilendirilir. 104. madde gelirin kaynağının nasıl belirleneceğini düzenler — pratikteki tuzak şudur: Müşteri ve para yurt dışında olsa bile, fiilen Gürcistan'da yapılan iş genellikle Gürcistan kaynaklıdır. Bu rehber, %20 oranını, mülkilik ilkesini, gelirin kaynağının nasıl belirlendiğini ve şahıs şirketlerine yönelik düşük oranlı küçük işletme rejimlerinin standart oranla nasıl bir arada durduğunu açıklar; tümü birincil Gürcistan mevzuatıyla karşılaştırılarak kontrol edilmiştir."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 2
 sources:
   - name: "Gürcistan Vergi Kanunu, 79–82. maddeler (gelir vergisi, muafiyetler) ve 104. madde (gelirin kaynağı) — Mevzuat Bülteni (Matsne), konsolide Gürcüce metin"

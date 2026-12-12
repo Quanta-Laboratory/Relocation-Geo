@@ -5,7 +5,7 @@ parent: housing-in-georgia
 lang: "zh"
 summary: "外国人可以与本国公民同等条件在格鲁吉亚购买和拥有几乎所有类型的不动产——公寓、商业空间、酒店以及非农业用地，且无需居留身份。只有当买方的权利在公共登记处完成登记后，所有权才发生转移。农业用地是主要的例外。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "格鲁吉亚民法典（立法公报）"
     url: https://matsne.gov.ge/en/document/view/31702

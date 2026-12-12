@@ -6,7 +6,7 @@ lang: "de"
 notice: "Selbstständige Ausländer: Die <strong>Verordnung Nr. 321 vom 9. Juli 2026</strong> hat geändert, wie das <strong>Recht auf Arbeitstätigkeit</strong> erlangt wird — der Antrag muss jetzt <strong>persönlich</strong> gestellt und ein <strong>verpflichtendes Videointerview</strong> absolviert werden, außerdem gilt ein Umsatznachweis. Die Betreuung gebietsfremder Kunden im Zusammenhang mit deren Tätigkeit außerhalb Georgiens bleibt davon ausgenommen, auch über einen Einzelunternehmer (IE). <a href=\"/de/right-to-work-georgia\">Mehr erfahren</a>."
 summary: "Georgien ermöglicht es ausländischen Staatsangehörigen, einen Einzelunternehmer (IE) zu registrieren, ohne ins Land zu reisen: Sie erteilen einem Vertreter eine notariell beglaubigte und mit Apostille versehene Vollmacht, und dieser schließt die Registrierung im Haus der Justiz (Public Service Hall) ab. Die Registrierung selbst dauert in der Regel 1–5 Arbeitstage, sobald die Unterlagen in Georgien sind; der gesamte Vorgang einschließlich Kurierversand, Übersetzung und notarieller Beglaubigung dauert typischerweise 1–3 Wochen."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Nationale Agentur des Öffentlichen Registers — offizielle Gebührenordnung für die Unternehmensregistrierung"
     url: "https://www.napr.gov.ge/en/page/fees-and-terms/business-registration-fee"

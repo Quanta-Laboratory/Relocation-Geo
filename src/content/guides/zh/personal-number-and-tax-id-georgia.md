@@ -7,7 +7,7 @@ summary: "外国居民会随格鲁吉亚身份证获得一个11位的个人识�
 seoTitle: "外国人的格鲁吉亚个人识别号与税号（TIN）"
 seoDescription: "11位个人识别号随居留许可身份证一同获得；9位纳税人识别号（TIN）只需护照，通常当天即可签发。本文介绍两者各自的办理方法。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "国家服务发展署（PSDA）"
     url: https://sda.gov.ge/en

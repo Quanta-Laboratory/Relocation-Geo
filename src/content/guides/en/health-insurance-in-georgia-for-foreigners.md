@@ -7,7 +7,7 @@ summary: From 1 January 2026, tourists entering Georgia — regardless of nation
 seoTitle: "Insurance for Georgia 2026: GEL 30,000 Rule & 6–12 Month Cover"
 seoDescription: "Visitors need health and accident cover of at least GEL 30,000 for the whole stay, up to one year. What a 6- or 12-month policy must include and who is exempt."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: Government of Georgia, Decree No 602 of 26 December 2025 (mandatory insurance for incoming tourists)
     url: https://matsne.gov.ge/ka/document/view/6728816

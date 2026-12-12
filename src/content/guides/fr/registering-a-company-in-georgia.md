@@ -7,7 +7,7 @@ summary: "En vertu de la loi géorgienne sur les entrepreneurs, les étrangers p
 seoTitle: "Créer une société (LLC) en Géorgie en 2026 : étapes et frais"
 seoDescription: "Créez une LLC en Géorgie sans capital minimum : formes juridiques comparées, statuts, documents et frais — 200 GEL en un jour ouvrable, 400 GEL le jour même."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Loi géorgienne sur les entrepreneurs (Journal législatif)"
     url: https://matsne.gov.ge/en/document/view/5230186

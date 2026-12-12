@@ -7,7 +7,7 @@ summary: "格鲁吉亚的网络连接便宜、快速且覆盖广泛。三家主�
 seoTitle: "格鲁吉亚SIM卡与网络：Magti、Silknet、Cellfie"
 seoDescription: "凭护照在机场或任一营业厅购买预付费SIM卡。了解为什么格鲁吉亚手机号对银行和政府服务至关重要，以及家庭光纤宽带的选择。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "格鲁吉亚国家通信委员会（ComCom）"
     url: https://comcom.ge/en/

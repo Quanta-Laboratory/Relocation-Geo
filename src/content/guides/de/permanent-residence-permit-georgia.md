@@ -5,7 +5,7 @@ parent: guide-to-residence-permits
 lang: de
 summary: "Die Daueraufenthaltserlaubnis Georgiens gibt ausländischen Staatsangehörigen das Recht, unbefristet im Land zu leben. Es gibt zwei Wege: als naher Familienangehöriger eines georgischen Staatsbürgers – Ehegatte, minderjähriges Kind oder Elternteil eines minderjährigen georgischen Staatsbürgers – oder nach zehn Jahren rechtmäßigen Aufenthalts in Georgien mit befristeten Aufenthaltserlaubnissen. Anträge werden bei der Agentur für die Entwicklung staatlicher Dienstleistungen gestellt und erfordern einen Nachweis der jeweiligen Grundlage (Familienverhältnis und rechtmäßiges Einkommen oder der zehnjährige Aufenthaltsnachweis)."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 13
 sources:
   - name: "Gesetz Georgiens über die Rechtsstellung von Ausländern und Staatenlosen – Gesetzesanzeiger (Matsne)"

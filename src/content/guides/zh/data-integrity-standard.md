@@ -5,7 +5,7 @@ parent: "about"
 lang: "zh"
 summary: "Relocation.ge 如何收集、整理、核实和维护法律及法规信息，使移民和商业指南长期保持准确、可追溯和可靠。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 2
 sources:
   - name: "Matsne——格鲁吉亚立法公报"

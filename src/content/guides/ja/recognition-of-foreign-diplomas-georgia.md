@@ -8,7 +8,7 @@ summary: "NCEQEは、外国の学歴・資格を承認し、ジョージアの�
 seoTitle: "ジョージアの卒業証書承認（NCEQE）の仕組み"
 seoDescription: "NCEQEによる外国の卒業証書の承認と、海外で使うためのジョージアの学位の領事認証・アポスティーユについて、必要書類、手順、決定の意味を解説します。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "国立教育質向上センター（NCEQE）"
     url: https://eqe.ge/en

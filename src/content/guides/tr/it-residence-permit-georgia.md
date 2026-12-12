@@ -5,7 +5,7 @@ parent: guide-to-residence-permits
 lang: "tr"
 summary: "Gürcistan'ın BT Oturma İzni, yabancı BT profesyonelleri, kurucular ve şirket temsilcileri ile aile üyeleri için özel bir yoldur. Üç yıllığına verilir ve yenilenebilir. Üç kategori hak kazanır: BT göçmenleri, küçük işletme statüsüne sahip BT girişimcileri ve uluslararası BT şirketlerinin temsilcileri. Bu rehber kategorileri, koşulları, gerekli belgeleri, BT sektörü tanımını, harçları ve başvuru yöntemini açıklar."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 10
 sources:
   - name: "Gürcistan Yabancıların ve Vatansızların Hukuki Statüsü Hakkında Kanun — Mevzuat Bülteni (Matsne)"

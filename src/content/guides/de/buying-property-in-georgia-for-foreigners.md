@@ -5,7 +5,7 @@ parent: housing-in-georgia
 lang: "de"
 summary: "Ausländer können in Georgien nahezu jede Immobilie – Wohnungen, Gewerbeflächen, Hotels und nichtlandwirtschaftliche Grundstücke – zu denselben Bedingungen wie Staatsbürger kaufen und besitzen, ohne dass eine Aufenthaltserlaubnis erforderlich ist. Das Eigentum geht erst über, wenn das Recht des Käufers im Öffentlichen Register eingetragen ist. Landwirtschaftliche Flächen sind die wichtigste Ausnahme."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Zivilgesetzbuch Georgiens (Gesetzesanzeiger)"
     url: https://matsne.gov.ge/en/document/view/31702

@@ -6,7 +6,7 @@ lang: "tr"
 summary: "Gürcistan Ulusal Bankası, Mali İzleme Servisi'nin tavsiyesi üzerine, AML/CFT Kanunu'nun 19. maddesi kapsamındaki yüksek riskli ülke ve bölgeler listesini onaylar. Güncel sürüm 21 Ocak 2026 tarihli ve 12/04 sayılı Emir'dir: 33 ülke ve bölge. Rusya, Belarus ve diğer BDT ülkeleri bu listede yer almaz. Bankalar, listedeki ülke ve bölgelerle bağlantılı müşteri ve işlemlere güçlendirilmiş durum tespiti (enhanced due diligence) uygulamak zorundadır; Gürcistan vatandaşları ve Gürcistan oturma iznine sahip yabancılar, ikamete dayalı tetikleyiciden muaftır."
 notice: "NBG, listeyi Başkanının emriyle değiştirir; değişiklikler yayımlandığı anda yürürlüğe girer. Makine tarafından okunabilir sürüm: <a href=\"/nbg-high-risk-jurisdictions.json\">/nbg-high-risk-jurisdictions.json</a>."
 reviewed: 2026-11-23
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Suç Gelirlerinin Aklanması ve Terörün Finansmanının Önlenmesinin Kolaylaştırılması Hakkında Gürcistan Kanunu, No 5226-Iს (konsolide metin)"
     url: "https://matsne.gov.ge/ka/document/view/4690334"

@@ -8,7 +8,7 @@ summary: "ジョージア国内に滞在している外国人は、司法の家�
 seoTitle: "ジョージアの個人事業主登録：対面での手続き（2026年）"
 seoDescription: "司法の家での個人事業主登録：必要書類、翌営業日GEL 26・当日GEL 75の手数料、歳入庁への登録、1%の小規模事業者ステータスを解説。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "国家公共登記庁 — 事業登録の公式手数料表"
     url: "https://www.napr.gov.ge/en/page/fees-and-terms/business-registration-fee"

@@ -5,7 +5,7 @@ parent: run-a-business-in-georgia
 lang: "tr"
 summary: "Anonim şirket (Joint-Stock Company, JSC), sermayesi paylara bölünmüş ve Gürcistan Girişimciler Hakkında Kanun'a tabi bir şirkettir. Pay sahiplerinin sorumluluğu sınırlıdır ve paylarının değeriyle sınırlıdır; paylar devredilebilir, satılabilir ve bazı durumlarda borsada işlem görebilir; bu da bu biçimi büyük işletmeler, yatırım projeleri ve sermaye toplayan şirketler için uygun kılar. Anonim şirket, LLC'ye göre daha resmî bir yönetim yapısına sahiptir — pay sahipleri genel kurulu, isteğe bağlı bir denetim kurulu ve bir yönetim kurulu — ve bir esas sözleşmeye sahip olmalıdır. Kayıt işlemleri Ulusal Kamu Sicili Ajansı tarafından yürütülür; devlet harcı ertesi iş günü kayıt için 200 GEL, aynı gün kayıt için 400 GEL'dir."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 9
 sources:
   - name: "Gürcistan Girişimciler Hakkında Kanun (Mevzuat Bülteni)"

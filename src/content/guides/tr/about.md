@@ -4,7 +4,7 @@ category: about
 lang: "tr"
 summary: "Relocation.ge, insanların Gürcistan'a güvenle taşınmasına yardımcı olan bağımsız, ticari olmayan, açık kaynaklı bir projedir — ülkede yaşamak, çalışmak, yatırım yapmak ve iş yürütmek hakkında doğru, şeffaf ve sürekli güncellenen bilgiler sunar."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 0
 sources:
   - name: "Matsne — Gürcistan Mevzuat Bülteni"

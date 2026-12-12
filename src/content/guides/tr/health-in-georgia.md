@@ -6,7 +6,7 @@ summary: "Yabancılar için Gürcistan'da sağlığa kısa bir genel bakış: er
 seoTitle: "Yabancılar İçin Gürcistan'da Sağlık: Klinikler, 112 ve Sigorta"
 seoDescription: "Gürcistan'da yabancılar ve ziyaretçiler için sağlık hizmetleri nasıl işler: özel klinikler, eczaneler, 112 acil hattı ve turistlerle mukimlerin ihtiyaç duyduğu sigorta."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 2
 sources:
   - name: "Gürcistan İşgal Altındaki Topraklardan Yerinden Edilmiş Kişiler, Çalışma, Sağlık ve Sosyal İşler Bakanlığı"

@@ -8,7 +8,7 @@ summary: "NCEQE, Gürcistan'da yabancı yeterliliklerin tanınmasından ve Gürc
 seoTitle: "Gürcistan'da Diploma Tanıma (NCEQE): Nasıl İşler?"
 seoDescription: "NCEQE yabancı diplomaları nasıl tanır, Gürcü diplomalarını yurt dışında kullanım için nasıl tasdik eder veya apostiller: belgeler, adımlar ve kararın anlamı."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Ulusal Eğitim Kalitesini Geliştirme Merkezi (NCEQE)"
     url: https://eqe.ge/en

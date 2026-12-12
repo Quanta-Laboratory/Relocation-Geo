@@ -6,7 +6,7 @@ summary: "Georgien bestimmt die Steueransässigkeit von Privatpersonen vor allem
 seoTitle: "Steueransässigkeit Georgien 2026: 183 Tage, HNWI, Bescheinigung"
 seoDescription: "Steueransässig in Georgien: 183 Tage in 12 Monaten – oder ohne Tage per HNWI-Route (3 Mio. GEL Vermögen/200.000 GEL Einkommen). So erhalten Sie die Bescheinigung."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources:
   - name: "Steuergesetzbuch Georgiens, Artikel 34 (Ansässigkeit) – Gesetzesanzeiger (Matsne), konsolidierter georgischer Text"

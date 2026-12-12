@@ -5,7 +5,7 @@ parent: everyday-essentials-georgia
 lang: "ka"
 summary: "უცხოელებს შეუძლიათ ანგარიშის გახსნა საქართველოს მსხვილ ბანკებში, როგორიცაა Bank of Georgia, TBC და Liberty. მოთხოვნები, დოკუმენტები და დისტანციური შესაძლებლობები განსხვავდება ბანკისა და ბინადრობის სტატუსის მიხედვით."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "საქართველოს ეროვნული ბანკი"
     url: https://nbg.gov.ge/en

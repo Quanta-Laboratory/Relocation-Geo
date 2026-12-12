@@ -7,7 +7,7 @@ summary: "En Géorgie, l’impôt foncier est un impôt local régi par le Code 
 seoTitle: "Impôt foncier en Géorgie 2026 : exonération à 100 000 GEL et taux"
 seoDescription: "Aucun impôt foncier si le revenu familial de l’an dernier est inférieur à 100 000 GEL (dès le 1er oct. 2026) ; au-delà, 0,8–1 % de la valeur de marché. Sociétés incluses."
 reviewed: 2026-10-09
-checked: 2026-12-11
+checked: 2026-12-12
 order: 8
 sources:
   - name: "Code des impôts de Géorgie (Journal législatif, doc. 1043717)"

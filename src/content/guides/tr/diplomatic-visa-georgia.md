@@ -5,7 +5,7 @@ parent: guide-to-georgian-visas
 lang: "tr"
 summary: "Diplomatik vize (A kategorisi), resmî ziyaretçiler için kısa süreli bir Gürcistan vizesidir: devlet başkanları ve üst düzey heyetler (A1), akredite diplomatlar ve aileleri (A2), diplomatik kuryeler ve özel görevler (A3), Gürcistan'ın yabancı uyruklu fahri konsolosları (A4) ve diğer ulusal çıkar veya diplomatik pasaportla yapılan ziyaretler (A5). Yabancıların ve Vatansızların Hukuki Statüsü Hakkında Kanun'un 7. maddesinde tanımlanmıştır. A1 sahipleri vizenin geçerlilik süresi boyunca diplomatik dokunulmazlıktan yararlanır. Diplomatik ve özel vizeler Dışişleri Bakanlığı tarafından uzatılabilir. Bu kategori sıradan yolcular, taşınanlar veya uzaktan çalışanlar tarafından kullanılmaz — bu sizseniz bunun yerine olağan (C) vizeye veya vizesiz girişe bakın."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 2
 sources:
   - name: "Gürcistan Yabancıların ve Vatansızların Hukuki Statüsü Hakkında Kanun, Madde 7 (Mevzuat Bülteni)"

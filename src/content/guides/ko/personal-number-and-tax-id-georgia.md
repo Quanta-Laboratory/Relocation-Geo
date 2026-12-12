@@ -7,7 +7,7 @@ summary: "외국인 거주자는 조지아 신분증과 함께 11자리 개인 �
 seoTitle: "외국인을 위한 조지아 개인 번호와 납세자 번호(TIN)"
 seoDescription: "11자리 개인 번호는 체류 허가 신분증과 함께 발급되고, 9자리 TIN은 여권만 있으면 보통 당일에 발급됩니다. 각각을 받는 방법을 안내합니다."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "국가서비스개발청(PSDA)"
     url: https://sda.gov.ge/en

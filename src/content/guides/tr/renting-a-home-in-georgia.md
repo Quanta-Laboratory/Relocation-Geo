@@ -5,7 +5,7 @@ parent: housing-in-georgia
 lang: "tr"
 summary: "Gürcistan'da konut kiraları Medeni Kanun (531–575. maddeler) ile düzenlenir. Kira bedeli ve depozito serbestçe kararlaştırılır; süresi belirtilmemiş bir kira sözleşmesi belirsiz süreli sayılır ve üç ay önceden bildirimle sona erdirilebilir; her türlü fesih yazılı olarak yapılmalıdır."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Gürcistan Medeni Kanunu, 531–575. maddeler (Mevzuat Bülteni)"
     url: https://matsne.gov.ge/en/document/view/31702

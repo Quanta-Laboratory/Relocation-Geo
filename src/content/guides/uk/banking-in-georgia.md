@@ -5,7 +5,7 @@ parent: everyday-essentials-georgia
 lang: "uk"
 summary: "Іноземці можуть відкривати рахунки у великих грузинських банках, як-от Bank of Georgia, TBC та Liberty. Вимоги, документи та можливості дистанційного відкриття залежать від банку та статусу резидентства."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Національний банк Грузії"
     url: https://nbg.gov.ge/en

@@ -5,7 +5,7 @@ parent: everyday-essentials-georgia
 lang: "de"
 summary: "Sie dürfen Katzen, Hunde und Frettchen im Rahmen einer nichtkommerziellen Verbringung nach Georgien mitbringen, wenn jedes Tier durch einen ISO-Mikrochip gekennzeichnet ist, eine gültige Tollwutimpfung und einen Tollwut-Antikörper-Titertest hat, gegen Parasiten behandelt wurde und mit einer ausgefüllten veterinärmedizinischen Gesundheitsbescheinigung (Health Certificate) reist (ein EU-Heimtierausweis oder ein gleichwertiges Dokument wird akzeptiert). Bis zu fünf Tiere dürfen einen Halter begleiten. Die Regeln sind in der Regierungsverordnung Nr. 551 (2018) festgelegt und werden an der Grenze von der Finanzverwaltung (Revenue Service) unter der veterinärmedizinischen Aufsicht der Nationalen Lebensmittelagentur durchgesetzt."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 6
 sources:
   - name: "Nationale Lebensmittelagentur Georgiens (zuständige Veterinärbehörde)"

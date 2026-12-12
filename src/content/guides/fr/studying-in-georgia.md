@@ -5,7 +5,7 @@ lang: "fr"
 notice: "À partir du 1er septembre 2026, la Géorgie scinde le visa étudiant selon l’âge : les étudiants et chercheurs majeurs utilisent le visa D3, tandis que les <strong>élèves et étudiants mineurs</strong> — ainsi que leurs parents accompagnants et leurs frères et sœurs mineurs — utilisent le nouveau <a href=\"/fr/d6-visa-georgia\">visa D6</a>. Vérifiez lequel s’applique à votre situation."
 summary: "Un bref aperçu des études en Géorgie pour un étudiant international : choisir une université autorisée et un programme accrédité, être admis (et faire reconnaître un diplôme antérieur par le NCEQE), financer ses études grâce aux frais de scolarité et aux bourses, ainsi que le visa étudiant D3 et le permis de séjour pour études qui permettent de rester dans le pays."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources:
   - name: "NCEQE — Centre national pour l’amélioration de la qualité de l’éducation"

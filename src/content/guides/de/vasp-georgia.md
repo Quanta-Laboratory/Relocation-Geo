@@ -5,7 +5,7 @@ parent: business-statuses-georgia
 lang: "de"
 summary: "Seit dem 1. Januar 2023 muss sich jeder, der in Georgien Dienstleistungen im Bereich virtueller Vermögenswerte (Krypto) erbringt, bei der Nationalbank Georgiens registrieren und die Fit-and-Proper- sowie AML/CFT-Anforderungen erfüllen. Der Rechtsrahmen legt fest, was als Dienstleistung im Bereich virtueller Vermögenswerte gilt, wer sich registrieren muss und was andere Finanzinstitute ebenfalls anbieten dürfen. Krypto ist kein gesetzliches Zahlungsmittel, und die Bezahlung von Waren oder Dienstleistungen damit ist – von eng begrenzten Fällen abgesehen – verboten."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Nationalbank Georgiens – Anbieter von Dienstleistungen im Bereich virtueller Vermögenswerte (VASPs)"
     url: https://nbg.gov.ge/en/page/virtual-asset-service-providers-vasps

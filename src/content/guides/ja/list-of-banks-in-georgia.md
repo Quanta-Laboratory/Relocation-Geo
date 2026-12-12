@@ -8,7 +8,7 @@ summary: "ジョージア国立銀行は17の商業銀行を認可していま�
 seoTitle: "ジョージアの銀行2026：認可銀行全17行を比較"
 seoDescription: "Bank of Georgia、TBC、Liberty、Basisbank、ProCredit、Credo、デジタル銀行のPaysera、Hash、Pave — 認可銀行全17行と各行のサービス。"
 reviewed: 2026-11-25
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "預金保険機関 2026年9月25日付命令第35/ნ号「保険対象預金の最高補償限度額の設定について」"
     url: https://www.matsne.gov.ge/ka/document/view/7008577

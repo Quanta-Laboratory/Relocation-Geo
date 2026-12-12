@@ -4,7 +4,7 @@ category: about
 lang: "ko"
 summary: "Relocation.ge는 사람들이 자신 있게 조지아로 이주할 수 있도록 돕는 독립적·비상업적 오픈소스 프로젝트로, 조지아에서의 생활, 취업, 투자, 사업에 관한 정확하고 투명하며 지속적으로 업데이트되는 정보를 제공합니다."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 0
 sources:
   - name: "Matsne — 조지아 법령 공보"

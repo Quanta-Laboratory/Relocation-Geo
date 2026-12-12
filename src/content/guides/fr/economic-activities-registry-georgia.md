@@ -5,7 +5,7 @@ parent: run-a-business-in-georgia
 lang: "fr"
 summary: "Le Registre des activités économiques est un fichier central des activités économiques exercées en Géorgie, tenu par l’Agence nationale du registre public. L’enregistrement est en principe volontaire, mais il devient obligatoire lorsqu’une législation sectorielle l’exige, et il est en pratique nécessaire pour attester d’une activité dans le cadre d’autres procédures, comme une demande de permis de travail. Seules les activités figurant dans la nomenclature de l’Office national des statistiques (Geostat) peuvent être enregistrées, chacune avec un code et une description."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 8
 sources:
   - name: "Loi géorgienne sur le registre public (Journal législatif)"

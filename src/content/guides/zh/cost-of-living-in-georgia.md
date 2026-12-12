@@ -7,7 +7,7 @@ summary: "按欧洲标准衡量，格鲁吉亚的生活成本较低。在第比�
 seoTitle: "格鲁吉亚生活成本2026：第比利斯每月预算"
 seoDescription: "第比利斯每月预算（美元）：单身约900–1,200，夫妻约1,300–1,800，家庭约1,650–2,500。房租、食品、交通及水电煤费用对比。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "格鲁吉亚国家统计局（Geostat）——价格与通货膨胀"
     url: https://www.geostat.ge/en/modules/categories/25/price

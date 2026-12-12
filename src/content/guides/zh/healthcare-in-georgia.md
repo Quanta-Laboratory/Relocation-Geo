@@ -5,7 +5,7 @@ parent: health-in-georgia
 lang: "zh"
 summary: "格鲁吉亚的私立诊所易于就诊，药店药品齐全，主要集中在第比利斯和巴统，紧急电话为112。由于国家对非公民的保障有限，大多数外国人自费就医或使用私人保险——因此，保险是在这里获得医疗服务的实际支柱。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "格鲁吉亚境内流离失所者、劳动、卫生和社会事务部"
     url: https://www.moh.gov.ge/en

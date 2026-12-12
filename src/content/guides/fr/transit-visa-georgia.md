@@ -5,7 +5,7 @@ parent: guide-to-georgian-visas
 lang: "fr"
 summary: "Le visa de transit (catégorie T) est un visa géorgien de court séjour permettant de traverser la Géorgie — jusqu’à 10 jours — pour se rendre dans un pays tiers. C’est l’une des cinq catégories de visas. Vous n’en avez besoin que si votre nationalité est soumise à visa et que vous êtes réellement en transit, et non en visite ; les voyageurs figurant sur la liste d’exemption de visa n’ont pas besoin de visa de transit. Pour un véritable séjour, utilisez plutôt le visa ordinaire (C) ou l’entrée sans visa."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 6
 sources:
   - name: "Loi de Géorgie sur le statut juridique des étrangers et des apatrides, article 7 (Journal législatif)"

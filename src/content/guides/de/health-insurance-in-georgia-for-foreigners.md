@@ -7,7 +7,7 @@ summary: "Seit dem 1. Januar 2026 müssen Touristen, die nach Georgien einreisen
 seoTitle: "Versicherung für Georgien 2026: 30.000-GEL-Regel, 6–12 Monate"
 seoDescription: "Besucher brauchen für den ganzen Aufenthalt (bis zu ein Jahr) Kranken- und Unfallschutz ab 30.000 GEL. Was eine 6- oder 12-Monats-Police enthalten muss, wer befreit ist."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Regierung Georgiens, Verordnung Nr. 602 vom 26. Dezember 2025 (Pflichtversicherung für einreisende Touristen)"
     url: https://matsne.gov.ge/ka/document/view/6728816

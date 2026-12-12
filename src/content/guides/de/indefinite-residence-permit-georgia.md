@@ -5,7 +5,7 @@ parent: guide-to-residence-permits
 lang: de
 summary: "Die unbefristete Aufenthaltserlaubnis Georgiens ist der nächste Schritt für Investoren. Sie steht ausländischen Staatsangehörigen offen, die fünf Jahre lang eine Aufenthaltserlaubnis aus Investitionsgründen besessen haben – entweder aufgrund einer Investition von 300.000 USD und mit einem Umsatz im fünften Jahr von mindestens dem GEL-Gegenwert von 120.000 USD oder aufgrund des Eigentums an einer Immobilie in Georgien im Wert von über 300.000 USD über insgesamt fünf Jahre. Nach der Erteilung entfällt der Verlängerungszyklus, und Inhaber und Familie können unbefristet in Georgien leben. Der Antrag muss vor Ablauf der Investitionserlaubnis gestellt werden."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 14
 sources:
   - name: "Gesetz Georgiens über die Rechtsstellung von Ausländern und Staatenlosen – Gesetzesanzeiger (Matsne)"

@@ -7,7 +7,7 @@ summary: "La Géorgie est une destination majeure pour les étudiants en médeci
 seoTitle: "Médecine en Géorgie (MD/MBBS) : frais et universités 2026"
 seoDescription: "MD/MBBS de six ans en anglais, frais d’environ 4 000–8 000 USD par an, universités répertoriées au WDOMS — et comment fonctionne la reconnaissance dans votre pays."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 2
 sources:
   - name: "Centre national pour l’amélioration de la qualité de l’éducation (NCEQE)"

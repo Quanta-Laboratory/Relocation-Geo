@@ -7,7 +7,7 @@ summary: "ジョージア起業家法のもとでは、外国人も現地の人�
 seoTitle: "ジョージアで会社（LLC）を登録する方法 2026：手順と手数料"
 seoDescription: "最低資本金なしでジョージアにLLCを登録：事業形態の比較、定款、必要書類、手数料（1営業日GEL 200、当日GEL 400）を解説。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "ジョージア起業家法（法令官報）"
     url: https://matsne.gov.ge/en/document/view/5230186

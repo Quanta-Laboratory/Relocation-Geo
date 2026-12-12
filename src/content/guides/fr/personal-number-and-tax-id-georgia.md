@@ -7,7 +7,7 @@ summary: "Les résidents étrangers reçoivent un numéro personnel à 11 chiffr
 seoTitle: "Numéro personnel et identifiant fiscal (TIN) en Géorgie"
 seoDescription: "Le numéro personnel à 11 chiffres figure sur la carte de résident ; un TIN à 9 chiffres ne demande qu’un passeport, souvent délivré le jour même. Comment obtenir chacun."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Agence de développement des services publics (PSDA)"
     url: https://sda.gov.ge/en

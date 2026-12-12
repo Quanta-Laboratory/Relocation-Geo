@@ -7,7 +7,7 @@ summary: "ジョージアの物価はヨーロッパの基準からすると安�
 seoTitle: "ジョージア（国）の生活費2026年：トビリシの予算"
 seoDescription: "トビリシの月間予算（米ドル）：単身者約900〜1,200、カップル約1,300〜1,800、家族約1,650〜2,500。家賃、食費、交通費、光熱費を比較。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "ジョージア国家統計局（Geostat） — 物価とインフレ"
     url: https://www.geostat.ge/en/modules/categories/25/price

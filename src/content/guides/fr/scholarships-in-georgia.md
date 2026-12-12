@@ -6,7 +6,7 @@ lang: "fr"
 notice: "À compter du 1er septembre 2026, la Géorgie scinde le visa étudiant selon l’âge : les étudiants majeurs et les chercheurs relèvent du visa D3, tandis que les <strong>étudiants mineurs</strong> — ainsi que leurs parents accompagnateurs et leurs frères et sœurs mineurs — relèvent du nouveau <a href=\"/fr/d6-visa-georgia\">visa D6</a>. Vérifiez celui qui vous concerne."
 summary: "Le financement des étudiants internationaux en Géorgie provient principalement des programmes Erasmus+ de l’UE, d’un nombre limité de bourses gouvernementales géorgiennes et bilatérales, et de réductions de frais de scolarité accordées par les universités. La plupart des étudiants internationaux financent encore en grande partie leurs études eux-mêmes, grâce au faible coût des études et de la vie en Géorgie."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Erasmus+ (Union européenne)"
     url: https://erasmus-plus.ec.europa.eu/

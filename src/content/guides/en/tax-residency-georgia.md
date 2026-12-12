@@ -6,7 +6,7 @@ summary: "Georgia decides individual tax residency mainly on physical presence: 
 seoTitle: "Georgia Tax Residency 2026: 183-Day Rule, HNWI & Certificate"
 seoDescription: "Tax residency in Georgia: 183 days in any 12 months — or none via the HNWI route (GEL 3M assets or GEL 200k income). How to get the certificate."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources:
   - name: Tax Code of Georgia, Article 34 (residence) — Legislative Herald, consolidated Georgian text

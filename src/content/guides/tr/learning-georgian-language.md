@@ -5,7 +5,7 @@ parent: everyday-essentials-georgia
 lang: "tr"
 summary: "Gürcistan'a yerleşenler için Gürcü diline giriş niteliğinde bir rehber. Gürcüce (kartuli) devletin resmi dilidir ve kendine özgü, 33 harfli Mhedruli (Mkhedruli) alfabesiyle yazılır; bu alfabede büyük harf yoktur ve harfler ile sesler birbirine yakından karşılık gelir. Tiflis ve Batum'da günlük hayatın büyük kısmı İngilizce ve Rusça ile sürdürülebilir; ancak Gürcüce daha derin bir uyum için önemlidir ve vatandaşlığa kabul için resmi bir şarttır: başvuru sahiplerinin Gürcü dili (tarih ve hukukun temellerinin yanı sıra) üzerine devlet tarafından yapılan bir sınavı geçmesi gerekir."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 9
 sources:
   - name: "Gürcistan Eğitim, Bilim ve Gençlik Bakanlığı"

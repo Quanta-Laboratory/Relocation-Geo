@@ -5,7 +5,7 @@ parent: run-a-business-in-georgia
 lang: "tr"
 summary: "Gürcistan'daki şahıs şirketi (bireysel girişimci, IE) statünüze artık ihtiyacınız yoksa, bunu Ulusal Kamu Sicili Ajansı aracılığıyla resmî olarak sona erdirmeli ve Gelir İdaresi'ndeki vergi yükümlülüklerinizi kapatmalısınız. Bir şahıs şirketi iptal edilene kadar aktif kalır; dolayısıyla yalnızca faaliyeti durdurmak yeterli değildir. Kapatma işlemi şahsen veya noter onaylı ve apostilli bir vekâletname aracılığıyla uzaktan tamamlanabilir; Kamu Sicili devlet harcı 26 GEL (bir iş günü) veya 75 GEL'dir (aynı gün)."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 6
 sources:
   - name: "Ulusal Kamu Sicili Ajansı — işletme kaydına ilişkin resmî harç tarifesi"

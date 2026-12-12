@@ -5,7 +5,7 @@ parent: guide-to-residence-permits
 lang: "fr"
 summary: "Le permis de séjour de courte durée de la Géorgie permet aux propriétaires d’un bien immobilier géorgien de vivre dans le pays sur la base de leur propriété. Pour en bénéficier, l’étranger doit posséder en Géorgie un bien immobilier non agricole dont la valeur marchande dépasse l’équivalent de 150 000 USD en lari (GEL), confirmée par un évaluateur certifié. Le permis est délivré pour un an à la fois et renouvelable tant que la propriété qualifiante est conservée ; il peut être étendu au conjoint et aux enfants mineurs du titulaire. La valeur est déterminée par une évaluation de marché agréée, et non par le prix d’achat, et plusieurs biens peuvent être cumulés pour atteindre le seuil. Ce guide présente les conditions d’éligibilité, les documents requis, les frais et la différence avec le permis de séjour d’investissement, vérifiés au regard des textes de loi."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 12
 sources:
   - name: "Loi de Géorgie sur le statut juridique des étrangers et des apatrides — Journal législatif (matsne)"

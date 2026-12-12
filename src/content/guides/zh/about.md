@@ -4,7 +4,7 @@ category: about
 lang: zh
 summary: "Relocation.ge 是一个独立、非商业、开源的项目，帮助人们满怀信心地移居格鲁吉亚——提供关于在该国生活、工作、投资和经商的准确、透明且持续更新的信息。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 0
 sources:
   - name: "Matsne——格鲁吉亚立法公报"

@@ -5,7 +5,7 @@ parent: guide-to-residence-permits
 lang: "de"
 summary: "Die besondere Aufenthaltserlaubnis ist eine Ermessens- und Schutzkategorie, die ausländischen Staatsangehörigen unter bestimmten Umständen erteilt wird. Sie umfasst vier Fallgruppen: einen Aufenthalt, der schriftlich von einem Mitglied der Regierung Georgiens initiiert wird; Opfer und Geschädigte von Menschenhandel; Personen, die zuvor ein Recht auf vorübergehenden Aufenthalt nach dem Gesetz über die Rechtsstellung von Ausländern und Staatenlosen besaßen; sowie ausländische Staatsangehörige mit dem Status eines im Ausland lebenden Landsmanns."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 17
 sources:
   - name: "Gesetz Georgiens über die Rechtsstellung von Ausländern und Staatenlosen – Gesetzesanzeiger (Matsne)"

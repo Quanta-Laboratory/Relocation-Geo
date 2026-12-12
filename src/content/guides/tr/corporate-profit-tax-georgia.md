@@ -4,7 +4,7 @@ category: "tax"
 lang: "tr"
 summary: "Gürcistan, 1 Ocak 2017'den bu yana şirketlerin çoğunu dağıtıma dayalı bir 'Estonya' tipi kâr vergisiyle vergilendirmektedir: elde tutulan veya yeniden yatırılan kâr vergilendirilmez ve vergi yalnızca kâr dağıtıldığında veya dağıtılmış sayıldığında doğar. Standart oran %15'tir ve dört vergiyi doğuran olayın brütleştirilmiş değerine uygulanır: temettü dağıtımları, ekonomik faaliyetle ilgili olmayan giderler, bedelsiz teslimler ve yasal sınırı aşan temsil giderleri. Ticari bankalar, kredi birlikleri, mikrofinans kuruluşları ve kredi sağlayıcılar için daha yüksek olan %20 oranı uygulanır. Şirketler aylık kâr vergisi beyannamesini, yalnızca vergiyi doğuran bir olayın gerçekleştiği aylarda ve genellikle izleyen ayın 15'ine kadar verir. Bu rehber, Vergi Kanunu ve Gelir İdaresi ile karşılaştırılarak kontrol edilmiş biçimde mekanizmayı, oranı, vergi matrahını ve beyanı açıklar."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 6
 sources:
   - name: "Gürcistan Vergi Kanunu — resmî İngilizce çeviri (PDF, Mevzuat Bülteni)"

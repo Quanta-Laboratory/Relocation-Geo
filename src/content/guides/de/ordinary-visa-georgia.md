@@ -7,7 +7,7 @@ summary: "Das gewöhnliche Visum (Kategorie C) ist das alltägliche georgische K
 seoTitle: "Georgien C1–C5 Visum 2026: Tourismus, Geschäft & Remote-Arbeit"
 seoDescription: "C1 Tourismus, C2 Familienbesuch, C3 Geschäft, C4 medizinisch/humanitär, C5 Remote-Arbeit (bis 5 Jahre gültig, 1 Jahr Aufenthalt). Wer es braucht, wie man es beantragt."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 4
 sources:
   - name: "Gesetz Georgiens über die Rechtsstellung von Ausländern und Staatenlosen, Artikel 7 (Gesetzesanzeiger)"

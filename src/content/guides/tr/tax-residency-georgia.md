@@ -6,7 +6,7 @@ summary: "Gürcistan, bireysel vergi mukimliğini esas olarak fiziksel bulunuşa
 seoTitle: "Gürcistan Vergi Mukimliği 2026: 183 Gün Kuralı, HNWI ve Belge"
 seoDescription: "Gürcistan'da vergi mukimliği: herhangi bir 12 ayda 183 gün — veya HNWI yoluyla hiç (3 milyon GEL varlık ya da 200 bin GEL gelir). Belge nasıl alınır."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources:
   - name: "Gürcistan Vergi Kanunu, 34. madde (mukimlik) — Mevzuat Bülteni (Matsne), konsolide Gürcüce metin"

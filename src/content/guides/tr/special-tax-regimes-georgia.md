@@ -4,7 +4,7 @@ category: tax
 lang: "tr"
 summary: "Gürcistan, bireylere ve küçük girişimcilere standart sistem yerine üç basitleştirilmiş vergi rejimi sunar. Mikro İşletme Statüsü, uygun faaliyeti yıllık 30.000 GEL ciroya kadar %0 oranında vergilendirir. Küçük İşletme Statüsü ciroyu %1 oranında vergilendirir (500.000 GEL'in üzerinde %3'e yükselir). Sabit Vergi Mükellefi Statüsü, fırıncılık, kuaförlük ve oto tamiri gibi kısa bir listede yer alan belirli faaliyetler için gelire dayalı vergi yerine belirlenmiş aylık bir tutar uygular. Her rejim başvuru üzerine Gelir İdaresi (RS) tarafından tanınır, kendi koşullarına ve kapsam dışı faaliyetlerine sahiptir ve KDV yükümlülüklerini ortadan kaldırmaz. Bu genel bakış, üç rejimi haritalandırır ve her biri için ayrıntılı rehbere bağlantı verir."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 5
 sources:
   - name: "Gürcistan Vergi Kanunu (Mevzuat Bülteni)"

@@ -5,7 +5,7 @@ parent: housing-in-georgia
 lang: "ja"
 summary: "外国人は、アパート、商業スペース、ホテル、農地以外の土地など、ジョージアのほぼすべての不動産を国民と同じ条件で購入・所有でき、在留資格は必要ありません。所有権は、買主の権利が公共登記所に登記された時点で初めて移転します。主な例外は農地です。"
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "ジョージア民法典（法令官報）"
     url: https://matsne.gov.ge/en/document/view/31702

@@ -5,7 +5,7 @@ parent: everyday-essentials-georgia
 lang: "fr"
 summary: "La Géorgie ne connaît qu’une seule assurance automobile obligatoire : la responsabilité civile (MTPL) pour les véhicules immatriculés à l’étranger, exigée depuis le 1er mars 2018 pour toute la durée du séjour. Une police pour une voiture coûte 30 GEL pour 15 jours, 50 GEL pour 30 jours, 90 GEL pour 90 jours et 295 GEL pour un an ; la couverture atteint 30 000 GEL par personne blessée (300 000 GEL par accident) et 25 000 GEL par victime pour les dommages matériels (50 000 GEL par accident). Conduire une voiture étrangère sans cette assurance est passible d’une amende de 100 à 200 GEL. Les voitures immatriculées en Géorgie n’ont pas encore besoin d’assurance : un projet de loi rendant la MTPL obligatoire pour tous les propriétaires de véhicules figure au plan législatif du gouvernement depuis 2025, mais n’avait pas été adopté en novembre 2026. La responsabilité civile et l’assurance CASCO pour les voitures à plaques géorgiennes sont facultatives et vendues par des assureurs privés."
 reviewed: 2026-11-25
-checked: 2026-12-11
+checked: 2026-12-12
 notice: "La MTPL obligatoire pour toutes les voitures immatriculées en Géorgie est prévue, mais n’a pas encore force de loi. Le gouvernement a inscrit le projet de loi à son plan législatif de l’automne 2026 ; tant que le Parlement ne l’a pas adopté, l’assurance des voitures immatriculées localement reste facultative."
 sources:
   - name: "Loi de Géorgie sur l’assurance obligatoire de la responsabilité civile du propriétaire d’un véhicule automobile immatriculé dans un pays étranger (matsne)"

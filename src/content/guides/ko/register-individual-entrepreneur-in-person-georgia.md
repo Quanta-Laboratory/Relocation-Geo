@@ -8,7 +8,7 @@ summary: "조지아에 실제로 체류 중인 외국인은 법무의 집(Public
 seoTitle: "조지아 개인사업자(IE) 방문 등록 2026"
 seoDescription: "법무의 집에서 개인사업자 등록하기: 필요 서류, 다음 영업일 GEL 26 또는 당일 GEL 75 수수료, 국세청 등록과 1% 지위까지 안내합니다."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "국가공공등기청 — 사업자 등록 공식 수수료표"
     url: "https://www.napr.gov.ge/en/page/fees-and-terms/business-registration-fee"

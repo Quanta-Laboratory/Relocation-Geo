@@ -4,7 +4,7 @@ category: immigration
 lang: "tr"
 summary: "Birçok ülkenin vatandaşı Gürcistan'a bir yıla kadar vizesiz girebilir. Vizeye ihtiyacı olanlar kısa süreli kategoriler (diplomatik A, özel B, olağan C, transit) veya uzun süreli göçmen vizeleri (D1–D6; D6, 1 Eylül 2026'dan itibaren yürürlükte) arasından seçim yapar."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources:
   - name: "Gürcistan Yabancıların ve Vatansızların Hukuki Statüsü Hakkında Kanun (Mevzuat Bülteni)"

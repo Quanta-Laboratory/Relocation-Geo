@@ -5,7 +5,7 @@ parent: about
 lang: "fr"
 summary: "Pourquoi Relocation.ge existe : un court manifeste pour lever l’incertitude qui entoure l’expatriation. Nous croyons qu’une information fiable crée des opportunités, que la transparence inspire la confiance et que le savoir rend libre — et que les frontières ne devraient jamais faire obstacle au potentiel humain faute d’information."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 1
 sources: []
 ---

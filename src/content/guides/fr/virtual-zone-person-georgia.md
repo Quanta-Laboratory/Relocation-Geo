@@ -5,7 +5,7 @@ parent: business-statuses-georgia
 lang: "fr"
 summary: "Le statut de personne de la zone virtuelle (Virtual Zone Person) est un régime fiscal destiné aux sociétés informatiques géorgiennes. Le bénéfice tiré de la fourniture, à des clients situés hors de Géorgie, de technologies de l’information créées par la société est exonéré de l’impôt sur les bénéfices, cette fourniture est exonérée de TVA, et les exportations de ces technologies ne sont soumises à aucun droit d’exportation. Le statut est accordé dans un délai de 10 jours ouvrables par un organe désigné par le gouvernement (le Service financier et analytique du ministère des Finances) en vertu de la loi sur les zones de technologies de l’information et du Code des impôts. L’exonération ne couvre que l’IT fournie hors de Géorgie — les ventes sur le marché intérieur et les salaires des employés sont imposés normalement."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 sources:
   - name: "Loi de Géorgie sur les zones de technologies de l’information (n° 4064-RS, 15 décembre 2010)"
     url: https://matsne.gov.ge/en/document/view/1152405

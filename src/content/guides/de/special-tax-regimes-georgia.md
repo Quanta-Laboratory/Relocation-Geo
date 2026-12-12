@@ -4,7 +4,7 @@ category: tax
 lang: "de"
 summary: "Georgien bietet Privatpersonen und Kleinunternehmern anstelle des Regelsystems drei vereinfachte Steuerregelungen. Der Mikrounternehmerstatus (Micro Business) besteuert begünstigte Tätigkeiten bis zu einem Jahresumsatz von 30.000 GEL mit 0 %. Der Kleinunternehmerstatus (Small Business) sieht 1 % Steuer auf den Umsatz vor (3 % oberhalb von 500.000 GEL). Der Status des Festbetragssteuerpflichtigen (Fixed Taxpayer) ersetzt die einkommensabhängige Steuer durch einen festen Monatsbetrag für eine kurze Liste bestimmter Tätigkeiten wie Bäckereien, Friseurdienstleistungen und Kfz-Reparatur. Jede Regelung wird von der Finanzverwaltung (Revenue Service) auf Antrag gewährt, hat eigene Voraussetzungen und ausgeschlossene Tätigkeiten und lässt die Mehrwertsteuerpflichten unberührt. Diese Übersicht stellt die drei Regelungen dar und verweist auf den ausführlichen Leitfaden zu jeder von ihnen."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 5
 sources:
   - name: "Steuergesetzbuch Georgiens (Gesetzesanzeiger)"

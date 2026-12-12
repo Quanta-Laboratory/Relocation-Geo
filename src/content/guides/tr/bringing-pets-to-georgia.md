@@ -5,7 +5,7 @@ parent: everyday-essentials-georgia
 lang: "tr"
 summary: "Kedi, köpek ve gelinciklerinizi Gürcistan'a ticari olmayan bir hareket olarak getirebilirsiniz; bunun için her hayvanın ISO mikroçipiyle tanımlanmış olması, geçerli bir kuduz aşısına ve kuduz antikor titrasyon testine sahip olması, parazitlere karşı tedavi edilmiş olması ve eksiksiz doldurulmuş bir veteriner Sağlık Sertifikasıyla seyahat etmesi gerekir (AB evcil hayvan pasaportu veya eşdeğeri kabul edilir). Bir sahibe en fazla beş hayvan eşlik edebilir. Kurallar 551 sayılı Hükümet Kararı (2018) ile belirlenmiştir ve sınırda, Ulusal Gıda Ajansı'nın veteriner denetimi altında Gelir İdaresi tarafından uygulanır."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 6
 sources:
   - name: "Gürcistan Ulusal Gıda Ajansı (yetkili veteriner makamı)"

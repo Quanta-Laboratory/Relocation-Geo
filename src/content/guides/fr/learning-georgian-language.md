@@ -5,7 +5,7 @@ parent: everyday-essentials-georgia
 lang: "fr"
 summary: "Une introduction à la langue géorgienne pour les personnes qui s’installent en Géorgie. Le géorgien (kartuli) est la langue officielle de l’État ; il s’écrit avec son propre alphabet, le mkhedrouli, de 33 lettres, sans majuscules et avec une correspondance étroite entre lettres et sons. À Tbilissi et à Batoumi, l’essentiel de la vie quotidienne est possible en anglais et en russe, mais le géorgien compte pour une intégration plus profonde et constitue une exigence formelle pour la naturalisation : les candidats doivent réussir un test organisé par l’État sur la langue géorgienne (ainsi que sur l’histoire et les bases du droit)."
 reviewed: 2026-08-31
-checked: 2026-12-11
+checked: 2026-12-12
 order: 9
 sources:
   - name: "Ministère de l’Éducation, des Sciences et de la Jeunesse de Géorgie"
