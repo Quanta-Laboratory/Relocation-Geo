@@ -83,4 +83,4 @@ tags:
 - **[学生ビザと在留許可（D3）](/en/student-visa-and-residence-georgia)** — D3ビザと、それを就学目的の在留許可に切り替える方法。
 - **[学業と就労の両立](/en/working-while-studying-georgia)** — 2026年の労働移住制度改革後に、就学目的の在留許可で認められること・認められないこと。
 
-特に医学を検討していますか？専用の**[ジョージアで医学を学ぶ（MD/MBBS）](/ja/studying-medicine-in-georgia)**ガイドをご覧ください。
+特に医学を検討していますか？専用の<strong>[ジョージアで医学を学ぶ（MD/MBBS）](/ja/studying-medicine-in-georgia)</strong>ガイドをご覧ください。

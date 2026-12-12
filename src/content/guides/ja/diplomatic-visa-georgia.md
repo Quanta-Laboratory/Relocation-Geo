@@ -22,9 +22,9 @@ faq:
 tags:
   - visa
 ---
-**外交ビザ（カテゴリーA）**は、外交目的および公務による渡航専用の**ジョージアの短期ビザ**です。**外国人及び無国籍者の法的地位に関するジョージア法第7条**で定められたビザカテゴリーの1つです。
+<strong>外交ビザ（カテゴリーA）</strong>は、外交目的および公務による渡航専用の**ジョージアの短期ビザ**です。**外国人及び無国籍者の法的地位に関するジョージア法第7条**で定められたビザカテゴリーの1つです。
 
-観光、ビジネス、リモートワーク、移住を目的としてジョージアに渡航する場合、このビザカテゴリーは適切では**ありません**。代わりに、**[ビザなし入国](/en/visa-free-entry-georgia)**、**[一般（C）ビザ](/en/ordinary-visa-georgia)**、または**[移民（D）ビザ](/en/immigration-visa-georgia)**をご覧ください。
+観光、ビジネス、リモートワーク、移住を目的としてジョージアに渡航する場合、このビザカテゴリーは適切では**ありません**。代わりに、**[ビザなし入国](/en/visa-free-entry-georgia)**、**[一般（C）ビザ](/en/ordinary-visa-georgia)**、または<strong>[移民（D）ビザ](/en/immigration-visa-georgia)</strong>をご覧ください。
 
 ## 5つのサブカテゴリー
 
@@ -59,6 +59,6 @@ tags:
 
 ジョージアを訪れる人のほとんどは、外交ビザではなく、代わりに次のいずれかを利用しています。
 
-- 国籍が対象であれば**[ビザなし入国](/en/visa-free-entry-georgia)**
-- 観光、私的訪問、ほとんどの短期出張には**[一般（C）ビザ](/en/ordinary-visa-georgia)**
-- 就労、留学、家族の呼び寄せ、投資などの長期的な目的には**[移民（D）ビザ](/en/immigration-visa-georgia)**
+- 国籍が対象であれば<strong>[ビザなし入国](/en/visa-free-entry-georgia)</strong>
+- 観光、私的訪問、ほとんどの短期出張には<strong>[一般（C）ビザ](/en/ordinary-visa-georgia)</strong>
+- 就労、留学、家族の呼び寄せ、投資などの長期的な目的には<strong>[移民（D）ビザ](/en/immigration-visa-georgia)</strong>
