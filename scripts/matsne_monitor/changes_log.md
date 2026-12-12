@@ -23546,3 +23546,135 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7066270
 - **Relevance:** 0 | pages: — | topic: Internal procurement rules for state power utility | claude
 
+
+## 2026-12-12 08:01 UTC — doc 7062934
+
+- **Published:** Tue, 08 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Organic Law of Georgia "Local Self-Government Code"
+- **Title (KA):** საქართველოს ორგანულ კანონში „ადგილობრივი თვითმმართველობის კოდექსი“ ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Organic Law of Georgia "Local Self-Governance Code"
+- **Topic (KA):** საქართველოს ორგანულ კანონში „ადგილობრივი თვითმმართველობის კოდექსი“ ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7062934
+- **Relevance:** 0 | pages: — | topic: Local self-governance code amendments | claude
+
+
+## 2026-12-12 08:01 UTC — doc 7062941
+
+- **Published:** Tue, 08 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Law of Georgia "On Medical Activity"
+- **Title (KA):** „საექიმო საქმიანობის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Law of Georgia "On Medical Activities"
+- **Topic (KA):** „საექიმო საქმიანობის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7062941
+- **Relevance:** 1 | pages: — | topic: Medical practice licensing and regulation | claude
+
+
+## 2026-12-12 08:01 UTC — doc 7063079
+
+- **Published:** Tue, 08 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Organic Law of Georgia "The Election Code of Georgia"
+- **Title (KA):** საქართველოს ორგანულ კანონში „საქართველოს საარჩევნო კოდექსი“ ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Organic Law of Georgia "The Election Code of Georgia"
+- **Topic (KA):** საქართველოს ორგანულ კანონში „საქართველოს საარჩევნო კოდექსი“ ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7063079
+- **Relevance:** 0 | pages: — | topic: Electoral law amendments | claude
+
+
+## 2026-12-12 08:01 UTC — doc 7063718
+
+- **Published:** Tue, 08 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Organic Law of Georgia "On the Citizenship of Georgia"
+- **Title (KA):** „საქართველოს მოქალაქეობის შესახებ“ საქართველოს ორგანულ კანონში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Organic Law of Georgia "On the Citizenship of Georgia"
+- **Topic (KA):** „საქართველოს მოქალაქეობის შესახებ“ საქართველოს ორგანულ კანონში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7063718
+- **Relevance:** 2 | pages: georgian-citizenship-and-naturalisation | topic: Citizenship law amendments | claude
+
+
+## 2026-12-12 08:01 UTC — doc 7064354
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Law of Georgia "On Architectural Activity"
+- **Title (KA):** „არქიტექტურული საქმიანობის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Law of Georgia "On Architectural Activity"
+- **Topic (KA):** „არქიტექტურული საქმიანობის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7064354
+- **Relevance:** 0 | pages: — | topic: Architectural activity licensing and professional standards | claude
+
+
+## 2026-12-12 08:01 UTC — doc 7064363
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Code of Georgia on Spatial Planning, Architectural and Construction Activities
+- **Title (KA):** საქართველოს სივრცის დაგეგმარების, არქიტექტურული და სამშენებლო საქმიანობის კოდექსში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Code of Georgia on Spatial Planning, Architectural and Construction Activities
+- **Topic (KA):** საქართველოს სივრცის დაგეგმარების, არქიტექტურული და სამშენებლო საქმიანობის კოდექსში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7064363
+- **Relevance:** 0 | pages: — | topic: Building codes and spatial planning amendments | claude
+
+
+## 2026-12-12 08:01 UTC — doc 7065351
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Law of Georgia "On Advertising"
+- **Title (KA):** „რეკლამის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Law of Georgia on Advertising
+- **Topic (KA):** „რეკლამის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065351
+- **Relevance:** 0 | pages: — | topic: Amendments to the Law on Advertising | claude
+
+
+## 2026-12-12 08:02 UTC — doc 7065373
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Law of Georgia "On Enforcement Proceedings"
+- **Title (KA):** „სააღსრულებო წარმოებათა შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Law of Georgia "On Enforcement Proceedings"
+- **Topic (KA):** „სააღსრულებო წარმოებათა შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065373
+- **Relevance:** 0 | pages: — | topic: Enforcement proceedings amendments | claude
+
+
+## 2026-12-12 08:02 UTC — doc 7065387
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Code of Administrative Offenses of Georgia
+- **Title (KA):** საქართველოს ადმინისტრაციულ სამართალდარღვევათა კოდექსში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Code of Administrative Offenses of Georgia
+- **Topic (KA):** საქართველოს ადმინისტრაციულ სამართალდარღვევათა კოდექსში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065387
+- **Relevance:** 1 | pages: — | topic: Administrative offences code amendments | claude
+
+
+## 2026-12-12 08:02 UTC — doc 7065475
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Criminal Code of Georgia
+- **Title (KA):** საქართველოს სისხლის სამართლის კოდექსში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Criminal Code of Georgia
+- **Topic (KA):** საქართველოს სისხლის სამართლის კოდექსში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065475
+- **Relevance:** 0 | pages: — | topic: Criminal Code amendments | claude
+
+
+## 2026-12-12 08:02 UTC — doc 7065497
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Code of Administrative Offenses of Georgia
+- **Title (KA):** საქართველოს ადმინისტრაციულ სამართალდარღვევათა კოდექსში ცვლილების შეტანის შესახებ
+- **Topic (EN):** Regarding Amendments to the Code of Administrative Offenses of Georgia
+- **Topic (KA):** საქართველოს ადმინისტრაციულ სამართალდარღვევათა კოდექსში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065497
+- **Relevance:** 1 | pages: — | topic: Administrative offences code amendments | claude
+
+
+## 2026-12-12 08:02 UTC — doc 7066918
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to the Law of Georgia "On Domestic Animals"
+- **Title (KA):** „შინაურ ბინადარ ცხოველთა შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Law of Georgia "On Domestic Animals"
+- **Topic (KA):** „შინაურ ბინადარ ცხოველთა შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7066918
+- **Relevance:** 1 | pages: — | topic: Domestic animal regulations and welfare | claude
+
