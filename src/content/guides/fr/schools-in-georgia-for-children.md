@@ -6,7 +6,7 @@ summary: "Un aperçu pratique de la scolarité de la maternelle à la terminale 
 seoTitle: "Écoles en Géorgie : publiques, privées et internationales"
 seoDescription: "L’année scolaire va du 15 sept. au 15 juin. Écoles publiques pour enfants étrangers, programmes (géorgien, britannique, IB, US) et transfert depuis l’étranger."
 reviewed: 2026-08-31
-checked: 2026-12-13
+checked: 2026-12-14
 order: 3
 sources:
   - name: "NCEQE — Système éducatif (structure de l’enseignement général)"

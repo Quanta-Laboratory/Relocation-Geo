@@ -5,7 +5,7 @@ parent: business-statuses-georgia
 lang: "de"
 summary: "Das georgische Recht garantiert ausländischen Investoren mindestens dieselben Rechte wie inländischen Investoren, den freien Transfer von Gewinnen ins Ausland und Schutz vor Enteignung, außer durch Gerichtsentscheidung mit Entschädigung zum Marktwert."
 reviewed: 2026-08-31
-checked: 2026-12-13
+checked: 2026-12-14
 sources:
   - name: "Gesetz Georgiens über die Förderung und Garantien der Investitionstätigkeit (Gesetzesanzeiger)"
     url: "https://matsne.gov.ge/en/document/view/33304?publication=15"
