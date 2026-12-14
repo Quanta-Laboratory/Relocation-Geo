@@ -23678,3 +23678,36 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7066918
 - **Relevance:** 1 | pages: — | topic: Domestic animal regulations and welfare | claude
 
+
+## 2026-12-14 08:01 UTC — doc 7065445
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On amendments to the resolution No. 12 of December 3, 2025 of the Khareli Municipality Council "On the approval of the 2026 budget of Khareli Municipality"
+- **Title (KA):** ქარელის მუნიციპალიტეტის საკრებულოს 2025 წლის 03 დეკემბრის №12 დადგენილებაში „ქარელის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding the introduction of amendments to Resolution No. 12 of December 3, 2025 of the Sakrebulo (Representative Body) of Kvareli Municipality "On the approval of the 2026 budget of Kvareli Municipality"
+- **Topic (KA):** ქარელის მუნიციპალიტეტის საკრებულოს 2025 წლის 03 დეკემბრის №12 დადგენილებაში „ქარელის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065445
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Kvareli | claude
+
+
+## 2026-12-14 08:01 UTC — doc 7066229
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of Special Procurement Procedures for Goods and Services by LLC Gardabani Thermal Power Plant 2
+- **Title (KA):** შპს გარდაბნის თბოსადგური 2-ის მიერ საქონლისა და მომსახურების შესყიდვების სპეციალური წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Special Procedure for the Procurement of Goods and Services by LLC Gardabani Thermal Power Station 2
+- **Topic (KA):** შპს გარდაბნის თბოსადგური 2-ის მიერ საქონლისა და მომსახურების შესყიდვების სპეციალური წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7066229
+- **Relevance:** 0 | pages: — | topic: Procurement procedure for thermal power plant | claude
+
+
+## 2026-12-14 08:01 UTC — doc 7066898
+
+- **Published:** Fri, 11 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Announcement by LLC "Index" Regarding the Appointment of an Auction (Owner: Bichiko Siradze M2192)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ბიჭიკო სირაძე M2192)
+- **Topic (EN):** Public Announcement by LLC "Index" Regarding the Appointment of an Auction (Owner: Bichiko Siradze M2192)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ბიჭიკო სირაძე M2192)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7066898
+- **Relevance:** 0 | pages: — | topic: Private property auction announcement | claude
+
