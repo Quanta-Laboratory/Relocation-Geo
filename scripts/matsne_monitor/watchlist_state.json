@@ -1,11 +1,17 @@
 {
   "nbg-high-risk-jurisdictions": {
-    "last_sweep": "2026-12-14T08:01:37.139718+00:00",
+    "last_sweep": "2026-12-14T16:03:45.301475+00:00",
     "last_sweep_ok": true,
     "known_ids": [
       "4862800",
       "5030955",
       "6755467"
     ]
+  },
+  "aml-cft-law": {
+    "known_ids": [
+      "7066539"
+    ],
+    "last_alert": "2026-12-14T16:02:04.844319+00:00"
   }
 }

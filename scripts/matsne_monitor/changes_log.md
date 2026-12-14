@@ -23711,3 +23711,267 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7066898
 - **Relevance:** 0 | pages: — | topic: Private property auction announcement | claude
 
+
+## 2026-12-14 16:01 UTC — doc 7060383
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Law of Georgia "On Fees for the Use of Natural Resources"
+- **Title (KA):** „ბუნებრივი რესურსებით სარგებლობისათვის მოსაკრებლების შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding Amendments to the Law of Georgia "On Fees for the Use of Natural Resources"
+- **Topic (KA):** „ბუნებრივი რესურსებით სარგებლობისათვის მოსაკრებლების შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7060383
+- **Relevance:** 0 | pages: — | topic: Natural resource use fees | claude
+
+
+## 2026-12-14 16:01 UTC — doc 7060390
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Law of Georgia "On Water Users' Organizations"
+- **Title (KA):** „წყალმომხმარებელთა ორგანიზაციების შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Law of Georgia "On Organizations of Water Users"
+- **Topic (KA):** „წყალმომხმარებელთა ორგანიზაციების შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7060390
+- **Relevance:** 0 | pages: — | topic: Water users' organizations governance | claude
+
+
+## 2026-12-14 16:01 UTC — doc 7062856
+
+- **Published:** Tue, 08 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Law of Georgia "On the Activities of Commercial Banks"
+- **Title (KA):** „კომერციული ბანკების საქმიანობის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Law of Georgia on the Activities of Commercial Banks
+- **Topic (KA):** „კომერციული ბანკების საქმიანობის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7062856
+- **Relevance:** 2 | pages: banking-in-georgia,nbg-high-risk-jurisdictions-georgia | topic: Commercial bank regulations and operations | claude
+
+
+## 2026-12-14 16:01 UTC — doc 7064844
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order №996 of the Minister of Finance of Georgia of December 31, 2010 "On the Administration of Taxes"
+- **Title (KA):** „გადასახადების ადმინისტრირების შესახებ“ საქართველოს ფინანსთა მინისტრის 2010 წლის 31 დეკემბრის №996 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order No. 996 of the Minister of Finance of Georgia of December 31, 2010 "On the Administration of Taxes"
+- **Topic (KA):** „გადასახადების ადმინისტრირების შესახებ“ საქართველოს ფინანსთა მინისტრის 2010 წლის 31 დეკემბრის №996 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7064844
+- **Relevance:** 1 | pages: — | topic: Tax administration procedural amendments | claude
+
+
+## 2026-12-14 16:01 UTC — doc 7065439
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to the Law of Georgia "On Remuneration of Labor in Public Institutions"
+- **Title (KA):** „საჯარო დაწესებულებაში შრომის ანაზღაურების შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Law of Georgia "On Remuneration of Labor in Public Institutions"
+- **Topic (KA):** „საჯარო დაწესებულებაში შრომის ანაზღაურების შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065439
+- **Relevance:** 1 | pages: — | topic: Public-sector wage rules amendment | claude
+
+
+## 2026-12-14 16:01 UTC — doc 7066241
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of Special Rules for the Procurement of Supplies, Parts, and Technical Equipment and Apparatus Necessary for the Provision of Various Prosthetic-Orthopedic Services by LLC National Center for Rehabilitation-Adaptation
+- **Title (KA):** შპს რეაბილიტაცია-ადაპტაციის ეროვნული ცენტრის მიერ სხვადასხვა საპროთეზო-ორთოპედიული მომსახურების გაწევისათვის საჭირო მარაგ-ნაწილებისა და ტექნიკა-დანადგარების შესყიდვის სპეციალური წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of Special Rules for the Purchase of Spare Parts, Materials, and Technical Equipment Necessary for the Provision of Various Prosthetic-Orthopedic Services by LLC National Center for Rehabilitation and Adaptation
+- **Topic (KA):** შპს რეაბილიტაცია-ადაპტაციის ეროვნული ცენტრის მიერ სხვადასხვა საპროთეზო-ორთოპედიული მომსახურების გაწევისათვის საჭირო მარაგ-ნაწილებისა და ტექნიკა-დანადგარების შესყიდვის სპეციალური წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7066241
+- **Relevance:** 0 | pages: — | topic: Procurement rules for prosthetic-orthopedic services provider | claude
+
+
+## 2026-12-14 16:01 UTC — doc 7066453
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Law of Georgia "On the Organization of Lotteries, Gambling and Games of Chance"
+- **Title (KA):** „ლატარიების, აზარტული და მომგებიანი თამაშობების მოწყობის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Law of Georgia "On the Organization of Lotteries, Gambling and Games of Chance"
+- **Topic (KA):** „ლატარიების, აზარტული და მომგებიანი თამაშობების მოწყობის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7066453
+- **Relevance:** 0 | pages: — | topic: Lottery and gambling regulation amendments | claude
+
+
+## 2026-12-14 16:02 UTC — doc 7066539
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amending the Law of Georgia "On Combating Money Laundering and Financing of Terrorism"
+- **Title (KA):** „ფულის გათეთრებისა და ტერორიზმის დაფინანსების აღკვეთის ხელშეწყობის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding Amendments to the Law of Georgia "On Combating Money Laundering and Financing of Terrorism"
+- **Topic (KA):** „ფულის გათეთრებისა და ტერორიზმის დაფინანსების აღკვეთის ხელშეწყობის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7066539
+- **Relevance:** 2 | pages: banking-in-georgia,vasp-georgia,nbg-high-risk-jurisdictions-georgia | topic: AML/CFT law amendments affecting banking and VASP compliance | claude
+
+
+## 2026-12-14 16:02 UTC — doc 7066729
+
+- **Published:** Fri, 11 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution №11 of November 29, 2019 of the Kobuleti Municipality Council "On Approval of Urban Planning Documentation - General Plan and Development Plan of the City of Kobuleti"
+- **Title (KA):** „ქალაქ ქობულეთის ქალაქთმშენებლობითი დოკუმენტაციის-გენერალური გეგმისა და განაშენიანების გეგმის დამტკიცების შესახებ“ ქობულეთის მუნიციპალიტეტის საკრებულოს 2019 წლის 29 ნოემბრის N11 დადგენილებაში ცვლილებების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 11 of November 29, 2019 of the Kobuleti Municipality Council Regarding the Approval of Urban Planning Documentation - General Plan and Development Plan of the City of Kobuleti
+- **Topic (KA):** „ქალაქ ქობულეთის ქალაქთმშენებლობითი დოკუმენტაციის-გენერალური გეგმისა და განაშენიანების გეგმის დამტკიცების შესახებ“ ქობულეთის მუნიციპალიტეტის საკრებულოს 2019 წლის 29 ნოემბრის N11 დადგენილებაში ცვლილებების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7066729
+- **Relevance:** 0 | pages: — | topic: Municipal urban planning amendment for Kobuleti | claude
+
+
+## 2026-12-14 16:02 UTC — doc 7066842
+
+- **Published:** Fri, 11 Dec 2026 04:00:00 +04
+- **Title (EN):** Limited Liability Company "Indeksi" Public Announcement Regarding the Designation of an Auction (Owner: Limited Liability Company "O Achar 61" G 1706)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: შპს „ო აჩარ 61“ G 1706)
+- **Topic (EN):** Limited Liability Company "Index" Public Announcement Regarding the Designation of an Auction (Owner: Limited Liability Company "O Achar 61" G 1706)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: შპს „ო აჩარ 61“ G 1706)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7066842
+- **Relevance:** 0 | pages: — | topic: Municipal property auction announcement | claude
+
+
+## 2026-12-14 16:02 UTC — doc 7066856
+
+- **Published:** Fri, 11 Dec 2026 04:00:00 +04
+- **Title (EN):** LLC "Index" Public Notice Regarding the Appointment of an Auction (Owner: Dimitri Lagurashvili G 1707)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: დიმიტრი ლაგურაშვილი G 1707)
+- **Topic (EN):** LLC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Dmitri Lagurashvili G 1707)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: დიმიტრი ლაგურაშვილი G 1707)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7066856
+- **Relevance:** 0 | pages: — | topic: Private property auction notice | claude
+
+
+## 2026-12-14 16:02 UTC — doc 7066879
+
+- **Published:** Fri, 11 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Notice by LLC "Indeksi" Regarding the Appointment of an Auction (Owner: Tariel Tedoradze M2191)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ტარიელ თედორაძე M2191)
+- **Topic (EN):** LLC "Index" Public Announcement Regarding Auction Assignment (Owner: Tariel Tedoradze M2191)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ტარიელ თედორაძე M2191)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7066879
+- **Relevance:** 0 | pages: — | topic: Property auction notice for specific property | claude
+
+
+## 2026-12-14 16:02 UTC — doc 7066992
+
+- **Published:** Fri, 11 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Law of the Autonomous Republic of Abkhazia "On Normative Acts"
+- **Title (KA):** „ნორმატიული აქტების შესახებ“ აფხაზეთის ავტონომიური რესპუბლიკის კანონში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Law of the Autonomous Republic of Abkhazia "On Normative Acts"
+- **Topic (KA):** „ნორმატიული აქტების შესახებ“ აფხაზეთის ავტონომიური რესპუბლიკის კანონში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7066992
+- **Relevance:** 0 | pages: — | topic: Abkhazian normative acts legislation | claude
+
+
+## 2026-12-14 16:02 UTC — doc 7067059
+
+- **Published:** Fri, 11 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Government of Georgia Resolution No. 43 of January 29, 2018 "On Approval of the Staff List of the Administration of the State Representative in the Administrative-Territorial Units of Georgia and Official Salaries of Persons Employed in the Administration"
+- **Title (KA):** „საქართველოს ადმინისტრაციულ-ტერიტორიული ერთეულების ტერიტორიაზე სახელმწიფო რწმუნებულის ადმინისტრაციის საშტატო ნუსხისა და ადმინისტრაციაში დასაქმებულ პირთა თანამდებობრივი სარგოების დამტკიცების შესახებ“ საქართველოს მთავრობის 2018 წლის 29 იანვრის №43 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to the Government of Georgia Resolution No. 43 of January 29, 2018 "On the approval of the staffing list of the administration of the state representative on the territory of administrative-territorial units of Georgia and the official duties of persons employed in the administration"
+- **Topic (KA):** „საქართველოს ადმინისტრაციულ-ტერიტორიული ერთეულების ტერიტორიაზე სახელმწიფო რწმუნებულის ადმინისტრაციის საშტატო ნუსხისა და ადმინისტრაციაში დასაქმებულ პირთა თანამდებობრივი სარგოების დამტკიცების შესახებ“ საქართველოს მთავრობის 2018 წლის 29 იანვრის №43 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7067059
+- **Relevance:** 0 | pages: — | topic: Internal staff and salary administration | claude
+
+
+## 2026-12-14 16:02 UTC — doc 7067076
+
+- **Published:** Fri, 11 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Government of Georgia Resolution No. 308 of November 29, 2013 on Approval of the Regulations of the State Commissioner
+- **Title (KA):** „სახელმწიფო რწმუნებულის დებულების დამტკიცების შესახებ“ საქართველოს მთავრობის 2013 წლის 29 ნოემბრის №308 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Government of Georgia Resolution No. 308 of November 29, 2013 on the Approval of the Regulations of the State Commissioner
+- **Topic (KA):** „სახელმწიფო რწმუნებულის დებულების დამტკიცების შესახებ“ საქართველოს მთავრობის 2013 წლის 29 ნოემბრის №308 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7067076
+- **Relevance:** 0 | pages: — | topic: Internal statute amendments for State Commissioner | claude
+
+
+## 2026-12-14 16:02 UTC — doc 7067087
+
+- **Published:** Fri, 11 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution No. 655 of the Government of Georgia dated December 31, 2025 "On Approval of State Healthcare Protection Programs for 2026"
+- **Title (KA):** „2026 წლის ჯანმრთელობის დაცვის სახელმწიფო პროგრამების დამტკიცების შესახებ“ საქართველოს მთავრობის 2025 წლის 31 დეკემბრის №655 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Introducing Changes to the Government of Georgia Decree №655 of December 31, 2025 "On the Approval of State Healthcare Protection Programs for 2026"
+- **Topic (KA):** „2026 წლის ჯანმრთელობის დაცვის სახელმწიფო პროგრამების დამტკიცების შესახებ“ საქართველოს მთავრობის 2025 წლის 31 დეკემბრის №655 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7067087
+- **Relevance:** 1 | pages: — | topic: State healthcare programme amendments for 2026 | claude
+
+
+## 2026-12-14 16:02 UTC — doc 7067098
+
+- **Published:** Fri, 11 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Introduction of Amendments to Government of Georgia Resolution No. 126 of April 24, 2010 "On Measures to Reduce the Level of Poverty in the Country and Improve Social Protection of the Population"
+- **Title (KA):** „ქვეყანაში სიღატაკის დონის შემცირებისა და მოსახლეობის სოციალური დაცვის სრულყოფის ღონისძიებათა შესახებ“ საქართველოს მთავრობის 2010 წლის 24 აპრილის №126 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Government of Georgia Resolution No. 126 of April 24, 2010 "On Measures to Reduce the Level of Poverty in the Country and Improve Social Protection of the Population"
+- **Topic (KA):** „ქვეყანაში სიღატაკის დონის შემცირებისა და მოსახლეობის სოციალური დაცვის სრულყოფის ღონისძიებათა შესახებ“ საქართველოს მთავრობის 2010 წლის 24 აპრილის №126 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7067098
+- **Relevance:** 0 | pages: — | topic: Domestic social protection and poverty reduction | claude
+
+
+## 2026-12-14 16:03 UTC — doc 7067351
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Assignment of Cultural Heritage Immovable Monument Status to an Object of Value from the Perspective of Cultural Heritage
+- **Title (KA):** კულტურული მემკვიდრეობის თვალსაზრისით ღირებული ობიექტისთვის კულტურული მემკვიდრეობის უძრავი ძეგლის სტატუსის მინიჭების შესახებ
+- **Topic (EN):** On the Conferment of the Status of an Immovable Monument of Cultural Heritage to an Object of Value from the Perspective of Cultural Heritage
+- **Topic (KA):** კულტურული მემკვიდრეობის თვალსაზრისით ღირებული ობიექტისთვის კულტურული მემკვიდრეობის უძრავი ძეგლის სტატუსის მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7067351
+- **Relevance:** 0 | pages: — | topic: Cultural heritage monument designation | claude
+
+
+## 2026-12-14 16:03 UTC — doc 7067424
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** On the basis of Article 59 of the General Administrative Code of Georgia, regarding the correction of a technical error made in Order No. 1-1/452 of December 7, 2026 of the Minister of Economy and Sustainable Development (concerning the granting of the right of expropriation to the Department of Automobile Roads of Georgia, a state subordinate institution under the jurisdiction of the Ministry of Regional Development and Infrastructure of Georgia for Essential Public Needs),
+- **Title (KA):** ეკონომიკისა და მდგრადი განვითარების მინისტრის 2026 წლის 07 დეკემბრის №1-1/452 ბრძანებაში (აუცილებელი საზოგადოებრივი საჭიროებისათვის საქართველოს რეგიონული განვითარებისა და ინფრასტრუქტურის სამინისტროს გამგებლობაში არსებული სახელმწიფო საქვეუწყებო დაწესებულების - საქართველოს საავტომობილო გზების დეპარტამენტისათვის ექსპროპრიაციის უფლების მინიჭების თაობაზე) დაშვებული ტექნიკური შეცდომის გასწორების თაობაზე საქართველოს ზოგადი ადმინისტრაციული კოდექსის 59-ე მუხლის საფუძველზე,
+- **Topic (EN):** On the basis of Article 59 of the General Administrative Code of Georgia, regarding the correction of a technical error made in Order No. 1-1/452 of December 7, 2026 of the Minister of Economy and Sustainable Development (concerning the granting of expropriation rights to the Department of Automobile Roads of Georgia, a state subordinate institution under the jurisdiction of the Ministry of Regional Development and Infrastructure of Georgia for Essential Public Needs),
+- **Topic (KA):** ეკონომიკისა და მდგრადი განვითარების მინისტრის 2026 წლის 07 დეკემბრის №1-1/452 ბრძანებაში (აუცილებელი საზოგადოებრივი საჭიროებისათვის საქართველოს რეგიონული განვითარებისა და ინფრასტრუქტურის სამინისტროს გამგებლობაში არსებული სახელმწიფო საქვეუწყებო დაწესებულების - საქართველოს საავტომობილო გზების დეპარტამენტისათვის ექსპროპრიაციის უფლების მინიჭების თაობაზე) დაშვებული ტექნიკური შეცდომის გასწორების თაობაზე საქართველოს ზოგადი ადმინისტრაციული კოდექსის 59-ე მუხლის საფუძველზე,
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7067424
+- **Relevance:** 0 | pages: — | topic: Technical correction to expropriation order | claude
+
+
+## 2026-12-14 16:03 UTC — doc 7067451
+
+- **Published:** Mon, 07 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Granting of the Right of Expropriation to the Department of Georgian Motor Roads, a State Subordinate Institution under the Administration of the Ministry of Regional Development and Infrastructure of Georgia, for Essential Public Needs and Regional Development of Georgia
+- **Title (KA):** აუცილებელი საზოგადოებრივი საჭიროებისათვის, საქართველოს რეგიონული განვითარებისა და ინფრასტრუქტურის სამინისტროს გამგებლობაში არსებული სახელმწიფო საქვეუწყებო დაწესებულების - საქართველოს საავტომობილო გზების დეპარტამენტისათვის ექსპროპრიაციის უფლების მინიჭების თაობაზე
+- **Topic (EN):** On the Granting of Expropriation Rights to the Department of Automobile Roads of Georgia, a State Subordinate Institution Under the Administration of the Ministry of Regional Development and Infrastructure of Georgia, for the Purposes of Essential Public Necessity
+- **Topic (KA):** აუცილებელი საზოგადოებრივი საჭიროებისათვის, საქართველოს რეგიონული განვითარებისა და ინფრასტრუქტურის სამინისტროს გამგებლობაში არსებული სახელმწიფო საქვეუწყებო დაწესებულების - საქართველოს საავტომობილო გზების დეპარტამენტისათვის ექსპროპრიაციის უფლების მინიჭების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7067451
+- **Relevance:** 0 | pages: — | topic: Road infrastructure expropriation authority | claude
+
+
+## 2026-12-14 16:03 UTC — doc 7067474
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the granting of expropriation rights to the State Subordinate Institution - the Department of Automobile Roads of Georgia, which is under the jurisdiction of the Ministry of Regional Development and Infrastructure of Georgia, for essential public needs and regional development of Georgia, as well as infrastructure.
+- **Title (KA):** აუცილებელი საზოგადოებრივი საჭიროებისათვის, საქართველოს რეგიონული განვითარებისა და ინფრასტრუქტურის სამინისტროს გამგებლობაში არსებული სახელმწიფო საქვეუწყებო დაწესებულების -საქართველოს საავტომობილო გზების დეპარტამენტისათვის ექსპროპრიაციის უფლების მინიჭების თაობაზე
+- **Topic (EN):** Regarding the granting of the right of expropriation to the State Subordinate Institution under the jurisdiction of the Ministry of Regional Development and Infrastructure of Georgia - the Department of Automobile Roads of Georgia, for purposes of essential public need, regional development of Georgia and infrastructure.
+- **Topic (KA):** აუცილებელი საზოგადოებრივი საჭიროებისათვის, საქართველოს რეგიონული განვითარებისა და ინფრასტრუქტურის სამინისტროს გამგებლობაში არსებული სახელმწიფო საქვეუწყებო დაწესებულების -საქართველოს საავტომობილო გზების დეპარტამენტისათვის ექსპროპრიაციის უფლების მინიჭების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7067474
+- **Relevance:** 0 | pages: — | topic: Road department expropriation rights | claude
+
+
+## 2026-12-14 16:03 UTC — doc 7067525
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Granting of Expropriation Rights to JSC "Georgian State Electrosystem" for Essential Public Needs
+- **Title (KA):** აუცილებელი საზოგადოებრივი საჭიროებისათვის სს „საქართველოს სახელმწიფო ელექტროსისტემისათვის“ ექსპროპრიაციის უფლების მინიჭების თაობაზე
+- **Topic (EN):** On the Grant of the Right of Expropriation to JSC "Georgian State Electrosystem" for Essential Public Needs
+- **Topic (KA):** აუცილებელი საზოგადოებრივი საჭიროებისათვის სს „საქართველოს სახელმწიფო ელექტროსისტემისათვის“ ექსპროპრიაციის უფლების მინიჭების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7067525
+- **Relevance:** 0 | pages: — | topic: Expropriation rights for state electricity company | claude
+
+
+## 2026-12-14 16:03 UTC — doc 7067548
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the granting of the right of expropriation to the State Subordinate Institution - the Department of Automobile Roads of Georgia, which is under the administration of the Ministry of Regional Development and Infrastructure of Georgia, for essential public needs and the regional development of Georgia and its infrastructure.
+- **Title (KA):** აუცილებელი საზოგადოებრივი საჭიროებისათვის, საქართველოს რეგიონული განვითარებისა და ინფრასტრუქტურის სამინისტროს გამგებლობაში არსებული სახელმწიფო საქვეუწყებო დაწესებულების -საქართველოს საავტომობილო გზების დეპარტამენტისათვის ექსპროპრიაციის უფლების მინიჭების თაობაზე
+- **Topic (EN):** On the Granting of Expropriation Rights to the State Subordinate Institution - the Department of Automobile Roads of Georgia, under the jurisdiction of the Ministry of Regional Development and Infrastructure of Georgia, for Essential Public Needs and Regional Development of Georgia
+- **Topic (KA):** აუცილებელი საზოგადოებრივი საჭიროებისათვის, საქართველოს რეგიონული განვითარებისა და ინფრასტრუქტურის სამინისტროს გამგებლობაში არსებული სახელმწიფო საქვეუწყებო დაწესებულების -საქართველოს საავტომობილო გზების დეპარტამენტისათვის ექსპროპრიაციის უფლების მინიჭების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7067548
+- **Relevance:** 0 | pages: — | topic: Expropriation rights for road infrastructure department | claude
+
+
+## 2026-12-14 16:03 UTC — doc 7067576
+
+- **Published:** Mon, 07 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Grant of the Right of Expropriation to the State Subordinate Institution - the Department of Automobile Roads of Georgia, under the jurisdiction of the Ministry of Regional Development and Infrastructure of Georgia, for Essential Public Need and Regional Development and Infrastructure of Georgia
+- **Title (KA):** აუცილებელი საზოგადოებრივი საჭიროებისათვის, საქართველოს რეგიონული განვითარებისა და ინფრასტრუქტურის სამინისტროს გამგებლობაში არსებული სახელმწიფო საქვეუწყებო დაწესებულების -საქართველოს საავტომობილო გზების დეპარტამენტისათვის ექსპროპრიაციის უფლების მინიჭების თაობაზე
+- **Topic (EN):** On the Grant of Expropriation Rights to the Department of Automobile Roads of Georgia, a State Subordinate Institution Under the Administration of the Ministry of Regional Development and Infrastructure of Georgia, for Essential Public Need and Infrastructure Development of Georgia
+- **Topic (KA):** აუცილებელი საზოგადოებრივი საჭიროებისათვის, საქართველოს რეგიონული განვითარებისა და ინფრასტრუქტურის სამინისტროს გამგებლობაში არსებული სახელმწიფო საქვეუწყებო დაწესებულების -საქართველოს საავტომობილო გზების დეპარტამენტისათვის ექსპროპრიაციის უფლების მინიჭების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7067576
+- **Relevance:** 0 | pages: — | topic: Road expropriation authority for public infrastructure | claude
+
