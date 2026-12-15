@@ -24041,3 +24041,14 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7066255
 - **Relevance:** 0 | pages: — | topic: GOGC Trading SA procurement rules | claude
 
+
+## 2026-12-15 08:01 UTC — doc 7068966
+
+- **Published:** Mon, 14 Dec 2026 04:00:00 +04
+- **Title (EN):** JSC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Zauri Surmava M2194)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ზაური სურმავა M2194)
+- **Topic (EN):** JSC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Zauri Surmava M2194)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ზაური სურმავა M2194)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7068966
+- **Relevance:** 0 | pages: — | topic: Property auction announcement | claude
+
