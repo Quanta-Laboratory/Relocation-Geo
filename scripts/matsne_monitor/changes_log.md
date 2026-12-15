@@ -23975,3 +23975,69 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7067576
 - **Relevance:** 0 | pages: — | topic: Road expropriation authority for public infrastructure | claude
 
+
+## 2026-12-15 04:22 UTC — doc 7059184
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Law of Georgia "On the Rights of Persons with Limited Capacity"
+- **Title (KA):** „შეზღუდული შესაძლებლობის მქონე პირთა უფლებების შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Introducing Amendments to the Law of Georgia "On the Rights of Persons with Limited Capacity"
+- **Topic (KA):** „შეზღუდული შესაძლებლობის მქონე პირთა უფლებების შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7059184
+- **Relevance:** 0 | pages: — | topic: Amendments to disability rights law | claude
+
+
+## 2026-12-15 04:23 UTC — doc 7060370
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to the Law of Georgia "On Aquaculture"
+- **Title (KA):** „აკვაკულტურის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Law of Georgia "On Aquaculture"
+- **Topic (KA):** „აკვაკულტურის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7060370
+- **Relevance:** 0 | pages: — | topic: Aquaculture regulations and licensing | claude
+
+
+## 2026-12-15 04:23 UTC — doc 7062865
+
+- **Published:** Tue, 08 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Law of Georgia "On the Activities of Microbanks"
+- **Title (KA):** „მიკრობანკების საქმიანობის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Law of Georgia "On the Activities of Microbanks"
+- **Topic (KA):** „მიკრობანკების საქმიანობის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7062865
+- **Relevance:** 1 | pages: — | topic: Microbank regulatory amendments | claude
+
+
+## 2026-12-15 04:23 UTC — doc 7063587
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Law of Georgia "On Grapes and Wine"
+- **Title (KA):** „ვაზისა და ღვინის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე“ საქართველოს კანონში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Law of Georgia "On Grapes and Wine"
+- **Topic (KA):** „ვაზისა და ღვინის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე“ საქართველოს კანონში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7063587
+- **Relevance:** 1 | pages: — | topic: Wine production regulations and standards | claude
+
+
+## 2026-12-15 04:23 UTC — doc 7066193
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** Regulation on Approval of Special Procurement Rules for Goods and Services by LLC Georgia Melioration
+- **Title (KA):** შპს საქართველოს მელიორაციის მიერ საქონლისა და მომსახურების შესყიდვების სპეციალური წესის დამტკიცების შესახებ
+- **Topic (EN):** Regarding the Approval of Special Procedures for the Procurement of Goods and Services by JSC Georgia's Land Melioration
+- **Topic (KA):** შპს საქართველოს მელიორაციის მიერ საქონლისა და მომსახურების შესყიდვების სპეციალური წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7066193
+- **Relevance:** 0 | pages: — | topic: Internal procurement rules for state melioration company | claude
+
+
+## 2026-12-15 04:23 UTC — doc 7066255
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On Approving Special Rules for the Procurement of Services by GOGC Trading SA
+- **Title (KA):** „GOGC Trading SA-ის“ მიერ მომსახურების შესყიდვების სპეციალური წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of Special Rules for the Purchase of Services by "GOGC Trading SA"
+- **Topic (KA):** „GOGC Trading SA-ის“ მიერ მომსახურების შესყიდვების სპეციალური წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7066255
+- **Relevance:** 0 | pages: — | topic: GOGC Trading SA procurement rules | claude
+
