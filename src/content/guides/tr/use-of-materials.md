@@ -5,7 +5,7 @@ parent: "about"
 lang: "tr"
 summary: "Relocation.ge materyallerinin nasıl kullanılabileceği — hukuki bilgiye açık erişimi desteklerken platform bünyesinde geliştirilen fikrî yapıyı, metodolojiyi ve analitik işlemeyi koruyarak."
 reviewed: 2026-08-31
-checked: 2026-12-14
+checked: 2026-12-15
 order: 3
 sources: []
 faq: []
