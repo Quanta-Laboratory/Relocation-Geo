@@ -24052,3 +24052,256 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7068966
 - **Relevance:** 0 | pages: — | topic: Property auction announcement | claude
 
+
+## 2026-12-15 16:01 UTC — doc 6992023
+
+- **Published:** Mon, 14 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order №2-388 of the Minister of Environment Protection and Agriculture of Georgia dated March 25, 2024 "On Establishing the Form of Official Uniform for Persons Employed in State Forests"
+- **Title (KA):** „სახელმწიფო ტყეში დასაქმებულ პირთა სამსახურებრივი ტანსაცმლის ფორმის დადგენის შესახებ“ საქართველოს გარემოს დაცვისა და სოფლის მეურნეობის მინისტრის 2024 წლის 25 მარტის №2-388 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order №2-388 of March 25, 2024 of the Minister of Environment Protection and Agriculture of Georgia "On Establishing the Form of Official Uniform for Persons Employed in State Forests"
+- **Topic (KA):** „სახელმწიფო ტყეში დასაქმებულ პირთა სამსახურებრივი ტანსაცმლის ფორმის დადგენის შესახებ“ საქართველოს გარემოს დაცვისა და სოფლის მეურნეობის მინისტრის 2024 წლის 25 მარტის №2-388 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/6992023
+- **Relevance:** 0 | pages: — | topic: State forest employee uniform specifications | claude
+
+
+## 2026-12-15 16:01 UTC — doc 7066927
+
+- **Published:** Mon, 14 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Amendment to Resolution No. 21 of December 26, 2025 of the Borjomi Municipality Council on the Approval of the 2026 Budget of Borjomi Municipality
+- **Title (KA):** „ბორჯომის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ბორჯომის მუნიციპალიტეტის საკრებულოს 2025 წლის 26 დეკემბრის №21 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to Resolution No. 21 of December 26, 2025 of the Borjomi Municipality Council Regarding the Approval of the Borjomi Municipality Budget for 2026
+- **Topic (KA):** „ბორჯომის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ბორჯომის მუნიციპალიტეტის საკრებულოს 2025 წლის 26 დეკემბრის №21 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7066927
+- **Relevance:** 0 | pages: — | topic: Borjomi municipality budget amendment 2026 | claude
+
+
+## 2026-12-15 16:01 UTC — doc 7067766
+
+- **Published:** Fri, 11 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 33 of the Gori Municipality Council of December 30, 2025 Regarding the Approval of the 2026 Budget of Gori Municipality
+- **Title (KA):** „გორის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ გორის მუნიციპალიტეტის საკრებულოს 2025 წლის 30 დეკემბრის №33 დადგენილებაში ცვლილებების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Resolution No. 33 of December 30, 2025 of the Gori Municipality Assembly Regarding the Approval of the 2026 Budget of Gori Municipality
+- **Topic (KA):** „გორის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ გორის მუნიციპალიტეტის საკრებულოს 2025 წლის 30 დეკემბრის №33 დადგენილებაში ცვლილებების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7067766
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Gori | claude
+
+
+## 2026-12-15 16:01 UTC — doc 7067775
+
+- **Published:** Fri, 11 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution No. 19 of November 14, 2017 of the Gori Municipality Assembly "On Determining the Amount of Official Benefits for Officials and Other Public Servants of the Gori Municipality Mayor's Office and Approving the Staff List of the Gori Municipality Mayor's Office"
+- **Title (KA):** „გორის მუნიციპალიტეტის მერიის თანამდებობის პირთა და სხვა საჯარო მოსამსახურეთა თანამდებობრივი სარგოების ოდენობების განსაზღვრისა და გორის მუნიციპალიტეტის მერიის საშტატო ნუსხის დამტკიცების შესახებ“ გორის მუნიციპალიტეტის საკრებულოს 2017 წლის 14 ნოემბრის №19 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to Resolution No. 19 of November 14, 2017 of the Gori Municipality Assembly "On determining the amounts of official benefits for officials and other public servants of the Office of the Mayor of Gori Municipality and approving the staffing table of the Office of the Mayor of Gori Municipality"
+- **Topic (KA):** „გორის მუნიციპალიტეტის მერიის თანამდებობის პირთა და სხვა საჯარო მოსამსახურეთა თანამდებობრივი სარგოების ოდენობების განსაზღვრისა და გორის მუნიციპალიტეტის მერიის საშტატო ნუსხის დამტკიცების შესახებ“ გორის მუნიციპალიტეტის საკრებულოს 2017 წლის 14 ნოემბრის №19 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7067775
+- **Relevance:** 0 | pages: — | topic: Municipal staff benefits and payroll | claude
+
+
+## 2026-12-15 16:01 UTC — doc 7067785
+
+- **Published:** Fri, 11 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Procedure for Provision of Social Assistance from the Local Budget of Gori Municipality for 2027
+- **Title (KA):** გორის მუნიციპალიტეტის 2027 წლის ადგილობრივი ბიუჯეტიდან სოციალური დახმარების გაცემის წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Procedure for Providing Social Assistance from the Local Budget of Gori Municipality for 2027
+- **Topic (KA):** გორის მუნიციპალიტეტის 2027 წლის ადგილობრივი ბიუჯეტიდან სოციალური დახმარების გაცემის წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7067785
+- **Relevance:** 0 | pages: — | topic: Municipal social assistance budget procedure | claude
+
+
+## 2026-12-15 16:01 UTC — doc 7067853
+
+- **Published:** Fri, 11 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Procedure for Provision of Social Assistance from the Local Budget of Kaspi Municipality for 2027
+- **Title (KA):** კასპის მუნიციპალიტეტის 2027 წლის ადგილობრივი ბიუჯეტიდან სოციალური დახმარების გაცემის წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Procedure for the Distribution of Social Assistance from the Local Budget of Kaspi Municipality for 2027
+- **Topic (KA):** კასპის მუნიციპალიტეტის 2027 წლის ადგილობრივი ბიუჯეტიდან სოციალური დახმარების გაცემის წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7067853
+- **Relevance:** 0 | pages: — | topic: Municipal social assistance budget procedure | claude
+
+
+## 2026-12-15 16:01 UTC — doc 7067928
+
+- **Published:** Fri, 11 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 25 of the Kaspi Municipality Council of December 30, 2025, Concerning the Approval of the 2026 Budget of Kaspi Municipality
+- **Title (KA):** „კასპის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ კასპის მუნიციპალიტეტის საკრებულოს 2025 წლის 30 დეკემბრის №25 დადგენილებაში ცვლილებების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 25 of the Kaspi Municipality Council of December 30, 2025, Regarding the Approval of the 2026 Budget of Kaspi Municipality
+- **Topic (KA):** „კასპის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ კასპის მუნიციპალიტეტის საკრებულოს 2025 წლის 30 დეკემბრის №25 დადგენილებაში ცვლილებების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7067928
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Kaspi | claude
+
+
+## 2026-12-15 16:02 UTC — doc 7067946
+
+- **Published:** Fri, 11 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 9 of April 19, 2024 of the Kaspi Municipality Council Regarding the Approval of the Procedure for Selection of Beneficiaries in a Free Canteen Located in the Territory of Kaspi Municipality
+- **Title (KA):** „კასპის მუნიციპალიტეტის ტერიტორიაზე მდებარე უფასო სასადილოში ბენეფიციარების შერჩევის წესის დამტკიცების შესახებ“ კასპის მუნიციპალიტეტის საკრებულოს 2024 წლის 19 აპრილის №9 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to Resolution No. 9 of April 19, 2024 of the Kaspi Municipality Assembly "On approval of the procedure for selection of beneficiaries in a free canteen located on the territory of Kaspi Municipality"
+- **Topic (KA):** „კასპის მუნიციპალიტეტის ტერიტორიაზე მდებარე უფასო სასადილოში ბენეფიციარების შერჩევის წესის დამტკიცების შესახებ“ კასპის მუნიციპალიტეტის საკრებულოს 2024 წლის 19 აპრილის №9 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7067946
+- **Relevance:** 0 | pages: — | topic: Municipal free canteen beneficiary selection | claude
+
+
+## 2026-12-15 16:02 UTC — doc 7068475
+
+- **Published:** Tue, 15 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amending Order No. 14 of the Minister of Sport of Georgia dated September 22, 2026 on the Approval of the Charter of the National Center for Preparation of Olympic Reserves of Georgia, a Public Law Legal Entity
+- **Title (KA):** „საჯარო სამართლის იურიდიული პირის – საქართველოს ოლიმპიური რეზერვების მზადების ეროვნული ცენტრის დებულების დამტკიცების შესახებ“ საქართველოს სპორტის მინისტრის 2026 წლის 22 სექტემბრის №14 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Order No. 14 of the Minister of Sport of Georgia dated September 22, 2026 Approving the Charter of the National Center for Preparation of Georgia's Olympic Reserves, a Legal Entity of Public Law
+- **Topic (KA):** „საჯარო სამართლის იურიდიული პირის – საქართველოს ოლიმპიური რეზერვების მზადების ეროვნული ცენტრის დებულების დამტკიცების შესახებ“ საქართველოს სპორტის მინისტრის 2026 წლის 22 სექტემბრის №14 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7068475
+- **Relevance:** 0 | pages: — | topic: Internal charter amendment for Olympic reserves center | claude
+
+
+## 2026-12-15 16:02 UTC — doc 7068820
+
+- **Published:** Mon, 14 Dec 2026 04:00:00 +04
+- **Title (EN):** On amendments to Order No. 1-1/105 of August 27, 2025 of the Director of the Railway Transport Agency, a public legal entity, regarding the approval of the procedure for recognition of medical institutions and physicians authorized to assess and issue certificates (Form No. IV-100/a) on the state of health of train drivers and the implementation of their monitoring.
+- **Title (KA):** „მატარებლის მემანქანეთა ჯანმრთელობის მდგომარეობის შეფასებისა და მატარებლის მემანქანის ჯანმრთელობის მდგომარეობის შესახებ ცნობის (ფორმა №IV-100/ა) გაცემის უფლებამოსილების მქონე სამედიცინო დაწესებულებისა და ექიმის აღიარებისა და მათი მონიტორინგის განხორციელების წესის დამტკიცების შესახებ“ საჯარო სამართლის იურიდიული პირის - სარკინიგზო ტრანსპორტის სააგენტოს დირექტორის 2025 წლის 27 აგვისტოს №1-1/105 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to Order No. 1-1/105 of August 27, 2025 of the Director of the Railway Transport Agency, a public legal entity, on the approval of the procedure for recognition of medical institutions and physicians authorized to assess the health condition of train drivers and to issue a certificate (Form No. IV-100/a) regarding the health condition of a train driver, and for implementing their monitoring.
+- **Topic (KA):** „მატარებლის მემანქანეთა ჯანმრთელობის მდგომარეობის შეფასებისა და მატარებლის მემანქანის ჯანმრთელობის მდგომარეობის შესახებ ცნობის (ფორმა №IV-100/ა) გაცემის უფლებამოსილების მქონე სამედიცინო დაწესებულებისა და ექიმის აღიარებისა და მათი მონიტორინგის განხორციელების წესის დამტკიცების შესახებ“ საჯარო სამართლის იურიდიული პირის - სარკინიგზო ტრანსპორტის სააგენტოს დირექტორის 2025 წლის 27 აგვისტოს №1-1/105 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7068820
+- **Relevance:** 0 | pages: — | topic: Railway driver medical certification procedures | claude
+
+
+## 2026-12-15 16:02 UTC — doc 7068926
+
+- **Published:** Mon, 14 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Announcement by LLC "Index" Regarding the Appointment of an Auction (Owner: Zviad Ghoghoberidze M2160)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ზვიად ღოღობერიძე M2160)
+- **Topic (EN):** Limited Liability Company "Index" Public Announcement Regarding Auction Appointment (Owner: Zviad Ghoghoberidze M2160)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ზვიად ღოღობერიძე M2160)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7068926
+- **Relevance:** 0 | pages: — | topic: Municipal property auction announcement | claude
+
+
+## 2026-12-15 16:02 UTC — doc 7068949
+
+- **Published:** Mon, 14 Dec 2026 04:00:00 +04
+- **Title (EN):** Limited Liability Company "Index" Public Announcement Regarding Auction Designation (Owner: Giorgi Shakulashvili M2193)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: გიორგი შაყულაშვილი M2193)
+- **Topic (EN):** LLC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Giorgi Shakulashvili M2193)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: გიორგი შაყულაშვილი M2193)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7068949
+- **Relevance:** 0 | pages: — | topic: Property auction announcement by private company | claude
+
+
+## 2026-12-15 16:02 UTC — doc 7069000
+
+- **Published:** Mon, 14 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to the Order No. 77 of August 30, 2006 of the Minister of Energy of Georgia on the Approval of the Rules of the Electricity (Capacity) Market
+- **Title (KA):** „ელექტროენერგიის (სიმძლავრის) ბაზრის წესების დამტკიცების შესახებ“ საქართველოს ენერგეტიკის მინისტრის 2006 წლის 30 აგვისტოს N77 ბრძანებაში ცვლილებების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order No. 77 of August 30, 2006 of the Minister of Energy of Georgia "On Approval of the Rules of the Electricity (Capacity) Market"
+- **Topic (KA):** „ელექტროენერგიის (სიმძლავრის) ბაზრის წესების დამტკიცების შესახებ“ საქართველოს ენერგეტიკის მინისტრის 2006 წლის 30 აგვისტოს N77 ბრძანებაში ცვლილებების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7069000
+- **Relevance:** 0 | pages: — | topic: Electricity capacity market rules amendment | claude
+
+
+## 2026-12-15 16:02 UTC — doc 7069781
+
+- **Published:** Mon, 14 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Government of Georgia Resolution No. 110 of March 12, 2015 "On Approval of the Composition and Regulations of the Interagency Commission for State Reserves of Useful Minerals"
+- **Title (KA):** „სასარგებლო წიაღისეულის მარაგების სახელმწიფო უწყებათაშორისი კომისიის შემადგენლობისა და დებულების დამტკიცების შესახებ“ საქართველოს მთავრობის 2015 წლის 12 მარტის №110 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Resolution of the Government of Georgia No. 110 of March 12, 2015 "On Approval of the Composition and Regulations of the Interagency Commission for State Reserves of Useful Minerals"
+- **Topic (KA):** „სასარგებლო წიაღისეულის მარაგების სახელმწიფო უწყებათაშორისი კომისიის შემადგენლობისა და დებულების დამტკიცების შესახებ“ საქართველოს მთავრობის 2015 წლის 12 მარტის №110 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7069781
+- **Relevance:** 0 | pages: — | topic: Internal composition of minerals commission | claude
+
+
+## 2026-12-15 16:02 UTC — doc 7069794
+
+- **Published:** Mon, 14 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Decree No. 108 of the Government of Georgia of November 15, 2004 "On the Establishment of a State Commission for the Study of Problems of Georgia's State Domestic Debt"
+- **Title (KA):** „საქართველოს სახელმწიფო საშინაო ვალის პრობლემათა შემსწავლელი სახელმწიფო კომისიის შექმნის შესახებ“ საქართველოს მთავრობის 2004 წლის 15 ნოემბრის №108 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Resolution No. 108 of the Government of Georgia of November 15, 2004 "On the Establishment of a State Commission for the Study of Problems of Georgia's State Domestic Debt"
+- **Topic (KA):** „საქართველოს სახელმწიფო საშინაო ვალის პრობლემათა შემსწავლელი სახელმწიფო კომისიის შექმნის შესახებ“ საქართველოს მთავრობის 2004 წლის 15 ნოემბრის №108 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7069794
+- **Relevance:** 0 | pages: — | topic: Internal state commission structure amendment | claude
+
+
+## 2026-12-15 16:02 UTC — doc 7069938
+
+- **Published:** Tue, 15 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 1-1/1439 of July 10, 2012 of the Minister of Economy and Sustainable Development of Georgia "On Approval of the Charter of the Public Law Legal Entity – Batumi State Maritime Academy"
+- **Title (KA):** „საჯარო სამართლის იურიდიული პირის – ბათუმის სახელმწიფო საზღვაო აკადემიის წესდების დამტკიცების შესახებ“ საქართველოს ეკონომიკისა და მდგრადი განვითარების მინისტრის 2012 წლის 10 ივლისის №1-1/1439 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order №1-1/1439 of July 10, 2012 of the Minister of Economy and Sustainable Development of Georgia "On Approval of the Charter of the Public Legal Entity – Batumi State Maritime Academy"
+- **Topic (KA):** „საჯარო სამართლის იურიდიული პირის – ბათუმის სახელმწიფო საზღვაო აკადემიის წესდების დამტკიცების შესახებ“ საქართველოს ეკონომიკისა და მდგრადი განვითარების მინისტრის 2012 წლის 10 ივლისის №1-1/1439 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7069938
+- **Relevance:** 0 | pages: — | topic: Internal charter amendment to Batumi Maritime Academy | claude
+
+
+## 2026-12-15 16:03 UTC — doc 7070005
+
+- **Published:** Mon, 14 Dec 2026 04:00:00 +04
+- **Title (EN):** Constitutional Petition of Members of the Parliament of Georgia (a total of 88 members) on the Constitutionality and Prohibition of the Activities of Political Parties ("United National Movement," "Coalition for Change Gvaramia Melia Girchi It's Time," "Strong Georgia - Lelo, For the People, For Freedom!," "Federalist Party," "Gakharia for Georgia")
+- **Title (KA):** საქართველოს პარლამენტის წევრების (სულ 88 წევრის) კონსტიტუციური სარჩელი პოლიტიკური პარტიების („ერთიანი ნაციონალური მოძრაობა“, „კოალიცია ცვლილებისთვის გვარამია მელია გირჩი დროა“, „ძლიერი საქართველო - ლელო, ხალხისთვის, თავისუფლებისთვის!“, „ფედერალისტური პარტია“, „გახარია საქართველოსთვის“) საქმიანობის კონსტიტუციურობისა და აკრძალვის საკითხზე
+- **Topic (EN):** Constitutional Petition of Members of the Parliament of Georgia (a total of 88 members) regarding the constitutionality of the activities of political parties ("United National Movement," "Coalition for Change - Gvaram Melia Giro Dro," "Strong Georgia - Lelo, For the People, For Freedom!," "Federalist Party," "Gakharia for Georgia") and the question of their prohibition
+- **Topic (KA):** საქართველოს პარლამენტის წევრების (სულ 88 წევრის) კონსტიტუციური სარჩელი პოლიტიკური პარტიების („ერთიანი ნაციონალური მოძრაობა“, „კოალიცია ცვლილებისთვის გვარამია მელია გირჩი დროა“, „ძლიერი საქართველო - ლელო, ხალხისთვის, თავისუფლებისთვის!“, „ფედერალისტური პარტია“, „გახარია საქართველოსთვის“) საქმიანობის კონსტიტუციურობისა და აკრძალვის საკითხზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7070005
+- **Relevance:** 0 | pages: — | topic: Constitutional petition on political party prohibition | claude
+
+
+## 2026-12-15 16:03 UTC — doc 7070035
+
+- **Published:** Mon, 30 Nov 2026 04:00:00 +04
+- **Title (EN):** A constitutional petition of members of the Parliament of Georgia (88 members in total) on the constitutionality of the activities of political parties ("United National Movement," "Coalition for Change – Gvaram Melia Girchi – It's Time," "Strong Georgia – Lelo, for the People, for Freedom!," "Federalist Party," "Gakharia for Georgia") and the issue of their prohibition.
+- **Title (KA):** საქართველოს პარლამენტის წევრების (სულ 88 წევრის) კონსტიტუციური სარჩელი პოლიტიკური პარტიების („ერთიანი ნაციონალური მოძრაობა“, „კოალიცია ცვლილებისთვის გვარამია მელია გირჩი დროა“, „ძლიერი საქართველო - ლელო, ხალხისთვის, თავისუფლებისთვის!“, „ფედერალისტური პარტია“, „გახარია საქართველოსთვის“) საქმიანობის კონსტიტუციურობისა და აკრძალვის საკითხზე
+- **Topic (EN):** Constitutional Petition of Members of the Parliament of Georgia (a total of 88 members) on the Constitutionality and Prohibition of the Activities of Political Parties ("United National Movement," "Coalition for Change Zurab Japaridze Giorgi Gachechiladze's Time," "Strong Georgia - Lelo, For the People, For Freedom!," "Federalist Party," "Girchi for Georgia")
+- **Topic (KA):** საქართველოს პარლამენტის წევრების (სულ 88 წევრის) კონსტიტუციური სარჩელი პოლიტიკური პარტიების („ერთიანი ნაციონალური მოძრაობა“, „კოალიცია ცვლილებისთვის გვარამია მელია გირჩი დროა“, „ძლიერი საქართველო - ლელო, ხალხისთვის, თავისუფლებისთვის!“, „ფედერალისტური პარტია“, „გახარია საქართველოსთვის“) საქმიანობის კონსტიტუციურობისა და აკრძალვის საკითხზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7070035
+- **Relevance:** 0 | pages: — | topic: Constitutional petition on political party prohibition | claude
+
+
+## 2026-12-15 16:03 UTC — doc 7070438
+
+- **Published:** Tue, 15 Dec 2026 04:00:00 +04
+- **Title (EN):** On Introducing Amendments to the Government of Georgia Resolution No. 239 of May 29, 2026 "On Approval of the Procedure and Conditions for the Implementation of Centralized Procurement"
+- **Title (KA):** „ცენტრალიზებული შესყიდვის განხორციელების წესისა და პირობების დამტკიცების შესახებ“ საქართველოს მთავრობის 2026 წლის 29 მაისის №239 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Government of Georgia Resolution No. 239 of May 29, 2026 Regarding the Approval of the Procedure and Conditions for the Implementation of Centralized Procurement
+- **Topic (KA):** „ცენტრალიზებული შესყიდვის განხორციელების წესისა და პირობების დამტკიცების შესახებ“ საქართველოს მთავრობის 2026 წლის 29 მაისის №239 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7070438
+- **Relevance:** 0 | pages: — | topic: Centralized government procurement procedures | claude
+
+
+## 2026-12-15 16:03 UTC — doc 7070450
+
+- **Published:** Tue, 15 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Procedure for Implementation of Centralized Procurement Using State Procurement Instruments
+- **Title (KA):** სახელმწიფო შესყიდვის ინსტრუმენტების გამოყენებით ცენტრალიზებული შესყიდვის განხორციელების წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Procedure for Implementation of Centralized Procurement Using State Procurement Instruments
+- **Topic (KA):** სახელმწიფო შესყიდვის ინსტრუმენტების გამოყენებით ცენტრალიზებული შესყიდვის განხორციელების წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7070450
+- **Relevance:** 0 | pages: — | topic: State procurement procedure rules | claude
+
+
+## 2026-12-15 16:03 UTC — doc 7070461
+
+- **Published:** Tue, 15 Dec 2026 04:00:00 +04
+- **Title (EN):** On amendments to the Decree of the Government of Georgia No. 238 of May 29, 2026 "On the approval of the procedure for conducting market research by the central purchasing body"
+- **Title (KA):** „ცენტრალური შემსყიდველი ორგანოს მიერ ბაზრის კვლევის განხორციელების წესის დამტკიცების შესახებ“ საქართველოს მთავრობის 2026 წლის 29 მაისის №238 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Government of Georgia Decree No. 238 of May 29, 2026 "On Approval of the Procedure for Conducting Market Research by the Central Purchasing Body"
+- **Topic (KA):** „ცენტრალური შემსყიდველი ორგანოს მიერ ბაზრის კვლევის განხორციელების წესის დამტკიცების შესახებ“ საქართველოს მთავრობის 2026 წლის 29 მაისის №238 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7070461
+- **Relevance:** 0 | pages: — | topic: Central purchasing body market research procedures | claude
+
+
+## 2026-12-15 16:03 UTC — doc 7070483
+
+- **Published:** Tue, 15 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Government of Georgia Resolution No. 70 of February 11, 2016 Regarding Approval of the Regulation of the Ministry of Economy and Sustainable Development of Georgia
+- **Title (KA):** „საქართველოს ეკონომიკისა და მდგრადი განვითარების სამინისტროს დებულების დამტკიცების შესახებ“ საქართველოს მთავრობის 2016 წლის 11 თებერვლის №70 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Resolution №70 of the Government of Georgia of February 11, 2016 Regarding the Approval of the Statute of the Ministry of Economy and Sustainable Development of Georgia
+- **Topic (KA):** „საქართველოს ეკონომიკისა და მდგრადი განვითარების სამინისტროს დებულების დამტკიცების შესახებ“ საქართველოს მთავრობის 2016 წლის 11 თებერვლის №70 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7070483
+- **Relevance:** 1 | pages: — | topic: Internal ministry statute amendments | claude
+
+
+## 2026-12-15 16:03 UTC — doc 7070508
+
+- **Published:** Tue, 15 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution of the Government of Georgia No. 169 of April 20, 2015 "On Approval of the State Program for Hepatitis Management"
+- **Title (KA):** „ჰეპატიტის მართვის სახელმწიფო პროგრამის დამტკიცების შესახებ“ საქართველოს მთავრობის 2015 წლის 20 აპრილის №169 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amending the Government of Georgia Resolution No. 169 of April 20, 2015 "On the Approval of the State Program for Hepatitis Management"
+- **Topic (KA):** „ჰეპატიტის მართვის სახელმწიფო პროგრამის დამტკიცების შესახებ“ საქართველოს მთავრობის 2015 წლის 20 აპრილის №169 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7070508
+- **Relevance:** 0 | pages: — | topic: Hepatitis management state program amendments | claude
+
