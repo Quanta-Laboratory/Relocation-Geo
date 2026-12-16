@@ -24305,3 +24305,91 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7070508
 - **Relevance:** 0 | pages: — | topic: Hepatitis management state program amendments | claude
 
+
+## 2026-12-16 07:38 UTC — doc 7070411
+
+- **Published:** Tue, 15 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order №56/n of August 4, 2025 of the Minister of Education, Science and Youth of Georgia "On the Approval of the Procedure and Conditions for the Provision of Program-Based Financing by the Ministry of Education, Science and Youth of Georgia to Higher Educational Institutions for the 2025-2026 Academic Year"
+- **Title (KA):** „2025-2026 სასწავლო წელს საქართველოს განათლების, მეცნიერებისა და ახალგაზრდობის სამინისტროს მიერ უმაღლეს საგანმანათლებლო დაწესებულებებზე პროგრამული დაფინანსების გაცემის წესისა და პირობების დამტკიცების თაობაზე“ საქართველოს განათლების, მეცნიერებისა და ახალგაზრდობის მინისტრის 2025 წლის 4 აგვისტოს №56/ნ ბრძანებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Order No. 56/n of August 4, 2025 of the Minister of Education, Science and Youth of Georgia "On the Approval of the Rules and Conditions for the Provision of Program-Based Financing to Higher Educational Institutions by the Ministry of Education, Science and Youth of Georgia for the 2025-2026 Academic Year"
+- **Topic (KA):** „2025-2026 სასწავლო წელს საქართველოს განათლების, მეცნიერებისა და ახალგაზრდობის სამინისტროს მიერ უმაღლეს საგანმანათლებლო დაწესებულებებზე პროგრამული დაფინანსების გაცემის წესისა და პირობების დამტკიცების თაობაზე“ საქართველოს განათლების, მეცნიერებისა და ახალგაზრდობის მინისტრის 2025 წლის 4 აგვისტოს №56/ნ ბრძანებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7070411
+- **Relevance:** 1 | pages: — | topic: Higher education funding rules for 2025–2026 | claude
+
+
+## 2026-12-16 07:38 UTC — doc 7070162
+
+- **Published:** Tue, 15 Dec 2026 04:00:00 +04
+- **Title (EN):** LLC "Index" Public Announcement Regarding the Appointment of an Auction (Owners: Grigol Sardanashvili; Otar Sardanashvili G 1712)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრეები: გრიგოლ სარდანაშვილი; ოთარ სარდანაშვილი G 1712)
+- **Topic (EN):** LLC "Index" Public Notice Regarding the Appointment of an Auction (Owners: Grigol Sardanashvili; Otar Sardanashvili G 1712)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრეები: გრიგოლ სარდანაშვილი; ოთარ სარდანაშვილი G 1712)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7070162
+- **Relevance:** 0 | pages: — | topic: Private company auction notice | claude
+
+
+## 2026-12-16 07:38 UTC — doc 7070260
+
+- **Published:** Tue, 15 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Notice of LLC "Index" Regarding the Appointment of an Auction (Owners: David Sardanashvili; Veriko Sardanashvili; Zurab Sardanashvili; Lali Chokhonelidze G 1713)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრეები: დავით სარდანაშვილი; ვერიკო სარდანაშვილი; ზურაბ სარდანაშვილი; ლალი ჭოხონელიძე G 1713)
+- **Topic (EN):** Public Announcement by LLC "Index" Regarding the Appointment of an Auction (Owners: Davit Sardanashvili; Verikо Sardanashvili; Zurab Sardanashvili; Lali Chokonelidze G 1713)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრეები: დავით სარდანაშვილი; ვერიკო სარდანაშვილი; ზურაბ სარდანაშვილი; ლალი ჭოხონელიძე G 1713)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7070260
+- **Relevance:** 0 | pages: — | topic: Private company auction notice | claude
+
+
+## 2026-12-16 07:38 UTC — doc 7070299
+
+- **Published:** Tue, 15 Dec 2026 04:00:00 +04
+- **Title (EN):** JSC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Otar Sardanashvili G 1715)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ოთარ სარდანაშვილი G 1715)
+- **Topic (EN):** JSC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Otar Sardanashvili G 1715)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ოთარ სარდანაშვილი G 1715)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7070299
+- **Relevance:** 0 | pages: — | topic: Property auction announcement for specific parcel | claude
+
+
+## 2026-12-16 07:38 UTC — doc 7070499
+
+- **Published:** Tue, 15 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Notice of LLC "Indeksi" Regarding the Designation of an Auction (Owner: Otar Sardanashvili G 1716)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ოთარ სარდანაშვილი G 1716)
+- **Topic (EN):** JSC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Otar Sardanashvili G 1716)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ოთარ სარდანაშვილი G 1716)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7070499
+- **Relevance:** 0 | pages: — | topic: Property auction announcement by private company | claude
+
+
+## 2026-12-16 07:38 UTC — doc 7070619
+
+- **Published:** Tue, 15 Dec 2026 04:00:00 +04
+- **Title (EN):** LLC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Nikoloz Metreveli G 1718)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ნიკოლოზ მეტრეველი G 1718)
+- **Topic (EN):** LLC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Nikoloz Metreveli G 1718)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ნიკოლოზ მეტრეველი G 1718)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7070619
+- **Relevance:** 0 | pages: — | topic: Property auction announcement for specific parcel | claude
+
+
+## 2026-12-16 07:38 UTC — doc 7070661
+
+- **Published:** Tue, 15 Dec 2026 04:00:00 +04
+- **Title (EN):** LLC "Index" Public Announcement on Auction Designation (Owner: LLC "GSM" G 1720)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: შპს “ჯი ეს ემ” G 1720)
+- **Topic (EN):** Public Announcement by LLC "Index" Regarding the Appointment of an Auction (Owner: LLC "GSM" G 1720)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: შპს “ჯი ეს ემ” G 1720)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7070661
+- **Relevance:** 0 | pages: — | topic: Municipal property auction notice | claude
+
+
+## 2026-12-16 07:39 UTC — doc 7070675
+
+- **Published:** Tue, 15 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Announcement by LLC "First Georgian Auction" regarding the Appointment of an Auction (Owner: Khatuna Bragvadze N036-26)
+- **Title (KA):** შპს „პირველი ქართული აუქციონის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ხათუნა ბრაგვაძე N036-26)
+- **Topic (EN):** Public Announcement by LLC "First Georgian Auction" Regarding the Appointment of an Auction (Owner: Khatuna Bragvadze N036-26)
+- **Topic (KA):** შპს „პირველი ქართული აუქციონის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ხათუნა ბრაგვაძე N036-26)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7070675
+- **Relevance:** 0 | pages: — | topic: Property auction announcement for specific property | claude
+
