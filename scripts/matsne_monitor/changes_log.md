@@ -24393,3 +24393,377 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7070675
 - **Relevance:** 0 | pages: — | topic: Property auction announcement for specific property | claude
 
+
+## 2026-12-16 16:01 UTC — doc 7064310
+
+- **Published:** Wed, 09 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Law of Georgia "On Radiation Protection, Nuclear Safety and Security"
+- **Title (KA):** „რადიაციული დაცვის, ბირთვული უსაფრთხოებისა და დაცულობის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Law of Georgia "On Radiation Protection, Nuclear Safety and Security"
+- **Topic (KA):** „რადიაციული დაცვის, ბირთვული უსაფრთხოებისა და დაცულობის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7064310
+- **Relevance:** 0 | pages: — | topic: Nuclear safety and radiation protection law amendments | claude
+
+
+## 2026-12-16 16:01 UTC — doc 7065561
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to the Forest Code of Georgia
+- **Title (KA):** საქართველოს ტყის კოდექსში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Forest Code of Georgia
+- **Topic (KA):** საქართველოს ტყის კოდექსში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065561
+- **Relevance:** 0 | pages: — | topic: Forest Code amendments | claude
+
+
+## 2026-12-16 16:01 UTC — doc 7065582
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Code of Administrative Offenses of Georgia
+- **Title (KA):** საქართველოს ადმინისტრაციულ სამართალდარღვევათა კოდექსში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Code of Administrative Offenses of Georgia
+- **Topic (KA):** საქართველოს ადმინისტრაციულ სამართალდარღვევათა კოდექსში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065582
+- **Relevance:** 1 | pages: — | topic: Administrative offences code amendments | claude
+
+
+## 2026-12-16 16:01 UTC — doc 7066651
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Law of Georgia Concerning the Declaration of Invalidity of the Law of Georgia "On the Business Ombudsman of Georgia"
+- **Title (KA):** „საქართველოს ბიზნესომბუდსმენის შესახებ“ საქართველოს კანონის ძალადაკარგულად გამოცხადების თაობაზე“ საქართველოს კანონში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amending the Law of Georgia "On the Business Ombudsman of Georgia" Regarding the Repeal of the Law of Georgia "On the Business Ombudsman of Georgia"
+- **Topic (KA):** „საქართველოს ბიზნესომბუდსმენის შესახებ“ საქართველოს კანონის ძალადაკარგულად გამოცხადების თაობაზე“ საქართველოს კანონში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7066651
+- **Relevance:** 0 | pages: — | topic: Repeal of Business Ombudsman Law | claude
+
+
+## 2026-12-16 16:01 UTC — doc 7067014
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Law of Georgia "On the Procedure for Systematic and Sporadic Registration of Rights to Land Parcels and the Improvement of Cadastral Data"
+- **Title (KA):** „მიწის ნაკვეთებზე უფლებათა სისტემური და სპორადული რეგისტრაციის წესისა და საკადასტრო მონაცემების სრულყოფის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Law of Georgia "On the Procedure for Systematic and Sporadic Registration of Rights on Land Plots and Improvement of Cadastral Data"
+- **Topic (KA):** „მიწის ნაკვეთებზე უფლებათა სისტემური და სპორადული რეგისტრაციის წესისა და საკადასტრო მონაცემების სრულყოფის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7067014
+- **Relevance:** 1 | pages: — | topic: Land cadastral registration procedures amendment | claude
+
+
+## 2026-12-16 16:02 UTC — doc 7067021
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to the Law of Georgia "On the Procedure for Systematic and Sporadic Registration of Rights to Land Plots and Improvement of Cadastral Data"
+- **Title (KA):** „მიწის ნაკვეთებზე უფლებათა სისტემური და სპორადული რეგისტრაციის წესისა და საკადასტრო მონაცემების სრულყოფის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე“ საქართველოს კანონში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Law of Georgia "On the Procedure for Systematic and Sporadic Registration of Rights to Land Plots and Improvement of Cadastral Data"
+- **Topic (KA):** „მიწის ნაკვეთებზე უფლებათა სისტემური და სპორადული რეგისტრაციის წესისა და საკადასტრო მონაცემების სრულყოფის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე“ საქართველოს კანონში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7067021
+- **Relevance:** 1 | pages: — | topic: Land registration procedure amendments | claude
+
+
+## 2026-12-16 16:02 UTC — doc 7067042
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Law of Georgia "On Recognition of Ownership Rights to Land Plots Held in Ownership (Use) by Natural Persons and Legal Entities of Private Law"
+- **Title (KA):** „ფიზიკური და კერძო სამართლის იურიდიული პირების მფლობელობაში (სარგებლობაში) არსებულ მიწის ნაკვეთებზე საკუთრების უფლების აღიარების შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Law of Georgia "On Recognition of Property Rights to Land Plots Held in Ownership (Use) by Natural Persons and Legal Entities of Private Law"
+- **Topic (KA):** „ფიზიკური და კერძო სამართლის იურიდიული პირების მფლობელობაში (სარგებლობაში) არსებულ მიწის ნაკვეთებზე საკუთრების უფლების აღიარების შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7067042
+- **Relevance:** 0 | pages: — | topic: Land ownership recognition amendments | claude
+
+
+## 2026-12-16 16:02 UTC — doc 7067403
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Law of Georgia "On General Education"
+- **Title (KA):** „ზოგადი განათლების შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Law of Georgia on General Education
+- **Topic (KA):** „ზოგადი განათლების შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7067403
+- **Relevance:** 2 | pages: schools-in-georgia-for-children | topic: General education law amendments | claude
+
+
+## 2026-12-16 16:02 UTC — doc 7067623
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Law of Georgia "On the Fight Against Corruption"
+- **Title (KA):** „კორუფციის წინააღმდეგ ბრძოლის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Law of Georgia on Combating Corruption
+- **Topic (KA):** „კორუფციის წინააღმდეგ ბრძოლის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7067623
+- **Relevance:** 1 | pages: — | topic: Anti-corruption law amendments | claude
+
+
+## 2026-12-16 16:02 UTC — doc 7067667
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to the Law of Georgia "On Public Service"
+- **Title (KA):** „საჯარო სამსახურის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Law of Georgia "On Public Service"
+- **Topic (KA):** „საჯარო სამსახურის შესახებ“ საქართველოს კანონში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7067667
+- **Relevance:** 1 | pages: — | topic: Public Service law amendments | claude
+
+
+## 2026-12-16 16:02 UTC — doc 7068776
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** On Introducing Amendments to the Tax Code of Georgia
+- **Title (KA):** საქართველოს საგადასახადო კოდექსში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Tax Code of Georgia
+- **Topic (KA):** საქართველოს საგადასახადო კოდექსში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7068776
+- **Relevance:** 3 | pages: personal-income-tax-georgia,corporate-profit-tax-georgia,vat-in-georgia | topic: Tax Code amendments affecting rates, thresholds, rules | claude
+
+
+## 2026-12-16 16:02 UTC — doc 7069063
+
+- **Published:** Wed, 16 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 115 of the Minister of Internal Affairs of Georgia of November 28, 2025, Regarding the Approval of the Asylum Procedure
+- **Title (KA):** „თავშესაფრის პროცედურის დამტკიცების შესახებ“ საქართველოს შინაგან საქმეთა მინისტრის 2025 წლის 28 ნოემბრის №115 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Order No. 115 of the Minister of Internal Affairs of Georgia of November 28, 2025, on the Approval of the Asylum Procedure
+- **Topic (KA):** „თავშესაფრის პროცედურის დამტკიცების შესახებ“ საქართველოს შინაგან საქმეთა მინისტრის 2025 წლის 28 ნოემბრის №115 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7069063
+- **Relevance:** 2 gap | pages: entry-rules-by-citizenship-georgia,guide-to-residence-permits | topic: Asylum procedure amendments | claude
+
+
+## 2026-12-16 16:02 UTC — doc 7069118
+
+- **Published:** Fri, 11 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 39 of December 29, 2025 of the Zugdidi Municipality Council Regarding the Approval of the Zugdidi Municipality Budget for 2026
+- **Title (KA):** „ზუგდიდის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ზუგდიდის მუნიციპალიტეტის საკრებულოს 2025 წლის 29 დეკემბრის №39 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to Resolution No. 39 of December 29, 2025 of the Zugdidi Municipality Council Regarding the Approval of the 2026 Budget of Zugdidi Municipality
+- **Topic (KA):** „ზუგდიდის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ზუგდიდის მუნიციპალიტეტის საკრებულოს 2025 წლის 29 დეკემბრის №39 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7069118
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Zugdidi | claude
+
+
+## 2026-12-16 16:03 UTC — doc 7069899
+
+- **Published:** Tue, 15 Dec 2026 04:00:00 +04
+- **Title (EN):** On amendments to Resolution No. 5/19 of the Kutaisi Municipality Council dated December 29, 2025, regarding the approval of the 2026 budget of Kutaisi Municipality
+- **Title (KA):** „ქალაქ ფოთის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ქალაქ ფოთის მუნიციპალიტეტის საკრებულოს 2025 წლის 29 დეკემბრის №5/19 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to Resolution No. 5/19 of December 29, 2025 of the Sakrebulo (Representative Body) of the Municipality of the City of Poti "On the approval of the budget of the Municipality of the City of Poti for 2026"
+- **Topic (KA):** „ქალაქ ფოთის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ქალაქ ფოთის მუნიციპალიტეტის საკრებულოს 2025 წლის 29 დეკემბრის №5/19 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7069899
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Kutaisi/Poti | claude
+
+
+## 2026-12-16 16:03 UTC — doc 7070063
+
+- **Published:** Tue, 15 Dec 2026 04:00:00 +04
+- **Title (EN):** LLC "Index" Public Notice Regarding the Appointment of an Auction (Owner: Grigol Sardanashvili G 1708)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: გრიგოლ სარდანაშვილი G 1708)
+- **Topic (EN):** LLC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Grigol Sardanashvili G 1708)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: გრიგოლ სარდანაშვილი G 1708)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7070063
+- **Relevance:** 0 | pages: — | topic: Municipal property auction notice | claude
+
+
+## 2026-12-16 16:03 UTC — doc 7070077
+
+- **Published:** Tue, 15 Dec 2026 04:00:00 +04
+- **Title (EN):** LLC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Grigol Sardanashvili G 1709)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: გრიგოლ სარდანაშვილი G 1709)
+- **Topic (EN):** LLC "Indeksi" Public Announcement Regarding the Designation of an Auction (Owner: Grigol Sardanashvili G 1709)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: გრიგოლ სარდანაშვილი G 1709)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7070077
+- **Relevance:** 0 | pages: — | topic: Property auction announcement | claude
+
+
+## 2026-12-16 16:03 UTC — doc 7070101
+
+- **Published:** Tue, 15 Dec 2026 04:00:00 +04
+- **Title (EN):** LLC "Index" Public Notice on the Designation of an Auction (Owner: Grigol Sardanashvili G 1710)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: გრიგოლ სარდანაშვილი G 1710)
+- **Topic (EN):** LLC "Index" Public Announcement Regarding the Appointment of an Auction (Owner: Grigol Sardanashvili G 1710)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: გრიგოლ სარდანაშვილი G 1710)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7070101
+- **Relevance:** 0 | pages: — | topic: Property auction notice for specific property | claude
+
+
+## 2026-12-16 16:03 UTC — doc 7070131
+
+- **Published:** Tue, 15 Dec 2026 04:00:00 +04
+- **Title (EN):** LLC "Index" Public Announcement Regarding the Designation of an Auction (Owners: Ani Sardanashvili; Grigol Sardanashvili; Otar Sardanashvili G 1711)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრეები: ანი სარდანაშვილი; გრიგოლ სარდანაშვილი; ოთარ სარდანაშვილი G 1711)
+- **Topic (EN):** Public Announcement by LLC "Index" Regarding the Designation of an Auction (Owners: Ani Sardanashvili; Grigol Sardanashvili; Otar Sardanashvili G 1711)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრეები: ანი სარდანაშვილი; გრიგოლ სარდანაშვილი; ოთარ სარდანაშვილი G 1711)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7070131
+- **Relevance:** 0 | pages: — | topic: Private company auction announcement | claude
+
+
+## 2026-12-16 16:03 UTC — doc 7070282
+
+- **Published:** Tue, 15 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Announcement of LLC "Index" Regarding the Appointment of an Auction (Owners: Davit Sardanashvili; Verika Sardanashvili; Zurab Sardanashvili; Lali Chokhonelidze G 1714)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრეები: დავით სარდანაშვილი; ვერიკო სარდანაშვილი; ზურაბ სარდანაშვილი; ლალი ჭოხონელიძე G 1714)
+- **Topic (EN):** Public Announcement by LLC "Index" Regarding the Appointment of an Auction (Owners: David Sardanashvili; Verike Sardanashvili; Zurab Sardanashvili; Lali Chokhonelidge G 1714)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრეები: დავით სარდანაშვილი; ვერიკო სარდანაშვილი; ზურაბ სარდანაშვილი; ლალი ჭოხონელიძე G 1714)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7070282
+- **Relevance:** 0 | pages: — | topic: Private company auction announcement | claude
+
+
+## 2026-12-16 16:03 UTC — doc 7070472
+
+- **Published:** Tue, 15 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Regulation Regarding the Institutional Mechanism for Interagency Coordination for the Purpose of Child Rights Protection
+- **Title (KA):** ბავშვის უფლებების დაცვის მიზნით უწყებათაშორისი კოორდინაციის ინსტიტუციური მექანიზმის შესახებ დებულების დამტკიცების თაობაზე
+- **Topic (EN):** On the Approval of the Regulation Concerning the Institutional Mechanism for Interagency Coordination for the Purpose of Child Rights Protection
+- **Topic (KA):** ბავშვის უფლებების დაცვის მიზნით უწყებათაშორისი კოორდინაციის ინსტიტუციური მექანიზმის შესახებ დებულების დამტკიცების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7070472
+- **Relevance:** 0 | pages: — | topic: Interagency coordination for child rights protection | claude
+
+
+## 2026-12-16 16:03 UTC — doc 7070530
+
+- **Published:** Tue, 15 Dec 2026 04:00:00 +04
+- **Title (EN):** JSC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Marina Mkheize G 1717)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: მარინა მხეიძე G 1717)
+- **Topic (EN):** LLC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Marina Mkheize G 1717)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: მარინა მხეიძე G 1717)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7070530
+- **Relevance:** 0 | pages: — | topic: Property auction announcement for specific property | claude
+
+
+## 2026-12-16 16:03 UTC — doc 7070635
+
+- **Published:** Tue, 15 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Announcement by LLC "Index" Regarding the Appointment of an Auction (Owners: Ani Sardanashvili; Grigol Sardanashvili; Otar Sardanashvili G 1719)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრეები: ანი სარდანაშვილი; გრიგოლ სარდანაშვილი; ოთარ სარდანაშვილი G 1719)
+- **Topic (EN):** Public Announcement by LLC "Index" Regarding the Appointment of an Auction (Owners: Ani Sardanashvili; Grigol Sardanashvili; Otar Sardanashvili G 1719)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრეები: ანი სარდანაშვილი; გრიგოლ სარდანაშვილი; ოთარ სარდანაშვილი G 1719)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7070635
+- **Relevance:** 0 | pages: — | topic: Private company auction announcement | claude
+
+
+## 2026-12-16 16:03 UTC — doc 7070711
+
+- **Published:** Tue, 15 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Notice of JSC "First Georgian Auction" Regarding the Appointment of an Auction (Owner: Ramazi Godelashvili N037-26)
+- **Title (KA):** შპს „პირველი ქართული აუქციონის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: რამაზი გოდელაშვილი N037-26)
+- **Topic (EN):** LLC "First Georgian Auction" Public Announcement regarding the Designation of an Auction (Owner: Ramazi Godelashvili N037-26)
+- **Topic (KA):** შპს „პირველი ქართული აუქციონის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: რამაზი გოდელაშვილი N037-26)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7070711
+- **Relevance:** 0 | pages: — | topic: Single property auction notice | claude
+
+
+## 2026-12-16 16:04 UTC — doc 7071307
+
+- **Published:** Mon, 14 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to Resolution No. 12 of December 29, 2025 of the Ozurgeti Municipality Assembly on the Approval of the 2026 Budget of Ozurgeti Municipality
+- **Title (KA):** „ოზურგეთის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ოზურგეთის მუნიციპალიტეტის საკრებულოს 2025 წლის 29 დეკემბრის №12 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 12 of December 29, 2025 of the Ozurgeti Municipality Assembly Regarding the Approval of the 2026 Budget of Ozurgeti Municipality
+- **Topic (KA):** „ოზურგეთის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ოზურგეთის მუნიციპალიტეტის საკრებულოს 2025 წლის 29 დეკემბრის №12 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7071307
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Ozurgeti | claude
+
+
+## 2026-12-16 16:04 UTC — doc 7071606
+
+- **Published:** Wed, 16 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Sample and Issuance Procedure of the State Audit Office Departmental Award
+- **Title (KA):** სახელმწიფო აუდიტის სამსახურის უწყებრივი ჯილდოს ნიმუშის და გაცემის წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Procedure for the Sample and Issuance of the Departmental Award of the State Audit Office
+- **Topic (KA):** სახელმწიფო აუდიტის სამსახურის უწყებრივი ჯილდოს ნიმუშის და გაცემის წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7071606
+- **Relevance:** 0 | pages: — | topic: State Audit Office internal award procedure | claude
+
+
+## 2026-12-16 16:04 UTC — doc 7072157
+
+- **Published:** Mon, 14 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Assignment of Names to Geographical Objects (Streets, Alleys, Lanes) Located in the Village of Tadzrishi in Borjomi Municipality
+- **Title (KA):** ბორჯომის მუნიციპალიტეტის სოფელ ტაძრისში მდებარე გეოგრაფიული ობიექტების (ქუჩა, ჩიხი, შესახვევი) სახელწოდების მინიჭების შესახებ
+- **Topic (EN):** On the Assignment of Names to Geographical Objects (Streets, Alleys, Lanes) Located in the Village of Tadzrishi in Borjomi Municipality
+- **Topic (KA):** ბორჯომის მუნიციპალიტეტის სოფელ ტაძრისში მდებარე გეოგრაფიული ობიექტების (ქუჩა, ჩიხი, შესახვევი) სახელწოდების მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7072157
+- **Relevance:** 0 | pages: — | topic: Street naming in village of Tadzrishi | claude
+
+
+## 2026-12-16 16:04 UTC — doc 7072188
+
+- **Published:** Mon, 14 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Assignment of Names to Geographical Objects (Streets, Alleys, Lanes) Located in the Village of Dgvari in Borjomi Municipality
+- **Title (KA):** ბორჯომის მუნიციპალიტეტის სოფელ დგვარში მდებარე გეოგრაფიული ობიექტების (ქუჩა, ჩიხი, შესახვევი) სახელწოდების მინიჭების შესახებ
+- **Topic (EN):** Regarding the Assignment of Names to Geographical Features (Streets, Alleys, Lanes) Located in the Village of Dgvari of Borjomi Municipality
+- **Topic (KA):** ბორჯომის მუნიციპალიტეტის სოფელ დგვარში მდებარე გეოგრაფიული ობიექტების (ქუჩა, ჩიხი, შესახვევი) სახელწოდების მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7072188
+- **Relevance:** 0 | pages: — | topic: Municipal street naming in Dgvari village | claude
+
+
+## 2026-12-16 16:04 UTC — doc 7072223
+
+- **Published:** Mon, 14 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Assignment of Names to Unnamed Geographical Objects (Dead-End) Located in the Village of Tsemi in Borjomi Municipality
+- **Title (KA):** ბორჯომის მუნიციპალიტეტის სოფელ ცემში მდებარე სახელწოდების არმქონე გეოგრაფიული ობიექტებისათვის (ჩიხი) სახელწოდების მინიჭების შესახებ
+- **Topic (EN):** On the Assignment of Names to Unnamed Geographical Objects (Dead-end) Located in the Village of Tsemi in the Municipality of Borjomi
+- **Topic (KA):** ბორჯომის მუნიციპალიტეტის სოფელ ცემში მდებარე სახელწოდების არმქონე გეოგრაფიული ობიექტებისათვის (ჩიხი) სახელწოდების მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7072223
+- **Relevance:** 0 | pages: — | topic: Municipal naming of local geographical features | claude
+
+
+## 2026-12-16 16:04 UTC — doc 7072260
+
+- **Published:** Mon, 14 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Assignment of the Name "Archimandrite Sogartи Chulukhadze" to a Geographical Object (Street) Located in the City of Borjomi
+- **Title (KA):** ქ. ბორჯომში მდებარე გეოგრაფიული ობიექტისთვის (ქუჩა) „არქიმანდრიტ სოგარტი ჭულუხაძის“ სახელწოდების მინიჭების შესახებ
+- **Topic (EN):** On the Assignment of the Geographical Object (Street) Located in the City of Borjomi the Name "Archimandrite Sogartи Chulukhadze"
+- **Topic (KA):** ქ. ბორჯომში მდებარე გეოგრაფიული ობიექტისთვის (ქუჩა) „არქიმანდრიტ სოგარტი ჭულუხაძის“ სახელწოდების მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7072260
+- **Relevance:** 0 | pages: — | topic: Street naming in Borjomi municipality | claude
+
+
+## 2026-12-16 16:04 UTC — doc 7072304
+
+- **Published:** Mon, 14 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Change of Names of Geographical Objects (Streets) Located in the City of Borjomi and the Assignment of the Name "St. Elijah the Prophet" Street
+- **Title (KA):** ქ. ბორჯომში მდებარე გეოგრაფიული ობიექტებისთვის (ქუჩა) სახელწოდების ცვლილების და "წმ. ილია წინასწარმეტყველის" ქუჩის სახელწოდების მინიჭების შესახებ
+- **Topic (EN):** On the Change of Names of Geographical Objects (Streets) Located in the City of Borjomi and the Assignment of the Name "St. Elijah the Prophet" Street
+- **Topic (KA):** ქ. ბორჯომში მდებარე გეოგრაფიული ობიექტებისთვის (ქუჩა) სახელწოდების ცვლილების და "წმ. ილია წინასწარმეტყველის" ქუჩის სახელწოდების მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7072304
+- **Relevance:** 0 | pages: — | topic: Municipal street naming in Borjomi | claude
+
+
+## 2026-12-16 16:04 UTC — doc 7072326
+
+- **Published:** Mon, 14 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Assignment of Names to Geographical Objects (Streets, Alleys, Passages) Located in the Village of Sakire in Borjomi Municipality
+- **Title (KA):** ბორჯომის მუნიციპალიტეტის სოფელ საკირეში მდებარე გეოგრაფიული ობიექტების (ქუჩა, ჩიხი, შესახვევი) სახელწოდების მინიჭების შესახებ
+- **Topic (EN):** On the Assignment of Names to Geographical Objects (Streets, Alleys, Lanes) Located in the Village of Sakire in Borjomi Municipality
+- **Topic (KA):** ბორჯომის მუნიციპალიტეტის სოფელ საკირეში მდებარე გეოგრაფიული ობიექტების (ქუჩა, ჩიხი, შესახვევი) სახელწოდების მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7072326
+- **Relevance:** 0 | pages: — | topic: Municipal street naming in Borjomi | claude
+
+
+## 2026-12-16 16:04 UTC — doc 7072415
+
+- **Published:** Wed, 16 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding amendments to the resolution No. G-35.35263162 of the Mtskheta Municipality Council of November 12, 2026 "On the naming of unnamed geographical objects located in the village of Lisi, which is part of the Lisi administrative unit of Mtskheta Municipality"
+- **Title (KA):** „მცხეთის მუნიციპალიტეტის ლისის ადმინისტრაციულ ერთეულში შემავალ სოფელ ლისში მდებარე სახელწოდების არმქონე გეოგრაფიული ობიექტების სახელდების შესახებ“ მცხეთის მუნიციპალიტეტის საკრებულოს 2026 წლის 12 ნოემბრის №გ-35.35263162 განკარგულებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On amending the decree №g-35.35263162 of the Mtskheta Municipality Council of November 12, 2026, regarding the naming of unnamed geographical objects located in the village of Lisi, which is part of the Lisi administrative unit of Mtskheta Municipality
+- **Topic (KA):** „მცხეთის მუნიციპალიტეტის ლისის ადმინისტრაციულ ერთეულში შემავალ სოფელ ლისში მდებარე სახელწოდების არმქონე გეოგრაფიული ობიექტების სახელდების შესახებ“ მცხეთის მუნიციპალიტეტის საკრებულოს 2026 წლის 12 ნოემბრის №გ-35.35263162 განკარგულებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7072415
+- **Relevance:** 0 | pages: — | topic: Municipal geographical naming in Mtskheta | claude
+
+
+## 2026-12-16 16:04 UTC — doc 7072463
+
+- **Published:** Mon, 14 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Bestowal of the Name "Valerian Zakariashvili" to Part of Baile Street No. 2 in the Administrative Unit of Baile Municipality of Ozurgeti and Part of Chanieturi Street No. 1
+- **Title (KA):** ოზურგეთის მუნიციპალიტეტის ბაილეთის ადმინისტრაციულ ერთეულში, სოფელ ბაილეთის მე-2 ქუჩის ნაწილს და სოფელ ჭანიეთურის 1-ლი ქუჩის ნაწილისათვის ,,ვალერიან ზაქარიაძის“ სახელის მინიჭების შესახებ
+- **Topic (EN):** Regarding the Assignment of the Name "Valerian Zakariashvili" to Part of 2nd Street in the Village of Baileti and Part of 1st Street in the Village of Chaniethuri in the Administrative Unit of Baileti Municipality of Ozurgeti Municipality
+- **Topic (KA):** ოზურგეთის მუნიციპალიტეტის ბაილეთის ადმინისტრაციულ ერთეულში, სოფელ ბაილეთის მე-2 ქუჩის ნაწილს და სოფელ ჭანიეთურის 1-ლი ქუჩის ნაწილისათვის ,,ვალერიან ზაქარიაძის“ სახელის მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7072463
+- **Relevance:** 0 | pages: — | topic: Street naming in Ozurgeti municipality | claude
+
+
+## 2026-12-16 16:05 UTC — doc 7072485
+
+- **Published:** Mon, 14 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Assignment of the Name "Arkadi Khaburliani" to an Unnamed Street Located in the Village of Shekvetili in Ozurgeti Municipality
+- **Title (KA):** ოზურგეთის მუნიციპალიტეტის, სოფელ შეკვეთილში მდებარე უსახელო ქუჩისათვის ,,არკადი ხაბულიანის“ სახელის მინიჭების შესახებ
+- **Topic (EN):** On the Assignment of the Name "Arkadi Khabouliani" to an Unnamed Street Located in the Village of Shekvetili in Ozurgeti Municipality
+- **Topic (KA):** ოზურგეთის მუნიციპალიტეტის, სოფელ შეკვეთილში მდებარე უსახელო ქუჩისათვის ,,არკადი ხაბულიანის“ სახელის მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7072485
+- **Relevance:** 0 | pages: — | topic: Street naming in Ozurgeti municipality | claude
+
