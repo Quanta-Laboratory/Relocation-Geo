@@ -4,7 +4,7 @@ category: "about"
 lang: "he"
 summary: "כיצד Relocation.ge הופך הוראות חוק רשמיות להנחיות ברורות: מקורות, תהליך בדיקה, ניהול גרסאות והיקף."
 reviewed: 2026-08-31
-checked: 2026-12-15
+checked: 2026-12-16
 order: 1
 sources:
   - name: "Matsne — הרשומות החקיקתיות של גאורגיה"

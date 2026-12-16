@@ -7,7 +7,7 @@ summary: "Gürcistan Girişimciler Hakkında Kanun uyarınca yabancılar, yerel 
 seoTitle: "Gürcistan'da Şirket (LLC) Kuruluşu 2026: Adımlar ve Harçlar"
 seoDescription: "Gürcistan'da asgari sermaye olmadan LLC kurun: işletme türlerinin karşılaştırması, ana sözleşme, belgeler ve harç — bir iş gününde 200 GEL, aynı gün 400 GEL."
 reviewed: 2026-08-31
-checked: 2026-12-15
+checked: 2026-12-16
 sources:
   - name: "Gürcistan Girişimciler Hakkında Kanun (Mevzuat Bülteni)"
     url: https://matsne.gov.ge/en/document/view/5230186

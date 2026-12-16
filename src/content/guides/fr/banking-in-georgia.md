@@ -5,7 +5,7 @@ parent: everyday-essentials-georgia
 lang: "fr"
 summary: "Les étrangers peuvent ouvrir un compte dans les grandes banques géorgiennes telles que Bank of Georgia, TBC et Liberty. Les conditions, les documents demandés et les possibilités d’ouverture à distance varient selon la banque et le statut de résidence."
 reviewed: 2026-08-31
-checked: 2026-12-15
+checked: 2026-12-16
 sources:
   - name: "Banque nationale de Géorgie"
     url: https://nbg.gov.ge/en

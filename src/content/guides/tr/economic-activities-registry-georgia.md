@@ -5,7 +5,7 @@ parent: run-a-business-in-georgia
 lang: "tr"
 summary: "Ekonomik Faaliyetler Sicili, Gürcistan'da yürütülen ekonomik faaliyetlerin Ulusal Kamu Sicili Ajansı tarafından tutulan merkezi kaydıdır. Kayıt kural olarak isteğe bağlıdır, ancak sektörel mevzuatın gerektirdiği durumlarda zorunlu hale gelir ve uygulamada bir faaliyetin çalışma izni başvurusu gibi başka prosedürler için belgelenmesinde gereklidir. Yalnızca Ulusal İstatistik Ofisi'nin (Geostat) sınıflandırmasında yer alan faaliyetler, her biri bir kod ve açıklamayla birlikte kaydedilebilir."
 reviewed: 2026-08-31
-checked: 2026-12-15
+checked: 2026-12-16
 order: 8
 sources:
   - name: "Gürcistan Kamu Sicili Hakkında Kanun (Mevzuat Bülteni)"
