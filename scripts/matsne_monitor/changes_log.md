@@ -24789,3 +24789,245 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7073321
 - **Relevance:** 0 | pages: — | topic: Intelligence Agency salary scales and allowances | claude
 
+
+## 2026-12-17 16:01 UTC — doc 7060943
+
+- **Published:** Wed, 16 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order №2-422 of April 12, 2021 of the Minister of Environment Protection and Agriculture of Georgia "On Approval of the Forms of Veterinary (Health) Certificates to be Used During the Export of Products Subject to Veterinary Control"
+- **Title (KA):** „ვეტერინარულ კონტროლს დაქვემდებარებული პროდუქტების ექსპორტის დროს გამოსაყენებელი ვეტერინარული (ჯანმრთელობის) სერტიფიკატის ფორმების დამტკიცების შესახებ“ საქართველოს გარემოს დაცვისა და სოფლის მეურნეობის მინისტრის 2021 წლის 12 აპრილის №2-422 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order No. 2-422 of April 12, 2021 of the Minister of Environment Protection and Agriculture of Georgia "On Approval of Forms of Veterinary (Health) Certificates to be Used During Export of Products Subject to Veterinary Control"
+- **Topic (KA):** „ვეტერინარულ კონტროლს დაქვემდებარებული პროდუქტების ექსპორტის დროს გამოსაყენებელი ვეტერინარული (ჯანმრთელობის) სერტიფიკატის ფორმების დამტკიცების შესახებ“ საქართველოს გარემოს დაცვისა და სოფლის მეურნეობის მინისტრის 2021 წლის 12 აპრილის №2-422 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7060943
+- **Relevance:** 1 | pages: — | topic: Veterinary export certificates for animal products | claude
+
+
+## 2026-12-17 16:01 UTC — doc 7062672
+
+- **Published:** Tue, 08 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Number of the Defence Forces of Georgia
+- **Title (KA):** საქართველოს თავდაცვის ძალების რაოდენობის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Number of the Defense Forces of Georgia
+- **Topic (KA):** საქართველოს თავდაცვის ძალების რაოდენობის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7062672
+- **Relevance:** 0 | pages: — | topic: Defence Forces personnel numbers | claude
+
+
+## 2026-12-17 16:01 UTC — doc 7065124
+
+- **Published:** Wed, 16 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 2-78 of January 24, 2019 of the Minister of Environment Protection and Agriculture of Georgia "On Establishing the Procedure for Recording and Reporting Technological Processes in Viticulture and Winemaking Practice"
+- **Title (KA):** „მევენახეობა-მეღვინეობის პრაქტიკაში ტექნოლოგიური პროცესების აღრიცხვისა და შეტყობინების წესის განსაზღვრის შესახებ” საქართველოს გარემოს დაცვისა და სოფლის მეურნეობის მინისტრის 2019 წლის 24 იანვრის №2-78 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Order No. 2-78 of January 24, 2019 of the Minister of Environment Protection and Agriculture of Georgia "On Establishing the Rules for Recording and Reporting of Technological Processes in Viticulture and Winemaking Practice"
+- **Topic (KA):** „მევენახეობა-მეღვინეობის პრაქტიკაში ტექნოლოგიური პროცესების აღრიცხვისა და შეტყობინების წესის განსაზღვრის შესახებ” საქართველოს გარემოს დაცვისა და სოფლის მეურნეობის მინისტრის 2019 წლის 24 იანვრის №2-78 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065124
+- **Relevance:** 1 | pages: — | topic: Wine industry record-keeping procedures | claude
+
+
+## 2026-12-17 16:01 UTC — doc 7065483
+
+- **Published:** Wed, 16 Dec 2026 04:00:00 +04
+- **Title (EN):** On amending the Order No. 2-1009 of December 13, 2018 of the Minister of Environment Protection and Agriculture of Georgia "On determining the procedure for implementing state supervision over the production, storage, and sale of grape-origin alcoholic beverages, grape-origin spirits, grape planting material, and grape propagation material"
+- **Title (KA):** „ყურძნისეული წარმოშობის ალკოჰოლიანი სასმელის, ყურძნისეული წარმოშობის სპირტის, ვაზის სამყნობი მასალისა და ვაზის სარგავი მასალის წარმოების, შენახვისა და რეალიზაციის სახელმწიფო ზედამხედველობის განხორციელების წესის განსაზღვრის შესახებ“ საქართველოს გარემოს დაცვისა და სოფლის მეურნეობის მინისტრის 2018 წლის 13 დეკემბრის №2-1009 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Order No. 2-1009 of December 13, 2018 of the Minister of Environment Protection and Agriculture of Georgia "On Determination of the Procedure for Implementation of State Supervision over the Production, Storage, and Sale of Alcoholic Beverages of Grape Origin, Spirits of Grape Origin, Grape Planting Material, and Grape Propagation Material"
+- **Topic (KA):** „ყურძნისეული წარმოშობის ალკოჰოლიანი სასმელის, ყურძნისეული წარმოშობის სპირტის, ვაზის სამყნობი მასალისა და ვაზის სარგავი მასალის წარმოების, შენახვისა და რეალიზაციის სახელმწიფო ზედამხედველობის განხორციელების წესის განსაზღვრის შესახებ“ საქართველოს გარემოს დაცვისა და სოფლის მეურნეობის მინისტრის 2018 წლის 13 დეკემბრის №2-1009 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7065483
+- **Relevance:** 1 | pages: — | topic: Wine production supervision procedures | claude
+
+
+## 2026-12-17 16:01 UTC — doc 7068549
+
+- **Published:** Wed, 16 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 2-295 of July 15, 2026 of the Minister of Environment Protection and Agriculture of Georgia "On Approval of the Regulations of the National Gastronomy Agency, a Public Law Legal Entity"
+- **Title (KA):** „საჯარო სამართლის იურიდიული პირის – გასტრონომიის ეროვნული სააგენტოს დებულების დამტკიცების შესახებ“ საქართველოს გარემოს დაცვისა და სოფლის მეურნეობის მინისტრის 2026 წლის 15 ივლისის №2-295 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Order No. 2-295 of July 15, 2026 of the Minister of Environmental Protection and Agriculture of Georgia "On Approval of the Charter of the Legal Entity of Public Law – National Gastronomy Agency"
+- **Topic (KA):** „საჯარო სამართლის იურიდიული პირის – გასტრონომიის ეროვნული სააგენტოს დებულების დამტკიცების შესახებ“ საქართველოს გარემოს დაცვისა და სოფლის მეურნეობის მინისტრის 2026 წლის 15 ივლისის №2-295 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7068549
+- **Relevance:** 0 | pages: — | topic: Internal regulations of National Gastronomy Agency | claude
+
+
+## 2026-12-17 16:01 UTC — doc 7068657
+
+- **Published:** Wed, 16 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 2-82 of February 19, 2018 of the Minister of Environment Protection and Agriculture of Georgia "On Approval of the Rules for Certification of Alcoholic Beverages of Grape Origin and Spirit of Grape Origin"
+- **Title (KA):** „ყურძნისეული წარმოშობის ალკოჰოლიანი სასმელისა და ყურძნისეული წარმოშობის სპირტის სერტიფიცირების წესის დამტკიცების შესახებ“ საქართველოს გარემოს დაცვისა და სოფლის მეურნეობის მინისტრის 2018 წლის 19 თებერვლის №2-82 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order No. 2-82 of February 19, 2018 of the Minister of Environment Protection and Agriculture of Georgia "On Approval of the Rules for Certification of Alcoholic Beverages of Grape Origin and Spirit of Grape Origin"
+- **Topic (KA):** „ყურძნისეული წარმოშობის ალკოჰოლიანი სასმელისა და ყურძნისეული წარმოშობის სპირტის სერტიფიცირების წესის დამტკიცების შესახებ“ საქართველოს გარემოს დაცვისა და სოფლის მეურნეობის მინისტრის 2018 წლის 19 თებერვლის №2-82 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7068657
+- **Relevance:** 0 | pages: — | topic: Wine and spirit certification rules amendment | claude
+
+
+## 2026-12-17 16:01 UTC — doc 7071929
+
+- **Published:** Wed, 16 Dec 2026 04:00:00 +04
+- **Title (EN):** JSC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Tea Malania M2195)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: თეა მალანია M2195)
+- **Topic (EN):** LLC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Tea Malania M2195)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: თეა მალანია M2195)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7071929
+- **Relevance:** 0 | pages: — | topic: Property auction announcement for specific owner | claude
+
+
+## 2026-12-17 16:02 UTC — doc 7071958
+
+- **Published:** Mon, 07 Dec 2026 04:00:00 +04
+- **Title (EN):** Decision No. 2/15376-26 of the Civil Cases Panel of Tbilisi City Court on the Replacement of Rehabilitation Regime with Bankruptcy Regime
+- **Title (KA):** თბილისის საქალაქო სასამართლოს სამოქალაქო საქმეთა კოლეგიის განჩინება №2/15376-26 რეაბილიტაცის რეჟიმის გაკოტრების რეჟიმით შეცვლის შესახებ
+- **Topic (EN):** Decision No. 2/15376-26 of the Civil Cases Panel of Tbilisi City Court on the Replacement of Rehabilitation Regime with Bankruptcy Regime
+- **Topic (KA):** თბილისის საქალაქო სასამართლოს სამოქალაქო საქმეთა კოლეგიის განჩინება №2/15376-26 რეაბილიტაცის რეჟიმის გაკოტრების რეჟიმით შეცვლის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7071958
+- **Relevance:** 0 | pages: — | topic: Court decision on bankruptcy regime substitution | claude
+
+
+## 2026-12-17 16:02 UTC — doc 7072200
+
+- **Published:** Thu, 17 Dec 2026 04:00:00 +04
+- **Title (EN):** On amending the order No. 03 of December 24, 2013 of the Head of the State Supervision Service of Insurance of Georgia "On approval of the forms of statistical reporting of insurers and the procedure for their submission to the State Supervision Service of Insurance of Georgia"
+- **Title (KA):** „მზღვეველის სტატისტიკური ანგარიშგების ფორმებისა და მათი სსიპ საქართველოს დაზღვევის სახელმწიფო ზედამხედველობის სამსახურისათვის წარდგენის წესის დამტკიცების თაობაზე“ საქართველოს დაზღვევის სახელმწიფო ზედამხედველობის სამსახურის უფროსის 2013 წლის 24 დეკემბრის №03 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amending the Order No. 03 of December 24, 2013 of the Head of the State Supervision Office of Insurance of Georgia "On Approval of the Forms of Statistical Reporting of Insurers and the Procedure for Their Submission to the State Supervision Office of Insurance of Georgia"
+- **Topic (KA):** „მზღვეველის სტატისტიკური ანგარიშგების ფორმებისა და მათი სსიპ საქართველოს დაზღვევის სახელმწიფო ზედამხედველობის სამსახურისათვის წარდგენის წესის დამტკიცების თაობაზე“ საქართველოს დაზღვევის სახელმწიფო ზედამხედველობის სამსახურის უფროსის 2013 წლის 24 დეკემბრის №03 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7072200
+- **Relevance:** 1 | pages: — | topic: Insurance statistical reporting forms and procedures | claude
+
+
+## 2026-12-17 16:02 UTC — doc 7072724
+
+- **Published:** Wed, 16 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Decree No. 134 of the Government of Georgia of April 10, 2024 Regarding the Rules of Certification of Architects and Engineer-Builders
+- **Title (KA):** „არქიტექტორებისა და ინჟინერ-მშენებლების სერტიფიცირების წესის შესახებ“ საქართველოს მთავრობის 2024 წლის 10 აპრილის №134 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Government of Georgia Decree No. 134 of April 10, 2024 Regarding the Rules of Certification of Architects and Engineer-Builders
+- **Topic (KA):** „არქიტექტორებისა და ინჟინერ-მშენებლების სერტიფიცირების წესის შესახებ“ საქართველოს მთავრობის 2024 წლის 10 აპრილის №134 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7072724
+- **Relevance:** 1 | pages: — | topic: Professional certification rules for architects and engineers | claude
+
+
+## 2026-12-17 16:02 UTC — doc 7072745
+
+- **Published:** Wed, 16 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Government of Georgia Resolution No. 256 of May 31, 2019 Regarding the Temporary Procedure for Expert Assessment of Design Documentation and Implementation of Technical Supervision
+- **Title (KA):** „სანებართვო დოკუმენტაციის საექსპერტო შეფასებისა და ტექნიკური ზედამხედველობის განხორციელების დროებითი წესის შესახებ“ საქართველოს მთავრობის 2019 წლის 31 მაისის №256 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Resolution of the Government of Georgia No. 256 of May 31, 2019 Regarding the Temporary Rules on Expert Assessment of Design Documentation and Implementation of Technical Supervision
+- **Topic (KA):** „სანებართვო დოკუმენტაციის საექსპერტო შეფასებისა და ტექნიკური ზედამხედველობის განხორციელების დროებითი წესის შესახებ“ საქართველოს მთავრობის 2019 წლის 31 მაისის №256 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7072745
+- **Relevance:** 0 | pages: — | topic: Building permit technical supervision procedure | claude
+
+
+## 2026-12-17 16:02 UTC — doc 7072969
+
+- **Published:** Wed, 16 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Government of Georgia Resolution No. 423 of December 31, 2013 "On Approval of the Technical Regulations for Fishing and Fish Stock Protection"
+- **Title (KA):** „თევზჭერისა და თევზის მარაგის დაცვის ტექნიკური რეგლამენტის დამტკიცების თაობაზე“ საქართველოს მთავრობის 2013 წლის 31 დეკემბრის №423 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendment to Georgian Government Resolution No. 423 of December 31, 2013 on the Approval of the Technical Regulation for Fishing and Protection of Fish Stocks
+- **Topic (KA):** „თევზჭერისა და თევზის მარაგის დაცვის ტექნიკური რეგლამენტის დამტკიცების თაობაზე“ საქართველოს მთავრობის 2013 წლის 31 დეკემბრის №423 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7072969
+- **Relevance:** 0 | pages: — | topic: Fishing regulations and fish stock protection | claude
+
+
+## 2026-12-17 16:02 UTC — doc 7073442
+
+- **Published:** Wed, 16 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Government of Georgia Resolution No. 413 of December 31, 2013 Regarding the Approval of Technical Regulations for the Production of Self-Monitoring and Reporting of Harmful Substance Emissions from Stationary Pollution Sources
+- **Title (KA):** „დაბინძურების სტაციონარული წყაროებიდან მავნე ნივთიერებათა გაფრქვევების თვითმონიტორინგის და ანგარიშგების წარმოების ტექნიკური რეგლამენტის დამტკიცების თაობაზე“ საქართველოს მთავრობის 2013 წლის 31 დეკემბრის №413 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Government of Georgia Decree No. 413 of December 31, 2013 Regarding the Approval of the Technical Regulation for the Production of Self-Monitoring and Reporting of Emissions of Harmful Substances from Stationary Sources of Pollution
+- **Topic (KA):** „დაბინძურების სტაციონარული წყაროებიდან მავნე ნივთიერებათა გაფრქვევების თვითმონიტორინგის და ანგარიშგების წარმოების ტექნიკური რეგლამენტის დამტკიცების თაობაზე“ საქართველოს მთავრობის 2013 წლის 31 დეკემბრის №413 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7073442
+- **Relevance:** 0 | pages: — | topic: Environmental emissions monitoring technical standards | claude
+
+
+## 2026-12-17 16:02 UTC — doc 7073453
+
+- **Published:** Wed, 16 Dec 2026 04:00:00 +04
+- **Title (EN):** On the ratification and entry into force of the Protocol between the Government of Georgia and the Government of the Republic of Azerbaijan concerning the practical functioning of the joint international automobile transit point "Silk Road"–"Ifek–Yolu" between Georgia and the Republic of Azerbaijan.
+- **Title (KA):** „საქართველოს მთავრობასა და აზერბაიჯანის რესპუბლიკის მთავრობას შორის საქართველოსა და აზერბაიჯანის რესპუბლიკის ერთობლივი საერთაშორისო საავტომობილო გამტარი პუნქტის „აბრეშუმის გზა“-„იფექ–იოლუ“ პრაქტიკული ფუნქციონირების შესახებ“ ოქმის დამტკიცებისა და ძალაში შესვლის თაობაზე
+- **Topic (EN):** On the Approval and Entry into Force of a Protocol Between the Government of Georgia and the Government of the Republic of Azerbaijan Regarding the Practical Functioning of the Joint International Automobile Transit Point between Georgia and the Republic of Azerbaijan "Silk Road"–"Ifek–Yolu"
+- **Topic (KA):** „საქართველოს მთავრობასა და აზერბაიჯანის რესპუბლიკის მთავრობას შორის საქართველოსა და აზერბაიჯანის რესპუბლიკის ერთობლივი საერთაშორისო საავტომობილო გამტარი პუნქტის „აბრეშუმის გზა“-„იფექ–იოლუ“ პრაქტიკული ფუნქციონირების შესახებ“ ოქმის დამტკიცებისა და ძალაში შესვლის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7073453
+- **Relevance:** 0 | pages: — | topic: Georgia–Azerbaijan border transit point protocol | claude
+
+
+## 2026-12-17 16:02 UTC — doc 7073464
+
+- **Published:** Thu, 17 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to Resolution No. 15 of the Samtredis Municipality Council of December 24, 2025 "On Approval of the 2026 Budget of Samtredis Municipality"
+- **Title (KA):** „სამტრედიის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ სამტრედიის მუნიციპალიტეტის საკრებულოს 2025 წლის 24 დეკემბრის №15 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to Resolution No. 15 of the Samtredis Municipality Council dated December 24, 2025, on the approval of the 2026 budget of Samtredis Municipality
+- **Topic (KA):** „სამტრედიის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ სამტრედიის მუნიციპალიტეტის საკრებულოს 2025 წლის 24 დეკემბრის №15 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7073464
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment | claude
+
+
+## 2026-12-17 16:03 UTC — doc 7073482
+
+- **Published:** Wed, 16 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Government of Georgia Decree No. 437 of September 12, 2016 Regarding the Approval of Child Protection Referral Procedures
+- **Title (KA):** „ბავშვთა დაცვის მიმართვიანობის (რეფერირების) პროცედურების დამტკიცების თაობაზე“ საქართველოს მთავრობის 2016 წლის 12 სექტემბრის №437 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** Regarding amendments to the Government of Georgia Resolution No. 437 of September 12, 2016 on the approval of child protection referral procedures
+- **Topic (KA):** „ბავშვთა დაცვის მიმართვიანობის (რეფერირების) პროცედურების დამტკიცების თაობაზე“ საქართველოს მთავრობის 2016 წლის 12 სექტემბრის №437 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7073482
+- **Relevance:** 0 | pages: — | topic: Child protection referral procedures | claude
+
+
+## 2026-12-17 16:03 UTC — doc 7073625
+
+- **Published:** Tue, 15 Dec 2026 04:00:00 +04
+- **Title (EN):** Decision No. 2/31674-26 of the Civil Cases Chamber of Tbilisi City Court regarding the appointment of an expert for the purpose of determining a fair price for the redemption of shares
+- **Title (KA):** თბილისის საქალაქო სასამართლოს სამოქალაქო საქმეთა კოლეგიის განჩინება №2/31674-26 აქციათა გამოსყიდვის სამართლიანი ფასის დადგენის მიზნით ექსპერტის დანიშვნის თაობაზე
+- **Topic (EN):** Decision No. 2/31674-26 of the Civil Cases Board of the Tbilisi City Court Regarding the Appointment of an Expert for the Purpose of Determining the Fair Value of Shares in a Buyout
+- **Topic (KA):** თბილისის საქალაქო სასამართლოს სამოქალაქო საქმეთა კოლეგიის განჩინება №2/31674-26 აქციათა გამოსყიდვის სამართლიანი ფასის დადგენის მიზნით ექსპერტის დანიშვნის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7073625
+- **Relevance:** 0 | pages: — | topic: Court decision on share valuation expert | claude
+
+
+## 2026-12-17 16:03 UTC — doc 7074063
+
+- **Published:** Thu, 17 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the 2027 Budget of the Self-Governing Unit of Kharaguali Municipality
+- **Title (KA):** ხარაგაულის მუნიციპალიტეტის თვითმმართველი ერთეულის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the 2027 Budget of the Self-Governing Unit of Karagauli Municipality
+- **Topic (KA):** ხარაგაულის მუნიციპალიტეტის თვითმმართველი ერთეულის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7074063
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval for Karagauli | claude
+
+
+## 2026-12-17 16:03 UTC — doc 7074349
+
+- **Published:** Thu, 17 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution No. 19 of the Kharagauli Municipality Council of December 19, 2025 "On Approval of the 2026 Budget of the Self-Governing Unit of Kharagauli Municipality"
+- **Title (KA):** „ხარაგაულის მუნიციპალიტეტის თვითმმართველი ერთეულის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ხარაგაულის მუნიციპალიტეტის საკრებულოს 2025 წლის 19 დეკემბრის №19 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Decision No. 19 of the Kharagauli Municipality Council of December 19, 2025 "On Approval of the 2026 Budget of the Self-Governing Unit of Kharagauli Municipality"
+- **Topic (KA):** „ხარაგაულის მუნიციპალიტეტის თვითმმართველი ერთეულის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ხარაგაულის მუნიციპალიტეტის საკრებულოს 2025 წლის 19 დეკემბრის №19 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7074349
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Kharagauli | claude
+
+
+## 2026-12-17 16:03 UTC — doc 7074366
+
+- **Published:** Thu, 17 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 60 of the Representative Body of Tianeti Municipality of December 29, 2025 Concerning the Approval of the 2026 Budget of Tianeti Municipality
+- **Title (KA):** „თიანეთის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ თიანეთის მუნიციპალიტეტის საკრებულოს 2025 წლის 29 დეკემბრის №60 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding Amendments to Resolution No. 60 of the Tianeti Municipality Council of December 29, 2025, on the Approval of the 2026 Budget of Tianeti Municipality
+- **Topic (KA):** „თიანეთის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ თიანეთის მუნიციპალიტეტის საკრებულოს 2025 წლის 29 დეკემბრის №60 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7074366
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Tianeti | claude
+
+
+## 2026-12-17 16:03 UTC — doc 7074378
+
+- **Published:** Thu, 17 Dec 2026 04:00:00 +04
+- **Title (EN):** On amending the resolution №17 of Gurjaani Municipality dated December 19, 2025, regarding the approval of Gurjaani Municipality's 2026 budget.
+- **Title (KA):** „გურჯაანის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ გურჯაანის მუნიციპალიტეტის 2025 წლის 19 დეკემბრის №17 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to the resolution №17 of the Gurjaani Municipality of December 19, 2025 on the approval of the Gurjaani Municipality budget for 2026
+- **Topic (KA):** „გურჯაანის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ გურჯაანის მუნიციპალიტეტის 2025 წლის 19 დეკემბრის №17 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7074378
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Gurjaani | claude
+
+
+## 2026-12-17 16:03 UTC — doc 7074894
+
+- **Published:** Thu, 17 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Government of Georgia Resolution No. 260 of June 3, 2019 Regarding the Procedure for the Development of Spatial Planning and Urban Planning Plans
+- **Title (KA):** „სივრცის დაგეგმარებისა და ქალაქთმშენებლობითი გეგმების შემუშავების წესის შესახებ“ საქართველოს მთავრობის 2019 წლის 3 ივნისის №260 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Government of Georgia Decree №260 of June 3, 2019 "On the Procedure for the Development of Spatial Planning and Urban Development Plans"
+- **Topic (KA):** „სივრცის დაგეგმარებისა და ქალაქთმშენებლობითი გეგმების შემუშავების წესის შესახებ“ საქართველოს მთავრობის 2019 წლის 3 ივნისის №260 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7074894
+- **Relevance:** 0 | pages: — | topic: Urban planning procedure amendments | claude
+
