@@ -4,7 +4,7 @@ category: "about"
 lang: "de"
 summary: "Wie Relocation.ge amtliche Rechtsvorschriften in klare Ratgeber überführt: Quellen, Prüfprozess, Versionierung und Geltungsbereich."
 reviewed: 2026-08-31
-checked: 2026-12-16
+checked: 2026-12-17
 order: 1
 sources:
   - name: "Matsne – Gesetzesanzeiger Georgiens (Legislative Herald)"
