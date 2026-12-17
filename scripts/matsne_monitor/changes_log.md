@@ -24767,3 +24767,25 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7072485
 - **Relevance:** 0 | pages: — | topic: Street naming in Ozurgeti municipality | claude
 
+
+## 2026-12-17 08:01 UTC — doc 7073310
+
+- **Published:** Wed, 16 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Government of Georgia Resolution No. 387 of July 30, 2015 on Approval of the Procedure for Determining the Amounts of Salaries (Official and Rank Benefits) and Salary Supplements (Monetary Benefits) in the State Security Service of Georgia
+- **Title (KA):** „საქართველოს სახელმწიფო უსაფრთხოების სამსახურში ხელფასისა (თანამდებობრივი და წოდებრივი სარგოების) და ხელფასზე (ფულად სარგოზე) დანამატის ოდენობების განსაზღვრის წესის დამტკიცების შესახებ“ საქართველოს მთავრობის 2015 წლის 30 ივლისის №387 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to the Resolution of the Government of Georgia No. 387 of July 30, 2015 "On the approval of the procedure for determining the amounts of salaries (position and rank benefits) and salary supplements (monetary benefits) in the State Security Service of Georgia"
+- **Topic (KA):** „საქართველოს სახელმწიფო უსაფრთხოების სამსახურში ხელფასისა (თანამდებობრივი და წოდებრივი სარგოების) და ხელფასზე (ფულად სარგოზე) დანამატის ოდენობების განსაზღვრის წესის დამტკიცების შესახებ“ საქართველოს მთავრობის 2015 წლის 30 ივლისის №387 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7073310
+- **Relevance:** 0 | pages: — | topic: State Security Service salary procedures | claude
+
+
+## 2026-12-17 08:01 UTC — doc 7073321
+
+- **Published:** Wed, 16 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding amendments to the Government of Georgia Resolution No. 304 of July 30, 2025 "On the rates of official remuneration and certain allowances for employees of the Intelligence Agency, a state subordinate institution falling within the sphere of administration of the Security Service of Georgia"
+- **Title (KA):** „საქართველოს სახელმწიფო უსაფრთხოების სამსახურის მმართველობის სფეროში შემავალი სახელმწიფო საქვეუწყებო დაწესებულების − დაზვერვის სააგენტოს მოსამსახურეთა თანამდებობრივი სარგოების განაკვეთებისა და ზოგიერთი დანამატის თაობაზე“ საქართველოს მთავრობის 2025 წლის 30 ივლისის №304 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On amendments to the Government of Georgia Resolution No. 304 of July 30, 2025, "Regarding the rates of official benefits and certain allowances for employees of the Intelligence Agency, a state subordinate institution falling under the jurisdiction of the State Security Service of Georgia"
+- **Topic (KA):** „საქართველოს სახელმწიფო უსაფრთხოების სამსახურის მმართველობის სფეროში შემავალი სახელმწიფო საქვეუწყებო დაწესებულების − დაზვერვის სააგენტოს მოსამსახურეთა თანამდებობრივი სარგოების განაკვეთებისა და ზოგიერთი დანამატის თაობაზე“ საქართველოს მთავრობის 2025 წლის 30 ივლისის №304 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7073321
+- **Relevance:** 0 | pages: — | topic: Intelligence Agency salary scales and allowances | claude
+
