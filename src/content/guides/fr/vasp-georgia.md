@@ -11,6 +11,8 @@ sources:
     url: https://nbg.gov.ge/en/page/virtual-asset-service-providers-vasps
   - name: "Banque nationale de Géorgie — FAQ sur les VASP"
     url: https://nbg.gov.ge/en/faq/125
+  - name: "Loi n° 1975-VIმს-XIმპ du 10 décembre 2026 modifiant le Code des impôts — article 232, régime fiscal des plateformes de négociation d’actifs virtuels convertibles (Matsne)"
+    url: https://matsne.gov.ge/ka/document/view/7068776
 faq:
   - q: "Dois-je m’enregistrer en tant que VASP en Géorgie ?"
     a: "Si vous fournissez un service sur actifs virtuels au profit d’une autre personne — par exemple en exploitant une plateforme d’échange, en transférant ou en conservant des cryptos pour des clients, en gérant des portefeuilles, en exploitant une plateforme de négociation, en prêtant des cryptos ou en réalisant une ICO — vous devez vous enregistrer auprès de la Banque nationale de Géorgie et satisfaire à ses exigences. Négocier uniquement avec vos propres fonds en tant que client (y compris en P2P) ne constitue pas, en soi, une activité de VASP."
@@ -24,6 +26,8 @@ faq:
     a: "Non. Un actif virtuel n’a pas cours légal et, en vertu de la loi organique sur la Banque nationale de Géorgie, les paiements en actifs virtuels sont interdits, sauf dans des cas restreints définis par la NBG qui sont nécessaires à la fourniture d’un service sur actifs virtuels. Une entreprise géorgienne ou un entrepreneur individuel ne peut généralement pas accepter de crypto en paiement de biens ou de services."
   - q: "Combien de temps prend l’enregistrement en tant que VASP ?"
     a: "La NBG examine un dossier complet et statue dans un délai de 60 jours calendaires ; elle peut prolonger ce délai de 60 jours calendaires supplémentaires, en informant le demandeur avant l’expiration du délai initial. Les exigences sont fixées dans le règlement d’enregistrement de la NBG et ses annexes."
+  - q: "Existe-t-il en Géorgie un régime fiscal spécial pour les plateformes d’échange de cryptomonnaies ?"
+    a: "À partir du 1er février 2027, oui, pour un VASP auquel le Gouvernement accorde le statut de plateforme de négociation d’actifs virtuels convertibles, et pour une société de courtage liée. L’impôt sur les bénéfices distribués est de 5 % au lieu des 15 % habituels, les dividendes issus des bénéfices de la plateforme ne sont pas imposés à la source, et les biens autres que les terrains utilisés pour l’activité sont exonérés d’impôt foncier. Le Gouvernement doit adopter les règles d’attribution du statut avant le 1er avril 2027."
 order: 3
 tags:
   - crypto
@@ -111,6 +115,21 @@ Le régime des VASP vise les services sur actifs virtuels fournis **au profit d�
 La NBG confirme expressément qu’une personne qui échange des actifs virtuels **en utilisant exclusivement ses propres fonds ou actifs virtuels**, en tant que client d’un VASP ou d’une plateforme de négociation d’actifs virtuels — y compris par des échanges P2P avec un autre client du même prestataire — **n’est pas tenue de s’enregistrer en tant que VASP**, à condition qu’il n’existe aucun accord avec un tiers et qu’aucun service sur actifs virtuels ne soit fourni au profit de ce tiers.
 
 Le **traitement fiscal des gains tirés de la négociation ou de la cession de vos propres actifs virtuels est une question distincte** de celle de savoir si l’enregistrement en tant que VASP est requis. Consultez le [guide pour les nomades numériques](https://relocation.ge/fr/georgia-for-digital-nomads/) pour le contexte fiscal géorgien plus large, et envisagez de faire confirmer séparément le traitement fiscal de vos activités particulières.
+
+## Régime fiscal des plateformes de cryptomonnaies (à partir du 1er février 2027)
+
+À partir du **1er février 2027**, un nouvel **article 232 du Code des impôts** instaure un régime fiscal spécial pour :
+
+- un VASP auquel le **Gouvernement a accordé le statut de plateforme de négociation d’actifs virtuels convertibles** ;
+- une **société de courtage ayant le statut de courtier lié**, si elle n’exerce que les activités sur actifs virtuels convertibles autorisées aux courtiers, utilise une infrastructure commune avec la plateforme et est contrôlée en dernier ressort par la même personne que l’administrateur de la plateforme.
+
+Dans le cadre de ce régime :
+
+- l’**impôt sur les bénéfices est de 5 %** au lieu des 15 % habituels et s’applique aux bénéfices distribués ainsi qu’aux dépenses et paiements visés à l’article 97, paragraphe 1, points b) à d) ; le montant imposable est égal au paiement divisé par **0,95** ;
+- les **dividendes** versés à partir des bénéfices tirés de l’exploitation de la plateforme ou de l’activité de courtage autorisée **ne sont pas imposés à la source** et ne sont pas inclus dans le revenu du bénéficiaire ;
+- les **biens autres que les terrains** utilisés pour les activités autorisées sont **exonérés d’impôt foncier**.
+
+Les dividendes versés à partir de bénéfices réalisés **avant** l’attribution du statut sont imposés selon les règles générales. Le régime ne s’applique qu’une fois le statut accordé par le Gouvernement, qui doit adopter les règles d’attribution et de retrait avant le **1er avril 2027**. Source : loi n° 1975-VIმს-XIმპ du 10 décembre 2026 modifiant le Code des impôts.
 
 ## Des règles en évolution
 
