@@ -6,7 +6,7 @@ summary: "Georgian citizenship is acquired either by birth or by naturalisation,
 reviewed: 2026-11-17
 checked: 2026-12-18
 order: 4
-notice: "Deadline 1 January 2027: former Georgian citizens who lost citizenship by acquiring another one can apply for restoration with a Georgian language test only, and keep their current passport. The same date closes retention applications and the special route for people born in Georgia. See <a href=\"#temporary-restoration-until-1-january-2027\">temporary restoration</a>."
+notice: "Deadline 1 January 2029: former Georgian citizens who lost citizenship by acquiring another one can apply for restoration with a Georgian language test only, and keep their current passport. The same date closes retention applications and the special route for people born in Georgia. See <a href=\"#temporary-restoration-until-1-january-2029\">temporary restoration</a>."
 sources:
   - name: Organic Law of Georgia on Georgian Citizenship — Legislative Herald of Georgia (matsne), consolidated English text
     url: https://matsne.gov.ge/en/document/view/2342552
@@ -16,6 +16,8 @@ sources:
     url: https://sda.gov.ge/en/
   - name: Organic Law No 155 of 13 December 2024 — temporary restoration and retention deadline extended to 1 January 2027 (matsne)
     url: https://matsne.gov.ge/ka/document/view/6327245
+  - name: "Organic Law No 1934 of 8 December 2026 — temporary restoration, retention and Articles 30² and 31¹ extended to 1 January 2029 (matsne)"
+    url: https://matsne.gov.ge/ka/document/view/7063718
   - name: Organic Law No 881 of 26 June 2025 — amendments to Articles 12(4) and 13(3), in force 1 October 2025 (matsne)
     url: https://matsne.gov.ge/ka/document/view/6541223
   - name: Organic Law No 1820 of 25 June 2026 — new Article 29(3), in force 1 September 2026 (matsne)
@@ -36,7 +38,7 @@ faq:
   - q: Do the children of someone granted citizenship by way of exception become citizens too?
     a: "Not automatically. A change in a parent's citizenship does not change the child's (Article 5(4)). A child born before the parent was naturalised can be granted citizenship under the regular procedure for minors because one parent is a Georgian citizen (Article 13(1)), with no residence, test or economic requirement; a child aged 14 or over must consent. That route is not the exception procedure, so on the letter of the law the decree takes effect only once the child gives up their other citizenship (Article 15). A child born after the parent became a citizen is Georgian by birth and may keep a second citizenship acquired at birth until 18, provided the parents apply to retain Georgian citizenship before then. Confirm current practice with the PSDA."
   - q: Can I still get back Georgian citizenship I lost by taking another passport?
-    a: Yes, until 1 January 2027. Under Article 32² of the Organic Law, a former citizen who lost Georgian citizenship by acquiring another one can apply for restoration with only the Georgian language test and no refusal grounds. The requirement to renounce the other citizenship does not apply, and minor children are granted citizenship together with the parent (with their consent from age 14).
+    a: Yes, until 1 January 2029. Under Article 32² of the Organic Law, a former citizen who lost Georgian citizenship by acquiring another one can apply for restoration with only the Georgian language test and no refusal grounds. The requirement to renounce the other citizenship does not apply, and minor children are granted citizenship together with the parent (with their consent from age 14).
   - q: How does this follow on from permanent residence?
     a: Residence permits and permanent residence let you live in Georgia lawfully, but they are not citizenship. The years you spend lawfully resident build the continuous-residence record that regular naturalisation is based on. Citizenship adds a Georgian passport and full political rights, and — given Georgia's single-citizenship rule — usually requires renouncing or reconciling your existing nationality. See the permanent residence and residence-permit guides for the status that precedes it.
 tags:
@@ -148,9 +150,9 @@ These requirements do **not** apply where the applicant's Georgian citizenship w
 
 A person whose citizenship ended because of a **parent's choice** can apply for restoration on reaching **18**.
 
-### Temporary restoration until 1 January 2027
+### Temporary restoration until 1 January 2029
 
-Article 32² of the Organic Law gives a **temporary right** to former Georgian citizens who **lost citizenship because they acquired the citizenship of another country**. The application must reach the **PSDA before 1 January 2027**. The deadline has been extended several times, most recently by Organic Law No 155 of 13 December 2024; no further extension has been adopted as of November 2026.
+Article 32² of the Organic Law gives a **temporary right** to former Georgian citizens who **lost citizenship because they acquired the citizenship of another country**. The application must reach the **PSDA before 1 January 2029**. The deadline has been extended several times, most recently by Organic Law No 1934 of 8 December 2026, in force since 11 December 2026.
 
 Under this procedure:
 
@@ -163,7 +165,7 @@ Separately, a Georgian citizen who acquired another citizenship but had **no dec
 
 ## People born in Georgia (transitional rules)
 
-Two transitional articles also run **until 1 January 2027** (Article 34(3)):
+Two transitional articles also run **until 1 January 2029** (Article 34(3)):
 
 - **Article 30²** confirms as Georgian citizens people born after 31 March 1975 who lived in Georgia on **31 March 1993**; people born before that date who had lived in Georgia for at least 5 years in total and were here on 31 March 1993; and people born in Georgia who left after 21 December 1991. In each case the person must never have acquired another citizenship. Residence on a given date is confirmed by a municipal commission within 7 working days.
 - **Article 31¹** lets a person **born in Georgia** who does not qualify under Article 30² obtain citizenship by a **special procedure**, after passing the language, history and law test and with no refusal grounds.
@@ -266,6 +268,7 @@ For more information on the immigration status that may precede citizenship, see
 | --- | --- |
 | Nov 2023 (in force May 2024) | Test moved before the application; unlimited retakes; result valid 1 year; re-application after 6 months instead of 1 year; 5 years instead of 10 for stateless persons with status |
 | Dec 2024 | Temporary restoration, retention, and Articles 30² and 31¹ extended to 1 January 2027 |
+| Dec 2026 | Temporary restoration, retention, and Articles 30² and 31¹ extended to 1 January 2029 (Organic Law No 1934) |
 | Mar 2025 | Constitutional Court opens court appeals against refusals of naturalisation |
 | Oct 2025 | Refugee wording in Articles 12(4) and 13(3) updated; refugees remain exempt from the economic requirement |
 | Sep 2026 | A pending appeal no longer blocks the applicant's expulsion (Article 29(3)) |

@@ -6,7 +6,7 @@ summary: "Gürcistan vatandaşlığı doğumla veya vatandaşlığa kabul (natur
 reviewed: 2026-11-17
 checked: 2026-12-18
 order: 4
-notice: "Son tarih 1 Ocak 2027: başka bir vatandaşlık kazanarak Gürcistan vatandaşlığını kaybetmiş eski Gürcistan vatandaşları yalnızca Gürcüce dil sınavıyla vatandaşlığın iadesine başvurabilir ve mevcut pasaportlarını koruyabilir. Aynı tarihte vatandaşlığı koruma başvuruları ve Gürcistan'da doğan kişilere yönelik özel yol da kapanır. Bkz. <a href=\"#1-ocak-2027ye-kadar-geçici-iade\">geçici iade</a>."
+notice: "Son tarih 1 Ocak 2029: başka bir vatandaşlık kazanarak Gürcistan vatandaşlığını kaybetmiş eski Gürcistan vatandaşları yalnızca Gürcüce dil sınavıyla vatandaşlığın iadesine başvurabilir ve mevcut pasaportlarını koruyabilir. Aynı tarihte vatandaşlığı koruma başvuruları ve Gürcistan'da doğan kişilere yönelik özel yol da kapanır. Bkz. <a href=\"#1-ocak-2029ye-kadar-geçici-iade\">geçici iade</a>."
 sources:
   - name: "Gürcistan Vatandaşlığı Hakkında Gürcistan Organik Kanunu — Gürcistan Mevzuat Bülteni (Matsne), konsolide İngilizce metin"
     url: https://matsne.gov.ge/en/document/view/2342552
@@ -16,6 +16,8 @@ sources:
     url: https://sda.gov.ge/en/
   - name: "13 Aralık 2024 tarihli ve 155 sayılı Organik Kanun — geçici iade ve vatandaşlığı koruma süresinin 1 Ocak 2027'ye uzatılması (Matsne)"
     url: https://matsne.gov.ge/ka/document/view/6327245
+  - name: "8 Aralık 2026 tarihli ve 1934 sayılı Organik Kanun — geçici iade, vatandaşlığı koruma ve 30² ile 31¹. maddeler 1 Ocak 2029'a uzatıldı (Matsne)"
+    url: https://matsne.gov.ge/ka/document/view/7063718
   - name: "26 Haziran 2025 tarihli ve 881 sayılı Organik Kanun — 12(4) ve 13(3). maddelerde değişiklikler, 1 Ekim 2025'te yürürlüğe girdi (Matsne)"
     url: https://matsne.gov.ge/ka/document/view/6541223
   - name: "25 Haziran 2026 tarihli ve 1820 sayılı Organik Kanun — yeni 29(3). madde, 1 Eylül 2026'da yürürlüğe girdi (Matsne)"
@@ -36,7 +38,7 @@ faq:
   - q: "İstisnai yoldan vatandaşlık verilen birinin çocukları da vatandaş olur mu?"
     a: "Otomatik olarak olmaz. Ebeveynin vatandaşlığındaki değişiklik çocuğun vatandaşlığını değiştirmez (Madde 5(4)). Ebeveynin vatandaşlığa kabulünden önce doğmuş bir çocuğa, ebeveynlerden biri Gürcistan vatandaşı olduğu için reşit olmayanlara yönelik olağan usulle (Madde 13(1)) ikamet, sınav veya ekonomik şart aranmaksızın vatandaşlık verilebilir; 14 yaş ve üzerindeki çocuğun rızası gerekir. Bu yol istisnai usul değildir; bu nedenle kanunun lafzına göre karar ancak çocuk diğer vatandaşlığından vazgeçtiğinde yürürlüğe girer (Madde 15). Ebeveyn vatandaş olduktan sonra doğan çocuk doğumla Gürcistan vatandaşıdır ve ebeveynlerin bu yaştan önce Gürcistan vatandaşlığının korunması için başvurması koşuluyla doğumla kazandığı ikinci vatandaşlığı 18 yaşına kadar koruyabilir. Güncel uygulamayı PSDA ile teyit edin."
   - q: "Başka bir pasaport alarak kaybettiğim Gürcistan vatandaşlığını hâlâ geri alabilir miyim?"
-    a: "Evet, 1 Ocak 2027'ye kadar. Organik Kanun'un 32². maddesi uyarınca, başka bir vatandaşlık kazanarak Gürcistan vatandaşlığını kaybetmiş eski bir vatandaş, yalnızca Gürcüce dil sınavıyla ve ret gerekçelerinden hiçbiri bulunmaksızın vatandaşlığın iadesine başvurabilir. Diğer vatandaşlıktan vazgeçme şartı uygulanmaz ve reşit olmayan çocuklara ebeveynle birlikte vatandaşlık verilir (14 yaşından itibaren rızalarıyla)."
+    a: "Evet, 1 Ocak 2029'ye kadar. Organik Kanun'un 32². maddesi uyarınca, başka bir vatandaşlık kazanarak Gürcistan vatandaşlığını kaybetmiş eski bir vatandaş, yalnızca Gürcüce dil sınavıyla ve ret gerekçelerinden hiçbiri bulunmaksızın vatandaşlığın iadesine başvurabilir. Diğer vatandaşlıktan vazgeçme şartı uygulanmaz ve reşit olmayan çocuklara ebeveynle birlikte vatandaşlık verilir (14 yaşından itibaren rızalarıyla)."
   - q: "Bu, daimi oturma izniyle nasıl bağlantılı?"
     a: "Oturma izinleri ve daimi oturma izni Gürcistan'da yasal olarak yaşamanızı sağlar, ancak vatandaşlık değildir. Yasal olarak ikamet ederek geçirdiğiniz yıllar, olağan vatandaşlığa kabulün dayandığı kesintisiz ikamet kaydını oluşturur. Vatandaşlık bunlara bir Gürcistan pasaportu ve tam siyasi haklar ekler ve Gürcistan'ın tek vatandaşlık kuralı nedeniyle genellikle mevcut vatandaşlığınızdan vazgeçmenizi veya bu durumu uzlaştırmanızı gerektirir. Öncesindeki statü için daimi oturma izni ve oturma izni rehberlerine bakın."
 tags:
@@ -148,9 +150,9 @@ Başvuru sahibinin Gürcistan vatandaşlığı **hukuka aykırı olarak sona erd
 
 Vatandaşlığı **bir ebeveynin seçimi** nedeniyle sona ermiş bir kişi, **18** yaşına geldiğinde iadeye başvurabilir.
 
-### 1 Ocak 2027'ye kadar geçici iade
+### 1 Ocak 2029'ye kadar geçici iade
 
-Organik Kanun'un 32². maddesi, **başka bir ülkenin vatandaşlığını kazandıkları için vatandaşlığını kaybetmiş** eski Gürcistan vatandaşlarına **geçici bir hak** tanır. Başvurunun **1 Ocak 2027'den önce PSDA'ya ulaşması** gerekir. Süre birkaç kez uzatılmıştır, en son 13 Aralık 2024 tarihli ve 155 sayılı Organik Kanun ile; Kasım 2026 itibarıyla başka bir uzatma kabul edilmemiştir.
+Organik Kanun'un 32². maddesi, **başka bir ülkenin vatandaşlığını kazandıkları için vatandaşlığını kaybetmiş** eski Gürcistan vatandaşlarına **geçici bir hak** tanır. Başvurunun **1 Ocak 2029'den önce PSDA'ya ulaşması** gerekir. Süre birkaç kez uzatılmıştır, en son 11 Aralık 2026'dan bu yana yürürlükte olan 8 Aralık 2026 tarihli ve 1934 sayılı Organik Kanun ile.
 
 Bu usul kapsamında:
 
@@ -163,7 +165,7 @@ Bundan ayrı olarak, başka bir vatandaşlık kazanmış ancak **15 Ağustos 201
 
 ## Gürcistan'da doğan kişiler (geçiş kuralları)
 
-İki geçiş maddesi de **1 Ocak 2027'ye kadar** geçerlidir (Madde 34(3)):
+İki geçiş maddesi de **1 Ocak 2029'ye kadar** geçerlidir (Madde 34(3)):
 
 - **Madde 30²**, 31 Mart 1975'ten sonra doğmuş ve **31 Mart 1993**'te Gürcistan'da yaşayan kişileri; bu tarihten önce doğmuş, Gürcistan'da toplam en az 5 yıl yaşamış ve 31 Mart 1993'te burada bulunan kişileri; ve Gürcistan'da doğup 21 Aralık 1991'den sonra ayrılan kişileri Gürcistan vatandaşı olarak teyit eder. Her durumda kişinin hiçbir zaman başka bir vatandaşlık kazanmamış olması gerekir. Belirli bir tarihteki ikamet, bir belediye komisyonu tarafından 7 iş günü içinde teyit edilir.
 - **Madde 31¹**, Madde 30² kapsamına girmeyen ve **Gürcistan'da doğmuş** bir kişinin dil, tarih ve hukuk sınavını geçtikten sonra ve ret gerekçeleri bulunmaksızın **özel usulle** vatandaşlık almasına imkân tanır.
@@ -266,6 +268,7 @@ Vatandaşlıktan önce gelebilecek göç statüsü hakkında daha fazla bilgi i�
 | --- | --- |
 | Kasım 2023 (Mayıs 2024'te yürürlüğe girdi) | Sınav başvurudan önceye alındı; sınırsız tekrar hakkı; sonuç 1 yıl geçerli; yeniden başvuru 1 yıl yerine 6 ay sonra; statü sahibi vatansız kişiler için 10 yerine 5 yıl |
 | Aralık 2024 | Geçici iade, vatandaşlığı koruma ve 30² ile 31¹. maddeler 1 Ocak 2027'ye uzatıldı |
+| Aralık 2026 | Geçici iade, vatandaşlığı koruma ve 30² ile 31¹. maddeler 1 Ocak 2029'a uzatıldı (1934 sayılı Organik Kanun) |
 | Mart 2025 | Anayasa Mahkemesi vatandaşlığa kabul retlerine karşı yargı yolunu açtı |
 | Ekim 2025 | 12(4) ve 13(3). maddelerdeki mülteci ifadesi güncellendi; mülteciler ekonomik şarttan muaf olmaya devam ediyor |
 | Eylül 2026 | Görülmekte olan bir itiraz artık başvuru sahibinin sınır dışı edilmesini engellemiyor (Madde 29(3)) |
