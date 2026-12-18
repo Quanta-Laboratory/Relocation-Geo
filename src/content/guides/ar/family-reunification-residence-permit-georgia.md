@@ -1,5 +1,5 @@
 ---
-title: "تصريح الإقامة بغرض لمّ شمل الأسرة في جورجيا (2026)"
+title: "تصريح الإقامة بغرض لمّ شمل الأسرة في جورجيا (2027)"
 category: immigration
 parent: guide-to-residence-permits
 lang: "ar"

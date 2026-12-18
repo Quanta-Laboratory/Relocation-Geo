@@ -1,5 +1,5 @@
 ---
-title: "Gürcistan Özel (B) Vizesi: B1–B4 Açıklaması (2026)"
+title: "Gürcistan Özel (B) Vizesi: B1–B4 Açıklaması (2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: "tr"

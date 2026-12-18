@@ -3,7 +3,7 @@ title: "Entreprendre en Géorgie : IE, SARL et statuts"
 category: "work"
 lang: "fr"
 summary: "Un bref aperçu de la manière d’exercer une activité en Géorgie : s’enregistrer comme entrepreneur individuel (IE) pour une activité en solo ou en freelance, ou créer une société (généralement une SARL) lorsque vous avez des associés ou souhaitez une responsabilité limitée. Dans les deux cas, vous pouvez ensuite demander des statuts fiscaux spéciaux. Cette page explique quelle voie convient à qui et renvoie vers les guides détaillés sur l’IE, l’immatriculation d’une société et les statuts d’entreprise."
-seoTitle: "Entrepreneur individuel ou SARL en Géorgie 2026 : que choisir"
+seoTitle: "Entrepreneur individuel ou SARL en Géorgie 2027 : que choisir"
 seoDescription: "IE ou SARL en Géorgie ? IE : 1 % du CA jusqu’à 500 000 GEL, responsabilité personnelle, frais de 26 GEL. SARL : responsabilité limitée, 15 % sur les bénéfices distribués."
 reviewed: 2026-08-31
 checked: 2026-12-18

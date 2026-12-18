@@ -1,5 +1,5 @@
 ---
-title: "Спеціальна віза (B) до Грузії: категорії B1–B4 (2026)"
+title: "Спеціальна віза (B) до Грузії: категорії B1–B4 (2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: uk

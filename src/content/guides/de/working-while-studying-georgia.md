@@ -5,7 +5,7 @@ parent: studying-in-georgia
 lang: "de"
 notice: 'Ab dem 1. September 2026 teilt Georgien das Studentenvisum nach Alter auf: Volljährige Studierende und Forschende nutzen das D3-Visum, während <strong>minderjährige Studierende</strong> – sowie ihre begleitenden Eltern und minderjährigen Geschwister – das neue <a href="/de/d6-visa-georgia">D6-Visum</a> nutzen. Prüfen Sie, welches für Sie gilt.'
 summary: "Eine Aufenthaltserlaubnis zu Studienzwecken verleiht für sich genommen kein Recht, in Georgien zu arbeiten. Seit dem 1. März 2026 benötigen die meisten ausländischen Staatsangehörigen – auch Studierende – zusätzlich zu ihrem Studienstatus eine gesonderte Arbeitserlaubnis, das „Recht auf Arbeitstätigkeit“, um eine bezahlte Beschäftigung aufzunehmen oder ein Unternehmen zu betreiben."
-seoTitle: "Dürfen internationale Studierende in Georgien arbeiten? (2026)"
+seoTitle: "Dürfen internationale Studierende in Georgien arbeiten? (2027)"
 seoDescription: "Eine Aufenthaltserlaubnis zum Studium ist keine Arbeitserlaubnis. Seit 1. März 2026 brauchen Studierende für Jobs oder ein Unternehmen eine eigene Erlaubnis."
 reviewed: 2026-08-31
 checked: 2026-12-18

@@ -1,5 +1,5 @@
 ---
-title: "Gürcistan'da Çalışma Amaçlı Oturma İzni (2026)"
+title: "Gürcistan'da Çalışma Amaçlı Oturma İzni (2027)"
 category: immigration
 parent: guide-to-residence-permits
 lang: "tr"

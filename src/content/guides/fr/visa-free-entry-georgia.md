@@ -1,10 +1,10 @@
 ---
-title: "Entrée sans visa et règle d’un an en Géorgie (2026)"
+title: "Entrée sans visa et règle d’un an en Géorgie (2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: "fr"
 summary: "Les citoyens de plus de 90 pays peuvent entrer en Géorgie sans visa et y séjourner une année complète — 365 jours — en vertu de l’ordonnance n° 255 du gouvernement de Géorgie. La liste comprend l’UE, le Royaume-Uni, les États-Unis, le Canada, l’Australie, les États du Golfe et de nombreux autres pays, et les ressortissants de l’UE et du Royaume-Uni peuvent entrer avec une carte d’identité nationale. Le délai d’un an court pour chaque séjour : quitter le pays puis y revenir ouvre donc une nouvelle période, même si les gardes-frontières conservent un pouvoir d’appréciation. L’exemption de visa vous permet de vivre en Géorgie, mais ce n’est pas un permis de séjour ; elle ne fait pas à elle seule de vous un résident fiscal (cela dépend de la règle des 183 jours) et ne confère pas le droit de travailler, qui exige depuis le 1er mars 2026 une autorisation distincte. Cette page explique qui en bénéficie, comment fonctionne la règle d’un an, la remise à zéro par passage de frontière et ses limites, et ce que l’entrée sans visa vous donne ou ne vous donne pas."
-seoTitle: "Pays exemptés de visa pour la Géorgie 2026 : jusqu’à 365 jours"
+seoTitle: "Pays exemptés de visa pour la Géorgie 2027 : jusqu’à 365 jours"
 seoDescription: "Les citoyens de plus de 90 pays (UE, Royaume-Uni, États-Unis, Canada, Australie, Golfe) restent un an en Géorgie sans visa. Cartes d’identité UE/UK acceptées."
 reviewed: 2026-08-31
 checked: 2026-12-18

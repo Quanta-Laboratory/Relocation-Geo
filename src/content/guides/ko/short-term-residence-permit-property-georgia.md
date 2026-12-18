@@ -1,5 +1,5 @@
 ---
-title: "조지아 부동산 소유 기반 단기 체류 허가(2026)"
+title: "조지아 부동산 소유 기반 단기 체류 허가(2027)"
 category: "immigration"
 parent: guide-to-residence-permits
 lang: "ko"

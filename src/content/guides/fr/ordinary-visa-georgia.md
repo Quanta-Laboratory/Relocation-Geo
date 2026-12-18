@@ -1,10 +1,10 @@
 ---
-title: "Visa ordinaire (C) pour la Géorgie : C1–C5 expliqués (2026)"
+title: "Visa ordinaire (C) pour la Géorgie : C1–C5 expliqués (2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: "fr"
 summary: "Le visa ordinaire (catégorie C) est le visa géorgien de court séjour courant pour les personnes qui ont besoin d’un visa pour se rendre en Géorgie : C1 pour le tourisme, C2 pour rendre visite à des proches et à des amis, C3 pour les réunions d’affaires, les conférences, le journalisme, les équipages de navires et les chauffeurs internationaux, C4 pour les visites humanitaires, médicales, de tutelle et de pèlerinage, et C5 pour les visiteurs de court séjour qui travaillent uniquement pour un non-résident (ce qui s’apparente le plus, en Géorgie, à un visa pour travailleurs à distance). Il est défini à l’article 7 de la loi sur le statut juridique des étrangers et des apatrides. Un visa de court séjour à entrée unique est valable jusqu’à 30 jours ; les versions à entrées multiples jusqu’à cinq ans, et le C5 peut être délivré avec une validité de cinq ans et un séjour d’un an. Si votre nationalité figure sur la liste d’exemption de visa, vous n’aurez généralement pas besoin de visa C. Depuis le 1er mars 2026, le travail rémunéré en Géorgie exige en outre une autorisation de travail distincte."
-seoTitle: "Visa C1–C5 pour la Géorgie 2026 : tourisme, affaires, télétravail"
+seoTitle: "Visa C1–C5 pour la Géorgie 2027 : tourisme, affaires, télétravail"
 seoDescription: "C1 tourisme, C2 visites familiales, C3 affaires, C4 soins ou humanitaire, C5 travail à distance (validité 5 ans, séjour 1 an). Qui en a besoin, comment le demander."
 reviewed: 2026-08-31
 checked: 2026-12-18

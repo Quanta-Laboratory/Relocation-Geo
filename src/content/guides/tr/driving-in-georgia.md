@@ -4,7 +4,7 @@ category: "live"
 parent: everyday-essentials-georgia
 lang: "tr"
 summary: "Yabancılar Gürcistan'da son girişlerinden itibaren bir yıla kadar geçerli bir yabancı ehliyetle araç kullanabilir ve bu ehliyeti sürüş sınavına yeniden girmeden Gürcü ehliyetiyle değiştirebilir. Yabancı plakalı bir araç gümrüklenmeden önce 90 gün kullanılabilir ve tüm yabancı araçların zorunlu MTPL sigortası olması gerekir."
-seoTitle: "Gürcistan'da Yabancı Ehliyetle Araç Kullanma (2026 Kuralları)"
+seoTitle: "Gürcistan'da Yabancı Ehliyetle Araç Kullanma (2027 Kuralları)"
 seoDescription: "Girişten sonra bir yıla kadar yabancı ehliyetinizle araç kullanın, ardından sınavsız Gürcü ehliyetiyle değiştirin. Yabancı plakalı araçlar: 90 gün, MTPL zorunlu."
 reviewed: 2026-08-31
 checked: 2026-12-18

@@ -1,5 +1,5 @@
 ---
-title: "Permis de séjour d’investissement en Géorgie (2026)"
+title: "Permis de séjour d’investissement en Géorgie (2027)"
 category: "immigration"
 parent: guide-to-residence-permits
 lang: "fr"

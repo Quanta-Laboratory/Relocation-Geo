@@ -1,5 +1,5 @@
 ---
-title: "格鲁吉亚的初创企业支持：创新税收身份、资助与加速器（2026）"
+title: "格鲁吉亚的初创企业支持：创新税收身份、资助与加速器（2027）"
 category: work
 parent: business-statuses-georgia
 lang: "zh"

@@ -1,5 +1,5 @@
 ---
-title: "Gürcistan'da Startup Destekleri: İnovasyon Vergi Statüleri, Hibeler ve Hızlandırıcılar (2026)"
+title: "Gürcistan'da Startup Destekleri: İnovasyon Vergi Statüleri, Hibeler ve Hızlandırıcılar (2027)"
 category: work
 parent: business-statuses-georgia
 lang: "tr"

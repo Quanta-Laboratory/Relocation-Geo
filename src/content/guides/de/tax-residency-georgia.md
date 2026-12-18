@@ -1,9 +1,9 @@
 ---
-title: "Steueransässigkeit in Georgien: die 183-Tage-Regel und die HNWI-Route (2026)"
+title: "Steueransässigkeit in Georgien: die 183-Tage-Regel und die HNWI-Route (2027)"
 category: tax
 lang: "de"
 summary: "Georgien bestimmt die Steueransässigkeit von Privatpersonen vor allem nach der physischen Anwesenheit: Nach Artikel 34 des Steuergesetzbuchs ist eine Person, die sich in einem beliebigen ununterbrochenen Zeitraum von 12 Monaten, der im Steuerjahr endet, 183 Tage oder länger in Georgien aufhält, für das gesamte Jahr in Georgien steuerlich ansässig. Daneben gibt es eine Route für vermögende Privatpersonen (High Net Worth Individual, HNWI), festgelegt durch die Anordnung des Finanzministers Nr. 60 vom 1. März 2023, die Personen, die eine Vermögens- oder Einkommensschwelle sowie eine Bedingung zur Verbindung mit Georgien erfüllen, die Ansässigkeit ohne Zählung der Tage gewährt. Die Steueransässigkeit ist wichtig, weil Georgien Ansässige nur mit Einkünften aus georgischer Quelle besteuert und weil eine Ansässigkeitsbescheinigung den Zugang zu den georgischen Doppelbesteuerungsabkommen eröffnet."
-seoTitle: "Steueransässigkeit Georgien 2026: 183 Tage, HNWI, Bescheinigung"
+seoTitle: "Steueransässigkeit Georgien 2027: 183 Tage, HNWI, Bescheinigung"
 seoDescription: "Steueransässig in Georgien: 183 Tage in 12 Monaten – oder ohne Tage per HNWI-Route (3 Mio. GEL Vermögen/200.000 GEL Einkommen). So erhalten Sie die Bescheinigung."
 reviewed: 2026-08-31
 checked: 2026-12-18

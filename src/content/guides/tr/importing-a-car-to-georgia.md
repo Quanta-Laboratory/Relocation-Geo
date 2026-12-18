@@ -1,10 +1,10 @@
 ---
-title: "Gürcistan'a Araç İthalatı ve Tescili (2026)"
+title: "Gürcistan'a Araç İthalatı ve Tescili (2027)"
 category: live
 parent: everyday-essentials-georgia
 lang: "tr"
 summary: "Gürcistan'a araç ithal etmek, aracı Gelir İdaresi nezdinde gümrükten geçirmek — gümrük vergisi, özel tüketim vergisi ve KDV ödemek — ve ardından İçişleri Bakanlığı Hizmet Ajansı'nda tescil ettirip Gürcü plakası almak anlamına gelir."
-seoTitle: "Gürcistan'a Araç İthalatı 2026: ÖTV, Gümrük ve Plaka"
+seoTitle: "Gürcistan'a Araç İthalatı 2027: ÖTV, Gümrük ve Plaka"
 seoDescription: "ÖTV, 6 yaşa kadar araçlarda cm³ başına 1,5 GEL, daha eskilerde 4,5 GEL; ayrıca gümrük vergisi ve KDV. Tescil: muayene 20 GEL, plaka 80 GEL, ruhsat 100 GEL."
 reviewed: 2026-08-31
 checked: 2026-12-18

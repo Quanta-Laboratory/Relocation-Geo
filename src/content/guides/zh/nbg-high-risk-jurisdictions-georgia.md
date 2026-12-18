@@ -1,5 +1,5 @@
 ---
-title: "格鲁吉亚反洗钱法中的高风险司法管辖区：第19条及格鲁吉亚国家银行名单（2026）"
+title: "格鲁吉亚反洗钱法中的高风险司法管辖区：第19条及格鲁吉亚国家银行名单（2027）"
 category: "live"
 parent: banking-in-georgia
 lang: "zh"

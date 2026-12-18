@@ -1,11 +1,11 @@
 ---
-title: "Jours fériés en Géorgie (2026)"
+title: "Jours fériés en Géorgie (2027)"
 category: "live"
 parent: everyday-essentials-georgia
 lang: "fr"
-summary: "La Géorgie compte 14 jours fériés fixes plus un bloc pascal de quatre jours, fixés par l’article 30 du Code du travail — soit 18 jours une année ordinaire. Quatorze tombent à la même date chaque année, du Nouvel An les 1er et 2 janvier à la Saint-Georges le 23 novembre ; le bloc pascal suit le calendrier orthodoxe et tombe du 10 au 13 avril en 2026 et du 30 avril au 3 mai en 2027. Comme Pâques est mobile, il peut coïncider avec un jour férié fixe, comme en 2029, où le total tombe à 17. Les banques, les administrations et la plupart des entreprises ferment. Un salarié peut demander à prendre d’autres jours de repos à la place, si son contrat de travail le prévoit, et le Gouvernement peut décréter des jours chômés supplémentaires par ordonnance. Un flux de calendrier auquel s’abonner et une API JSON sont disponibles sur la page Calendrier des jours fériés géorgiens."
-seoTitle: "Jours fériés en Géorgie 2026 : les 18 jours et dates de Pâques"
-seoDescription: "Tous les jours fériés en Géorgie (pays) en 2026 selon le Code du travail : 14 dates fixes plus le bloc de Pâques orthodoxe du 10 au 13 avril 2026."
+summary: "La Géorgie compte 14 jours fériés fixes plus un bloc pascal de quatre jours, fixés par l’article 30 du Code du travail — soit 18 jours une année ordinaire. Quatorze tombent à la même date chaque année, du Nouvel An les 1er et 2 janvier à la Saint-Georges le 23 novembre ; le bloc pascal suit le calendrier orthodoxe et tombe du 30 avril au 3 mai en 2027 et du 14 au 17 avril en 2028. Comme Pâques est mobile, il peut coïncider avec un jour férié fixe, comme en 2029, où le total tombe à 17. Les banques, les administrations et la plupart des entreprises ferment. Un salarié peut demander à prendre d’autres jours de repos à la place, si son contrat de travail le prévoit, et le Gouvernement peut décréter des jours chômés supplémentaires par ordonnance. Un flux de calendrier auquel s’abonner et une API JSON sont disponibles sur la page Calendrier des jours fériés géorgiens."
+seoTitle: "Jours fériés en Géorgie 2027 : les 18 jours et dates de Pâques"
+seoDescription: "Tous les jours fériés en Géorgie (pays) en 2027 selon le Code du travail : 14 dates fixes plus le bloc de Pâques orthodoxe du 30 avril au 3 mai 2027."
 reviewed: 2026-08-31
 checked: 2026-12-18
 order: 10
@@ -17,8 +17,8 @@ sources:
 faq:
   - q: "Combien de jours fériés compte la Géorgie ?"
     a: "Dix-huit jours une année ordinaire. L’article 30 du Code du travail énumère quatorze jours fériés à date fixe, plus le bloc pascal de quatre jours consécutifs — Vendredi saint, Samedi saint, dimanche de Pâques et lundi de Pâques — qui suit le calendrier orthodoxe. Comme Pâques est mobile, il tombe parfois sur un jour férié fixe : en 2029, le lundi de Pâques tombe le 9 avril, Journée de l’unité nationale, si bien que cette année-là compte dix-sept jours chômés au lieu de dix-huit."
-  - q: "Quand tombe Pâques en Géorgie en 2026 ?"
-    a: "La Géorgie suit le calendrier orthodoxe, si bien que Pâques tombe plus tard que dans la majeure partie de l’Europe occidentale. En 2026, le dimanche de Pâques orthodoxe est le 12 avril, ce qui place le bloc de quatre jours fériés du 10 au 13 avril. En 2027, le dimanche de Pâques est le 2 mai, et le bloc s’étend donc du 30 avril au 3 mai. Comme la date change chaque année, vérifiez-la avant de réserver un voyage autour de cette semaine."
+  - q: "Quand tombe Pâques en Géorgie en 2027 ?"
+    a: "La Géorgie suit le calendrier orthodoxe, si bien que Pâques tombe plus tard que dans la majeure partie de l’Europe occidentale. En 2027, le dimanche de Pâques orthodoxe est le 2 mai, ce qui place le bloc de quatre jours fériés du 30 avril au 3 mai. En 2028, le dimanche de Pâques est le 16 avril, et le bloc s’étend donc du 14 au 17 avril. Comme la date change chaque année, vérifiez-la avant de réserver un voyage autour de cette semaine."
   - q: "Puis-je travailler un jour férié et prendre un autre jour de repos ?"
     a: "Vous pouvez le demander. L’article 30(2) donne au salarié le droit de demander d’autres jours de repos à la place des jours fériés légaux, ces jours étant alors fixés dans le contrat de travail. Il s’agit d’un droit de demander et de convenir, et non d’un droit d’exiger unilatéralement — la substitution doit figurer dans le contrat."
   - q: "Le Gouvernement peut-il ajouter des jours chômés ?"
@@ -61,8 +61,8 @@ L’article 30(1)(g) traite Pâques comme un **bloc unique de quatre jours cons�
 
 | Année | Dimanche de Pâques | Le bloc de quatre jours |
 | --- | --- | --- |
-| **2026** | Dimanche **12 avril** | **10–13 avril** |
 | **2027** | Dimanche **2 mai** | **30 avril – 3 mai** |
+| **2028** | Dimanche **16 avril** | **14–17 avril** |
 
 Comme le bloc s’étend du vendredi au lundi, il entraîne la plus longue fermeture continue de l’année après le Nouvel An. Si vous prévoyez un voyage, un achat immobilier, un rendez-vous à la banque ou une démarche à la Maison de la Justice sur cette période, décalez-les.
 

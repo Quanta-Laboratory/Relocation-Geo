@@ -4,7 +4,7 @@ category: work
 parent: run-a-business-in-georgia
 lang: "de"
 summary: "Nach dem Gesetz Georgiens über Unternehmer können Ausländer zu denselben Bedingungen wie Einheimische eine georgische Gesellschaft gründen. Die Registrierung erfolgt bei der Nationalen Agentur des Öffentlichen Registers, gilt zugleich als staatliche und steuerliche Registrierung, und die Gesellschaft entsteht mit dem Zeitpunkt ihrer Registrierung. Das Gesetz kennt fünf Gesellschaftsformen — offene Handelsgesellschaft, Kommanditgesellschaft, LLC, Aktiengesellschaft und Genossenschaft —; am häufigsten ist die LLC, für die kein Mindestkapital vorgeschrieben ist."
-seoTitle: "Gesellschaft (LLC) in Georgien gründen 2026: Schritte & Gebühren"
+seoTitle: "Gesellschaft (LLC) in Georgien gründen 2027: Schritte & Gebühren"
 seoDescription: "LLC in Georgien ohne Mindestkapital gründen: Rechtsformen im Vergleich, Satzung, Unterlagen und Gebühr — 200 GEL in einem Arbeitstag, 400 GEL am selben Tag."
 reviewed: 2026-08-31
 checked: 2026-12-18

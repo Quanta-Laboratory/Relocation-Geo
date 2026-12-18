@@ -1,11 +1,11 @@
 ---
-title: "Gesetzliche Feiertage in Georgien (2026)"
+title: "Gesetzliche Feiertage in Georgien (2027)"
 category: "live"
 parent: everyday-essentials-georgia
 lang: "de"
-summary: "Georgien hat 14 feste gesetzliche Feiertage und dazu einen viertägigen Osterblock, festgelegt in Artikel 30 des Arbeitsgesetzbuchs – in einem typischen Jahr 18 Tage. Vierzehn fallen jedes Jahr auf dasselbe Datum, von Neujahr am 1.–2. Januar bis zum Georgstag am 23. November; der Osterblock richtet sich nach dem orthodoxen Kalender und fällt 2026 auf den 10.–13. April und 2027 auf den 30. April–3. Mai. Da Ostern beweglich ist, kann es mit einem festen Feiertag zusammenfallen, wie 2029, wenn die Zahl auf 17 sinkt. Banken, Behörden und die meisten Unternehmen schließen. Ein Arbeitnehmer kann verlangen, stattdessen andere Ruhetage zu nehmen, wenn der Arbeitsvertrag dies vorsieht, und die Regierung kann durch Verordnung weitere freie Tage festlegen. Ein abonnierbarer Kalender-Feed und eine JSON-API stehen auf der Seite „Georgischer Feiertagskalender“ bereit."
-seoTitle: "Feiertage in Georgien 2026: alle 18 Tage und Osterdaten"
-seoDescription: "Alle gesetzlichen Feiertage in Georgien (Land) 2026 nach dem Arbeitsgesetzbuch: 14 feste Daten plus der orthodoxe Osterblock vom 10. bis 13. April 2026."
+summary: "Georgien hat 14 feste gesetzliche Feiertage und dazu einen viertägigen Osterblock, festgelegt in Artikel 30 des Arbeitsgesetzbuchs – in einem typischen Jahr 18 Tage. Vierzehn fallen jedes Jahr auf dasselbe Datum, von Neujahr am 1.–2. Januar bis zum Georgstag am 23. November; der Osterblock richtet sich nach dem orthodoxen Kalender und fällt 2027 auf den 30. April–3. Mai und 2028 auf den 14.–17. April. Da Ostern beweglich ist, kann es mit einem festen Feiertag zusammenfallen, wie 2029, wenn die Zahl auf 17 sinkt. Banken, Behörden und die meisten Unternehmen schließen. Ein Arbeitnehmer kann verlangen, stattdessen andere Ruhetage zu nehmen, wenn der Arbeitsvertrag dies vorsieht, und die Regierung kann durch Verordnung weitere freie Tage festlegen. Ein abonnierbarer Kalender-Feed und eine JSON-API stehen auf der Seite „Georgischer Feiertagskalender“ bereit."
+seoTitle: "Feiertage in Georgien 2027: alle 18 Tage und Osterdaten"
+seoDescription: "Alle gesetzlichen Feiertage in Georgien (Land) 2027 nach dem Arbeitsgesetzbuch: 14 feste Daten plus der orthodoxe Osterblock vom 30. April bis 3. Mai 2027."
 reviewed: 2026-08-31
 checked: 2026-12-18
 order: 10
@@ -17,8 +17,8 @@ sources:
 faq:
   - q: "Wie viele gesetzliche Feiertage hat Georgien?"
     a: "In einem typischen Jahr achtzehn Tage. Artikel 30 des Arbeitsgesetzbuchs nennt vierzehn Feiertage mit festem Datum sowie den Osterblock aus vier aufeinanderfolgenden Tagen – Karfreitag, Karsamstag, Ostersonntag und Ostermontag –, der sich nach dem orthodoxen Kalender richtet. Weil Ostern beweglich ist, fällt es gelegentlich auf einen festen Feiertag: 2029 fällt der Ostermontag auf den 9. April, den Tag der nationalen Einheit, sodass es in diesem Jahr siebzehn statt achtzehn freie Tage gibt."
-  - q: "Wann ist Ostern in Georgien im Jahr 2026?"
-    a: "Georgien folgt dem orthodoxen Kalender, daher fällt Ostern später als in den meisten Ländern Westeuropas. 2026 ist der orthodoxe Ostersonntag am 12. April, der viertägige Feiertagsblock umfasst also den 10.–13. April. 2027 ist der Ostersonntag am 2. Mai, der Block dauert somit vom 30. April bis 3. Mai. Da sich das Datum jedes Jahr ändert, prüfen Sie es, bevor Sie Reisen rund um diese Woche buchen."
+  - q: "Wann ist Ostern in Georgien im Jahr 2027?"
+    a: "Georgien folgt dem orthodoxen Kalender, daher fällt Ostern später als in den meisten Ländern Westeuropas. 2027 ist der orthodoxe Ostersonntag am 2. Mai, der viertägige Feiertagsblock dauert also vom 30. April bis 3. Mai. 2028 ist der Ostersonntag am 16. April, der Block umfasst somit den 14.–17. April. Da sich das Datum jedes Jahr ändert, prüfen Sie es, bevor Sie Reisen rund um diese Woche buchen."
   - q: "Kann ich an einem Feiertag arbeiten und stattdessen einen anderen Tag freinehmen?"
     a: "Sie können darum bitten. Artikel 30 Abs. 2 gibt Arbeitnehmern das Recht, anstelle der gesetzlichen Feiertage andere Ruhetage zu verlangen; diese Tage werden dann im Arbeitsvertrag festgelegt. Es handelt sich um ein Recht, dies zu beantragen und zu vereinbaren, nicht um ein Recht, es einseitig durchzusetzen – der Tausch muss im Vertrag abgebildet sein."
   - q: "Kann die Regierung zusätzliche freie Tage festlegen?"
@@ -61,8 +61,8 @@ Artikel 30 Abs. 1 Buchst. g behandelt Ostern als **einen zusammenhängenden Bloc
 
 | Jahr | Ostersonntag | Der viertägige Block |
 | --- | --- | --- |
-| **2026** | Sonntag, **12. April** | **10.–13. April** |
 | **2027** | Sonntag, **2. Mai** | **30. April – 3. Mai** |
+| **2028** | Sonntag, **16. April** | **14.–17. April** |
 
 Da der Block von Freitag bis Montag reicht, ist er neben Neujahr der längste zusammenhängende Stillstand des Jahres. Wenn Sie in diesem Zeitraum eine Reise, einen Immobilienkauf, einen Banktermin oder etwas im Haus der Justiz (Public Service Hall) planen, verschieben Sie es.
 

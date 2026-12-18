@@ -1,5 +1,5 @@
 ---
-title: "Посвідка на проживання для IT-фахівців у Грузії (2026)"
+title: "Посвідка на проживання для IT-фахівців у Грузії (2027)"
 category: immigration
 parent: guide-to-residence-permits
 lang: "uk"

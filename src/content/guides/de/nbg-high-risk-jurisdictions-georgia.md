@@ -1,5 +1,5 @@
 ---
-title: "Hochrisiko-Jurisdiktionen nach georgischem Geldwäscherecht: Artikel 19 und die Liste der Nationalbank Georgiens (2026)"
+title: "Hochrisiko-Jurisdiktionen nach georgischem Geldwäscherecht: Artikel 19 und die Liste der Nationalbank Georgiens (2027)"
 category: "live"
 parent: banking-in-georgia
 lang: "de"

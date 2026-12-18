@@ -1,10 +1,10 @@
 ---
-title: "L’assurance santé en Géorgie pour les étrangers (2026)"
+title: "L’assurance santé en Géorgie pour les étrangers (2027)"
 category: live
 parent: health-in-georgia
 lang: "fr"
 summary: "Depuis le 1er janvier 2026, les touristes qui entrent en Géorgie — quelle que soit leur nationalité et qu’ils arrivent par voie aérienne, terrestre ou maritime — doivent être titulaires d’une assurance santé et accidents d’un capital assuré minimal de 30 000 GEL, valable pour toute la durée de leur séjour. Les autorités frontalières peuvent contrôler la police, et l’entrée peut être refusée en son absence. Les résidents de longue durée s’appuient généralement sur une assurance privée, car le Programme de couverture santé universelle de l’État n’offre aux étrangers qu’une couverture gratuite limitée."
-seoTitle: "Assurance pour la Géorgie 2026 : règle des 30 000 GEL, 6–12 mois"
+seoTitle: "Assurance pour la Géorgie 2027 : règle des 30 000 GEL, 6–12 mois"
 seoDescription: "Les visiteurs doivent avoir une assurance santé et accidents d’au moins 30 000 GEL pour tout le séjour, jusqu’à un an. Polices de 6 ou 12 mois, exemptions."
 reviewed: 2026-08-31
 checked: 2026-12-18
@@ -14,7 +14,7 @@ sources:
   - name: "Loi de Géorgie sur le tourisme (Journal législatif)"
     url: https://matsne.gov.ge/en/document/view/6012850
 faq:
-  - q: "Ai-je besoin d’une assurance pour entrer en Géorgie en 2026 ?"
+  - q: "Ai-je besoin d’une assurance pour entrer en Géorgie en 2027 ?"
     a: "Oui. En vertu du décret du gouvernement n° 602, en vigueur depuis le 1er janvier 2026, un touriste qui entre en Géorgie doit être titulaire d’une police d’assurance santé et accidents valide pour toute la période allant de l’entrée au départ (dans la limite d’un an)."
   - q: "Quel niveau de couverture est exigé ?"
     a: "Le capital assuré de la police doit être d’au moins 30 000 GEL. Le décret fixe ce plafond minimal unique ; il ne fixe pas de sous-plafonds distincts pour les soins ambulatoires ou hospitaliers."

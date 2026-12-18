@@ -1,9 +1,9 @@
 ---
-title: "Gürcistan'da Vergi Mukimliği: 183 Gün Kuralı ve HNWI Yolu (2026)"
+title: "Gürcistan'da Vergi Mukimliği: 183 Gün Kuralı ve HNWI Yolu (2027)"
 category: tax
 lang: "tr"
 summary: "Gürcistan, bireysel vergi mukimliğini esas olarak fiziksel bulunuşa göre belirler: Vergi Kanunu'nun 34. maddesine göre, vergi yılı içinde sona eren herhangi bir kesintisiz 12 aylık dönemde Gürcistan'da 183 gün veya daha fazla bulunan kişi, o yılın tamamı için Gürcistan vergi mukimidir. Ayrıca, Maliye Bakanı'nın 1 Mart 2023 tarihli ve 60 sayılı Emri ile düzenlenen ve servet veya gelir eşiğinin yanı sıra Gürcistan'la bağlantı koşulunu karşılayan kişilere gün sayısı aranmaksızın mukimlik tanıyan bir Yüksek Net Değerli Birey (HNWI) yolu da vardır. Vergi mukimliği önemlidir; çünkü Gürcistan mukimleri yalnızca Gürcistan kaynaklı gelir üzerinden vergilendirir ve mukimlik belgesi Gürcistan'ın çifte vergilendirmeyi önleme anlaşmalarından yararlanmanın kapısını açar."
-seoTitle: "Gürcistan Vergi Mukimliği 2026: 183 Gün Kuralı, HNWI ve Belge"
+seoTitle: "Gürcistan Vergi Mukimliği 2027: 183 Gün Kuralı, HNWI ve Belge"
 seoDescription: "Gürcistan'da vergi mukimliği: herhangi bir 12 ayda 183 gün — veya HNWI yoluyla hiç (3 milyon GEL varlık ya da 200 bin GEL gelir). Belge nasıl alınır."
 reviewed: 2026-08-31
 checked: 2026-12-18

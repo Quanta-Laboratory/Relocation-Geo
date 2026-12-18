@@ -1,10 +1,10 @@
 ---
-title: "Gürcistan'da Emlak Vergisi Beyannamesi (2026)"
+title: "Gürcistan'da Emlak Vergisi Beyannamesi (2027)"
 category: "tax"
 parent: "property-tax-georgia"
 lang: "tr"
-notice: "2026 dönemi için bireylere yönelik gelir eşiği 40.000 GEL'den 100.000 GEL'e yükseltildi (Vergi Kanunu md. 206.1.a): bir önceki yıldaki geliri 100.000 GEL'i aşmayan yerleşik (mukim) bir aile, arazi dışındaki vergiye tabi mülkleri için emlak vergisinden muaftır ve eski %0,05–0,2 oran dilimi kaldırıldı. Arazi vergisi ayrıdır ve bu muafiyetin kapsamında değildir."
-summary: "2026'da Gürcistan'da yerleşik (mukim) bir birey, emlak vergisini yalnızca ailenin bir önceki takvim yılındaki geliri 100.000 GEL'i aştıysa beyan etmek ve ödemek zorundadır; bu tutarın altında arazi dışındaki vergiye tabi mülkler muaftır (Vergi Kanunu md. 206.1.a). Beyanname 1 Kasım'a kadar Gelir İdaresi'ne (RS) verilir ve vergi 15 Kasım'a kadar ödenir. Bireyler için vergiye tabi mülkler taşınmazları, binek otomobilleri (GTİP 8703), yatları, motorlu tekneleri, uçakları ve helikopterleri kapsar. Gelir testi açısından küçük işletme statüsüne (%1) sahip bir şahıs şirketi, bu rejim kapsamında vergilendirilen gelirinin yalnızca %25'ini, rejim dışındaki gelirinin ise tamamını hesaba katar — dolayısıyla yalnızca %1'lik geliri olan bir şahıs şirketi sahibi yaklaşık 400.000 GEL cironun üzerinde vergi yükümlüsü olur. Arazi vergisi ayrıdır ve gelir muafiyetinin kapsamında değildir. Bu, hukuki veya vergisel danışmanlık değil, genel bilgidir."
+notice: "2026 döneminden itibaren bireylere yönelik gelir eşiği 40.000 GEL'den 100.000 GEL'e yükseltildi (Vergi Kanunu md. 206.1.a): bir önceki yıldaki geliri 100.000 GEL'i aşmayan yerleşik (mukim) bir aile, arazi dışındaki vergiye tabi mülkleri için emlak vergisinden muaftır ve eski %0,05–0,2 oran dilimi kaldırıldı. Arazi vergisi ayrıdır ve bu muafiyetin kapsamında değildir."
+summary: "2027'de Gürcistan'da yerleşik (mukim) bir birey, emlak vergisini yalnızca ailenin bir önceki takvim yılındaki geliri 100.000 GEL'i aştıysa beyan etmek ve ödemek zorundadır; bu tutarın altında arazi dışındaki vergiye tabi mülkler muaftır (Vergi Kanunu md. 206.1.a). Beyanname 1 Kasım'a kadar Gelir İdaresi'ne (RS) verilir ve vergi 15 Kasım'a kadar ödenir. Bireyler için vergiye tabi mülkler taşınmazları, binek otomobilleri (GTİP 8703), yatları, motorlu tekneleri, uçakları ve helikopterleri kapsar. Gelir testi açısından küçük işletme statüsüne (%1) sahip bir şahıs şirketi, bu rejim kapsamında vergilendirilen gelirinin yalnızca %25'ini, rejim dışındaki gelirinin ise tamamını hesaba katar — dolayısıyla yalnızca %1'lik geliri olan bir şahıs şirketi sahibi yaklaşık 400.000 GEL cironun üzerinde vergi yükümlüsü olur. Arazi vergisi ayrıdır ve gelir muafiyetinin kapsamında değildir. Bu, hukuki veya vergisel danışmanlık değil, genel bilgidir."
 reviewed: 2026-10-16
 checked: 2026-12-18
 order: 9
@@ -18,7 +18,7 @@ sources:
   - name: "Gürcistan Gelir İdaresi (RS) — bireyler için emlak vergisi"
     url: "https://www.rs.ge/"
 faq:
-  - q: "2026'da Gürcistan'da kimler emlak vergisi beyannamesi vermek zorunda?"
+  - q: "2027'de Gürcistan'da kimler emlak vergisi beyannamesi vermek zorunda?"
     a: "Yerleşik (mukim) bir birey, yalnızca ailenin bir önceki takvim yılındaki geliri 100.000 GEL'i aştıysa beyanname vermek zorundadır. Aşmadıysa arazi dışındaki vergiye tabi mülkler muaftır ve kural olarak bunlar için beyanname gerekmez (Vergi Kanunu md. 206.1.a). Arazi vergisi ayrıdır ve yine de uygulanabilir."
   - q: "Küçük işletme statüsü (%1) emlak vergisi gelir testini nasıl etkiler?"
     a: "100.000 GEL'lik aile geliri testi için küçük işletme statüsüne sahip bir şahıs şirketi, %1 rejimi kapsamında vergilendirilen gelirinin yalnızca %25'ini ve rejim dışındaki gelirinin tamamını hesaba katar. Dolayısıyla tek geliri %1'lik ciro olan bir şahıs şirketi sahibi ancak cirosu yaklaşık 400.000 GEL'i aştığında vergi yükümlüsü olur (400.000'in %25'i = 100.000). Bu, %1'lik verginin hesaplanmasına değil, emlak vergisine ilişkin gelir kuralıdır."
@@ -32,11 +32,11 @@ faq:
     a: "Hayır. Gelir muafiyeti arazi dışındaki vergiye tabi mülklere uygulanır. Arazi vergisi kendi kurallarına ve oranlarına tabidir ve mülkünüz muaf olsa bile ödenmesi gerekebilir. Malikler, vergi yılının 1 Nisan tarihi itibarıyla sahip oldukları veya kullandıkları araziden sorumludur."
 ---
 
-Gürcistan'da yerleşik (mukim) bireylerin her yıl **emlak vergisi beyan edip ödemesi** gerekebilir. 2026 için temel değişiklik **gelir eşiğidir**: **1 Ekim 2026'dan** itibaren yerleşik bir aile, **bir önceki takvim yılındaki geliri 100.000 GEL'i aşmadıysa** — eski 40.000 GEL'den yükseltilmiştir — **arazi dışındaki vergiye tabi mülkleri** için emlak vergisinden muaftır ve eski %0,05–0,2'lik orta dilim kaldırılmıştır (**Vergi Kanunu, madde 206, fıkra 1, bent "a"**).
+Gürcistan'da yerleşik (mukim) bireylerin her yıl **emlak vergisi beyan edip ödemesi** gerekebilir. 2026'dan bu yana temel kural **gelir eşiğidir**: **1 Ekim 2026'dan** itibaren yerleşik bir aile, **bir önceki takvim yılındaki geliri 100.000 GEL'i aşmadıysa** — eski 40.000 GEL'den yükseltilmiştir — **arazi dışındaki vergiye tabi mülkleri** için emlak vergisinden muaftır ve eski %0,05–0,2'lik orta dilim kaldırılmıştır (**Vergi Kanunu, madde 206, fıkra 1, bent "a"**).
 
 Bu rehber **kimlerin beyanname vermesi gerektiğini, gelir testinin nasıl işlediğini, küçük işletme statüsünün bunu nasıl değiştirdiğini ve son tarihleri** açıklar. Bu **hukuki veya vergisel danışmanlık değil, genel bilgidir** — buna güvenmeden önce güncel metni ve kendi durumunuzu **[Gelir İdaresi (RS)](https://www.rs.ge/)** ile teyit edin. Tutarları tahmin etmek için **[emlak vergisi hesaplayıcısına](/en/georgia-property-tax-calculator)**, genel çerçeve için **[Gürcistan'da Emlak Vergisi](/tr/property-tax-georgia)** rehberine bakın.
 
-## 2026'da kimler beyanname vermek zorunda
+## 2027'de kimler beyanname vermek zorunda
 
 Emlak vergisi, Vergi Kanunu kapsamında bir **yerel vergidir**. Bir birey için beyan ve ödeme yükümlülüğü yalnızca mülkün değerine değil, **hane gelirine** bağlıdır.
 

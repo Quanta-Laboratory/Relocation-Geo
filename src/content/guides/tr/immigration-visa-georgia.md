@@ -1,5 +1,5 @@
 ---
-title: "Gürcistan Göçmen (D) Vizesi: D1–D5 Açıklaması (2026)"
+title: "Gürcistan Göçmen (D) Vizesi: D1–D5 Açıklaması (2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: "tr"

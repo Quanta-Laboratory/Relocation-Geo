@@ -4,7 +4,7 @@ category: students
 lang: "tr"
 notice: "1 Eylül 2026'dan itibaren Gürcistan öğrenci vizesini yaşa göre ayırıyor: yetişkin öğrenciler ve araştırmacılar D3 vizesini kullanırken <strong>reşit olmayan öğrenciler</strong> — ve onlara eşlik eden ebeveynleri ile reşit olmayan kardeşleri — yeni <a href=\"/tr/d6-visa-georgia\">D6 vizesini</a> kullanır. Hangisinin sizin için geçerli olduğunu kontrol edin."
 summary: "Gürcistan, uluslararası tıp öğrencileri için önemli bir destinasyondur: İngilizce verilen altı yıllık MD (MBBS) programları, genellikle yılda yaklaşık 4.000–8.000 USD öğrenim ücreti ve önde gelen üniversitelerin Dünya Tıp Fakülteleri Rehberi'nde (WDOMS) listelenen dereceleri. Hekimlik lisansı için tanınma her zaman kendi ülkenizin tıp kuruluna bağlıdır."
-seoTitle: "Gürcistan'da Tıp Eğitimi (MD/MBBS): Ücretler ve Üniversiteler 2026"
+seoTitle: "Gürcistan'da Tıp Eğitimi (MD/MBBS): Ücretler ve Üniversiteler 2027"
 seoDescription: "Altı yıllık İngilizce MD/MBBS, yılda yaklaşık 4.000–8.000 USD öğrenim ücreti, WDOMS'ta listelenen üniversiteler — ve kendi ülkenizde tanınmanın nasıl işlediği."
 reviewed: 2026-08-31
 checked: 2026-12-18

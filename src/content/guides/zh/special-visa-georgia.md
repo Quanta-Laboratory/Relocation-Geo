@@ -1,5 +1,5 @@
 ---
-title: "格鲁吉亚特别（B 类）签证：B1–B4 详解（2026）"
+title: "格鲁吉亚特别（B 类）签证：B1–B4 详解（2027）"
 category: immigration
 parent: guide-to-georgian-visas
 lang: zh

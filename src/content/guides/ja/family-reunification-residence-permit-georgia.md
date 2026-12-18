@@ -1,5 +1,5 @@
 ---
-title: "ジョージアの家族呼び寄せ在留許可（2026年）"
+title: "ジョージアの家族呼び寄せ在留許可（2027年）"
 category: immigration
 parent: guide-to-residence-permits
 lang: ja

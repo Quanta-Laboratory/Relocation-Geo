@@ -1,12 +1,12 @@
 ---
-title: "Enregistrement d’une marque en Géorgie (2026)"
+title: "Enregistrement d’une marque en Géorgie (2027)"
 category: "work"
 parent: run-a-business-in-georgia
 lang: "fr"
 summary: "En Géorgie, les marques sont enregistrées par Sakpatenti, le Centre national de la propriété intellectuelle, en vertu de la loi géorgienne sur les marques. Un enregistrement standard prend environ un an : examen de forme (1 mois), examen de fond (jusqu’à 6 mois), publication et délai d’opposition de 3 mois. Une procédure accélérée permet d’obtenir une décision en 7 jours ouvrables environ. Les taxes officielles sont fixées en dollars américains et payées en lari : pour une classe, environ 420 USD par la voie standard et 840 USD par la voie accélérée, avec 20 % de réduction pour un dépôt électronique ; chaque classe supplémentaire ajoute 50 USD (300 USD en procédure accélérée). La protection dure 10 ans à compter de l’enregistrement et peut être renouvelée indéfiniment, avec un délai de grâce de 6 mois. Les demandes sont déposées en géorgien. Les déposants étrangers sans résidence géorgienne ni société géorgienne passent généralement par un conseil en propriété industrielle géorgien. La Géorgie fait partie du système de Madrid, de sorte qu’un enregistrement international peut être étendu à la Géorgie."
 reviewed: 2026-11-25
 checked: 2026-12-18
-notice: "Des modifications de la loi sur les marques entrent en vigueur le 1er janvier 2027 : un refus ou une décision d’enregistrement pourra alors être contesté directement devant les tribunaux, le délai de remise d’une traduction géorgienne de la liste des produits passe d’un mois à 15 jours, et le non-usage s’apprécie au regard d’un « usage sérieux » en Géorgie."
+notice: "Des modifications de la loi sur les marques sont entrées en vigueur le 1er janvier 2027 : un refus ou une décision d’enregistrement peut désormais être contesté directement devant les tribunaux, la traduction géorgienne de la liste des produits doit être remise dans un délai de 15 jours au lieu d’un mois, et le non-usage s’apprécie au regard d’un « usage sérieux » en Géorgie."
 sources:
   - name: "Loi géorgienne sur les marques — texte consolidé (matsne)"
     url: "https://matsne.gov.ge/en/document/view/11482"
@@ -74,7 +74,7 @@ Sakpatenti refuse aussi une marque pour des **motifs relatifs** (article 5) si e
 
 ## La procédure
 
-La demande est déposée **en géorgien** (article 9, paragraphe 2). La liste des produits peut être déposée dans une autre langue si une traduction géorgienne suit dans un délai d’**un mois** (15 jours à compter du 1er janvier 2027).
+La demande est déposée **en géorgien** (article 9, paragraphe 2). La liste des produits peut être déposée dans une autre langue si une traduction géorgienne suit dans un délai de **15 jours calendaires** (un mois avant le 1er janvier 2027).
 
 | Étape | Ce qui se passe | Délai légal |
 | --- | --- | --- |
@@ -146,7 +146,7 @@ Un enregistrement géorgien protège votre marque **uniquement en Géorgie**. Po
 
 ## Changements à partir du 1er janvier 2027
 
-Des modifications adoptées en octobre 2026 entrent en vigueur le **1er janvier 2027** :
+Des modifications adoptées en octobre 2026 sont entrées en vigueur le **1er janvier 2027** :
 
 - les refus et les décisions d’enregistrement pourront être contestés **directement devant les tribunaux**, et pas seulement devant la Chambre des recours ;
 - la traduction géorgienne d’une liste de produits rédigée en langue étrangère devra être remise dans un délai de **15 jours calendaires** au lieu d’un mois ;

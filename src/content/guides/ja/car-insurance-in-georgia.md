@@ -1,5 +1,5 @@
 ---
-title: "ジョージアの自動車保険（2026年）"
+title: "ジョージアの自動車保険（2027年）"
 category: "live"
 parent: everyday-essentials-georgia
 lang: "ja"

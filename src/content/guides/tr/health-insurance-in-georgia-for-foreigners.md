@@ -1,10 +1,10 @@
 ---
-title: "Yabancılar İçin Gürcistan'da Sağlık Sigortası (2026)"
+title: "Yabancılar İçin Gürcistan'da Sağlık Sigortası (2027)"
 category: live
 parent: health-in-georgia
 lang: "tr"
 summary: "1 Ocak 2026'dan itibaren Gürcistan'a giren turistlerin — uyruklarından ve hava, kara ya da deniz yoluyla gelmelerinden bağımsız olarak — tüm kalış süreleri boyunca geçerli, asgari sigorta bedeli 30.000 GEL olan bir sağlık ve kaza sigortasına sahip olmaları gerekir. Sınır makamları poliçeyi kontrol edebilir ve poliçe olmadan ülkeye giriş reddedilebilir. Uzun süreli olarak ikamet edenler genellikle özel sigortaya güvenir, çünkü devletin Evrensel Sağlık Programı yabancılara yalnızca sınırlı ücretsiz teminat sunar."
-seoTitle: "Gürcistan Sigortası 2026: 30.000 GEL Kuralı ve 6–12 Aylık Teminat"
+seoTitle: "Gürcistan Sigortası 2027: 30.000 GEL Kuralı ve 6–12 Aylık Teminat"
 seoDescription: "Ziyaretçiler, bir yıla kadar tüm kalış süresi için en az 30.000 GEL'lik sağlık ve kaza teminatına ihtiyaç duyar. 6 veya 12 aylık poliçede neler olmalı, kimler muaf."
 reviewed: 2026-08-31
 checked: 2026-12-18
@@ -14,7 +14,7 @@ sources:
   - name: "Gürcistan Turizm Kanunu (Mevzuat Bülteni)"
     url: https://matsne.gov.ge/en/document/view/6012850
 faq:
-  - q: "2026'da Gürcistan'a girmek için sigortaya ihtiyacım var mı?"
+  - q: "2027'de Gürcistan'a girmek için sigortaya ihtiyacım var mı?"
     a: "Evet. 1 Ocak 2026'dan itibaren yürürlükte olan 602 sayılı Hükümet Kararnamesi uyarınca, Gürcistan'a giren bir turistin girişten çıkışa kadar olan sürenin tamamı (en fazla bir yıla kadar) için geçerli bir sağlık ve kaza sigortası poliçesine sahip olması gerekir."
   - q: "Ne kadar sigorta teminatı gerekiyor?"
     a: "Poliçenin sigorta bedeli en az 30.000 GEL olmalıdır. Kararname bu tek asgari limiti belirler; ayakta veya yatarak tedavi için ayrı alt limitler belirlemez."

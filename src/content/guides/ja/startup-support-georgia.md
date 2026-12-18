@@ -1,5 +1,5 @@
 ---
-title: "ジョージアのスタートアップ支援：イノベーション税制ステータス、助成金、アクセラレーター（2026年）"
+title: "ジョージアのスタートアップ支援：イノベーション税制ステータス、助成金、アクセラレーター（2027年）"
 category: work
 parent: business-statuses-georgia
 lang: "ja"

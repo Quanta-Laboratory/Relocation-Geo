@@ -1,10 +1,10 @@
 ---
-title: "Impôt foncier en Géorgie (2026)"
+title: "Impôt foncier en Géorgie (2027)"
 category: "tax"
 lang: "fr"
 notice: "Depuis le 1er octobre 2026, le seuil d’exonération de l’impôt foncier pour les particuliers est passé de 40 000 GEL à 100 000 GEL : une famille résidente dont le revenu annuel ne dépasse pas 100 000 GEL est désormais totalement exonérée, et l’ancienne tranche de 0,05 à 0,2 % a été supprimée. La modification s’applique à l’impôt foncier déclaré en 2026."
 summary: "En Géorgie, l’impôt foncier est un impôt local régi par le Code des impôts. Pour les particuliers, il dépend du revenu du foyer : les biens imposables d’un résident sont exonérés lorsque le revenu annuel de la famille au cours de l’année précédente ne dépasse pas 100 000 GEL (le seuil a été relevé de 40 000 GEL, avec effet au 1er octobre 2026) ; au-delà de 100 000 GEL, le taux est de 0,8 % à 1 %, appliqué à la valeur de marché du bien. Les sociétés et autres entités paient jusqu’à 1 % de la valeur comptable (résiduelle) moyenne annuelle de leurs immobilisations corporelles et de leurs immeubles de placement. La taxe sur les terrains est perçue séparément à des taux fixes par hectare ou par mètre carré, ajustés par des coefficients locaux. Les particuliers déclarent et paient au plus tard le 15 novembre. Il s’agit d’informations générales, et non d’un conseil juridique ou fiscal."
-seoTitle: "Impôt foncier en Géorgie 2026 : exonération à 100 000 GEL et taux"
+seoTitle: "Impôt foncier en Géorgie 2027 : exonération à 100 000 GEL et taux"
 seoDescription: "Aucun impôt foncier si le revenu familial de l’an dernier est inférieur à 100 000 GEL (dès le 1er oct. 2026) ; au-delà, 0,8–1 % de la valeur de marché. Sociétés incluses."
 reviewed: 2026-10-09
 checked: 2026-12-18

@@ -1,10 +1,10 @@
 ---
-title: "Gürcistan'a Vizesiz Giriş ve Bir Yıl Kuralı (2026)"
+title: "Gürcistan'a Vizesiz Giriş ve Bir Yıl Kuralı (2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: "tr"
 summary: "90'dan fazla ülkenin vatandaşları, Gürcistan Hükümeti'nin 255 sayılı Kararnamesi uyarınca Gürcistan'a vizesiz girebilir ve tam bir yıl — 365 gün — kalabilir. Liste AB'yi, Birleşik Krallık'ı, ABD'yi, Kanada'yı, Avustralya'yı, Körfez ülkelerini ve diğer pek çok ülkeyi kapsar; AB/Birleşik Krallık vatandaşları ulusal kimlik kartıyla giriş yapabilir. Bir yıllık süre her kalış için ayrı işler; yani ülkeden çıkıp yeniden girmek yeni bir süre başlatır, ancak sınır görevlilerinin takdir yetkisi saklıdır. Vizesiz statü Gürcistan'da yaşamanıza izin verir, ancak bir oturma izni değildir ve tek başına sizi vergi mukimi yapmaz (bu 183 güne bağlıdır) ya da size çalışma hakkı vermez; çalışma hakkı 1 Mart 2026'dan bu yana ayrı bir izin gerektirir. Bu sayfa kimlerin yararlanabileceğini, bir yıl kuralının nasıl işlediğini, sınır geçişiyle sürenin sıfırlanmasını ve sınırlarını, vizesiz girişin size neler sağladığını ve neler sağlamadığını açıklar."
-seoTitle: "Gürcistan'a Vizesiz Giriş 2026: 365 Güne Kadar Kalış"
+seoTitle: "Gürcistan'a Vizesiz Giriş 2027: 365 Güne Kadar Kalış"
 seoDescription: "AB, Birleşik Krallık, ABD, Kanada, Avustralya ve Körfez dahil 90+ ülkenin vatandaşları Gürcistan'da vizesiz bir yıl kalabilir. AB/BK kimlik kartı geçerli."
 reviewed: 2026-08-31
 checked: 2026-12-18

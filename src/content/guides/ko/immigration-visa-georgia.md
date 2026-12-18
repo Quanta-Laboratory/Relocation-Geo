@@ -1,5 +1,5 @@
 ---
-title: "조지아 이민(D) 비자: D1–D5 완전 정리(2026년)"
+title: "조지아 이민(D) 비자: D1–D5 완전 정리(2027년)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: "ko"

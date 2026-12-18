@@ -4,7 +4,7 @@ category: students
 lang: "de"
 notice: 'Ab dem 1. September 2026 teilt Georgien das Studentenvisum nach Alter auf: Erwachsene Studierende und Forschende nutzen das D3-Visum, während <strong>minderjährige Schüler und Studierende</strong> – sowie ihre begleitenden Eltern und minderjährigen Geschwister – das neue <a href="/de/d6-visa-georgia">D6-Visum</a> nutzen. Prüfen Sie, welches für Sie gilt.'
 summary: "Georgien ist ein wichtiges Ziel für internationale Medizinstudierende: sechsjährige MD-Studiengänge (MBBS) auf Englisch, Studiengebühren meist um 4.000–8.000 USD pro Jahr und Abschlüsse führender Hochschulen, die im World Directory of Medical Schools gelistet sind. Ob der Abschluss für die Approbation anerkannt wird, hängt immer von der Ärztebehörde Ihres Heimatlandes ab."
-seoTitle: "Medizinstudium in Georgien (MD/MBBS): Gebühren & Unis 2026"
+seoTitle: "Medizinstudium in Georgien (MD/MBBS): Gebühren & Unis 2027"
 seoDescription: "Sechsjähriges MD/MBBS auf Englisch, Studiengebühren um 4.000–8.000 USD pro Jahr, WDOMS-gelistete Hochschulen – und wie die Anerkennung im Heimatland funktioniert."
 reviewed: 2026-08-31
 checked: 2026-12-18

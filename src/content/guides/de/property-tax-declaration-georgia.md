@@ -1,10 +1,10 @@
 ---
-title: "Vermögensteuererklärung in Georgien (2026)"
+title: "Vermögensteuererklärung in Georgien (2027)"
 category: "tax"
 parent: "property-tax-georgia"
 lang: "de"
-notice: "Für den Zyklus 2026 wurde die Einkommensgrenze für natürliche Personen von 40.000 GEL auf 100.000 GEL angehoben (Steuergesetzbuch Art. 206.1.a): Eine ansässige Familie, deren Einkommen im Vorjahr 100.000 GEL nicht überstieg, ist für steuerpflichtiges Vermögen außer Grund und Boden von der Vermögensteuer befreit, und die frühere Spanne von 0,05–0,2 % wurde abgeschafft. Die Grundsteuer ist davon getrennt und fällt nicht unter diese Befreiung."
-summary: "2026 muss eine in Georgien ansässige natürliche Person die Vermögensteuer nur dann erklären und zahlen, wenn das Einkommen der Familie im vorangegangenen Kalenderjahr 100.000 GEL überstieg; darunter ist steuerpflichtiges Vermögen außer Grund und Boden befreit (Steuergesetzbuch Art. 206.1.a). Die Erklärung wird bis zum 1. November bei der Finanzverwaltung (Revenue Service, RS) eingereicht und die Steuer bis zum 15. November gezahlt. Steuerpflichtiges Vermögen natürlicher Personen umfasst Immobilien, Personenkraftwagen (HS 8703), Jachten, Motorboote, Flugzeuge und Hubschrauber. Für die Einkommensprüfung rechnet ein Einzelunternehmer (IE) mit Kleinunternehmerstatus (Small Business, 1 %) nur 25 % der nach diesem Regime besteuerten Einkünfte an, zuzüglich der Einkünfte außerhalb des Regimes in voller Höhe – ein Einzelunternehmer, der nur Einkünfte im 1-%-Regime hat, wird also etwa ab einem Umsatz von 400.000 GEL steuerpflichtig. Die Grundsteuer ist davon getrennt und fällt nicht unter die Einkommensbefreiung. Dies sind allgemeine Informationen, keine Rechts- oder Steuerberatung."
+notice: "Ab dem Zyklus 2026 wurde die Einkommensgrenze für natürliche Personen von 40.000 GEL auf 100.000 GEL angehoben (Steuergesetzbuch Art. 206.1.a): Eine ansässige Familie, deren Einkommen im Vorjahr 100.000 GEL nicht überstieg, ist für steuerpflichtiges Vermögen außer Grund und Boden von der Vermögensteuer befreit, und die frühere Spanne von 0,05–0,2 % wurde abgeschafft. Die Grundsteuer ist davon getrennt und fällt nicht unter diese Befreiung."
+summary: "2027 muss eine in Georgien ansässige natürliche Person die Vermögensteuer nur dann erklären und zahlen, wenn das Einkommen der Familie im vorangegangenen Kalenderjahr 100.000 GEL überstieg; darunter ist steuerpflichtiges Vermögen außer Grund und Boden befreit (Steuergesetzbuch Art. 206.1.a). Die Erklärung wird bis zum 1. November bei der Finanzverwaltung (Revenue Service, RS) eingereicht und die Steuer bis zum 15. November gezahlt. Steuerpflichtiges Vermögen natürlicher Personen umfasst Immobilien, Personenkraftwagen (HS 8703), Jachten, Motorboote, Flugzeuge und Hubschrauber. Für die Einkommensprüfung rechnet ein Einzelunternehmer (IE) mit Kleinunternehmerstatus (Small Business, 1 %) nur 25 % der nach diesem Regime besteuerten Einkünfte an, zuzüglich der Einkünfte außerhalb des Regimes in voller Höhe – ein Einzelunternehmer, der nur Einkünfte im 1-%-Regime hat, wird also etwa ab einem Umsatz von 400.000 GEL steuerpflichtig. Die Grundsteuer ist davon getrennt und fällt nicht unter die Einkommensbefreiung. Dies sind allgemeine Informationen, keine Rechts- oder Steuerberatung."
 reviewed: 2026-10-16
 checked: 2026-12-18
 order: 9
@@ -18,7 +18,7 @@ sources:
   - name: "Finanzverwaltung Georgiens (Revenue Service) – Vermögensteuer für natürliche Personen"
     url: "https://www.rs.ge/"
 faq:
-  - q: "Wer muss 2026 in Georgien eine Vermögensteuererklärung abgeben?"
+  - q: "Wer muss 2027 in Georgien eine Vermögensteuererklärung abgeben?"
     a: "Eine ansässige natürliche Person muss nur dann eine Erklärung abgeben, wenn das Einkommen der Familie im vorangegangenen Kalenderjahr 100.000 GEL überstieg. Ist das nicht der Fall, ist steuerpflichtiges Vermögen außer Grund und Boden befreit, und dafür ist in der Regel keine Erklärung erforderlich (Steuergesetzbuch Art. 206.1.a). Die Grundsteuer ist davon getrennt und kann dennoch anfallen."
   - q: "Wie wirkt sich der Kleinunternehmerstatus (Small Business, 1 %) auf die Einkommensprüfung für die Vermögensteuer aus?"
     a: "Für die Prüfung des Familieneinkommens von 100.000 GEL rechnet ein Einzelunternehmer (IE) mit Kleinunternehmerstatus nur 25 % der im 1-%-Regime besteuerten Einkünfte an, zusammen mit etwaigen Einkünften außerhalb des Regimes in voller Höhe. Ein Einzelunternehmer, dessen einzige Einkünfte Umsätze im 1-%-Regime sind, wird also erst steuerpflichtig, wenn der Umsatz etwa 400.000 GEL übersteigt (25 % von 400.000 = 100.000). Das ist die Einkommensregel für die Vermögensteuer, nicht die Berechnung der 1-%-Steuer selbst."
@@ -32,11 +32,11 @@ faq:
     a: "Nein. Die Einkommensbefreiung gilt für steuerpflichtiges Vermögen außer Grund und Boden. Die Grundsteuer folgt eigenen Regeln und Sätzen und kann auch dann fällig sein, wenn Ihr Vermögen befreit ist. Eigentümer sind für Grundstücke steuerpflichtig, die sie zum 1. April des Steuerjahres besitzen oder nutzen."
 ---
 
-Jedes Jahr müssen in Georgien ansässige natürliche Personen gegebenenfalls **Vermögensteuer erklären und zahlen**. Die wichtigste Änderung für 2026 ist die **Einkommensgrenze**: Ab dem **1. Oktober 2026** ist eine ansässige Familie für **steuerpflichtiges Vermögen außer Grund und Boden** von der Vermögensteuer befreit, wenn ihr Einkommen im **vorangegangenen Kalenderjahr 100.000 GEL nicht überstieg** – statt bisher 40.000 GEL –, und die frühere mittlere Spanne von 0,05–0,2 % wurde abgeschafft (**Steuergesetzbuch, Artikel 206 Absatz 1 Buchstabe „a“**).
+Jedes Jahr müssen in Georgien ansässige natürliche Personen gegebenenfalls **Vermögensteuer erklären und zahlen**. Die wichtigste Regel seit 2026 ist die **Einkommensgrenze**: Ab dem **1. Oktober 2026** ist eine ansässige Familie für **steuerpflichtiges Vermögen außer Grund und Boden** von der Vermögensteuer befreit, wenn ihr Einkommen im **vorangegangenen Kalenderjahr 100.000 GEL nicht überstieg** – statt bisher 40.000 GEL –, und die frühere mittlere Spanne von 0,05–0,2 % wurde abgeschafft (**Steuergesetzbuch, Artikel 206 Absatz 1 Buchstabe „a“**).
 
 Dieser Leitfaden erklärt, **wer eine Erklärung abgeben muss, wie die Einkommensprüfung funktioniert, wie der Kleinunternehmerstatus sie verändert und welche Fristen gelten**. Es handelt sich um **allgemeine Informationen, nicht um Rechts- oder Steuerberatung** – prüfen Sie den aktuellen Wortlaut und Ihre eigene Situation bei der **[Finanzverwaltung (Revenue Service)](https://www.rs.ge/)**, bevor Sie sich darauf verlassen. Für eine Schätzung der Beträge nutzen Sie den **[Vermögensteuerrechner](/en/georgia-property-tax-calculator)**; den breiteren Rahmen erläutert **[Vermögensteuer in Georgien](/de/property-tax-georgia)**.
 
-## Wer 2026 eine Erklärung abgeben muss
+## Wer 2027 eine Erklärung abgeben muss
 
 Die Vermögensteuer ist nach dem Steuergesetzbuch eine **Kommunalsteuer**. Bei einer natürlichen Person hängt die Pflicht zur Erklärung und Zahlung vom **Haushaltseinkommen** ab, nicht allein vom Wert des Vermögens.
 

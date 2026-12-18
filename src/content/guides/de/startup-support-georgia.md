@@ -1,5 +1,5 @@
 ---
-title: "Startup-Förderung in Georgien: Steuerliche Innovationsstatus, Zuschüsse und Accelerators (2026)"
+title: "Startup-Förderung in Georgien: Steuerliche Innovationsstatus, Zuschüsse und Accelerators (2027)"
 category: work
 parent: business-statuses-georgia
 lang: "de"

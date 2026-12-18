@@ -4,7 +4,7 @@ category: "live"
 parent: everyday-essentials-georgia
 lang: "zh"
 summary: "外国人可在最后一次入境格鲁吉亚后最长一年内凭有效的外国驾照驾车，并可将其换领为格鲁吉亚驾照而无需重新参加驾驶考试。外国牌照车辆在办理清关前可使用90天，且所有外国车辆都必须投保强制性第三者责任险（MTPL）。"
-seoTitle: "持外国驾照在格鲁吉亚驾车（2026年规定）"
+seoTitle: "持外国驾照在格鲁吉亚驾车（2027年规定）"
 seoDescription: "入境后最长一年内可凭外国驾照驾车，之后可免试换领格鲁吉亚驾照。外国牌照车辆：可使用90天，须投保MTPL。"
 reviewed: 2026-08-31
 checked: 2026-12-18

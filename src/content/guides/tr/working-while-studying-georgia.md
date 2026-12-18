@@ -5,7 +5,7 @@ parent: studying-in-georgia
 lang: "tr"
 notice: '1 Eylül 2026''dan itibaren Gürcistan öğrenci vizesini yaşa göre ikiye ayırıyor: yetişkin öğrenciler ve araştırmacılar D3 vizesini kullanırken <strong>reşit olmayan öğrenciler</strong> — ve onlara eşlik eden ebeveynleri ile reşit olmayan kardeşleri — yeni <a href="/tr/d6-visa-georgia">D6 vizesini</a> kullanır. Hangisinin sizin için geçerli olduğunu kontrol edin.'
 summary: "Öğrenim amaçlı oturma iznine sahip olmak tek başına Gürcistan'da çalışma hakkı vermez. 1 Mart 2026'dan bu yana öğrenciler dahil yabancıların çoğunun, ücretli bir işte çalışmak veya bir işletme yürütmek için öğrenim statülerine ek olarak ayrı bir 'Çalışma Hakkı' (Right to Labour Activity) iznine ihtiyacı vardır."
-seoTitle: "Uluslararası Öğrenciler Gürcistan'da Çalışabilir mi? (2026)"
+seoTitle: "Uluslararası Öğrenciler Gürcistan'da Çalışabilir mi? (2027)"
 seoDescription: "Öğrenim amaçlı oturma izni bir çalışma izni değildir. 1 Mart 2026'dan bu yana ücretli iş veya işletme için ayrı bir çalışma hakkı izni gerekir. Nasıl alınır?"
 reviewed: 2026-08-31
 checked: 2026-12-18

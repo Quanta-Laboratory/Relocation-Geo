@@ -1,10 +1,10 @@
 ---
-title: "Visumfreie Einreise und die Ein-Jahres-Regel in Georgien (2026)"
+title: "Visumfreie Einreise und die Ein-Jahres-Regel in Georgien (2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: "de"
 summary: "Staatsangehörige von mehr als 90 Ländern können ohne Visum nach Georgien einreisen und ein volles Jahr – 365 Tage – bleiben; Grundlage ist die Verordnung der Regierung Georgiens Nr. 255. Die Liste umfasst die EU, das Vereinigte Königreich, die USA, Kanada, Australien, die Golfstaaten und viele weitere Länder; Staatsangehörige der EU und des Vereinigten Königreichs dürfen mit einem nationalen Personalausweis einreisen. Die Jahresfrist läuft pro Aufenthalt, sodass Ausreise und erneute Einreise einen neuen Zeitraum beginnen lassen, wobei die Grenzbeamten einen Ermessensspielraum behalten. Der visumfreie Status erlaubt es Ihnen, in Georgien zu leben, ist aber keine Aufenthaltserlaubnis und macht Sie für sich genommen weder steueransässig (dafür sind 183 Tage maßgeblich) noch verleiht er das Recht auf Arbeitstätigkeit, für das seit dem 1. März 2026 eine gesonderte Erlaubnis erforderlich ist. Diese Seite erklärt, wer berechtigt ist, wie die Ein-Jahres-Regel funktioniert, wie der Neustart per Grenzübertritt abläuft und wo seine Grenzen liegen und was Ihnen die visumfreie Einreise gibt und was nicht."
-seoTitle: "Visumfreie Länder für Georgien 2026: bis zu 365 Tage"
+seoTitle: "Visumfreie Länder für Georgien 2027: bis zu 365 Tage"
 seoDescription: "Bürger aus über 90 Ländern – EU, UK, USA, Kanada, Australien, Golfstaaten – bleiben ein ganzes Jahr visumfrei in Georgien. EU/UK-Ausweis genügt. Zur Liste."
 reviewed: 2026-08-31
 checked: 2026-12-18

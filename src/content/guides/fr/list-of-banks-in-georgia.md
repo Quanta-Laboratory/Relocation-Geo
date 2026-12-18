@@ -1,11 +1,11 @@
 ---
-title: "Banques en Géorgie : liste complète des banques agréées et de leurs offres (2026)"
+title: "Banques en Géorgie : liste complète des banques agréées et de leurs offres (2027)"
 category: "live"
 parent: everyday-essentials-georgia
 lang: "fr"
 notice: "Cet annuaire recense les banques agréées par la Banque nationale de Géorgie, avec l’orientation et la gamme de produits de chacune. Les détails — ouverture de compte à distance pour les étrangers, soldes minimums, frais et taux — changent souvent et sont fixés par chaque banque ; vérifiez-les sur le site de la banque avant de vous y fier."
 summary: "La Banque nationale de Géorgie agrée 17 banques commerciales. Le marché est dominé par deux banques universelles — Bank of Georgia et TBC — tandis que Liberty Bank dispose du plus vaste réseau d’agences ; à leurs côtés figurent des banques de groupes étrangers (ProCredit, Ziraat, Isbank, Halyk, PASHA, Basisbank), Credo Bank, issue de la microfinance, et trois nouvelles banques numériques (Paysera, Hash, Pave). Cette page recense chaque banque agréée avec un bref profil et les produits qu’elle propose."
-seoTitle: "Banques en Géorgie 2026 : les 17 banques agréées comparées"
+seoTitle: "Banques en Géorgie 2027 : les 17 banques agréées comparées"
 seoDescription: "Bank of Georgia, TBC, Liberty, Basisbank, ProCredit, Credo et les banques numériques Paysera, Hash et Pave — les 17 banques agréées et leurs offres."
 reviewed: 2026-11-25
 checked: 2026-12-18

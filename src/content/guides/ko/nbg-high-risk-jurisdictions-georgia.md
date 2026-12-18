@@ -1,5 +1,5 @@
 ---
-title: "조지아 자금세탁방지법상 고위험 관할 지역: 제19조와 조지아 국립은행 목록 (2026)"
+title: "조지아 자금세탁방지법상 고위험 관할 지역: 제19조와 조지아 국립은행 목록 (2027)"
 category: "live"
 parent: banking-in-georgia
 lang: "ko"

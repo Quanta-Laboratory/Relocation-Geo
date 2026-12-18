@@ -8,11 +8,12 @@
 // whole point: the dates are checkable against the statute, not taken on trust.
 import type { APIRoute } from "astro";
 import { holidaysFor, calendarYears, weekdayOf, LABOUR_CODE_URL, dataAsOf } from "../data/georgia-holidays";
+import { SITE_YEAR } from "../lib/site-year";
 
 export const prerender = true;
 
 export const GET: APIRoute = () => {
-  const years = calendarYears(new Date().getUTCFullYear(), 12);
+  const years = calendarYears(SITE_YEAR, 12);
 
   const payload = {
     country: "Georgia",

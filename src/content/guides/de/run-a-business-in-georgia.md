@@ -3,7 +3,7 @@ title: "Ein Unternehmen in Georgien führen: IE, LLC und Status"
 category: "work"
 lang: "de"
 summary: "Ein kurzer Überblick darüber, wie man in Georgien geschäftlich tätig wird: Registrieren Sie sich als Einzelunternehmer (IE) für Solo- und freiberufliche Tätigkeiten oder gründen Sie eine Gesellschaft (meist eine LLC), wenn Sie Partner haben oder eine beschränkte Haftung wünschen. Beide können anschließend besondere Steuerstatus beantragen. Diese Seite erklärt, welcher Weg zu wem passt, und verweist auf die ausführlichen Leitfäden zu IE, Gesellschaftsgründung und Unternehmensstatus."
-seoTitle: "Einzelunternehmer oder LLC in Georgien 2026: Was passt zu Ihnen?"
+seoTitle: "Einzelunternehmer oder LLC in Georgien 2027: Was passt zu Ihnen?"
 seoDescription: "IE oder LLC in Georgien? IE: 1 % Steuer auf den Umsatz bis 500.000 GEL, persönliche Haftung, 26 GEL Gebühr. LLC: beschränkte Haftung, 15 % auf ausgeschüttete Gewinne."
 reviewed: 2026-08-31
 checked: 2026-12-18
