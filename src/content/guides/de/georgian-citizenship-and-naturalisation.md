@@ -3,10 +3,10 @@ title: "Georgische Staatsbürgerschaft und Einbürgerung (2026)"
 category: immigration
 lang: "de"
 summary: "Die georgische Staatsbürgerschaft wird entweder durch Geburt oder durch Einbürgerung erworben; die Einbürgerung erteilt der Präsident Georgiens auf Empfehlung der Agentur für die Entwicklung staatlicher Dienstleistungen (PSDA) und der Staatsbürgerschaftskommission. Die wichtigsten Wege sind die reguläre Einbürgerung (für Erwachsene, die sich in den letzten 10 aufeinanderfolgenden Jahren rechtmäßig in Georgien aufgehalten haben, die Staatssprache, die Geschichte Georgiens und die Grundlagen des Rechts kennen und hier eine Arbeit, Immobilien oder ein Unternehmen haben), die vereinfachte Einbürgerung (für Ehegatten georgischer Staatsbürger nach 5 Jahren ununterbrochenen rechtmäßigen Aufenthalts sowie für Repatrianten), die Einbürgerung im Ausnahmeweg (vom Präsidenten für außergewöhnliche Verdienste oder im staatlichen Interesse erteilt, einschließlich bei bedeutenden Investitionen) sowie die Wiederherstellung für ehemalige Staatsbürger. Georgien ist grundsätzlich ein Land der einfachen Staatsbürgerschaft: Der Erwerb einer ausländischen Staatsbürgerschaft führt in der Regel zum Verlust der georgischen, und eine doppelte Staatsbürgerschaft ist nur in begrenzten Fällen zulässig – bei Einbürgerung im Ausnahmeweg oder wenn die Person vor der Einbürgerung im Ausland die Zustimmung des Staates zur Beibehaltung der georgischen Staatsbürgerschaft erhalten hat."
-reviewed: 2026-11-17
+reviewed: 2026-12-19
 checked: 2026-12-18
 order: 4
-notice: "Frist 1. Januar 2027: Ehemalige georgische Staatsbürger, die die Staatsbürgerschaft durch den Erwerb einer anderen verloren haben, können die Wiederherstellung allein mit einem georgischen Sprachtest beantragen und ihren derzeitigen Pass behalten. Zum selben Datum enden auch die Anträge auf Beibehaltung und der Sonderweg für in Georgien geborene Personen. Siehe <a href=\"#vorübergehende-wiederherstellung-bis-zum-1-januar-2027\">vorübergehende Wiederherstellung</a>."
+notice: "Frist 1. Januar 2029: Ehemalige georgische Staatsbürger, die die Staatsbürgerschaft durch den Erwerb einer anderen verloren haben, können die Wiederherstellung allein mit einem georgischen Sprachtest beantragen und ihren derzeitigen Pass behalten. Zum selben Datum enden auch die Anträge auf Beibehaltung und der Sonderweg für in Georgien geborene Personen. Siehe <a href=\"#vorübergehende-wiederherstellung-bis-zum-1-januar-2029\">vorübergehende Wiederherstellung</a>."
 sources:
   - name: "Organgesetz Georgiens über die georgische Staatsbürgerschaft – Gesetzesanzeiger Georgiens (Matsne), konsolidierter englischer Text"
     url: https://matsne.gov.ge/en/document/view/2342552
@@ -16,6 +16,8 @@ sources:
     url: https://sda.gov.ge/en/
   - name: "Organgesetz Nr. 155 vom 13. Dezember 2024 – Verlängerung der vorübergehenden Wiederherstellung und der Beibehaltungsfrist bis zum 1. Januar 2027 (Matsne)"
     url: https://matsne.gov.ge/ka/document/view/6327245
+  - name: "Organgesetz Nr. 1934 vom 8. Dezember 2026 – vorübergehende Wiederherstellung, Beibehaltung sowie Artikel 30² und 31¹ bis zum 1. Januar 2029 verlängert (Matsne)"
+    url: https://matsne.gov.ge/ka/document/view/7063718
   - name: "Organgesetz Nr. 881 vom 26. Juni 2025 – Änderungen der Artikel 12 Abs. 4 und 13 Abs. 3, in Kraft seit 1. Oktober 2025 (Matsne)"
     url: https://matsne.gov.ge/ka/document/view/6541223
   - name: "Organgesetz Nr. 1820 vom 25. Juni 2026 – neuer Artikel 29 Abs. 3, in Kraft seit 1. September 2026 (Matsne)"
@@ -36,7 +38,7 @@ faq:
   - q: "Werden die Kinder einer Person, die im Ausnahmeweg eingebürgert wurde, ebenfalls Staatsbürger?"
     a: "Nicht automatisch. Eine Änderung der Staatsbürgerschaft eines Elternteils ändert nicht die des Kindes (Artikel 5 Abs. 4). Einem Kind, das vor der Einbürgerung des Elternteils geboren wurde, kann die Staatsbürgerschaft im regulären Verfahren für Minderjährige verliehen werden, weil ein Elternteil georgischer Staatsbürger ist (Artikel 13 Abs. 1), ohne Aufenthalts-, Test- oder wirtschaftliche Voraussetzung; ein Kind ab 14 Jahren muss zustimmen. Dieser Weg ist nicht das Ausnahmeverfahren, sodass der Erlass nach dem Wortlaut des Gesetzes erst wirksam wird, wenn das Kind seine andere Staatsbürgerschaft aufgibt (Artikel 15). Ein Kind, das geboren wird, nachdem der Elternteil Staatsbürger geworden ist, ist Georgier durch Geburt und darf eine bei der Geburt erworbene zweite Staatsbürgerschaft bis zum 18. Lebensjahr behalten, sofern die Eltern vorher die Beibehaltung der georgischen Staatsbürgerschaft beantragen. Klären Sie die aktuelle Praxis mit der PSDA."
   - q: "Kann ich die georgische Staatsbürgerschaft, die ich durch Annahme eines anderen Passes verloren habe, noch zurückerhalten?"
-    a: "Ja, bis zum 1. Januar 2027. Nach Artikel 32² des Organgesetzes kann ein ehemaliger Staatsbürger, der die georgische Staatsbürgerschaft durch den Erwerb einer anderen verloren hat, die Wiederherstellung allein mit dem georgischen Sprachtest und ohne Vorliegen von Versagungsgründen beantragen. Die Pflicht zum Verzicht auf die andere Staatsbürgerschaft gilt nicht, und minderjährigen Kindern wird die Staatsbürgerschaft zusammen mit dem Elternteil verliehen (ab 14 Jahren mit ihrer Zustimmung)."
+    a: "Ja, bis zum 1. Januar 2029. Nach Artikel 32² des Organgesetzes kann ein ehemaliger Staatsbürger, der die georgische Staatsbürgerschaft durch den Erwerb einer anderen verloren hat, die Wiederherstellung allein mit dem georgischen Sprachtest und ohne Vorliegen von Versagungsgründen beantragen. Die Pflicht zum Verzicht auf die andere Staatsbürgerschaft gilt nicht, und minderjährigen Kindern wird die Staatsbürgerschaft zusammen mit dem Elternteil verliehen (ab 14 Jahren mit ihrer Zustimmung)."
   - q: "Wie baut das auf dem Daueraufenthalt auf?"
     a: "Aufenthaltserlaubnisse und der Daueraufenthalt erlauben Ihnen, rechtmäßig in Georgien zu leben, sind aber keine Staatsbürgerschaft. Die Jahre, die Sie rechtmäßig im Land verbringen, bilden die Zeiten ununterbrochenen Aufenthalts, auf denen die reguläre Einbürgerung beruht. Die Staatsbürgerschaft bringt zusätzlich einen georgischen Pass und volle politische Rechte und erfordert – angesichts des georgischen Grundsatzes der einfachen Staatsbürgerschaft – in der Regel den Verzicht auf Ihre bisherige Staatsangehörigkeit oder eine entsprechende Klärung. Zum vorausgehenden Status siehe die Leitfäden zur Daueraufenthaltserlaubnis und zu Aufenthaltserlaubnissen."
 tags:
@@ -148,9 +150,9 @@ Diese Anforderungen gelten **nicht**, wenn die georgische Staatsbürgerschaft de
 
 Eine Person, deren Staatsbürgerschaft aufgrund der **Entscheidung eines Elternteils** erloschen ist, kann die Wiederherstellung nach Vollendung des **18. Lebensjahres** beantragen.
 
-### Vorübergehende Wiederherstellung bis zum 1. Januar 2027
+### Vorübergehende Wiederherstellung bis zum 1. Januar 2029
 
-Artikel 32² des Organgesetzes räumt ehemaligen georgischen Staatsbürgern, die **die Staatsbürgerschaft verloren haben, weil sie die Staatsbürgerschaft eines anderen Landes erworben haben**, ein **befristetes Recht** ein. Der Antrag muss **vor dem 1. Januar 2027 bei der PSDA** eingehen. Die Frist wurde mehrfach verlängert, zuletzt durch das Organgesetz Nr. 155 vom 13. Dezember 2024; eine weitere Verlängerung ist mit Stand November 2026 nicht beschlossen worden.
+Artikel 32² des Organgesetzes räumt ehemaligen georgischen Staatsbürgern, die **die Staatsbürgerschaft verloren haben, weil sie die Staatsbürgerschaft eines anderen Landes erworben haben**, ein **befristetes Recht** ein. Der Antrag muss **vor dem 1. Januar 2029 bei der PSDA** eingehen. Die Frist wurde mehrfach verlängert, zuletzt durch das Organgesetz Nr. 1934 vom 8. Dezember 2026, in Kraft seit dem 11. Dezember 2026.
 
 In diesem Verfahren gilt:
 
@@ -163,7 +165,7 @@ Unabhängig davon kann ein georgischer Staatsbürger, der eine andere Staatsbür
 
 ## In Georgien geborene Personen (Übergangsregeln)
 
-Zwei Übergangsartikel gelten ebenfalls **bis zum 1. Januar 2027** (Artikel 34 Abs. 3):
+Zwei Übergangsartikel gelten ebenfalls **bis zum 1. Januar 2029** (Artikel 34 Abs. 3):
 
 - **Artikel 30²** bestätigt als georgische Staatsbürger: Personen, die nach dem 31. März 1975 geboren wurden und am **31. März 1993** in Georgien lebten; vor diesem Datum geborene Personen, die insgesamt mindestens 5 Jahre in Georgien gelebt hatten und sich am 31. März 1993 hier befanden; sowie in Georgien geborene Personen, die nach dem 21. Dezember 1991 ausgereist sind. In jedem Fall darf die Person nie eine andere Staatsbürgerschaft erworben haben. Der Aufenthalt an einem bestimmten Datum wird von einer kommunalen Kommission innerhalb von 7 Arbeitstagen bestätigt.
 - **Artikel 31¹** ermöglicht es einer **in Georgien geborenen** Person, die nicht unter Artikel 30² fällt, die Staatsbürgerschaft in einem **Sonderverfahren** zu erhalten, nachdem sie den Sprach-, Geschichts- und Rechtstest bestanden hat und keine Versagungsgründe vorliegen.
@@ -266,6 +268,7 @@ Weitere Informationen zum Aufenthaltsstatus, der der Staatsbürgerschaft vorausg
 | --- | --- |
 | Nov. 2023 (in Kraft seit Mai 2024) | Test vor den Antrag verlegt; unbegrenzte Wiederholungen; Ergebnis 1 Jahr gültig; erneuter Antrag nach 6 Monaten statt nach 1 Jahr; 5 statt 10 Jahre für staatenlose Personen mit Status |
 | Dez. 2024 | Vorübergehende Wiederherstellung, Beibehaltung sowie die Artikel 30² und 31¹ bis zum 1. Januar 2027 verlängert |
+| Dez. 2026 | Vorübergehende Wiederherstellung, Beibehaltung sowie die Artikel 30² und 31¹ bis zum 1. Januar 2029 verlängert (Organgesetz Nr. 1934) |
 | März 2025 | Verfassungsgericht eröffnet den Rechtsweg gegen Ablehnungen der Einbürgerung |
 | Okt. 2025 | Formulierung zu Geflüchteten in den Artikeln 12 Abs. 4 und 13 Abs. 3 aktualisiert; Geflüchtete bleiben von der wirtschaftlichen Voraussetzung befreit |
 | Sept. 2026 | Ein anhängiges Rechtsmittel verhindert die Ausweisung des Antragstellers nicht mehr (Artikel 29 Abs. 3) |

@@ -3,10 +3,10 @@ title: "Nationalité géorgienne et naturalisation (2026)"
 category: immigration
 lang: "fr"
 summary: "La nationalité géorgienne s’acquiert soit par la naissance, soit par naturalisation, et la naturalisation est accordée par le président de la Géorgie sur recommandation de l’Agence de développement des services publics (PSDA) et de la Commission de la nationalité. Les principales voies sont la naturalisation ordinaire (pour les adultes ayant résidé légalement en Géorgie pendant les 10 dernières années consécutives, connaissant la langue officielle, l’histoire de la Géorgie et les bases du droit, et disposant ici d’un emploi, d’un bien immobilier ou d’une activité), la naturalisation simplifiée (pour le conjoint d’un citoyen géorgien après 5 ans de résidence légale continue, et pour les rapatriés), la naturalisation à titre exceptionnel (accordée par le président pour des mérites exceptionnels ou dans l’intérêt de l’État, notamment en cas d’investissement important) et la réintégration pour les anciens citoyens. La Géorgie est en principe un pays de nationalité unique : l’acquisition d’une nationalité étrangère entraîne normalement la perte de la nationalité géorgienne, et la double nationalité n’est admise que dans des cas limités — naturalisation à titre exceptionnel, ou lorsque la personne a obtenu le consentement de l’État pour conserver la nationalité géorgienne avant de se faire naturaliser à l’étranger."
-reviewed: 2026-11-17
+reviewed: 2026-12-19
 checked: 2026-12-18
 order: 4
-notice: "Date limite le 1er janvier 2027 : les anciens citoyens géorgiens qui ont perdu leur nationalité en en acquérant une autre peuvent demander leur réintégration avec un simple test de langue géorgienne, et conserver leur passeport actuel. La même date clôt les demandes de conservation de la nationalité et la voie spéciale pour les personnes nées en Géorgie. Voir <a href=\"#réintégration-temporaire-avant-le-1er-janvier-2027\">la réintégration temporaire</a>."
+notice: "Date limite le 1er janvier 2029 : les anciens citoyens géorgiens qui ont perdu leur nationalité en en acquérant une autre peuvent demander leur réintégration avec un simple test de langue géorgienne, et conserver leur passeport actuel. La même date clôt les demandes de conservation de la nationalité et la voie spéciale pour les personnes nées en Géorgie. Voir <a href=\"#réintégration-temporaire-avant-le-1er-janvier-2029\">la réintégration temporaire</a>."
 sources:
   - name: "Loi organique de Géorgie sur la nationalité géorgienne — Journal législatif de Géorgie (Matsne), texte anglais consolidé"
     url: https://matsne.gov.ge/en/document/view/2342552
@@ -16,6 +16,8 @@ sources:
     url: https://sda.gov.ge/en/
   - name: "Loi organique n° 155 du 13 décembre 2024 — délai de réintégration temporaire et de conservation de la nationalité prolongé jusqu’au 1er janvier 2027 (Matsne)"
     url: https://matsne.gov.ge/ka/document/view/6327245
+  - name: "Loi organique n° 1934 du 8 décembre 2026 — réintégration temporaire, conservation de la nationalité et articles 30² et 31¹ prolongés jusqu’au 1er janvier 2029 (Matsne)"
+    url: https://matsne.gov.ge/ka/document/view/7063718
   - name: "Loi organique n° 881 du 26 juin 2025 — modifications des articles 12(4) et 13(3), en vigueur le 1er octobre 2025 (Matsne)"
     url: https://matsne.gov.ge/ka/document/view/6541223
   - name: "Loi organique n° 1820 du 25 juin 2026 — nouvel article 29(3), en vigueur le 1er septembre 2026 (Matsne)"
@@ -36,7 +38,7 @@ faq:
   - q: "Les enfants d’une personne naturalisée à titre exceptionnel deviennent-ils aussi citoyens ?"
     a: "Pas automatiquement. Un changement de nationalité d’un parent ne modifie pas celle de l’enfant (article 5(4)). Un enfant né avant la naturalisation du parent peut obtenir la nationalité selon la procédure ordinaire applicable aux mineurs parce qu’un parent est citoyen géorgien (article 13(1)), sans condition de résidence, de test ni d’exigence économique ; un enfant âgé de 14 ans ou plus doit y consentir. Cette voie n’est pas la procédure exceptionnelle : selon la lettre de la loi, le décret ne prend donc effet qu’une fois que l’enfant a renoncé à son autre nationalité (article 15). Un enfant né après que le parent est devenu citoyen est géorgien de naissance et peut conserver une seconde nationalité acquise à la naissance jusqu’à 18 ans, à condition que les parents demandent avant cette date la conservation de la nationalité géorgienne. Vérifiez la pratique actuelle auprès de la PSDA."
   - q: "Puis-je encore récupérer la nationalité géorgienne perdue en prenant un autre passeport ?"
-    a: "Oui, jusqu’au 1er janvier 2027. En vertu de l’article 32² de la loi organique, un ancien citoyen qui a perdu la nationalité géorgienne en en acquérant une autre peut demander sa réintégration avec le seul test de langue géorgienne et en l’absence de motifs de refus. L’obligation de renoncer à l’autre nationalité ne s’applique pas, et les enfants mineurs obtiennent la nationalité en même temps que le parent (avec leur consentement à partir de 14 ans)."
+    a: "Oui, jusqu’au 1er janvier 2029. En vertu de l’article 32² de la loi organique, un ancien citoyen qui a perdu la nationalité géorgienne en en acquérant une autre peut demander sa réintégration avec le seul test de langue géorgienne et en l’absence de motifs de refus. L’obligation de renoncer à l’autre nationalité ne s’applique pas, et les enfants mineurs obtiennent la nationalité en même temps que le parent (avec leur consentement à partir de 14 ans)."
   - q: "Quel est le lien avec la résidence permanente ?"
     a: "Les permis de séjour et la résidence permanente vous permettent de vivre légalement en Géorgie, mais ils ne valent pas nationalité. Les années de résidence légale constituent le parcours de résidence continue sur lequel repose la naturalisation ordinaire. La nationalité apporte en plus un passeport géorgien et la plénitude des droits politiques et — compte tenu de la règle géorgienne de nationalité unique — exige généralement de renoncer à votre nationalité actuelle ou de régulariser la situation. Consultez les guides sur la résidence permanente et sur les permis de séjour pour le statut qui la précède."
 tags:
@@ -148,9 +150,9 @@ Ces exigences ne s’appliquent **pas** lorsque la nationalité géorgienne du c
 
 Une personne dont la nationalité a pris fin en raison du **choix d’un parent** peut demander sa réintégration à l’âge de **18 ans**.
 
-### Réintégration temporaire avant le 1er janvier 2027
+### Réintégration temporaire avant le 1er janvier 2029
 
-L’article 32² de la loi organique accorde un **droit temporaire** aux anciens citoyens géorgiens qui **ont perdu leur nationalité parce qu’ils ont acquis la nationalité d’un autre pays**. La demande doit parvenir à la **PSDA avant le 1er janvier 2027**. Ce délai a été prolongé à plusieurs reprises, en dernier lieu par la loi organique n° 155 du 13 décembre 2024 ; aucune nouvelle prolongation n’a été adoptée en novembre 2026.
+L’article 32² de la loi organique accorde un **droit temporaire** aux anciens citoyens géorgiens qui **ont perdu leur nationalité parce qu’ils ont acquis la nationalité d’un autre pays**. La demande doit parvenir à la **PSDA avant le 1er janvier 2029**. Ce délai a été prolongé à plusieurs reprises, en dernier lieu par la loi organique n° 1934 du 8 décembre 2026, en vigueur depuis le 11 décembre 2026.
 
 Selon cette procédure :
 
@@ -163,7 +165,7 @@ Par ailleurs, un citoyen géorgien qui a acquis une autre nationalité mais n’
 
 ## Personnes nées en Géorgie (règles transitoires)
 
-Deux articles transitoires s’appliquent également **jusqu’au 1er janvier 2027** (article 34(3)) :
+Deux articles transitoires s’appliquent également **jusqu’au 1er janvier 2029** (article 34(3)) :
 
 - L’**article 30²** confirme comme citoyens géorgiens les personnes nées après le 31 mars 1975 qui vivaient en Géorgie le **31 mars 1993** ; les personnes nées avant cette date qui avaient vécu en Géorgie au moins 5 ans au total et s’y trouvaient le 31 mars 1993 ; et les personnes nées en Géorgie qui en sont parties après le 21 décembre 1991. Dans chaque cas, la personne ne doit jamais avoir acquis une autre nationalité. La résidence à une date donnée est confirmée par une commission municipale dans un délai de 7 jours ouvrables.
 - L’**article 31¹** permet à une personne **née en Géorgie** qui ne remplit pas les conditions de l’article 30² d’obtenir la nationalité selon une **procédure spéciale**, après avoir réussi le test de langue, d’histoire et de droit et en l’absence de motifs de refus.
@@ -266,6 +268,7 @@ Pour en savoir plus sur le statut migratoire qui peut précéder la nationalité
 | --- | --- |
 | Nov. 2023 (en vigueur en mai 2024) | Test déplacé avant la demande ; nombre illimité de tentatives ; résultat valable 1 an ; nouvelle demande possible après 6 mois au lieu d’1 an ; 5 ans au lieu de 10 pour les apatrides bénéficiant d’un statut |
 | Déc. 2024 | Réintégration temporaire, conservation de la nationalité et articles 30² et 31¹ prolongés jusqu’au 1er janvier 2027 |
+| Déc. 2026 | Réintégration temporaire, conservation de la nationalité et articles 30² et 31¹ prolongés jusqu’au 1er janvier 2029 (loi organique n° 1934) |
 | Mars 2025 | La Cour constitutionnelle ouvre les recours en justice contre les refus de naturalisation |
 | Oct. 2025 | Formulation relative aux réfugiés mise à jour aux articles 12(4) et 13(3) ; les réfugiés restent dispensés de l’exigence économique |
 | Sept. 2026 | Un recours pendant ne fait plus obstacle à l’expulsion du candidat (article 29(3)) |
