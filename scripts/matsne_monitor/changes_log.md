@@ -25031,3 +25031,47 @@ Automatically maintained by `scripts/matsne_monitor/monitor.py`. Newest entries 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7074894
 - **Relevance:** 0 | pages: — | topic: Urban planning procedure amendments | claude
 
+
+## 2026-12-18 08:01 UTC — doc 7062627
+
+- **Published:** Tue, 08 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Budget Code of Georgia
+- **Title (KA):** საქართველოს საბიუჯეტო კოდექსში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Budget Code of Georgia
+- **Topic (KA):** საქართველოს საბიუჯეტო კოდექსში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7062627
+- **Relevance:** 1 | pages: — | topic: Budget Code amendments | claude
+
+
+## 2026-12-18 08:01 UTC — doc 7072502
+
+- **Published:** Tue, 08 Dec 2026 04:00:00 +04
+- **Title (EN):** On the State Budget of Georgia for 2027
+- **Title (KA):** საქართველოს 2027 წლის სახელმწიფო ბიუჯეტის შესახებ
+- **Topic (EN):** On the State Budget of Georgia for 2027
+- **Topic (KA):** საქართველოს 2027 წლის სახელმწიფო ბიუჯეტის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7072502
+- **Relevance:** 0 | pages: — | topic: State budget allocation for 2027 | claude
+
+
+## 2026-12-18 08:01 UTC — doc 7073798
+
+- **Published:** Thu, 17 Dec 2026 04:00:00 +04
+- **Title (EN):** JSC "Index" Public Announcement Regarding the Designation of an Auction (Owner: I/M Mzia Shelia G 1685)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ი/მ მზია შელია G 1685)
+- **Topic (EN):** Public Announcement by LLC "Index" Regarding the Appointment of an Auction (Owner: I/M Mzia Shelia G 1685)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ი/მ მზია შელია G 1685)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7073798
+- **Relevance:** 0 | pages: — | topic: Property auction announcement | claude
+
+
+## 2026-12-18 08:01 UTC — doc 7073821
+
+- **Published:** Thu, 17 Dec 2026 04:00:00 +04
+- **Title (EN):** LLC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Dimitri Lagurashvili G 1707)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: დიმიტრი ლაგურაშვილი G 1707)
+- **Topic (EN):** LLC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Dimitri Lagurashvili G 1707)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: დიმიტრი ლაგურაშვილი G 1707)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7073821
+- **Relevance:** 0 | pages: — | topic: Property auction announcement by private company | claude
+
