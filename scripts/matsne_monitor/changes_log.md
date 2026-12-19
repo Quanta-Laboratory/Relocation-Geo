@@ -26526,3 +26526,47 @@ Could you please provide the complete Georgian text that you'd like translated i
 - **Link:** https://www.matsne.gov.ge/en/document/view/6961997
 - **Relevance:** 1 | pages: — | topic: Investment fund support programme | claude
 
+
+## 2026-12-19 16:01 UTC — doc 7071802
+
+- **Published:** Fri, 18 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Amendment to the Order №151/04 of the President of the National Bank of Georgia dated October 31, 2022 "On Approval of the Regulation on Suitability Criteria for Administrators of Commercial Banks"
+- **Title (KA):** „კომერციული ბანკების ადმინისტრატორთა შესაფერისობის კრიტერიუმების შესახებ დებულების დამტკიცების თაობაზე“ საქართველოს ეროვნული ბანკის პრეზიდენტის 2022 წლის 31 ოქტომბრის №151/04 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Order №151/04 of October 31, 2022 of the President of the National Bank of Georgia "On Approval of the Regulation on the Criteria for the Suitability of Administrators of Commercial Banks"
+- **Topic (KA):** „კომერციული ბანკების ადმინისტრატორთა შესაფერისობის კრიტერიუმების შესახებ დებულების დამტკიცების თაობაზე“ საქართველოს ეროვნული ბანკის პრეზიდენტის 2022 წლის 31 ოქტომბრის №151/04 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7071802
+- **Relevance:** 1 | pages: — | topic: NBG suitability criteria for bank administrators | claude
+
+
+## 2026-12-19 16:01 UTC — doc 7074967
+
+- **Published:** Thu, 17 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Personal Assistant Service Program of Samtredis Municipality
+- **Title (KA):** სამტრედიის მუნიციპალიტეტის პერსონალური ასისტენტის სერვისის პროგრამის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Personal Assistant Service Program of Samtredis Municipality
+- **Topic (KA):** სამტრედიის მუნიციპალიტეტის პერსონალური ასისტენტის სერვისის პროგრამის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7074967
+- **Relevance:** 0 | pages: — | topic: Municipal personal assistant service program | claude
+
+
+## 2026-12-19 16:01 UTC — doc 7075538
+
+- **Published:** Thu, 17 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Local Self-Governing Unit Budget of Zestafoni Municipality for 2027
+- **Title (KA):** ზესტაფონის მუნიციპალიტეტის 2027 წლის ადგილობრივი თვითმმართველი ერთეულის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Local Self-Government Unit Budget of Zestafonі Municipality for 2027
+- **Topic (KA):** ზესტაფონის მუნიციპალიტეტის 2027 წლის ადგილობრივი თვითმმართველი ერთეულის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7075538
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval for Zestafoni | claude
+
+
+## 2026-12-19 16:01 UTC — doc 7076488
+
+- **Published:** Fri, 18 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Decree No. 100 of the Government of Georgia of March 6, 2026 Regarding the Approval of the Type and Attributes of Official Uniforms for Employees of the Investigation Service of the Ministry of Finance of Georgia
+- **Title (KA):** „საქართველოს ფინანსთა სამინისტროს საგამოძიებო სამსახურის თანამშრომელთა სამსახურებრივი ფორმის სახისა და ატრიბუტიკის დამტკიცების შესახებ“ საქართველოს მთავრობის 2026 წლის 6 მარტის №100 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Resolution of the Government of Georgia No. 100 of March 6, 2026 "On Approval of the Type and Attributes of Official Uniform of Employees of the Investigation Service of the Ministry of Finance of Georgia"
+- **Topic (KA):** „საქართველოს ფინანსთა სამინისტროს საგამოძიებო სამსახურის თანამშრომელთა სამსახურებრივი ფორმის სახისა და ატრიბუტიკის დამტკიცების შესახებ“ საქართველოს მთავრობის 2026 წლის 6 მარტის №100 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7076488
+- **Relevance:** 0 | pages: — | topic: Official uniform attributes for tax investigators | claude
+
