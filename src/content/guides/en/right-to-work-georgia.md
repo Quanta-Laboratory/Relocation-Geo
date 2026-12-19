@@ -1,11 +1,11 @@
 ---
-title: "The Right to Work in Georgia: Labour-Migration Permit Explained (2026)"
+title: "The Right to Work in Georgia: Labour-Migration Permit Explained (2027)"
 category: immigration
 parent: guide-to-residence-permits
 lang: en
 notice: Government Ordinance No 321 of 9 July 2026, in force since 10 July 2026, substantially rewrote the procedure. It now defines <strong>short-term professional activity</strong> (up to 4 months a year, with compulsory advance registration by the employer), imposes a <strong>mandatory video interview</strong> on self-employed applicants, and moves <strong>employer quotas</strong> and <strong>turnover thresholds</strong> into the right-to-work stage itself. No official English text exists yet — the Georgian original governs.
 summary: The 'right to work' is the permission a foreign national needs to take paid employment or run a business for economic benefit in Georgia. Since the 2026 labour-migration reform it is a distinct authorisation, granted by the Ministry of Labour through its electronic labour-migration system, separate from any residence permit.
-seoTitle: "Georgia Work Permit 2026: The Right to Work Explained"
+seoTitle: "Georgia Work Permit 2027: The Right to Work Explained"
 seoDescription: "Since the 2026 labour-migration reform, foreigners need a separate right-to-work permit from the Ministry of Labour for a job or a business. Who needs it."
 reviewed: 2026-08-31
 checked: 2026-12-19
@@ -45,7 +45,7 @@ faq:
   - q: What are the penalties for working without the right to work?
     a: Working, or organising work, without the required right to work is an administrative offence. The fine is GEL 2,000 for the employer or organiser of the activity, and GEL 2,000 for the labour immigrant or self-employed person concerned; a repeat offence doubles the fine, and a further repeat triples it. Changing employer or field of activity without renewing the right to work is also fined GEL 2,000. Obstructing labour-migration inspection or failing to present identity documents carries separate fines.
   - q: I already live and work in Georgia. Is there a deadline?
-    a: Yes. Under the transitional rules, a labour immigrant who was registered with active status in the Ministry's database as of 1 March 2026 must obtain both the right to work and the corresponding residence permit by 1 January 2027. If you are newly arriving or changing status, the right to work must be in place before you begin the work that requires it. Confirm the current transitional arrangements with the Ministry, because this regime is new and still being implemented.
+    a: The transitional deadline has passed. A labour immigrant who was registered with active status in the Ministry's database as of 1 March 2026 had to obtain both the right to work and the corresponding residence permit by 1 January 2027. Since then the ordinary rules apply to everyone, so the right to work must be in place before you begin the work that requires it. If you missed the transitional deadline, contact the Ministry or a lawyer before continuing to work.
 tags:
   - work
 ---
@@ -233,7 +233,7 @@ For employers, the right to work is therefore more than an immigration formality
 
 Because the right-to-work system was introduced in 2026, the Law includes a **transitional arrangement** for foreigners who were already living and working in Georgia.
 
-A labour immigrant who was **registered with active status** in the Ministry's labour migration system **on 1 March 2026**must obtain **both the right to work and the corresponding residence permit by 1 January 2027**.
+A labour immigrant who was **registered with active status** in the Ministry's labour migration system **on 1 March 2026** had to obtain **both the right to work and the corresponding residence permit by 1 January 2027**. That transitional period has ended.
 
 For everyone else, the ordinary rules apply. Where the law requires a right to work, it must be obtained **before** the foreign national begins the relevant employment or self-employed activity.
 

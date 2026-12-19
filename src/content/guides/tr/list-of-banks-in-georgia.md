@@ -1,11 +1,11 @@
 ---
-title: "Gürcistan'daki Bankalar: Lisanslı Bankaların Tam Listesi ve Sundukları Hizmetler (2026)"
+title: "Gürcistan'daki Bankalar: Lisanslı Bankaların Tam Listesi ve Sundukları Hizmetler (2027)"
 category: "live"
 parent: everyday-essentials-georgia
 lang: "tr"
 notice: "Bu sayfa, Gürcistan Ulusal Bankası tarafından lisanslanan bankaların, her bankanın odak alanı ve ürün yelpazesiyle birlikte yer aldığı bir rehberdir. Ayrıntılar — yabancılar için uzaktan müşteri kabulü, asgari bakiyeler, ücretler ve faiz oranları — sık değişir ve her banka tarafından belirlenir; bunlara güvenmeden önce bankanın kendi sitesinden teyit edin."
 summary: "Gürcistan Ulusal Bankası 17 ticari bankayı lisanslamaktadır. Piyasaya iki evrensel banka — Bank of Georgia ve TBC — hâkimdir; en geniş şube ağına ise Liberty Bank sahiptir. Bunların yanında yabancı gruplara ait bankalar (ProCredit, Ziraat, İşbank, Halyk, PASHA, Basisbank), mikrofinans kökenli Credo Bank ve üç yeni dijital banka (Paysera, Hash, Pave) bulunmaktadır. Bu sayfa, lisanslı tüm bankaları kısa birer profil ve sundukları ürünlerle listeler."
-seoTitle: "Gürcistan'da Bankalar 2026: Lisanslı 17 Bankanın Karşılaştırması"
+seoTitle: "Gürcistan'da Bankalar 2027: Lisanslı 17 Bankanın Karşılaştırması"
 seoDescription: "Bank of Georgia, TBC, Liberty, Basisbank, ProCredit, Credo ile dijital bankalar Paysera, Hash ve Pave — lisanslı 17 bankanın tamamı ve her birinin sundukları."
 reviewed: 2026-11-25
 checked: 2026-12-19

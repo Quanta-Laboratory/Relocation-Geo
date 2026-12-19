@@ -1,5 +1,5 @@
 ---
-title: "Juridictions à haut risque selon la législation géorgienne LBC/FT : l’article 19 et la liste de la Banque nationale de Géorgie (2026)"
+title: "Juridictions à haut risque selon la législation géorgienne LBC/FT : l’article 19 et la liste de la Banque nationale de Géorgie (2027)"
 category: "live"
 parent: banking-in-georgia
 lang: "fr"

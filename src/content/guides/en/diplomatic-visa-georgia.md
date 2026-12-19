@@ -1,5 +1,5 @@
 ---
-title: "Diplomatic (A) Visa for Georgia: A1–A5 Explained (2026)"
+title: "Diplomatic (A) Visa for Georgia: A1–A5 Explained (2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: en

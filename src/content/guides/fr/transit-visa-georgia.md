@@ -1,5 +1,5 @@
 ---
-title: "Visa de transit (T) pour la Géorgie (2026)"
+title: "Visa de transit (T) pour la Géorgie (2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: "fr"

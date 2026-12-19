@@ -1,10 +1,10 @@
 ---
-title: "Georgien für digitale Nomaden (2026)"
+title: "Georgien für digitale Nomaden (2027)"
 category: work
 lang: "de"
 notice: "Die Ausnahmen für Remote-Arbeit sind jetzt ausdrücklich geregelt. Wer <strong>vollständig remote</strong> arbeitet oder Dienstleistungen für einen <strong>Gebietsfremden</strong> im Zusammenhang mit dessen Tätigkeit außerhalb Georgiens erbringt, fällt nicht unter die Pflicht zum Recht auf Arbeit – auch dann nicht, wenn Sie über eine Registrierung als Einzelunternehmer (IE) arbeiten. Siehe <a href=\"/de/right-to-work-georgia\">Recht auf Arbeit</a>."
 summary: "Georgien erlaubt Staatsangehörigen von über 90 Ländern die visumfreie Einreise und einen Aufenthalt von bis zu einem Jahr, besteuert Privatpersonen nur auf Einkünfte aus georgischen Quellen und bietet Einzelunternehmern ein 1-%-Kleinunternehmerregime. Die große Änderung 2026: Wer Einkünfte innerhalb Georgiens erzielt, benötigt grundsätzlich das Recht auf Arbeit – vollständige Remote-Arbeit und Arbeit für ausländische (gebietsfremde) Auftraggeber sind jedoch in der Regel ausgenommen"
-seoTitle: "Georgien für digitale Nomaden 2026: visumfreies Jahr, 1 % Steuer"
+seoTitle: "Georgien für digitale Nomaden 2027: visumfreies Jahr, 1 % Steuer"
 seoDescription: "Bis zu einem Jahr visumfrei, Steuern nur auf georgische Einkünfte oder 1 % als Kleinunternehmer. Was die Regeln zum Recht auf Arbeit 2026 für Remote-Arbeit bedeuten."
 reviewed: 2026-08-31
 checked: 2026-12-19

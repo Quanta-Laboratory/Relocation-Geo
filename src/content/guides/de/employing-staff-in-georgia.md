@@ -1,5 +1,5 @@
 ---
-title: "Mitarbeiter in Georgien einstellen: Verträge, Lohnabrechnung und Rente (2026)"
+title: "Mitarbeiter in Georgien einstellen: Verträge, Lohnabrechnung und Rente (2027)"
 category: work
 parent: run-a-business-in-georgia
 lang: "de"

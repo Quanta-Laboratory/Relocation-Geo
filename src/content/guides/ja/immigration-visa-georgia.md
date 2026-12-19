@@ -1,5 +1,5 @@
 ---
-title: "ジョージアの移民（D）ビザ：D1〜D5の解説（2026年）"
+title: "ジョージアの移民（D）ビザ：D1〜D5の解説（2027年）"
 category: immigration
 parent: guide-to-georgian-visas
 lang: ja

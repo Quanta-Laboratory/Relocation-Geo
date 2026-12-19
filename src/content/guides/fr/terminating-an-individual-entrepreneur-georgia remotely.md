@@ -1,5 +1,5 @@
 ---
-title: "Radier un entrepreneur individuel en Géorgie (2026)"
+title: "Radier un entrepreneur individuel en Géorgie (2027)"
 category: work
 parent: run-a-business-in-georgia
 lang: "fr"

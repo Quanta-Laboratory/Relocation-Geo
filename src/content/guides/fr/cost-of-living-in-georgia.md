@@ -1,10 +1,10 @@
 ---
-title: "Le coût de la vie en Géorgie (2026)"
+title: "Le coût de la vie en Géorgie (2027)"
 category: live
 parent: everyday-essentials-georgia
 lang: "fr"
 summary: "La Géorgie est bon marché selon les standards européens. À Tbilissi, une personne seule prévoit généralement un budget d’environ 900 à 1 200 USD par mois loyer compris, un couple d’environ 1 300 à 1 800 USD, et une famille avec un enfant d’environ 1 650 à 2 500 USD. Le loyer est la dépense principale, le centre de Tbilissi et le front de mer de Batoumi étant les plus chers ; l’alimentation, les transports et les charges restent modestes."
-seoTitle: "Coût de la vie en Géorgie (le pays) 2026 : budget à Tbilissi"
+seoTitle: "Coût de la vie en Géorgie (le pays) 2027 : budget à Tbilissi"
 seoDescription: "Budgets mensuels à Tbilissi en USD : seul ~900–1 200, couple ~1 300–1 800, famille ~1 650–2 500. Loyer, alimentation, transports et charges comparés."
 reviewed: 2026-08-31
 checked: 2026-12-19

@@ -1,5 +1,5 @@
 ---
-title: "Gürcistan Vatandaşlığı ve Vatandaşlığa Kabul (2026)"
+title: "Gürcistan Vatandaşlığı ve Vatandaşlığa Kabul (2027)"
 category: immigration
 lang: "tr"
 summary: "Gürcistan vatandaşlığı doğumla veya vatandaşlığa kabul (naturalizasyon) yoluyla kazanılır; vatandaşlığa kabul, Devlet Hizmetlerini Geliştirme Ajansı (PSDA) ve Vatandaşlık Komisyonu'nun tavsiyesi üzerine Gürcistan Cumhurbaşkanı tarafından verilir. Başlıca yollar şunlardır: olağan vatandaşlığa kabul (son 10 yıl kesintisiz olarak Gürcistan'da yasal olarak ikamet etmiş, devlet dilini, Gürcistan tarihini ve hukukun temel ilkelerini bilen ve burada işi, mülkü veya işletmesi olan yetişkinler için), basitleştirilmiş vatandaşlığa kabul (5 yıllık kesintisiz yasal ikametten sonra bir Gürcistan vatandaşının eşi için ve repatriantlar için), istisnai yoldan vatandaşlığa kabul (olağanüstü hizmet veya büyük yatırım dahil devlet menfaati nedeniyle Cumhurbaşkanı tarafından verilir) ve eski vatandaşlar için vatandaşlığın iadesi. Gürcistan ilke olarak tek vatandaşlık uygulayan bir ülkedir: yabancı bir vatandaşlık kazanmak normalde Gürcistan vatandaşlığının kaybına yol açar ve çifte vatandaşlığa yalnızca sınırlı durumlarda izin verilir — istisnai yoldan vatandaşlığa kabulde veya kişinin yurt dışında vatandaşlık kazanmadan önce Gürcistan vatandaşlığını koruması için devletin onayını almış olması hâlinde."

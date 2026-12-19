@@ -1,11 +1,11 @@
 ---
-title: "Gürcistan'da Çalışma Hakkı: İşgücü Göçü İzni Açıklaması (2026)"
+title: "Gürcistan'da Çalışma Hakkı: İşgücü Göçü İzni Açıklaması (2027)"
 category: immigration
 parent: guide-to-residence-permits
 lang: "tr"
 notice: "9 Temmuz 2026 tarihli ve 10 Temmuz 2026'dan bu yana yürürlükte olan 321 sayılı Hükümet Kararnamesi usulü önemli ölçüde yeniden düzenledi. Kararname artık <strong>kısa süreli mesleki faaliyeti</strong> (yılda 4 aya kadar, işverenin önceden zorunlu kaydıyla) tanımlıyor, serbest çalışan başvuru sahiplerine <strong>zorunlu video mülakat</strong> getiriyor ve <strong>işveren kotalarını</strong> ve <strong>ciro eşiklerini</strong> doğrudan çalışma hakkı aşamasına taşıyor. Henüz resmî bir İngilizce metin bulunmuyor — Gürcüce aslı esastır."
 summary: "'Çalışma hakkı', yabancı uyruklu bir kişinin Gürcistan'da ücretli bir işte çalışması veya ekonomik kazanç amacıyla iş yürütmesi için ihtiyaç duyduğu izindir. 2026 işgücü göçü reformundan bu yana, Çalışma Bakanlığı tarafından elektronik işgücü göçü sistemi aracılığıyla verilen ve herhangi bir oturma izninden ayrı, bağımsız bir yetkilendirmedir."
-seoTitle: "Gürcistan Çalışma İzni 2026: Çalışma Hakkı Açıklaması"
+seoTitle: "Gürcistan Çalışma İzni 2027: Çalışma Hakkı Açıklaması"
 seoDescription: "2026 işgücü göçü reformundan bu yana yabancıların iş veya ticari faaliyet için Çalışma Bakanlığı'ndan ayrı bir çalışma hakkı izni alması gerekir. Kimler muaf?"
 reviewed: 2026-08-31
 checked: 2026-12-19
@@ -45,7 +45,7 @@ faq:
   - q: "Çalışma hakkı olmadan çalışmanın cezaları nelerdir?"
     a: "Gerekli çalışma hakkı olmadan çalışmak veya çalışma düzenlemek idari bir kabahattir. Para cezası, işveren veya faaliyetin düzenleyicisi için 2.000 GEL, ilgili göçmen işçi veya serbest çalışan kişi için 2.000 GEL'dir; tekrarlanan ihlalde ceza iki katına, bir sonraki tekrarda üç katına çıkar. Çalışma hakkını yenilemeden işveren veya faaliyet alanı değiştirmek de 2.000 GEL para cezasına tabidir. İşgücü göçü denetimini engellemek veya kimlik belgelerini ibraz etmemek ayrı para cezaları gerektirir."
   - q: "Zaten Gürcistan'da yaşıyor ve çalışıyorum. Bir son tarih var mı?"
-    a: "Evet. Geçiş kuralları uyarınca, 1 Mart 2026 itibarıyla Bakanlığın veritabanında aktif statüyle kayıtlı olan bir göçmen işçi, 1 Ocak 2027'ye kadar hem çalışma hakkını hem de buna karşılık gelen oturma iznini almalıdır. Yeni geliyorsanız veya statü değiştiriyorsanız, çalışma hakkının bunu gerektiren işe başlamadan önce alınmış olması gerekir. Bu rejim yeni olduğundan ve uygulaması hâlâ sürdüğünden, güncel geçiş düzenlemelerini Bakanlıkla teyit edin."
+    a: "Geçiş süresi sona erdi. 1 Mart 2026 itibarıyla Bakanlığın veritabanında aktif statüyle kayıtlı olan bir göçmen işçinin, 1 Ocak 2027'ye kadar hem çalışma hakkını hem de buna karşılık gelen oturma iznini alması gerekiyordu. O tarihten bu yana herkese genel kurallar uygulanır: çalışma hakkının bunu gerektiren işe başlamadan önce alınmış olması gerekir. Geçiş süresini kaçırdıysanız, çalışmaya devam etmeden önce Bakanlığa veya bir avukata başvurun."
 tags:
   - work
 ---
@@ -233,7 +233,7 @@ Bu nedenle işverenler için çalışma hakkı bir göç formalitesinden ibaret 
 
 Çalışma hakkı sistemi 2026'da getirildiğinden Kanun, Gürcistan'da zaten yaşayan ve çalışan yabancılar için bir **geçiş düzenlemesi** içerir.
 
-**1 Mart 2026 tarihinde** Bakanlığın işgücü göçü sisteminde **aktif statüyle kayıtlı** olan bir göçmen işçi, **1 Ocak 2027'ye kadar hem çalışma hakkını hem de buna karşılık gelen oturma iznini** almalıdır.
+**1 Mart 2026 tarihinde** Bakanlığın işgücü göçü sisteminde **aktif statüyle kayıtlı** olan bir göçmen işçinin **1 Ocak 2027'ye kadar hem çalışma hakkını hem de buna karşılık gelen oturma iznini** alması gerekiyordu. Bu geçiş dönemi sona erdi.
 
 Diğer herkes için olağan kurallar geçerlidir. Kanunun çalışma hakkı gerektirdiği durumlarda bu hak, yabancı uyruklu kişi ilgili istihdama veya serbest faaliyete başlamadan **önce** alınmalıdır.
 

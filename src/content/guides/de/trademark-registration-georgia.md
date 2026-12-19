@@ -1,12 +1,12 @@
 ---
-title: "Markenanmeldung in Georgien (2026)"
+title: "Markenanmeldung in Georgien (2027)"
 category: "work"
 parent: run-a-business-in-georgia
 lang: "de"
 summary: "Marken werden in Georgien von Sakpatenti, dem Nationalen Zentrum für geistiges Eigentum, nach dem Gesetz Georgiens über Marken eingetragen. Eine Standardeintragung dauert etwa ein Jahr: Formalprüfung (1 Monat), materielle Prüfung (bis zu 6 Monate), Veröffentlichung und eine Widerspruchsfrist von 3 Monaten. Im beschleunigten Verfahren ergeht eine Entscheidung in etwa 7 Arbeitstagen. Die amtlichen Gebühren sind in US-Dollar festgelegt und werden in Lari bezahlt: für eine Klasse rund 420 USD im Standardverfahren und 840 USD im beschleunigten Verfahren, bei elektronischer Anmeldung 20 % weniger; jede weitere Klasse kostet zusätzlich 50 USD (300 USD im beschleunigten Verfahren). Der Schutz gilt 10 Jahre ab Eintragung und kann unbegrenzt verlängert werden, mit einer Nachfrist von 6 Monaten. Anmeldungen werden auf Georgisch eingereicht. Ausländische Anmelder ohne georgischen Wohnsitz oder georgische Gesellschaft melden in der Regel über einen georgischen Patentanwalt an. Georgien gehört dem Madrider System an, sodass eine internationale Registrierung auf Georgien erstreckt werden kann."
 reviewed: 2026-11-25
 checked: 2026-12-19
-notice: "Am 1. Januar 2027 treten Änderungen des Markengesetzes in Kraft: Eine Zurückweisung oder Eintragungsentscheidung kann dann unmittelbar vor Gericht angefochten werden, die Frist für eine georgische Übersetzung des Waren- und Dienstleistungsverzeichnisses verkürzt sich von einem Monat auf 15 Tage, und die Nichtbenutzung wird anhand der „ernsthaften Benutzung“ in Georgien beurteilt."
+notice: "Am 1. Januar 2027 sind Änderungen des Markengesetzes in Kraft getreten: Eine Zurückweisung oder Eintragungsentscheidung kann jetzt unmittelbar vor Gericht angefochten werden, die georgische Übersetzung des Waren- und Dienstleistungsverzeichnisses ist innerhalb von 15 Tagen statt einem Monat fällig, und die Nichtbenutzung wird anhand der „ernsthaften Benutzung“ in Georgien beurteilt."
 sources:
   - name: "Gesetz Georgiens über Marken — konsolidierte Fassung (Matsne)"
     url: "https://matsne.gov.ge/en/document/view/11482"
@@ -74,7 +74,7 @@ Außerdem weist Sakpatenti eine Marke aus **relativen Gründen** (Artikel 5) zur
 
 ## Das Verfahren
 
-Die Anmeldung wird **auf Georgisch** eingereicht (Artikel 9 Absatz 2). Das Warenverzeichnis kann in einer anderen Sprache eingereicht werden, wenn innerhalb von **einem Monat** (ab dem 1. Januar 2027: 15 Tage) eine georgische Übersetzung nachgereicht wird.
+Die Anmeldung wird **auf Georgisch** eingereicht (Artikel 9 Absatz 2). Das Warenverzeichnis kann in einer anderen Sprache eingereicht werden, wenn innerhalb von **15 Kalendertagen** (vor dem 1. Januar 2027: einem Monat) eine georgische Übersetzung nachgereicht wird.
 
 | Schritt | Was geschieht | Gesetzliche Frist |
 | --- | --- | --- |
@@ -146,7 +146,7 @@ Eine georgische Eintragung schützt Ihre Marke **nur in Georgien**. Um den Schut
 
 ## Änderungen ab dem 1. Januar 2027
 
-Im Oktober 2026 beschlossene Änderungen treten am **1. Januar 2027** in Kraft:
+Im Oktober 2026 beschlossene Änderungen sind am **1. Januar 2027** in Kraft getreten:
 
 - Zurückweisungen und Eintragungsentscheidungen können **unmittelbar vor Gericht** angefochten werden, nicht nur über die Beschwerdekammer;
 - die georgische Übersetzung eines fremdsprachigen Warenverzeichnisses ist innerhalb von **15 Kalendertagen** statt eines Monats fällig;

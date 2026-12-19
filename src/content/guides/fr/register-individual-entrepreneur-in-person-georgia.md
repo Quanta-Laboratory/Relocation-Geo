@@ -1,11 +1,11 @@
 ---
-title: "Comment enregistrer un entrepreneur individuel en personne en Géorgie (2026)"
+title: "Comment enregistrer un entrepreneur individuel en personne en Géorgie (2027)"
 category: "work"
 parent: run-a-business-in-georgia
 lang: "fr"
 notice: 'Étrangers travaillant à leur compte : l’<strong>ordonnance n° 321 du 9 juillet 2026</strong> a modifié les modalités d’obtention du <strong>droit d’exercer une activité professionnelle</strong> — vous devez désormais déposer la demande <strong>en personne</strong> et passer un <strong>entretien vidéo obligatoire</strong>, et un critère de chiffre d’affaires s’applique. Le fait de servir des clients non résidents dans le cadre de leur activité hors de Géorgie reste exempté, y compris via un IE. <a href="/fr/right-to-work-georgia">En savoir plus</a>.'
 summary: "Un ressortissant étranger physiquement présent en Géorgie peut enregistrer un entrepreneur individuel (IE) en personne à la Maison de la Justice (Public Service Hall), généralement en un jour ouvrable. Il vous faut votre passeport, un numéro de téléphone géorgien et une adresse légale ; l’enregistrement est finalisé sur place, puis vos données sont transmises au Service des recettes (RS), auprès duquel vous pouvez demander le statut de petite entreprise si vous remplissez les conditions."
-seoTitle: "Entrepreneur individuel en Géorgie : enregistrement en personne 2026"
+seoTitle: "Entrepreneur individuel en Géorgie : enregistrement en personne 2027"
 seoDescription: "Enregistrez-vous comme entrepreneur individuel à la Maison de la Justice : documents, frais de 26 GEL (lendemain) ou 75 GEL (jour même), RS et statut à 1 %."
 reviewed: 2026-08-31
 checked: 2026-12-19

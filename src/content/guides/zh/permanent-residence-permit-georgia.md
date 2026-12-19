@@ -1,5 +1,5 @@
 ---
-title: "格鲁吉亚永久居留许可（2026）"
+title: "格鲁吉亚永久居留许可（2027）"
 category: immigration
 parent: guide-to-residence-permits
 lang: zh

@@ -4,8 +4,9 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import {
   holidaysFor, calendarYears, weekdayOf, LABOUR_CODE_URL, dataAsOf,
 } from '../../data/georgia-holidays';
+import { SITE_YEAR } from '../../lib/site-year';
 
-const thisYear = new Date().getUTCFullYear();
+const thisYear = SITE_YEAR;
 const years = calendarYears(thisYear, 4);
 const table = years.map((y) => ({ year: y, items: holidaysFor(y) }));
 const current = table[0];

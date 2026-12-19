@@ -1,10 +1,10 @@
 ---
-title: "Dijital Göçebeler İçin Gürcistan (2026)"
+title: "Dijital Göçebeler İçin Gürcistan (2027)"
 category: work
 lang: "tr"
 notice: "Uzaktan çalışma muafiyetleri artık açıkça düzenlenmiştir. <strong>Tamamen uzaktan</strong> çalışmak veya Gürcistan dışındaki faaliyeti için bir <strong>yerleşik olmayan kişiye</strong> hizmet sunmak, şahıs şirketi (bireysel girişimci, IE) kaydı üzerinden çalıştığınız durumlar da dahil olmak üzere çalışma hakkı şartının dışında kalır. Bkz. <a href=\"/en/right-to-work-georgia\">çalışma hakkı</a>."
 summary: "Gürcistan, 90'dan fazla ülkenin vatandaşlarının vizesiz girip bir yıla kadar kalmasına izin verir, bireyleri yalnızca Gürcistan kaynaklı gelirleri üzerinden vergilendirir ve tek kişilik işletmeler için %1'lik bir küçük işletme rejimi sunar. 2026'daki büyük değişiklik: Gürcistan içinden gelir elde etmek genellikle çalışma hakkı gerektirir — ancak tamamen uzaktan çalışma ve yabancı (yerleşik olmayan) müşteriler için yapılan işler genellikle muaftır"
-seoTitle: "Dijital Göçebeler İçin Gürcistan 2026: Vizesiz Bir Yıl, %1 Vergi"
+seoTitle: "Dijital Göçebeler İçin Gürcistan 2027: Vizesiz Bir Yıl, %1 Vergi"
 seoDescription: "Bir yıla kadar vizesiz kalın, yalnızca Gürcistan kaynaklı gelirden vergi ödeyin veya %1 küçük işletme rejimini kullanın. 2026 çalışma hakkı kuralları ne anlama geliyor."
 reviewed: 2026-08-31
 checked: 2026-12-19

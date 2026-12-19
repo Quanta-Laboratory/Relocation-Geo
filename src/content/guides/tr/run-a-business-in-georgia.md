@@ -3,7 +3,7 @@ title: "Gürcistan'da İş Yürütmek: Şahıs Şirketi, LLC ve Statüler"
 category: "work"
 lang: "tr"
 summary: "Gürcistan'da nasıl iş yapılacağına dair kısa bir genel bakış: tek başınıza ve serbest çalışma faaliyetleri için şahıs şirketi (bireysel girişimci, IE) olarak kaydolun ya da ortaklarınız varsa veya sınırlı sorumluluk istiyorsanız bir şirket (genellikle LLC) kurun. Her ikisi de daha sonra özel vergi statülerine başvurabilir. Bu sayfa hangi yolun kime uygun olduğunu açıklar ve şahıs şirketi, şirket kaydı ve işletme statüleri hakkındaki ayrıntılı rehberlere bağlantı verir."
-seoTitle: "Gürcistan'da Şahıs Şirketi mi LLC mi? 2026'da Hangisini Seçmeli"
+seoTitle: "Gürcistan'da Şahıs Şirketi mi LLC mi? 2027'de Hangisini Seçmeli"
 seoDescription: "Gürcistan'da IE mi LLC mi? IE: 500.000 GEL'e kadar ciroda %1 vergi, kişisel sorumluluk, 26 GEL harç. LLC: sınırlı sorumluluk, dağıtılan kârda %15 vergi."
 reviewed: 2026-08-31
 checked: 2026-12-19

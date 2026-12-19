@@ -1,5 +1,5 @@
 ---
-title: "Автострахування в Грузії (2026)"
+title: "Автострахування в Грузії (2027)"
 category: "live"
 parent: everyday-essentials-georgia
 lang: "uk"

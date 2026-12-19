@@ -1,11 +1,11 @@
 ---
-title: "조지아의 은행: 인가 은행 전체 목록과 각 은행의 서비스 (2026)"
+title: "조지아의 은행: 인가 은행 전체 목록과 각 은행의 서비스 (2027)"
 category: "live"
 parent: everyday-essentials-georgia
 lang: "ko"
 notice: "이 페이지는 조지아 국립은행이 인가한 은행의 목록으로, 각 은행의 주력 분야와 상품 범위를 정리했습니다. 외국인의 비대면 고객 등록, 최소 잔액, 수수료, 금리 같은 세부 사항은 자주 바뀌며 각 은행이 정합니다. 이를 근거로 결정하기 전에 해당 은행 웹사이트에서 확인하세요."
 summary: "조지아 국립은행은 17개의 상업은행을 인가하고 있습니다. 시장은 두 개의 종합은행인 Bank of Georgia와 TBC가 주도하고, Liberty Bank가 가장 넓은 지점망을 보유하고 있습니다. 이 밖에 외국 그룹 계열 은행(ProCredit, Ziraat, Isbank, Halyk, PASHA, Basisbank), 소액금융에서 출발한 Credo Bank, 그리고 세 곳의 신규 디지털 은행(Paysera, Hash, Pave)이 있습니다. 이 페이지는 모든 인가 은행을 간단한 소개 및 제공 상품과 함께 정리합니다."
-seoTitle: "조지아의 은행 2026: 인가 은행 17곳 비교"
+seoTitle: "조지아의 은행 2027: 인가 은행 17곳 비교"
 seoDescription: "Bank of Georgia, TBC, Liberty, Basisbank, ProCredit, Credo와 디지털 은행 Paysera, Hash, Pave까지 — 인가 은행 17곳 전체와 각 은행의 서비스."
 reviewed: 2026-11-25
 checked: 2026-12-19

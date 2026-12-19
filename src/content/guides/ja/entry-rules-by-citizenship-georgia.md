@@ -1,5 +1,5 @@
 ---
-title: "国籍別のジョージア入国ルール（2026年）"
+title: "国籍別のジョージア入国ルール（2027年）"
 category: "immigration"
 parent: guide-to-georgian-visas
 lang: "ja"

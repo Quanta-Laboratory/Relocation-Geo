@@ -5,7 +5,7 @@ parent: studying-in-georgia
 lang: "fr"
 notice: "À compter du 1er septembre 2026, la Géorgie scinde le visa étudiant selon l’âge : les étudiants majeurs et les chercheurs relèvent du visa D3, tandis que les <strong>étudiants mineurs</strong> — ainsi que leurs parents accompagnateurs et leurs frères et sœurs mineurs — relèvent du nouveau <a href=\"/fr/d6-visa-georgia\">visa D6</a>. Vérifiez celui qui vous concerne."
 summary: "Être titulaire d’un permis de séjour pour études ne donne pas à lui seul le droit de travailler en Géorgie. Depuis le 1er mars 2026, la plupart des ressortissants étrangers — étudiants compris — ont besoin d’une autorisation de travail distincte, le « droit d’exercer une activité professionnelle », pour occuper un emploi rémunéré ou exploiter une entreprise, en plus de leur statut d’étudiant."
-seoTitle: "Les étudiants étrangers peuvent-ils travailler en Géorgie ? (2026)"
+seoTitle: "Les étudiants étrangers peuvent-ils travailler en Géorgie ? (2027)"
 seoDescription: "Un permis de séjour pour études n’est pas un permis de travail. Depuis le 1er mars 2026, il faut une autorisation distincte pour un emploi ou une activité."
 reviewed: 2026-08-31
 checked: 2026-12-19

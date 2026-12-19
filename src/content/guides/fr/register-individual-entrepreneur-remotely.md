@@ -1,5 +1,5 @@
 ---
-title: "Comment enregistrer un entrepreneur individuel à distance (2026)"
+title: "Comment enregistrer un entrepreneur individuel à distance (2027)"
 category: "work"
 parent: run-a-business-in-georgia
 lang: "fr"

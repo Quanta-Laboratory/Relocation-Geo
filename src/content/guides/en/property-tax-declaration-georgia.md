@@ -1,10 +1,10 @@
 ---
-title: "Property Tax Declaration in Georgia (2026)"
+title: "Property Tax Declaration in Georgia (2027)"
 category: "tax"
 parent: "property-tax-georgia"
 lang: "en"
-notice: 'For the 2026 cycle the income threshold for individuals rose from GEL 40,000 to GEL 100,000 (Tax Code art. 206.1.a): a resident family whose income in the previous year did not exceed GEL 100,000 is exempt from property tax on taxable property other than land, and the former 0.05–0.2% band was abolished. Land tax is separate and is not covered by this exemption.'
-summary: "In 2026 a resident individual in Georgia must declare and pay property tax only if the family's income in the previous calendar year exceeded GEL 100,000; below that, taxable property other than land is exempt (Tax Code art. 206.1.a). The declaration is filed with the Revenue Service by 1 November and the tax paid by 15 November. Taxable property for individuals covers real estate, light cars (HS 8703), yachts, motorboats, aeroplanes and helicopters. For the income test, an individual entrepreneur with Small Business (1%) status counts only 25% of income taxed under that regime, plus income outside the regime in full — so a sole trader with only 1% income becomes liable roughly above GEL 400,000 of turnover. Land tax is separate and is not covered by the income exemption. This is general information, not legal or tax advice."
+notice: 'Since the 2026 cycle the income threshold for individuals rose from GEL 40,000 to GEL 100,000 (Tax Code art. 206.1.a): a resident family whose income in the previous year did not exceed GEL 100,000 is exempt from property tax on taxable property other than land, and the former 0.05–0.2% band was abolished. Land tax is separate and is not covered by this exemption.'
+summary: "In 2027 a resident individual in Georgia must declare and pay property tax only if the family's income in the previous calendar year exceeded GEL 100,000; below that, taxable property other than land is exempt (Tax Code art. 206.1.a). The declaration is filed with the Revenue Service by 1 November and the tax paid by 15 November. Taxable property for individuals covers real estate, light cars (HS 8703), yachts, motorboats, aeroplanes and helicopters. For the income test, an individual entrepreneur with Small Business (1%) status counts only 25% of income taxed under that regime, plus income outside the regime in full — so a sole trader with only 1% income becomes liable roughly above GEL 400,000 of turnover. Land tax is separate and is not covered by the income exemption. This is general information, not legal or tax advice."
 reviewed: 2026-10-16
 checked: 2026-12-19
 order: 9
@@ -18,7 +18,7 @@ sources:
   - name: "Revenue Service of Georgia — property tax for individuals"
     url: "https://www.rs.ge/"
 faq:
-  - q: "Who has to file a property-tax declaration in Georgia in 2026?"
+  - q: "Who has to file a property-tax declaration in Georgia in 2027?"
     a: "A resident individual must file only if the family's income in the previous calendar year exceeded GEL 100,000. If it did not, taxable property other than land is exempt and, as a rule, no declaration is required for it (Tax Code art. 206.1.a). Land tax is separate and can still apply."
   - q: "How does Small Business (1%) status affect the property-tax income test?"
     a: "For the GEL 100,000 family-income test, an individual entrepreneur with Small Business status counts only 25% of the income taxed under the 1% regime, together with any income outside the regime in full. So a sole trader whose only income is 1% turnover becomes liable only once turnover exceeds roughly GEL 400,000 (25% of 400,000 = 100,000). This is the property-tax income rule, not the 1% tax calculation itself."
@@ -32,11 +32,11 @@ faq:
     a: "No. The income exemption applies to taxable property other than land. Land tax follows its own rules and rates and can be due even when your property is exempt. Owners are liable for land they hold or use as at 1 April of the tax year."
 ---
 
-Each year resident individuals in Georgia may have to **declare and pay property tax**. For 2026 the key change is the **income threshold**: from **1 October 2026** a resident family is exempt from property tax on **taxable property other than land** where its income in the **previous calendar year did not exceed GEL 100,000** — up from the old GEL 40,000 — and the former 0.05–0.2% middle band was abolished (**Tax Code, article 206, paragraph 1, subparagraph "a"**).
+Each year resident individuals in Georgia may have to **declare and pay property tax**. The key rule since 2026 is the **income threshold**: from **1 October 2026** a resident family is exempt from property tax on **taxable property other than land** where its income in the **previous calendar year did not exceed GEL 100,000** — up from the old GEL 40,000 — and the former 0.05–0.2% middle band was abolished (**Tax Code, article 206, paragraph 1, subparagraph "a"**).
 
 This guide explains **who must declare, how the income test works, how Small Business status changes it, and the deadlines**. It is **general information, not legal or tax advice** — confirm the current wording and your own position with the **[Revenue Service](https://www.rs.ge/)** before relying on it. To estimate figures, see the **[property tax calculator](/en/georgia-property-tax-calculator)**; for the wider framework, see **[Property Tax in Georgia](/en/property-tax-georgia)**.
 
-## Who has to declare in 2026
+## Who has to declare in 2027
 
 Property tax is a **local tax** under the Tax Code. For an individual, the duty to declare and pay depends on **household income**, not on the value of the property alone.
 

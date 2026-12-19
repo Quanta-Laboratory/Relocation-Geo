@@ -1,11 +1,11 @@
 ---
-title: "如何在格鲁吉亚现场注册个人企业家（2026）"
+title: "如何在格鲁吉亚现场注册个人企业家（2027）"
 category: "work"
 parent: run-a-business-in-georgia
 lang: "zh"
 notice: '自雇外国人：<strong>2026 年 7 月 9 日第 321 号政府令</strong>改变了取得<strong>工作权</strong>的方式——现在您必须<strong>亲自</strong>申请并通过<strong>强制视频面试</strong>，并须满足营业额要求。为非居民客户提供与其在格鲁吉亚境外活动相关的服务仍属豁免情形，通过个人企业家（IE）提供服务亦然。<a href="/zh/right-to-work-georgia">了解更多</a>。'
 summary: "身处格鲁吉亚境内的外国公民可以在司法之家（Public Service Hall）现场注册个人企业家（IE），通常在一个工作日内即可完成。您需要护照、格鲁吉亚电话号码和法定地址；注册本身在现场完成，随后您的信息会被同步至税务局（RS），符合条件者可在那里申请小企业身份。"
-seoTitle: "格鲁吉亚个人企业家注册：2026 年现场办理指南"
+seoTitle: "格鲁吉亚个人企业家注册：2027 年现场办理指南"
 seoDescription: "在司法之家注册个人企业家：所需文件、次个工作日办结 26 拉里或当日办结 75 拉里的费用、税务局登记以及 1% 税率身份。"
 reviewed: 2026-08-31
 checked: 2026-12-19

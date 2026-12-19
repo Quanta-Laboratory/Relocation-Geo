@@ -1,5 +1,5 @@
 ---
-title: "按国籍划分的格鲁吉亚入境规定（2026）"
+title: "按国籍划分的格鲁吉亚入境规定（2027）"
 category: "immigration"
 parent: guide-to-georgian-visas
 lang: "zh"

@@ -1,5 +1,5 @@
 ---
-title: "조지아 통과(T) 비자(2026)"
+title: "조지아 통과(T) 비자(2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: "ko"

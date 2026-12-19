@@ -1,11 +1,11 @@
 ---
-title: "Gürcistan'da Resmî Tatiller (2026)"
+title: "Gürcistan'da Resmî Tatiller (2027)"
 category: "live"
 parent: everyday-essentials-georgia
 lang: "tr"
-summary: "Gürcistan'da İş Kanunu'nun 30. maddesiyle belirlenen 14 sabit resmî tatil ve dört günlük bir Paskalya bloğu vardır — tipik bir yılda toplam 18 gün. On dördü her yıl aynı tarihe denk gelir: 1–2 Ocak'taki Yılbaşı'ndan 23 Kasım'daki Aziz Georgios Günü'ne kadar. Paskalya bloğu Ortodoks takvimine göre değişir: 2026'da 10–13 Nisan'a, 2027'de 30 Nisan–3 Mayıs'a denk gelir. Paskalya kaydığı için bazen sabit bir tatille çakışabilir; 2029'da olduğu gibi, o yıl tatil sayısı 17'ye düşer. Bankalar, devlet daireleri ve işletmelerin çoğu kapanır. İş sözleşmesinde öngörülmüşse çalışan, bu tatiller yerine başka dinlenme günleri talep edebilir; Hükümet de kararnameyle ek tatil günleri ilan edebilir. Abone olunabilen bir takvim akışı ve JSON API, Gürcistan Tatil Takvimi sayfasında yer alır."
-seoTitle: "Gürcistan Resmî Tatilleri 2026: 18 Günün Tamamı ve Paskalya"
-seoDescription: "İş Kanunu'na göre Gürcistan'ın (ülke) 2026 yılı resmî tatillerinin tamamı: 14 sabit tarih ve 10–13 Nisan 2026'daki Ortodoks Paskalya bloğu."
+summary: "Gürcistan'da İş Kanunu'nun 30. maddesiyle belirlenen 14 sabit resmî tatil ve dört günlük bir Paskalya bloğu vardır — tipik bir yılda toplam 18 gün. On dördü her yıl aynı tarihe denk gelir: 1–2 Ocak'taki Yılbaşı'ndan 23 Kasım'daki Aziz Georgios Günü'ne kadar. Paskalya bloğu Ortodoks takvimine göre değişir: 2027'de 30 Nisan–3 Mayıs'a, 2028'de 14–17 Nisan'a denk gelir. Paskalya kaydığı için bazen sabit bir tatille çakışabilir; 2029'da olduğu gibi, o yıl tatil sayısı 17'ye düşer. Bankalar, devlet daireleri ve işletmelerin çoğu kapanır. İş sözleşmesinde öngörülmüşse çalışan, bu tatiller yerine başka dinlenme günleri talep edebilir; Hükümet de kararnameyle ek tatil günleri ilan edebilir. Abone olunabilen bir takvim akışı ve JSON API, Gürcistan Tatil Takvimi sayfasında yer alır."
+seoTitle: "Gürcistan Resmî Tatilleri 2027: 18 Günün Tamamı ve Paskalya"
+seoDescription: "İş Kanunu'na göre Gürcistan'ın (ülke) 2027 yılı resmî tatillerinin tamamı: 14 sabit tarih ve 30 Nisan–3 Mayıs 2027'deki Ortodoks Paskalya bloğu."
 reviewed: 2026-08-31
 checked: 2026-12-19
 order: 10
@@ -17,8 +17,8 @@ sources:
 faq:
   - q: "Gürcistan'da kaç resmî tatil var?"
     a: "Tipik bir yılda on sekiz gün. İş Kanunu'nun 30. maddesi sabit tarihli on dört tatili sayar; buna ek olarak Ortodoks takvimine göre değişen dört ardışık günlük Paskalya bloğu — Kutsal Cuma, Kutsal Cumartesi, Paskalya Pazarı ve Paskalya Pazartesisi — vardır. Paskalya kaydığı için zaman zaman sabit bir tatile denk gelir: 2029'da Paskalya Pazartesisi, Ulusal Birlik Günü olan 9 Nisan'a düşer; bu nedenle o yıl on sekiz yerine on yedi tatil günü vardır."
-  - q: "2026'da Gürcistan'da Paskalya ne zaman?"
-    a: "Gürcistan Ortodoks takvimini izler; bu yüzden Paskalya, Batı Avrupa'nın büyük bölümüne göre daha geç gelir. 2026'da Ortodoks Paskalya Pazarı 12 Nisan'dır; dolayısıyla dört günlük tatil bloğu 10–13 Nisan'dır. 2027'de Paskalya Pazarı 2 Mayıs'tır; blok 30 Nisan–3 Mayıs arasıdır. Tarih her yıl değiştiği için o haftaya denk gelen bir seyahat planlamadan önce kontrol edin."
+  - q: "2027'de Gürcistan'da Paskalya ne zaman?"
+    a: "Gürcistan Ortodoks takvimini izler; bu yüzden Paskalya, Batı Avrupa'nın büyük bölümüne göre daha geç gelir. 2027'de Ortodoks Paskalya Pazarı 2 Mayıs'tır; dolayısıyla dört günlük tatil bloğu 30 Nisan–3 Mayıs arasıdır. 2028'de Paskalya Pazarı 16 Nisan'dır; blok 14–17 Nisan'dır. Tarih her yıl değiştiği için o haftaya denk gelen bir seyahat planlamadan önce kontrol edin."
   - q: "Resmî tatilde çalışıp başka bir gün izin kullanabilir miyim?"
     a: "Talep edebilirsiniz. 30. maddenin 2. fıkrası çalışana, kanuni tatiller yerine başka dinlenme günleri talep etme hakkı tanır; bu günler daha sonra iş sözleşmesinde belirlenir. Bu, talep etme ve anlaşma hakkıdır; tek taraflı olarak isteme hakkı değildir — değişikliğin sözleşmeye yansıtılması gerekir."
   - q: "Hükümet ek tatil günleri ilan edebilir mi?"
@@ -61,8 +61,8 @@ Yeni gelenleri iki şey şaşırtır. Birincisi, **Paskalya Ortodokstur**; bu y�
 
 | Yıl | Paskalya Pazarı | Dört günlük blok |
 | --- | --- | --- |
-| **2026** | **12 Nisan** Pazar | **10–13 Nisan** |
 | **2027** | **2 Mayıs** Pazar | **30 Nisan – 3 Mayıs** |
+| **2028** | **16 Nisan** Pazar | **14–17 Nisan** |
 
 Blok Cuma'dan Pazartesi'ye uzandığı için Yılbaşı dışında yılın en uzun kesintisiz kapanışını oluşturur. Bu dönemde bir seyahat, mülk alımı, banka randevusu veya Adalet Evi'nde herhangi bir iş planlıyorsanız tarihini değiştirin.
 

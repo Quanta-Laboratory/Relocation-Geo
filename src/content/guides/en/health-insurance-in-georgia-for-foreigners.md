@@ -1,10 +1,10 @@
 ---
-title: Health Insurance in Georgia for Foreigners (2026)
+title: Health Insurance in Georgia for Foreigners (2027)
 category: live
 parent: health-in-georgia
 lang: en
 summary: From 1 January 2026, tourists entering Georgia — regardless of nationality or whether they arrive by air, land or sea — must hold health and accident insurance with a minimum sum insured of GEL 30,000, valid for their whole stay. Border authorities may check the policy and entry can be refused without it. Long-term residents generally rely on private insurance, as the state Universal Healthcare Program offers foreigners only limited free cover.
-seoTitle: "Insurance for Georgia 2026: GEL 30,000 Rule & 6–12 Month Cover"
+seoTitle: "Insurance for Georgia 2027: GEL 30,000 Rule & 6–12 Month Cover"
 seoDescription: "Visitors need health and accident cover of at least GEL 30,000 for the whole stay, up to one year. What a 6- or 12-month policy must include and who is exempt."
 reviewed: 2026-08-31
 checked: 2026-12-19
@@ -14,7 +14,7 @@ sources:
   - name: Law of Georgia on Tourism (Legislative Herald)
     url: https://matsne.gov.ge/en/document/view/6012850
 faq:
-  - q: Do I need insurance to enter Georgia in 2026?
+  - q: Do I need insurance to enter Georgia in 2027?
     a: Yes. Under Government Decree No 602, in force from 1 January 2026, a tourist entering Georgia must hold a valid health and accident insurance policy for the full period from entry to departure (up to a maximum of one year).
   - q: How much insurance coverage is required?
     a: The policy's sum insured must be at least GEL 30,000. The decree sets this single minimum limit; it does not set separate sub-limits for outpatient or inpatient care.

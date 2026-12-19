@@ -1,5 +1,5 @@
 ---
-title: "Rakamlarla Gürcistan: Ekonomi, Nüfus ve Ticaret (2026)"
+title: "Rakamlarla Gürcistan: Ekonomi, Nüfus ve Ticaret (2027)"
 category: "about"
 lang: "tr"
 summary: "Gürcistan, Güney Kafkasya'da küçük, dışa açık, üst-orta gelirli bir ekonomidir. 2024 nüfus sayımında nüfusu yaklaşık 3,9 milyondu (Geostat), nominal GSYH 2024'te kabaca 93 milyar GEL'e (yaklaşık 34 milyar USD) ulaştı ve ekonomi o yıl reel olarak %9,7 büyüdü — geniş bölgedeki en hızlı oranlardan biri (Geostat, 2024)."

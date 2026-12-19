@@ -1,5 +1,5 @@
 ---
-title: "Permis de séjour de courte durée en Géorgie par la propriété (2026)"
+title: "Permis de séjour de courte durée en Géorgie par la propriété (2027)"
 category: "immigration"
 parent: guide-to-residence-permits
 lang: "fr"

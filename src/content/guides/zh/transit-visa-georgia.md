@@ -1,5 +1,5 @@
 ---
-title: "格鲁吉亚过境（T 类）签证（2026）"
+title: "格鲁吉亚过境（T 类）签证（2027）"
 category: immigration
 parent: guide-to-georgian-visas
 lang: zh

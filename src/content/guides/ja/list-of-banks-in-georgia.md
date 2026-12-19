@@ -1,11 +1,11 @@
 ---
-title: "ジョージアの銀行：認可銀行の一覧と各行のサービス（2026年）"
+title: "ジョージアの銀行：認可銀行の一覧と各行のサービス（2027年）"
 category: "live"
 parent: everyday-essentials-georgia
 lang: "ja"
 notice: "ジョージア国立銀行が認可した銀行の一覧で、各行の重点分野と商品ラインナップをまとめています。外国人のリモート口座開設、最低残高、手数料、金利などの詳細は頻繁に変わり、各銀行が定めるものです。利用する前に各銀行の公式サイトでご確認ください。"
 summary: "ジョージア国立銀行は17の商業銀行を認可しています。市場は2つのユニバーサルバンク、Bank of GeorgiaとTBCが支配しており、Liberty Bankが最も広い支店網を持っています。そのほか、外国グループ系の銀行（ProCredit、Ziraat、Isbank、Halyk、PASHA、Basisbank）、マイクロファイナンス出身のCredo Bank、3つの新しいデジタル銀行（Paysera、Hash、Pave）があります。このページでは、すべての認可銀行を簡単なプロフィールと提供商品とともに紹介します。"
-seoTitle: "ジョージアの銀行2026：認可銀行全17行を比較"
+seoTitle: "ジョージアの銀行2027：認可銀行全17行を比較"
 seoDescription: "Bank of Georgia、TBC、Liberty、Basisbank、ProCredit、Credo、デジタル銀行のPaysera、Hash、Pave — 認可銀行全17行と各行のサービス。"
 reviewed: 2026-11-25
 checked: 2026-12-19
