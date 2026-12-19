@@ -8,7 +8,7 @@ summary: "Eine Aufenthaltserlaubnis zu Studienzwecken verleiht für sich genomme
 seoTitle: "Dürfen internationale Studierende in Georgien arbeiten? (2027)"
 seoDescription: "Eine Aufenthaltserlaubnis zum Studium ist keine Arbeitserlaubnis. Seit 1. März 2026 brauchen Studierende für Jobs oder ein Unternehmen eine eigene Erlaubnis."
 reviewed: 2026-08-31
-checked: 2026-12-18
+checked: 2026-12-19
 sources:
   - name: "Gesetz Georgiens über die Rechtsstellung von Ausländern und Staatenlosen (Gesetzesanzeiger)"
     url: https://matsne.gov.ge/en/document/view/2278806

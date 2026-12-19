@@ -5,12 +5,14 @@ parent: business-statuses-georgia
 lang: "de"
 summary: "Seit dem 1. Januar 2023 muss sich jeder, der in Georgien Dienstleistungen im Bereich virtueller Vermögenswerte (Krypto) erbringt, bei der Nationalbank Georgiens registrieren und die Fit-and-Proper- sowie AML/CFT-Anforderungen erfüllen. Der Rechtsrahmen legt fest, was als Dienstleistung im Bereich virtueller Vermögenswerte gilt, wer sich registrieren muss und was andere Finanzinstitute ebenfalls anbieten dürfen. Krypto ist kein gesetzliches Zahlungsmittel, und die Bezahlung von Waren oder Dienstleistungen damit ist – von eng begrenzten Fällen abgesehen – verboten."
 reviewed: 2026-08-31
-checked: 2026-12-18
+checked: 2026-12-19
 sources:
   - name: "Nationalbank Georgiens – Anbieter von Dienstleistungen im Bereich virtueller Vermögenswerte (VASPs)"
     url: https://nbg.gov.ge/en/page/virtual-asset-service-providers-vasps
   - name: "Nationalbank Georgiens – FAQ zu VASPs"
     url: https://nbg.gov.ge/en/faq/125
+  - name: "Gesetz Nr. 1975-VIმს-XIმპ vom 10. Dezember 2026 zur Änderung des Steuergesetzbuchs – Artikel 232, Steuerregime für Handelsplattformen für konvertierbare virtuelle Vermögenswerte (Matsne)"
+    url: https://matsne.gov.ge/ka/document/view/7068776
 faq:
   - q: "Muss ich mich in Georgien als VASP registrieren?"
     a: "Wenn Sie eine Dienstleistung im Bereich virtueller Vermögenswerte zugunsten einer anderen Person erbringen – etwa eine Börse betreiben, Krypto für Kunden übertragen oder verwahren, Portfolios verwalten, eine Handelsplattform betreiben, Krypto verleihen oder ein ICO durchführen –, müssen Sie sich bei der Nationalbank Georgiens registrieren und deren Anforderungen erfüllen. Der Handel ausschließlich mit eigenen Mitteln als Kunde (einschließlich P2P) ist für sich genommen keine VASP-Tätigkeit."
@@ -24,6 +26,8 @@ faq:
     a: "Nein. Ein virtueller Vermögenswert ist kein gesetzliches Zahlungsmittel, und nach dem Organgesetz über die Nationalbank Georgiens sind Zahlungen mit virtuellen Vermögenswerten verboten – abgesehen von eng begrenzten, von der NBG festgelegten Fällen, die für die Erbringung einer Dienstleistung im Bereich virtueller Vermögenswerte notwendig sind. Ein georgisches Unternehmen oder ein Einzelunternehmer (IE) kann Krypto grundsätzlich nicht als Bezahlung für Waren oder Dienstleistungen annehmen."
   - q: "Wie lange dauert die VASP-Registrierung?"
     a: "Die NBG prüft einen vollständigen Antrag und entscheidet innerhalb von 60 Kalendertagen; sie kann die Frist um weitere 60 Kalendertage verlängern und benachrichtigt den Antragsteller vor Ablauf der ursprünglichen Frist. Die Anforderungen sind in der Registrierungsverordnung der NBG und deren Anlagen festgelegt."
+  - q: "Gibt es in Georgien ein besonderes Steuerregime für Kryptobörsen?"
+    a: "Ab dem 1. Februar 2027 ja – für einen VASP, dem die Regierung den Status einer Handelsplattform für konvertierbare virtuelle Vermögenswerte verleiht, und für eine verbundene Brokergesellschaft. Die Gewinnsteuer auf Ausschüttungen beträgt 5 % statt der regulären 15 %, Dividenden aus Plattformgewinnen unterliegen keiner Quellensteuer, und für die Tätigkeit genutztes Vermögen außer Grund und Boden ist von der Vermögensteuer befreit. Die Regierung muss die Regeln für die Statusverleihung bis zum 1. April 2027 erlassen."
 order: 3
 tags:
   - crypto
@@ -111,6 +115,21 @@ Das VASP-Regime erfasst Dienstleistungen im Bereich virtueller Vermögenswerte, 
 Die NBG bestätigt ausdrücklich, dass eine Person, die virtuelle Vermögenswerte **ausschließlich mit eigenen Mitteln oder eigenen virtuellen Vermögenswerten** als Kunde eines VASP oder einer Handelsplattform für virtuelle Vermögenswerte umtauscht – auch im P2P-Handel mit einem anderen Kunden desselben Anbieters –, **sich nicht als VASP registrieren muss**, sofern keine Vereinbarung mit einem Dritten besteht und keine Dienstleistung im Bereich virtueller Vermögenswerte zugunsten dieses Dritten erbracht wird.
 
 Die **steuerliche Behandlung von Gewinnen aus dem Handel mit oder der Veräußerung eigener virtueller Vermögenswerte ist eine von der VASP-Registrierungspflicht getrennte Frage**. Den breiteren georgischen Steuerkontext finden Sie im [Leitfaden für digitale Nomaden](https://relocation.ge/de/georgia-for-digital-nomads/); die steuerliche Behandlung Ihrer konkreten Tätigkeiten sollten Sie gesondert klären.
+
+## Steuerregime für Krypto-Handelsplattformen (ab 1. Februar 2027)
+
+Ab dem **1. Februar 2027** legt ein neuer **Artikel 232 des Steuergesetzbuchs** ein besonderes Steuerregime fest für:
+
+- einen VASP, dem die **Regierung den Status einer Handelsplattform für konvertierbare virtuelle Vermögenswerte verliehen hat**; und
+- eine **Brokergesellschaft mit dem Status eines verbundenen Brokers**, wenn sie nur die Brokern erlaubten Tätigkeiten mit konvertierbaren virtuellen Vermögenswerten ausübt, eine mit der Plattform gemeinsame Infrastruktur nutzt und letztlich von derselben Person kontrolliert wird wie der Betreiber der Plattform.
+
+Im Rahmen des Regimes gilt:
+
+- Die **Gewinnsteuer beträgt 5 %** statt der regulären 15 % und wird auf ausgeschüttete Gewinne sowie auf die in Artikel 97 Absatz 1 Buchstaben b–d genannten Aufwendungen und Zahlungen erhoben; die Bemessungsgrundlage ist die Zahlung geteilt durch **0,95**;
+- **Dividenden** aus Gewinnen aus dem Betrieb der Plattform oder aus der erlaubten Brokertätigkeit **unterliegen keiner Quellensteuer** und zählen nicht zum Einkommen des Empfängers;
+- **Vermögen außer Grund und Boden**, das für die erlaubten Tätigkeiten genutzt wird, ist **von der Vermögensteuer befreit**.
+
+Dividenden aus Gewinnen, die **vor** der Statusverleihung erzielt wurden, werden nach den allgemeinen Regeln besteuert. Das Regime gilt erst, wenn die Regierung den Status verliehen hat; die Regeln für die Verleihung und den Entzug muss die Regierung bis zum **1. April 2027** erlassen. Quelle: Gesetz Nr. 1975-VIმს-XIმპ vom 10. Dezember 2026 zur Änderung des Steuergesetzbuchs.
 
 ## Hinweis zu sich ändernden Regeln
 

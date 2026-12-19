@@ -5,12 +5,14 @@ parent: business-statuses-georgia
 lang: "tr"
 summary: "1 Ocak 2023'ten bu yana Gürcistan'da sanal varlık (kripto) hizmeti sunan herkes Gürcistan Ulusal Bankası'na kaydolmak ve uygunluk (Fit-and-Proper) ile AML/CFT gerekliliklerini karşılamak zorundadır. Bu çerçeve, neyin sanal varlık hizmeti sayıldığını, kimin kayıt yaptırması gerektiğini ve diğer finans kuruluşlarının neleri de sunabileceğini tanımlar. Kripto yasal ödeme aracı değildir ve dar istisnalar dışında mal veya hizmet bedelinin kriptoyla ödenmesi yasaktır."
 reviewed: 2026-08-31
-checked: 2026-12-18
+checked: 2026-12-19
 sources:
   - name: "Gürcistan Ulusal Bankası — Sanal Varlık Hizmet Sağlayıcıları (VASP'ler)"
     url: https://nbg.gov.ge/en/page/virtual-asset-service-providers-vasps
   - name: "Gürcistan Ulusal Bankası — VASP Sıkça Sorulan Sorular"
     url: https://nbg.gov.ge/en/faq/125
+  - name: "Vergi Kanunu'nu değiştiren 10 Aralık 2026 tarihli ve 1975-VIმს-XIმპ sayılı Kanun — Madde 232, dönüştürülebilir sanal varlık alım satım platformları için vergi rejimi (Matsne)"
+    url: https://matsne.gov.ge/ka/document/view/7068776
 faq:
   - q: "Gürcistan'da VASP olarak kayıt yaptırmam gerekiyor mu?"
     a: "Başka bir kişi yararına sanal varlık hizmeti sunuyorsanız — örneğin bir borsa işletiyor, müşteriler için kripto transferi veya saklaması yapıyor, portföy yönetiyor, bir alım satım platformu işletiyor, kripto ödünç veriyor ya da ICO düzenliyorsanız — Gürcistan Ulusal Bankası'na kaydolmanız ve bankanın gerekliliklerini karşılamanız gerekir. Bir müşteri olarak yalnızca kendi fonlarınızla alım satım yapmak (P2P dahil) tek başına VASP faaliyeti sayılmaz."
@@ -24,6 +26,8 @@ faq:
     a: "Hayır. Sanal varlık yasal ödeme aracı değildir ve Gürcistan Ulusal Bankası Hakkında Organik Kanun uyarınca, NBG tarafından belirlenen ve bir sanal varlık hizmetinin sunulması için gerekli olan dar istisnalar dışında sanal varlıklarla ödeme yapılması yasaktır. Gürcistan'daki bir işletme veya şahıs şirketi (IE) kural olarak mal veya hizmet karşılığında kripto kabul edemez."
   - q: "VASP kaydı ne kadar sürer?"
     a: "NBG eksiksiz bir başvuruyu inceler ve 60 takvim günü içinde karar verir; süreyi, asıl süre dolmadan başvuru sahibini bilgilendirmek kaydıyla 60 takvim günü daha uzatabilir. Gereklilikler NBG'nin kayıt yönetmeliğinde ve eklerinde belirtilmiştir."
+  - q: "Gürcistan'da kripto borsaları için özel bir vergi rejimi var mı?"
+    a: "1 Şubat 2027'den itibaren evet: Hükümet tarafından dönüştürülebilir sanal varlık alım satım platformu statüsü verilen bir VASP ve ona bağlı aracı kurum için. Dağıtılan kâr üzerindeki kâr vergisi standart %15 yerine %5'tir, platform kârından ödenen temettüler kaynakta vergilendirilmez ve faaliyette kullanılan arazi dışındaki mülkler emlak vergisinden muaftır. Hükümet, statü verme kurallarını 1 Nisan 2027'ye kadar kabul etmelidir."
 order: 3
 tags:
   - crypto
@@ -111,6 +115,21 @@ VASP rejimi, **başka bir kişi yararına** sunulan sanal varlık hizmetlerini h
 NBG, bir VASP'nin veya sanal varlık alım satım platformunun müşterisi olarak — aynı sağlayıcının başka bir müşterisiyle P2P alım satım yoluyla da dahil olmak üzere — sanal varlıkları **yalnızca kendi fonlarını veya sanal varlıklarını kullanarak** değiştiren bir kişinin, üçüncü bir kişiyle herhangi bir düzenleme bulunmaması ve o üçüncü kişi yararına herhangi bir sanal varlık hizmeti sunulmaması kaydıyla **VASP olarak kayıt yaptırmak zorunda olmadığını** açıkça teyit etmektedir.
 
 **Kendi sanal varlıklarınızın alım satımından veya elden çıkarılmasından elde edilen kazançların vergilendirilmesi**, VASP kaydının gerekip gerekmediğinden **ayrı bir konudur**. Gürcistan'daki genel vergi bağlamı için [dijital göçebeler rehberine](https://relocation.ge/tr/georgia-for-digital-nomads/) bakın ve kendi faaliyetlerinizin vergisel durumunu ayrıca teyit ettirmeyi değerlendirin.
+
+## Kripto alım satım platformları için vergi rejimi (1 Şubat 2027'den itibaren)
+
+**1 Şubat 2027'den** itibaren **Vergi Kanunu'nun yeni 232. maddesi** şu kişiler için özel bir vergi rejimi öngörür:
+
+- **Hükümet tarafından dönüştürülebilir sanal varlık alım satım platformu statüsü verilen** bir VASP;
+- **bağlı aracı statüsüne sahip bir aracı kurum**; yalnızca aracılara izin verilen dönüştürülebilir sanal varlık faaliyetlerini yürütmesi, platformla ortak altyapı kullanması ve nihai olarak platform yöneticisiyle aynı kişinin kontrolünde olması şartıyla.
+
+Bu rejimde:
+
+- **kâr vergisi**, standart %15 yerine **%5'tir** ve dağıtılan kâr ile 97. maddenin 1. fıkrasının (b)–(d) bentlerinde sayılan gider ve ödemeler üzerinden alınır; vergilendirilebilir tutar, ödemenin **0,95**'e bölünmesiyle bulunur;
+- platformun işletilmesinden veya izin verilen aracılık faaliyetinden elde edilen kârdan ödenen **temettüler kaynakta vergilendirilmez** ve alıcının gelirine dahil edilmez;
+- izin verilen faaliyetlerde kullanılan **arazi dışındaki mülkler emlak vergisinden muaftır**.
+
+Statü verilmeden **önce** elde edilen kârdan ödenen temettüler genel kurallara göre vergilendirilir. Rejim ancak Hükümet statüyü verdikten sonra uygulanır; Hükümet, statünün verilmesi ve geri alınmasına ilişkin kuralları **1 Nisan 2027'ye** kadar kabul etmelidir. Kaynak: Vergi Kanunu'nu değiştiren 10 Aralık 2026 tarihli ve 1975-VIმს-XIმპ sayılı Kanun.
 
 ## Değişen kurallar hakkında bir not
 

@@ -7,7 +7,7 @@ summary: "La Géorgie compte 14 jours fériés fixes plus un bloc pascal de quat
 seoTitle: "Jours fériés en Géorgie 2027 : les 18 jours et dates de Pâques"
 seoDescription: "Tous les jours fériés en Géorgie (pays) en 2027 selon le Code du travail : 14 dates fixes plus le bloc de Pâques orthodoxe du 30 avril au 3 mai 2027."
 reviewed: 2026-08-31
-checked: 2026-12-18
+checked: 2026-12-19
 order: 10
 sources:
   - name: "Loi organique de Géorgie — Code du travail de Géorgie, article 30 (Jours fériés), texte anglais consolidé"

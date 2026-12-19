@@ -7,7 +7,7 @@ summary: "Georgien hat 14 feste gesetzliche Feiertage und dazu einen viertägige
 seoTitle: "Feiertage in Georgien 2027: alle 18 Tage und Osterdaten"
 seoDescription: "Alle gesetzlichen Feiertage in Georgien (Land) 2027 nach dem Arbeitsgesetzbuch: 14 feste Daten plus der orthodoxe Osterblock vom 30. April bis 3. Mai 2027."
 reviewed: 2026-08-31
-checked: 2026-12-18
+checked: 2026-12-19
 order: 10
 sources:
   - name: "Organgesetz Georgiens – Arbeitsgesetzbuch Georgiens, Artikel 30 (Feiertage), konsolidierte englische Fassung"

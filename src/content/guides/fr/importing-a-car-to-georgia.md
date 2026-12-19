@@ -7,7 +7,7 @@ summary: "Importer une voiture en Géorgie implique de la dédouaner auprès du 
 seoTitle: "Importer une voiture en Géorgie 2027 : accise, douane et plaques"
 seoDescription: "Accise : 1,5 GEL/cm³ jusqu’à 6 ans, 4,5 GEL/cm³ au-delà, plus droits et TVA. Immatriculation : contrôle 20 GEL, plaques 80 GEL, certificat 100 GEL."
 reviewed: 2026-08-31
-checked: 2026-12-18
+checked: 2026-12-19
 order: 7
 sources:
   - name: "Service des recettes de Géorgie — douanes et importation"

@@ -5,12 +5,14 @@ parent: business-statuses-georgia
 lang: en
 summary: Since 1 January 2023 anyone providing virtual asset (crypto) services in Georgia must register with the National Bank of Georgia and meet Fit-and-Proper and AML/CFT requirements. The framework defines what counts as a virtual asset service, who must register, and what other financial institutions may also offer. Crypto is not legal tender, and paying for goods or services with it is prohibited except in narrow cases.
 reviewed: 2026-08-31
-checked: 2026-12-18
+checked: 2026-12-19
 sources:
   - name: National Bank of Georgia — Virtual Asset Service Providers (VASPs)
     url: https://nbg.gov.ge/en/page/virtual-asset-service-providers-vasps
   - name: National Bank of Georgia — VASP FAQ
     url: https://nbg.gov.ge/en/faq/125
+  - name: "Law No 1975-VIმს-XIმპ of 10 December 2026 amending the Tax Code — Article 232, tax regime for convertible virtual asset trading platforms (matsne)"
+    url: https://matsne.gov.ge/ka/document/view/7068776
 faq:
   - q: Do I need to register as a VASP in Georgia?
     a: If you provide a virtual asset service for the benefit of another person — for example running an exchange, transferring or safekeeping crypto for clients, managing portfolios, operating a trading platform, lending crypto, or doing an ICO — you must register with the National Bank of Georgia and meet its requirements. Trading purely with your own funds as a client (including P2P) is not, by itself, a VASP activity.
@@ -24,6 +26,8 @@ faq:
     a: No. A virtual asset is not legal tender, and under the Organic Law on the National Bank of Georgia payments with virtual assets are prohibited, except for narrow cases defined by the NBG that are necessary to provide a virtual asset service. A Georgian business or individual entrepreneur generally cannot accept crypto as payment for goods or services.
   - q: How long does VASP registration take?
     a: The NBG reviews a complete application and decides within 60 calendar days, and may extend the period by a further 60 calendar days, notifying the applicant before the original deadline. Requirements are set out in the NBG's registration rule and its annexes.
+  - q: "Is there a special tax regime for crypto exchanges in Georgia?"
+    a: "From 1 February 2027, yes, for a VASP that the Government grants the status of a convertible virtual asset trading platform, and for a linked brokerage company. Profit tax on distributions is 5% instead of the standard 15%, dividends from platform profit are not taxed at source, and property other than land used for the activity is exempt from property tax. The Government must adopt the rules for granting the status by 1 April 2027."
 order: 3
 tags:
   - crypto
@@ -111,6 +115,21 @@ The VASP regime targets virtual asset services provided **for the benefit of an
 The NBG specifically confirms that a person who exchanges virtual assets **solely using their own funds or virtual assets**, as a client of a VASP or virtual asset trading platform — including through P2P trading with another client of the same provider — is **not required to register as a VASP**, provided there is no arrangement with a third party and no virtual asset service is being provided for that third party’s benefit.
 
 The **tax treatment of gains from trading or disposing of your own virtual assets is a separate question** from whether VASP registration is required. See the [digital nomads guide](https://relocation.ge/en/georgia-for-digital-nomads/) for the broader Georgian tax context and consider confirming the tax treatment of your particular activities separately.
+
+## Tax regime for crypto trading platforms (from 1 February 2027)
+
+From **1 February 2027**, a new **Article 232 of the Tax Code** sets a special tax regime for:
+
+- a VASP that the **Government grants the status of a convertible virtual asset trading platform**; and
+- a **brokerage company with linked-brokerage status**, if it carries out only the convertible-virtual-asset activities permitted to brokers, uses infrastructure shared with the platform, and is ultimately controlled by the same person as the platform's administrator.
+
+Under the regime:
+
+- **profit tax is 5%** instead of the standard 15%, charged on distributed profit and on the expenses and payments listed in Article 97(1)(b)–(d); the taxable amount is the payment divided by **0.95**;
+- **dividends** paid from profit earned by running the platform or from the permitted brokerage activity are **not taxed at source** and are not included in the recipient's income;
+- **property other than land** used for the permitted activities is **exempt from property tax**.
+
+Dividends paid from profit earned **before** the status was granted are taxed under the general rules. The regime applies only once the Government grants the status, and the Government has until **1 April 2027** to adopt the rules for granting and revoking it. Source: Law No 1975-VIმს-XIმპ of 10 December 2026 amending the Tax Code.
 
 ## A note on changing rules
 
