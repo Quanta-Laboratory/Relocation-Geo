@@ -5,7 +5,7 @@ parent: "about"
 lang: "tr"
 summary: "Relocation.ge'de mevzuat bilgilerini yapılandırmak ve sunmak için yapay zekânın nasıl kullanıldığı ve insan denetimi ile resmî kaynakların hukuki güvenilirliği nasıl koruduğu."
 reviewed: 2026-08-31
-checked: 2026-12-18
+checked: 2026-12-19
 order: 4
 sources: []
 faq: []
