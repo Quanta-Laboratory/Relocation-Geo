@@ -37,7 +37,7 @@ Un étranger peut conduire en Géorgie avec un **permis de conduire étranger va
 
 Si vous comptez conduire en Géorgie sur le long terme, vous pouvez avoir la possibilité d’**échanger un permis de conduire étranger valide contre un permis géorgien sans passer l’examen de conduite habituel**, à condition de remplir les conditions légales. Dans le cadre de la procédure d’échange, le permis de conduire étranger est généralement remis à l’**Agence des services du ministère de l’Intérieur**. Les documents requis pour l’échange peuvent varier selon le pays qui a délivré le permis et les circonstances de la demande.
 
-Pour échanger un permis de conduire étranger, vous devez également remplir les conditions d’éligibilité applicables, notamment présenter une pièce d’identité valide et la preuve de votre séjour régulier en Géorgie.
+Pour échanger un permis de conduire étranger, vous devez également remplir les conditions d’éligibilité applicables, notamment présenter une pièce d’identité valide et la preuve de votre séjour régulier en Géorgie. Étape par étape, avec les documents et les frais : [échanger un permis de conduire étranger](/fr/exchange-foreign-driving-licence-georgia).
 
 ## Venir avec une voiture à plaques étrangères
 

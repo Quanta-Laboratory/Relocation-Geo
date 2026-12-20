@@ -37,7 +37,7 @@ Bir yabancı, Gürcistan'da **ülkeye son girişinden itibaren bir yıla kadar g
 
 Gürcistan'da uzun süreli araç kullanmayı düşünüyorsanız, yasal gereklilikler karşılandığı takdirde **geçerli bir yabancı sürücü belgesini standart sürüş sınavına girmeden Gürcü ehliyetiyle değiştirebilirsiniz**. Değişim prosedürünün bir parçası olarak yabancı sürücü belgesi genellikle **İçişleri Bakanlığı Hizmet Ajansı'na** teslim edilir. Değişim için gerekli belgeler, ehliyeti düzenleyen ülkeye ve başvurunun koşullarına göre farklılık gösterebilir.
 
-Yabancı bir sürücü belgesini değiştirmek için, geçerli bir kimlik belgesi ve Gürcistan'da yasal olarak bulunduğunuza dair kanıt sunmak da dahil olmak üzere geçerli uygunluk şartlarını da karşılamanız gerekir.
+Yabancı bir sürücü belgesini değiştirmek için, geçerli bir kimlik belgesi ve Gürcistan'da yasal olarak bulunduğunuza dair kanıt sunmak da dahil olmak üzere geçerli uygunluk şartlarını da karşılamanız gerekir. Belgeler ve harçlarla adım adım: [yabancı ehliyeti değiştirme](/tr/exchange-foreign-driving-licence-georgia).
 
 ## Yabancı plakalı araç getirme
 
