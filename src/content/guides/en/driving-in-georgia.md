@@ -37,7 +37,7 @@ A foreigner may drive in Georgia on a **valid foreign driving licence for up to 
 
 If you intend to drive in Georgia on a long-term basis, you may be able to **exchange a valid foreign driving licence for a Georgian one without taking the standard driving test**, provided the statutory requirements are met. As part of the exchange procedure, the foreign driving licence is generally surrendered to the **Service Agency of the Ministry of Internal Affairs**. The documents required for the exchange may vary depending on the country that issued the licence and the circumstances of the application.
 
-To exchange a foreign driving licence, you must also satisfy the applicable eligibility requirements, including providing valid identification and evidence of your lawful stay in Georgia.
+To exchange a foreign driving licence, you must also satisfy the applicable eligibility requirements, including providing valid identification and evidence of your lawful stay in Georgia. Step by step, with documents and fees: [exchanging a foreign driving licence](/en/exchange-foreign-driving-licence-georgia).
 
 ## Bringing a car with foreign plates
 

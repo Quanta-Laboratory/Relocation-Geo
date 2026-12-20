@@ -61,5 +61,6 @@ tags:
 - [**조지아의 은행 이용**](/en/banking-in-georgia) — 주요 은행의 계좌 개설, 필요 서류 및 원격 개설 옵션.
 - [**개인 번호 및 납세자 번호 받기**](/en/personal-number-and-tax-id-georgia) — 조지아 신분증 및 체류 허가와 함께 받는 11자리 개인 번호.
 - [**조지아에서 운전하기**](/en/driving-in-georgia) — 외국 면허로 운전하기, 면허 교환, 차량 등록.
+- **[외국 운전면허증 교환](/ko/exchange-foreign-driving-licence-georgia)** — 서류, 아포스티유 확인서, 수수료 15라리, 185일 규정.
 - [**조지아의 생활비**](/en/cost-of-living-in-georgia) — 1인 가구, 부부, 가족을 위한 현실적인 월 예산.
 - [**조지아의 공휴일**](/en/public-holidays-in-georgia) — 법정 공휴일 18일, 날짜가 바뀌는 정교회 부활절 연휴, 그리고 실제로 문을 닫는 곳.

@@ -37,7 +37,7 @@ Ein Ausländer darf in Georgien **bis zu einem Jahr nach seiner letzten Einreise
 
 Wenn Sie langfristig in Georgien fahren möchten, können Sie unter Umständen **einen gültigen ausländischen Führerschein ohne die reguläre Fahrprüfung gegen einen georgischen umtauschen**, sofern die gesetzlichen Voraussetzungen erfüllt sind. Im Rahmen des Umtauschverfahrens wird der ausländische Führerschein in der Regel bei der **Agentur für Dienstleistungen (Service Agency) des Innenministeriums** abgegeben. Welche Unterlagen für den Umtausch erforderlich sind, kann je nach ausstellendem Land und den Umständen des Antrags variieren.
 
-Für den Umtausch eines ausländischen Führerscheins müssen Sie außerdem die geltenden Voraussetzungen erfüllen, darunter die Vorlage eines gültigen Ausweises und der Nachweis Ihres rechtmäßigen Aufenthalts in Georgien.
+Für den Umtausch eines ausländischen Führerscheins müssen Sie außerdem die geltenden Voraussetzungen erfüllen, darunter die Vorlage eines gültigen Ausweises und der Nachweis Ihres rechtmäßigen Aufenthalts in Georgien. Schritt für Schritt mit Unterlagen und Gebühren: [ausländischen Führerschein umtauschen](/de/exchange-foreign-driving-licence-georgia).
 
 ## Mit einem Auto mit ausländischem Kennzeichen einreisen
 
