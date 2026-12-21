@@ -26570,3 +26570,25 @@ Could you please provide the complete Georgian text that you'd like translated i
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7076488
 - **Relevance:** 0 | pages: — | topic: Official uniform attributes for tax investigators | claude
 
+
+## 2026-12-21 08:01 UTC — doc 7076551
+
+- **Published:** Fri, 18 Dec 2026 04:00:00 +04
+- **Title (EN):** LLC "Consulting Groups" Public Notice Regarding the Appointment of an Auction (Owner: Ana Tabatadze N4211)
+- **Title (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ანა ტაბატაძე N4211)
+- **Topic (EN):** LLC "Consulting Groups" Public Notice Regarding Auction Appointment (Owner: Ana Tabatadze N4211)
+- **Topic (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ანა ტაბატაძე N4211)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7076551
+- **Relevance:** 0 | pages: — | topic: Private property auction notice | claude
+
+
+## 2026-12-21 08:01 UTC — doc 7076796
+
+- **Published:** Fri, 18 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Announcement of LLC "Index" Regarding the Appointment of an Auction (Owner: LLC "A.M.B. Fencing" G 1723)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: შპს „აი.ემ.ბი. ფექინგ“ G 1723)
+- **Topic (EN):** LLC "Index" Public Notice Regarding the Appointment of an Auction (Owner: LLC "A.M.B. Faking" G 1723)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: შპს „აი.ემ.ბი. ფექინგ“ G 1723)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7076796
+- **Relevance:** 0 | pages: — | topic: Property auction notice for specific LLC | claude
+
