@@ -4,10 +4,12 @@ category: "work"
 parent: run-a-business-in-georgia
 lang: "en"
 summary: "Trademarks in Georgia are registered by Sakpatenti, the National Intellectual Property Center, under the Law of Georgia on Trademarks. A standard registration takes about a year: formal examination (1 month), substantive examination (up to 6 months), publication, and a 3-month opposition window. An accelerated route gives a decision in about 7 working days. Official fees are set in US dollars and paid in lari: for one class about USD 420 by the standard route and USD 840 accelerated, with 20% off for electronic filing; each extra class adds USD 50 (USD 300 accelerated). Protection lasts 10 years from registration and can be renewed indefinitely, with a 6-month grace period. Applications are filed in Georgian. Foreign applicants without Georgian residence or a Georgian company usually file through a Georgian patent attorney. Georgia is part of the Madrid System, so an international registration can be extended to Georgia."
-reviewed: 2026-11-25
+reviewed: 2026-12-22
 checked: 2026-12-22
 notice: "Amendments to the Law on Trademarks take effect on 1 January 2027: a refusal or a registration decision can then be challenged directly in court, the deadline for a Georgian translation of the goods list shrinks from one month to 15 days, and non-use is judged by \"genuine use\" in Georgia."
 sources:
+  - name: "Sakpatenti Chairman's Order No. 20 of 21 December 2026 amending Order No. 05 of 19 August 2014 (Trademark Application and Registration Procedures Instruction)"
+    url: https://matsne.gov.ge/ka/document/view/7078712
   - name: "Law of Georgia on Trademarks — consolidated text (matsne)"
     url: "https://matsne.gov.ge/en/document/view/11482"
   - name: "Sakpatenti — trademark fees"
@@ -68,7 +70,7 @@ It also refuses a mark on **relative grounds** (Article 5) if it is identical or
 
 ## Before you file
 
-1. **Search the register.** Check for identical and similar marks in Sakpatenti's database for your classes. Sakpatenti also offers a paid preliminary search.
+1. **Search the register.** Check for identical and similar marks in Sakpatenti's database for your classes. Sakpatenti also offers a paid preliminary search (Article 3¹ of the Instruction, introduced by Sakpatenti Chairman's Order No. 20 of 21 December 2026): file a request in paper or electronically, pay the fee within **15 calendar days** of filing, and Sakpatenti will report results within **10 working days** of payment.
 2. **Choose your classes.** Goods and services are grouped under the international **Nice Classification** (45 classes). The classes you list define what is protected, and you **cannot add classes after filing**; extra coverage needs a new application.
 3. **Prepare the materials.** You need an image of the mark, the applicant's name and legal address, the list of goods and services by class, the representative's details if you use one, and a signature (Article 9(5)).
 
@@ -149,7 +151,7 @@ A Georgian registration protects your mark **only in Georgia**. To extend protec
 Amendments adopted in October 2026 take effect on **1 January 2027**:
 
 - refusals and registration decisions can be challenged **directly in court**, not only through the Chamber of Appeals;
-- the Georgian translation of a foreign-language goods list is due within **15 calendar days** instead of one month;
+- the Georgian translation of a foreign-language goods list is due within **15 calendar days** instead of one month (Sakpatenti Chairman's Order No. 20 of 21 December 2026);
 - non-use and proof-of-use rules refer to **genuine use in Georgia**;
 - the reputation ground is widened to protect well-known marks against unfair use on different goods.
 
