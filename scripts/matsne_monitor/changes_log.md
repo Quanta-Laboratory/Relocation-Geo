@@ -27005,3 +27005,47 @@ The text seems to end abruptly. Could you provide the complete text so I can off
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7078948
 - **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Kurthi | claude
 
+
+## 2026-12-22 08:01 UTC — doc 7080891
+
+- **Published:** Mon, 21 Dec 2026 04:00:00 +04
+- **Title (EN):** On amending the Order No. 1-1/24 of January 31, 2025 of the Minister of Economy and Sustainable Development of Georgia "On approval of the types of services provided by the Railway Transport Agency, a legal entity of public law, the terms thereof, the rates of charges, as well as the rules and conditions for payment of charges and refund of paid charges"
+- **Title (KA):** „საჯარო სამართლის იურიდიული პირის - სარკინიგზო ტრანსპორტის სააგენტოს მიერ გაწეული მომსახურების სახეების, ვადების, საფასურის განაკვეთების, ასევე საფასურის გადახდისა და გადახდილი საფასურის დაბრუნების წესებისა და პირობების დამტკიცების შესახებ“ საქართველოს ეკონომიკისა და მდგრადი განვითარების მინისტრის 2025 წლის 31 იანვრის №1-1/24 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to the order №1-1/24 of January 31, 2025 of the Minister of Economy and Sustainable Development of Georgia "On the approval of the types of services provided by the public legal entity - Railway Transport Agency, deadlines, tariff rates, as well as the rules and conditions for payment of tariffs and refund of paid tariffs"
+- **Topic (KA):** „საჯარო სამართლის იურიდიული პირის - სარკინიგზო ტრანსპორტის სააგენტოს მიერ გაწეული მომსახურების სახეების, ვადების, საფასურის განაკვეთების, ასევე საფასურის გადახდისა და გადახდილი საფასურის დაბრუნების წესებისა და პირობების დამტკიცების შესახებ“ საქართველოს ეკონომიკისა და მდგრადი განვითარების მინისტრის 2025 წლის 31 იანვრის №1-1/24 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7080891
+- **Relevance:** 0 | pages: — | topic: Railway Transport Agency service fees and tariffs | claude
+
+
+## 2026-12-22 08:01 UTC — doc 7078792
+
+- **Published:** Fri, 18 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amending the Resolution No. 2 of the Citizenship Issues Commission of September 4, 2018 Approving the Regulations on the Review and Resolution of Matters Concerning the Citizenship of Georgia
+- **Title (KA):** „საქართველოს მოქალაქეობის საკითხთა განხილვისა და გადაწყვეტის შესახებ დებულების დამტკიცების თაობაზე“ მოქალაქეობის საკითხთა კომისიის 2018 წლის 4 სექტემბრის №2 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding Amendments to Resolution No. 2 of September 4, 2018 of the Commission on Citizenship Issues on the Approval of the Regulations on the Consideration and Resolution of Matters of Georgian Citizenship
+- **Topic (KA):** „საქართველოს მოქალაქეობის საკითხთა განხილვისა და გადაწყვეტის შესახებ დებულების დამტკიცების თაობაზე“ მოქალაქეობის საკითხთა კომისიის 2018 წლის 4 სექტემბრის №2 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7078792
+- **Relevance:** 2 | pages: georgian-citizenship-and-naturalisation | topic: Citizenship Commission procedures for naturalisation review | claude
+
+
+## 2026-12-22 08:01 UTC — doc 7078937
+
+- **Published:** Mon, 21 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the 2027 Budget of Kurtis Municipality
+- **Title (KA):** ქურთის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Budget of Kutaisi Municipality for 2027
+- **Topic (KA):** ქურთის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7078937
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval 2027 | claude
+
+
+## 2026-12-22 08:01 UTC — doc 7079236
+
+- **Published:** Mon, 21 Dec 2026 04:00:00 +04
+- **Title (EN):** LLC "First Georgian Auction" Public Notice Regarding the Appointment of an Auction (Owner: Shorena Mushkudiani N039-26)
+- **Title (KA):** შპს „პირველი ქართული აუქციონის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: შორენა მუშკუდიანი N039-26)
+- **Topic (EN):** JSC "First Georgian Auction" Public Announcement Regarding the Designation of an Auction (Owner: Shorena Mushkudiani N039-26)
+- **Topic (KA):** შპს „პირველი ქართული აუქციონის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: შორენა მუშკუდიანი N039-26)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7079236
+- **Relevance:** 0 | pages: — | topic: Municipal property auction notice | claude
+
