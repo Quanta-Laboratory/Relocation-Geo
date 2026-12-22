@@ -7,7 +7,7 @@ summary: "Yabancılar Gürcistan'da geçerli bir yabancı ehliyetle son girişle
 seoTitle: "Gürcistan'da yabancı ehliyeti sınavsız değiştirme"
 seoDescription: "Yabancı ehliyeti sınavsız Gürcistan ehliyetiyle değiştirme: belgeler, apostilli teyit belgesi, sağlık raporu, 15 GEL harç ve 185 gün kuralı."
 reviewed: 2026-12-20
-checked: 2026-12-21
+checked: 2026-12-22
 sources:
   - name: "İçişleri Bakanlığı Hizmet Ajansı — yabancı devletçe verilen ehliyetin değiştirilmesi"
     url: "https://www.sa.gov.ge/p/driver-license/change-recovery/nonresident"
