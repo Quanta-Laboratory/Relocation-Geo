@@ -27500,3 +27500,80 @@ The text seems to end abruptly. Could you provide the complete text so I can off
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7082245
 - **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Khulo | claude
 
+
+## 2026-12-23 08:01 UTC — doc 7075875
+
+- **Published:** Fri, 15 Mar 1940 04:00:00 +04
+- **Title (EN):** Statute of the International Institute for the Unification of Private Law (UNIDROIT)
+- **Title (KA):** „კერძო სამართლის უნიფიკაციის საერთაშორისო ინსტიტუტის (UNIDROIT)“ წესდება
+- **Topic (EN):** Statute of the International Institute for the Unification of Private Law (UNIDROIT)
+- **Topic (KA):** „კერძო სამართლის უნიფიკაციის საერთაშორისო ინსტიტუტის (UNIDROIT)“ წესდება
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7075875
+- **Relevance:** 0 | pages: — | topic: UNIDROIT internal governance statute | claude
+
+
+## 2026-12-23 08:01 UTC — doc 7077384
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** Grant Letter-Agreement between Georgia and the International Bank for Reconstruction and Development (Project for Strengthening Early Warning Systems through the Application of Genomic Surveillance and Integrated Health Approach)
+- **Title (KA):** „საქართველოსა და რეკონსტრუქციისა და განვითარების საერთაშორისო ბანკს შორის საგრანტო წერილ-შეთანხმება (გენომური ზედამხედველობისა და ერთიანი ჯანმრთელობის მიდგომის გამოყენებით ადრეული გაფრთხილების სისტემების გაძლიერების პროექტი)“
+- **Topic (EN):** "Grant Letter-Agreement between Georgia and the International Bank for Reconstruction and Development (Project for Strengthening Early Warning Systems through the Application of Genomic Surveillance and an Integrated Health Approach)"
+- **Topic (KA):** „საქართველოსა და რეკონსტრუქციისა და განვითარების საერთაშორისო ბანკს შორის საგრანტო წერილ-შეთანხმება (გენომური ზედამხედველობისა და ერთიანი ჯანმრთელობის მიდგომის გამოყენებით ადრეული გაფრთხილების სისტემების გაძლიერების პროექტი)“
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7077384
+- **Relevance:** 0 | pages: — | topic: IBRD grant for genomic surveillance health project | claude
+
+
+## 2026-12-23 08:01 UTC — doc 7081183
+
+- **Published:** Fri, 18 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 17 of the Martvili Municipality Council of November 26, 2021 "On Ranking the Positions of Political Office Holders and Professional Civil Servants of the Martvili Municipality Council Apparatus, Determining the Amount of Official Benefits, and Approving the Staffing Table"
+- **Title (KA):** ,,მარტვილის მუნიციპალიტეტის საკრებულოს პოლიტიკური თანამდებობის პირთა და საკრებულოს აპარატის პროფესიულ საჯარო მოხელეთა თანამდებობების რანგირების, თანამდებობრივი სარგოების ოდენობების განსაზღვრისა და საშტატო ნუსხის დამტკიცების თაობაზე“ მარტვილის მუნიციპალიტეტის საკრებულოს 2021 წლის 26 ნოემბრის №17 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to Resolution No. 17 of the Martvili Municipality Assembly of November 26, 2021 "On Ranking of Positions of Political Office Holders of the Martvili Municipality Assembly and Professional Civil Servants of the Assembly Apparatus, Determination of the Amount of Official Benefits, and Approval of the Staff Schedule"
+- **Topic (KA):** ,,მარტვილის მუნიციპალიტეტის საკრებულოს პოლიტიკური თანამდებობის პირთა და საკრებულოს აპარატის პროფესიულ საჯარო მოხელეთა თანამდებობების რანგირების, თანამდებობრივი სარგოების ოდენობების განსაზღვრისა და საშტატო ნუსხის დამტკიცების თაობაზე“ მარტვილის მუნიციპალიტეტის საკრებულოს 2021 წლის 26 ნოემბრის №17 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7081183
+- **Relevance:** 0 | pages: — | topic: Municipal civil service staffing and benefits | claude
+
+
+## 2026-12-23 08:01 UTC — doc 7081745
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Budget of Khulo Municipality for 2027
+- **Title (KA):** ხულოს მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Budget of Khulo Municipality for 2027
+- **Topic (KA):** ხულოს მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7081745
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval for Khulo | claude
+
+
+## 2026-12-23 08:01 UTC — doc 7082130
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution №22 of November 14, 2017 of the Khulo Municipality Assembly "On Approval of the Regulations of the Supervisory Department of the Khulo Municipality Mayor's Office"
+- **Title (KA):** „ხულოს მუნიციპალიტეტის მერიის ზედამხედველობის სამსახურის დებულების დამტკიცების შესახებ“ ხულოს მუნიციპალიტეტის საკრებულოს 2017 წლის 14 ნოემბრის №22 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Decision No. 22 of November 14, 2017 of the Khulo Municipality Council Regarding the Approval of the Regulations of the Supervisory Office of the Khulo Municipality Mayor's Office
+- **Topic (KA):** „ხულოს მუნიციპალიტეტის მერიის ზედამხედველობის სამსახურის დებულების დამტკიცების შესახებ“ ხულოს მუნიციპალიტეტის საკრებულოს 2017 წლის 14 ნოემბრის №22 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7082130
+- **Relevance:** 0 | pages: — | topic: Municipal administrative internal statute amendment | claude
+
+
+## 2026-12-23 08:01 UTC — doc 7082356
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to the Order No. 69 of March 24, 2026 of the Head of the Security Service of Georgia on "Approval of the Emblem of the Security Service of Georgia"
+- **Title (KA):** „საქართველოს სახელმწიფო უსაფრთხოების სამსახურის გერბის დამტკიცების შესახებ“ საქართველოს სახელმწიფო უსაფრთხოების სამსახურის უფროსის 2026 წლის 24 მარტის №69 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Order No. 69 of March 24, 2026 of the Head of the State Security Service of Georgia Regarding the Approval of the Emblem of the State Security Service of Georgia
+- **Topic (KA):** „საქართველოს სახელმწიფო უსაფრთხოების სამსახურის გერბის დამტკიცების შესახებ“ საქართველოს სახელმწიფო უსაფრთხოების სამსახურის უფროსის 2026 წლის 24 მარტის №69 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7082356
+- **Relevance:** 0 | pages: — | topic: State Security Service emblem design | claude
+
+
+## 2026-12-23 08:02 UTC — doc 7082791
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 16 of the Vani Municipality Council of December 24, 2025 "On Approval of the Vani Municipality Budget for 2026"
+- **Title (KA):** „ვანის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ" ვანის მუნიციპალიტეტის საკრებულოს 2025 წლის 24 დეკემბრის №16 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 16 of the Vani Municipality Council dated December 24, 2025, Concerning the Approval of the Vani Municipality Budget for 2026
+- **Topic (KA):** „ვანის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ" ვანის მუნიციპალიტეტის საკრებულოს 2025 წლის 24 დეკემბრის №16 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7082791
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Vani | claude
+
