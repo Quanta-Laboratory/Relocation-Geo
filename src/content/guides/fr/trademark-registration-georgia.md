@@ -8,6 +8,8 @@ reviewed: 2026-11-25
 checked: 2026-12-23
 notice: "Des modifications de la loi sur les marques entrent en vigueur le 1er janvier 2027 : un refus ou une décision d’enregistrement pourra alors être contesté directement devant les tribunaux, le délai de remise d’une traduction géorgienne de la liste des produits passe d’un mois à 15 jours, et le non-usage s’apprécie au regard d’un « usage sérieux » en Géorgie."
 sources:
+  - name: "Ordonnance n° 20 du président de Sakpatenti du 21 décembre 2026 modifiant l’ordonnance n° 05 du 19 août 2014 (Instruction sur les procédures de dépôt et d’enregistrement des marques)"
+    url: https://matsne.gov.ge/ka/document/view/7078712
   - name: "Loi géorgienne sur les marques — texte consolidé (matsne)"
     url: "https://matsne.gov.ge/en/document/view/11482"
   - name: "Sakpatenti — taxes relatives aux marques"
@@ -68,7 +70,7 @@ Sakpatenti refuse aussi une marque pour des **motifs relatifs** (article 5) si e
 
 ## Avant le dépôt
 
-1. **Consultez le registre.** Recherchez les marques identiques et similaires dans la base de données de Sakpatenti pour vos classes. Sakpatenti propose aussi une recherche préalable payante.
+1. **Consultez le registre.** Recherchez les marques identiques et similaires dans la base de données de Sakpatenti pour vos classes. Sakpatenti propose aussi une recherche préalable payante (article 3¹ de l’Instruction, introduit par l’ordonnance n° 20 du président de Sakpatenti du 21 décembre 2026) : la demande se dépose sur papier ou par voie électronique, la redevance doit être payée dans les **15 jours calendaires** suivant le dépôt, et Sakpatenti communique les résultats dans les **10 jours ouvrables** suivant le paiement.
 2. **Choisissez vos classes.** Les produits et services sont regroupés selon la **classification de Nice** internationale (45 classes). Les classes indiquées définissent l’étendue de la protection, et vous **ne pouvez pas ajouter de classes après le dépôt** ; toute couverture supplémentaire nécessite une nouvelle demande.
 3. **Préparez les éléments.** Il vous faut une image de la marque, le nom et l’adresse légale du déposant, la liste des produits et services par classe, les coordonnées du représentant le cas échéant, ainsi qu’une signature (article 9, paragraphe 5).
 
@@ -149,7 +151,7 @@ Un enregistrement géorgien protège votre marque **uniquement en Géorgie**. Po
 Des modifications adoptées en octobre 2026 entrent en vigueur le **1er janvier 2027** :
 
 - les refus et les décisions d’enregistrement pourront être contestés **directement devant les tribunaux**, et pas seulement devant la Chambre des recours ;
-- la traduction géorgienne d’une liste de produits rédigée en langue étrangère devra être remise dans un délai de **15 jours calendaires** au lieu d’un mois ;
+- la traduction géorgienne d’une liste de produits rédigée en langue étrangère devra être remise dans un délai de **15 jours calendaires** au lieu d’un mois (ordonnance n° 20 du président de Sakpatenti du 21 décembre 2026) ;
 - les règles relatives au non-usage et à la preuve de l’usage se réfèrent à l’**usage sérieux en Géorgie** ;
 - le motif fondé sur la renommée est élargi afin de protéger les marques notoires contre un usage déloyal pour des produits différents.
 
