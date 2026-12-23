@@ -4,7 +4,7 @@ category: live
 lang: "ja"
 summary: "ジョージアに落ち着くための実用的な基本事項の簡単な概要です。携帯電話のSIMとインターネットの契約、銀行口座の開設、在留許可とともに個人番号と納税者番号を受け取ること、外国またはジョージアの運転免許での運転、そして生活費の安さを踏まえた予算の立て方を取り上げます。"
 reviewed: 2026-08-31
-checked: 2026-12-19
+checked: 2026-12-23
 order: 3
 sources:
   - name: "司法の家（Public Service Hall）"
@@ -61,5 +61,6 @@ tags:
 - **[ジョージアの銀行](/en/banking-in-georgia)** — 大手銀行での口座開設、必要書類、リモートでの開設方法。
 - **[個人番号と納税者番号の取得](/en/personal-number-and-tax-id-georgia)** — ジョージアのIDと在留許可とともに発行される11桁の個人番号。
 - **[ジョージアでの運転](/en/driving-in-georgia)** — 外国の運転免許での運転、免許の切り替え、自動車の登録。
+- **[外国の運転免許証の切り替え](/ja/exchange-foreign-driving-licence-georgia)** — 必要書類、アポスティーユ付き証明書、手数料15ラリ、185日ルール。
 - **[ジョージアの生活費](/en/cost-of-living-in-georgia)** — 単身者、カップル、家族向けの現実的な月々の予算。
 - **[ジョージアの祝日](/en/public-holidays-in-georgia)** — 18日の法定祝日、日付が移動する正教会の復活祭期間、そして実際に何が休みになるか。

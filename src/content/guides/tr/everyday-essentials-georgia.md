@@ -4,7 +4,7 @@ category: live
 lang: "tr"
 summary: "Gürcistan'a yerleşmenin pratik temellerine kısa bir genel bakış: mobil SIM kart ve internet edinmek, banka hesabı açmak, oturma izninizle birlikte kişisel numara ve vergi kimlik numarası almak, yabancı veya Gürcistan ehliyetiyle araç kullanmak ve düşük yaşam maliyetine göre bütçe yapmak."
 reviewed: 2026-08-31
-checked: 2026-12-19
+checked: 2026-12-23
 order: 3
 sources:
   - name: "Adalet Evi (Public Service Hall)"
@@ -61,5 +61,6 @@ Yaşayacak bir yeriniz olduktan sonra, birkaç pratik adım günlük hayatı yol
 - **[Gürcistan'da Bankacılık](/en/banking-in-georgia)** — büyük bankalarda hesap açma, belgeler ve uzaktan işlem seçenekleri.
 - **[Kişisel Numara ve Vergi Kimlik Numarası Almak](/en/personal-number-and-tax-id-georgia)** — Gürcistan kimlik kartınız ve oturma izninizle birlikte gelen 11 haneli kişisel numara.
 - **[Gürcistan'da Araç Kullanma](/en/driving-in-georgia)** — yabancı ehliyetle araç kullanma, ehliyeti değiştirme ve araç tescili.
+- **[Yabancı ehliyeti değiştirme](/tr/exchange-foreign-driving-licence-georgia)** — belgeler, apostilli teyit belgesi, 15 GEL harç ve 185 gün kuralı.
 - **[Gürcistan'da Yaşam Maliyeti](/en/cost-of-living-in-georgia)** — bekârlar, çiftler ve aileler için gerçekçi aylık bütçeler.
 - **[Gürcistan'da Resmî Tatiller](/en/public-holidays-in-georgia)** — 18 yasal tatil günü, tarihi değişen Ortodoks Paskalyası dönemi ve gerçekte nelerin kapandığı.

@@ -4,7 +4,7 @@ category: live
 lang: "fr"
 summary: "Un bref aperçu du logement en Géorgie pour les étrangers : la location est rapide et souple, tandis que l’achat est ouvert aux étrangers pour presque tous les biens, à l’exception des terres agricoles. Cette page explique quelle option convient à qui et renvoie aux guides détaillés sur la location et sur l’achat d’un bien immobilier."
 reviewed: 2026-08-31
-checked: 2026-12-19
+checked: 2026-12-23
 order: 1
 sources:
   - name: "Code civil de Géorgie (Journal législatif)"

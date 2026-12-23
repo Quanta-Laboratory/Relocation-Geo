@@ -4,7 +4,7 @@ category: live
 lang: "de"
 summary: "Ein kurzer Überblick über die praktischen Grundlagen für das Ankommen in Georgien: eine Mobilfunk-SIM und Internet besorgen, ein Bankkonto eröffnen, mit der Aufenthaltserlaubnis eine Personennummer und Steuernummer erhalten, mit einem ausländischen oder georgischen Führerschein fahren und die niedrigen Lebenshaltungskosten einplanen."
 reviewed: 2026-08-31
-checked: 2026-12-19
+checked: 2026-12-23
 order: 3
 sources:
   - name: "Haus der Justiz (Public Service Hall)"
@@ -61,5 +61,6 @@ Sobald Sie eine Unterkunft haben, bringen einige praktische Schritte den Alltag 
 - **[Bankwesen in Georgien](/en/banking-in-georgia)** – ein Konto bei den großen Banken eröffnen, Unterlagen und Möglichkeiten der Fernkontoeröffnung.
 - **[Personennummer und Steuernummer erhalten](/en/personal-number-and-tax-id-georgia)** – die 11-stellige Personennummer, die Sie mit Ihrem georgischen Ausweis und Ihrer Aufenthaltserlaubnis erhalten.
 - **[Autofahren in Georgien](/en/driving-in-georgia)** – Fahren mit einem ausländischen Führerschein, dessen Umtausch und die Zulassung eines Fahrzeugs.
+- **[Ausländischen Führerschein umtauschen](/de/exchange-foreign-driving-licence-georgia)** – Unterlagen, apostillierte Bestätigung, 15 GEL Gebühr und die 185-Tage-Regel.
 - **[Lebenshaltungskosten in Georgien](/en/cost-of-living-in-georgia)** – realistische Monatsbudgets für Alleinstehende, Paare und Familien.
 - **[Feiertage in Georgien](/en/public-holidays-in-georgia)** – die 18 gesetzlichen Feiertage, der bewegliche orthodoxe Osterblock und was tatsächlich geschlossen hat.

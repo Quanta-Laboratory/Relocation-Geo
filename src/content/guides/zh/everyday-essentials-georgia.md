@@ -4,7 +4,7 @@ category: live
 lang: "zh"
 summary: "简要介绍在格鲁吉亚安顿下来的实用基础事项：办理手机SIM卡和网络、开设银行账户、随居留许可获得个人识别号和税号、使用外国或格鲁吉亚驾照驾车，以及按较低的生活成本做预算。"
 reviewed: 2026-08-31
-checked: 2026-12-19
+checked: 2026-12-23
 order: 3
 sources:
   - name: "司法之家（Public Service Hall）"
@@ -61,5 +61,6 @@ tags:
 - **[格鲁吉亚的银行服务](/en/banking-in-georgia)**——在主要银行开户、所需文件和远程开户选项。
 - **[获取个人识别号与税号](/en/personal-number-and-tax-id-georgia)**——随格鲁吉亚身份证和居留许可获得的11位个人识别号。
 - **[在格鲁吉亚驾车](/en/driving-in-georgia)**——持外国驾照驾车、换领驾照以及车辆登记。
+- **[换领外国驾照](/zh/exchange-foreign-driving-licence-georgia)** — 所需文件、经海牙认证的证明、15 拉里费用及 185 天规则。
 - **[格鲁吉亚的生活成本](/en/cost-of-living-in-georgia)**——单身人士、情侣和家庭的实际月度预算。
 - **[格鲁吉亚的公共假日](/en/public-holidays-in-georgia)**——18个法定假日、日期不固定的东正教复活节假期，以及哪些机构和商店实际会关门。

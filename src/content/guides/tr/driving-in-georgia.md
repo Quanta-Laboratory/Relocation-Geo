@@ -7,7 +7,7 @@ summary: "Yabancılar Gürcistan'da son girişlerinden itibaren bir yıla kadar 
 seoTitle: "Gürcistan'da Yabancı Ehliyetle Araç Kullanma (2027 Kuralları)"
 seoDescription: "Girişten sonra bir yıla kadar yabancı ehliyetinizle araç kullanın, ardından sınavsız Gürcü ehliyetiyle değiştirin. Yabancı plakalı araçlar: 90 gün, MTPL zorunlu."
 reviewed: 2026-08-31
-checked: 2026-12-19
+checked: 2026-12-23
 sources:
   - name: "Gürcistan İçişleri Bakanlığı Hizmet Ajansı"
     url: "https://sa.gov.ge/en"
@@ -37,7 +37,7 @@ Bir yabancı, Gürcistan'da **ülkeye son girişinden itibaren bir yıla kadar g
 
 Gürcistan'da uzun süreli araç kullanmayı düşünüyorsanız, yasal gereklilikler karşılandığı takdirde **geçerli bir yabancı sürücü belgesini standart sürüş sınavına girmeden Gürcü ehliyetiyle değiştirebilirsiniz**. Değişim prosedürünün bir parçası olarak yabancı sürücü belgesi genellikle **İçişleri Bakanlığı Hizmet Ajansı'na** teslim edilir. Değişim için gerekli belgeler, ehliyeti düzenleyen ülkeye ve başvurunun koşullarına göre farklılık gösterebilir.
 
-Yabancı bir sürücü belgesini değiştirmek için, geçerli bir kimlik belgesi ve Gürcistan'da yasal olarak bulunduğunuza dair kanıt sunmak da dahil olmak üzere geçerli uygunluk şartlarını da karşılamanız gerekir.
+Yabancı bir sürücü belgesini değiştirmek için, geçerli bir kimlik belgesi ve Gürcistan'da yasal olarak bulunduğunuza dair kanıt sunmak da dahil olmak üzere geçerli uygunluk şartlarını da karşılamanız gerekir. Belgeler ve harçlarla adım adım: [yabancı ehliyeti değiştirme](/tr/exchange-foreign-driving-licence-georgia).
 
 ## Yabancı plakalı araç getirme
 

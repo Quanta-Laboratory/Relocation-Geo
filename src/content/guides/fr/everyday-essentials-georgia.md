@@ -4,7 +4,7 @@ category: live
 lang: "fr"
 summary: "Un bref aperçu des démarches pratiques pour s’installer en Géorgie : obtenir une carte SIM et Internet, ouvrir un compte bancaire, recevoir un numéro personnel et un identifiant fiscal avec votre permis de séjour, conduire avec un permis étranger ou géorgien, et prévoir un budget pour un coût de la vie peu élevé."
 reviewed: 2026-08-31
-checked: 2026-12-19
+checked: 2026-12-23
 order: 3
 sources:
   - name: "Maison de la Justice (Public Service Hall)"
@@ -61,5 +61,6 @@ Une fois que vous avez un logement, quelques démarches pratiques suffisent à m
 - **[La banque en Géorgie](/en/banking-in-georgia)** — ouvrir un compte dans les grandes banques, documents et possibilités à distance.
 - **[Obtenir un numéro personnel et un identifiant fiscal](/en/personal-number-and-tax-id-georgia)** — le numéro personnel à 11 chiffres qui accompagne votre pièce d’identité géorgienne et votre permis de séjour.
 - **[Conduire en Géorgie](/en/driving-in-georgia)** — conduire avec un permis étranger, l’échanger et immatriculer une voiture.
+- **[Échanger un permis de conduire étranger](/fr/exchange-foreign-driving-licence-georgia)** — documents, confirmation apostillée, frais de 15 GEL et règle des 185 jours.
 - **[Coût de la vie en Géorgie](/en/cost-of-living-in-georgia)** — budgets mensuels réalistes pour les personnes seules, les couples et les familles.
 - **[Jours fériés en Géorgie](/en/public-holidays-in-georgia)** — les 18 jours fériés légaux, le bloc mobile de la Pâque orthodoxe et ce qui ferme réellement.

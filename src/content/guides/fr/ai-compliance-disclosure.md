@@ -5,7 +5,7 @@ parent: "about"
 lang: "fr"
 summary: "Comment l’intelligence artificielle est utilisée au sein de Relocation.ge pour structurer et présenter l’information réglementaire, et comment la supervision humaine et les sources officielles préservent la fiabilité juridique."
 reviewed: 2026-08-31
-checked: 2026-12-19
+checked: 2026-12-23
 order: 4
 sources: []
 faq: []

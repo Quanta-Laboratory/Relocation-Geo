@@ -5,7 +5,7 @@ parent: "about"
 lang: "de"
 summary: "Wie die Materialien von Relocation.ge genutzt werden dürfen – mit Unterstützung des offenen Zugangs zu Rechtsinformationen bei gleichzeitigem Schutz der geistigen Struktur, der Methodik und der analytischen Aufbereitung, die auf der Plattform entwickelt wurden."
 reviewed: 2026-08-31
-checked: 2026-12-19
+checked: 2026-12-23
 order: 3
 sources: []
 faq: []
