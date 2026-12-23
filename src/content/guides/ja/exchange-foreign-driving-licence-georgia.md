@@ -7,7 +7,7 @@ summary: "外国人は、有効な外国の運転免許証で最後の入国か�
 seoTitle: "ジョージアで外国免許を試験なしで切り替える方法"
 seoDescription: "外国の運転免許証を試験なしでジョージアの免許証に切り替える方法：必要書類、アポスティーユ付き証明書、診断書、15ラリ、185日ルール。"
 reviewed: 2026-12-20
-checked: 2026-12-22
+checked: 2026-12-23
 sources:
   - name: "内務省サービス庁 — 外国で発行された運転免許証の切り替え"
     url: "https://www.sa.gov.ge/p/driver-license/change-recovery/nonresident"

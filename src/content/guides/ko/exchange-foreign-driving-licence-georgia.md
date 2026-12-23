@@ -7,7 +7,7 @@ summary: "외국인은 유효한 외국 운전면허증으로 마지막 입국 �
 seoTitle: "조지아에서 외국 운전면허 시험 없이 교환하기"
 seoDescription: "외국 운전면허증을 시험 없이 조지아 면허증으로 교환하는 방법: 서류, 아포스티유 확인서, 건강진단서, 15라리, 185일 규정."
 reviewed: 2026-12-20
-checked: 2026-12-22
+checked: 2026-12-23
 sources:
   - name: "내무부 서비스청 — 외국에서 발급된 운전면허증 교환"
     url: "https://www.sa.gov.ge/p/driver-license/change-recovery/nonresident"

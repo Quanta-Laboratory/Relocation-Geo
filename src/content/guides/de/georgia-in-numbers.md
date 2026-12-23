@@ -4,7 +4,7 @@ category: "about"
 lang: "de"
 summary: "Georgien ist eine kleine, offene Volkswirtschaft mit gehobenem mittlerem Einkommen im Südkaukasus. Am 1. Januar 2026 lebten dort rund 3,94 Millionen Menschen, das nominale BIP erreichte 2025 rund 108 Mrd. GEL (etwa 40 Mrd. USD), und die Wirtschaft wuchs real um 8,4 %, nach 9,7 % im Jahr 2024 (Geostat)."
 reviewed: 2026-12-20
-checked: 2026-12-22
+checked: 2026-12-23
 order: 5
 sources:
   - name: "Nationales Statistikamt Georgiens (Geostat) – Bruttoinlandsprodukt"
