@@ -8,6 +8,8 @@ reviewed: 2026-11-25
 checked: 2026-12-23
 notice: "Am 1. Januar 2027 treten Änderungen des Markengesetzes in Kraft: Eine Zurückweisung oder Eintragungsentscheidung kann dann unmittelbar vor Gericht angefochten werden, die Frist für eine georgische Übersetzung des Waren- und Dienstleistungsverzeichnisses verkürzt sich von einem Monat auf 15 Tage, und die Nichtbenutzung wird anhand der „ernsthaften Benutzung“ in Georgien beurteilt."
 sources:
+  - name: "Anordnung Nr. 20 des Vorsitzenden von Sakpatenti vom 21. Dezember 2026 zur Änderung der Anordnung Nr. 05 vom 19. August 2014 (Anweisung über das Verfahren zur Anmeldung und Eintragung von Marken)"
+    url: https://matsne.gov.ge/ka/document/view/7078712
   - name: "Gesetz Georgiens über Marken — konsolidierte Fassung (Matsne)"
     url: "https://matsne.gov.ge/en/document/view/11482"
   - name: "Sakpatenti — Markengebühren"
@@ -68,7 +70,7 @@ Außerdem weist Sakpatenti eine Marke aus **relativen Gründen** (Artikel 5) zur
 
 ## Vor der Anmeldung
 
-1. **Das Register durchsuchen.** Prüfen Sie in der Datenbank von Sakpatenti, ob es für Ihre Klassen identische oder ähnliche Marken gibt. Sakpatenti bietet auch eine kostenpflichtige Vorabrecherche an.
+1. **Das Register durchsuchen.** Prüfen Sie in der Datenbank von Sakpatenti, ob es für Ihre Klassen identische oder ähnliche Marken gibt. Sakpatenti bietet auch eine kostenpflichtige Vorabrecherche an (Artikel 3¹ der Anweisung, eingeführt durch die Anordnung Nr. 20 des Vorsitzenden von Sakpatenti vom 21. Dezember 2026): Der Antrag wird auf Papier oder elektronisch gestellt, die Gebühr ist innerhalb von **15 Kalendertagen** nach Antragstellung zu zahlen, und Sakpatenti teilt das Ergebnis innerhalb von **10 Arbeitstagen** nach Zahlung mit.
 2. **Die Klassen wählen.** Waren und Dienstleistungen sind nach der internationalen **Nizza-Klassifikation** (45 Klassen) gegliedert. Die angegebenen Klassen bestimmen, was geschützt ist, und Sie **können nach der Anmeldung keine Klassen hinzufügen**; für einen weiteren Schutzumfang ist eine neue Anmeldung nötig.
 3. **Die Unterlagen vorbereiten.** Sie benötigen eine Abbildung der Marke, Namen und juristische Adresse des Anmelders, das Verzeichnis der Waren und Dienstleistungen nach Klassen, gegebenenfalls die Angaben zum Vertreter und eine Unterschrift (Artikel 9 Absatz 5).
 
@@ -149,7 +151,7 @@ Eine georgische Eintragung schützt Ihre Marke **nur in Georgien**. Um den Schut
 Im Oktober 2026 beschlossene Änderungen treten am **1. Januar 2027** in Kraft:
 
 - Zurückweisungen und Eintragungsentscheidungen können **unmittelbar vor Gericht** angefochten werden, nicht nur über die Beschwerdekammer;
-- die georgische Übersetzung eines fremdsprachigen Warenverzeichnisses ist innerhalb von **15 Kalendertagen** statt eines Monats fällig;
+- die georgische Übersetzung eines fremdsprachigen Warenverzeichnisses ist innerhalb von **15 Kalendertagen** statt eines Monats fällig (Anordnung Nr. 20 des Vorsitzenden von Sakpatenti vom 21. Dezember 2026);
 - die Regeln zur Nichtbenutzung und zum Benutzungsnachweis stellen auf die **ernsthafte Benutzung in Georgien** ab;
 - der Schutz bekannter Marken wird ausgeweitet, sodass notorisch bekannte Marken auch gegen eine unlautere Benutzung für andere Waren geschützt sind.
 
