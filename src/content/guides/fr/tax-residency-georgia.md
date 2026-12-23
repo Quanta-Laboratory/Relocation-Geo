@@ -1,9 +1,9 @@
 ---
-title: "Résidence fiscale en Géorgie : la règle des 183 jours et la voie HNWI (2026)"
+title: "Résidence fiscale en Géorgie : la règle des 183 jours et la voie HNWI (2027)"
 category: tax
 lang: "fr"
 summary: "La Géorgie détermine la résidence fiscale des particuliers principalement en fonction de la présence physique : en vertu de l’article 34 du Code des impôts, une personne qui passe 183 jours ou plus en Géorgie au cours de toute période continue de 12 mois s’achevant pendant l’année fiscale est résidente fiscale géorgienne pour l’ensemble de cette année. Il existe aussi une voie pour les particuliers fortunés (High Net Worth Individual, HNWI), fixée par l’arrêté du ministre des Finances n° 60 du 1er mars 2023, qui accorde la résidence sans décompte de jours aux personnes remplissant un seuil de patrimoine ou de revenu ainsi qu’une condition de lien avec la Géorgie. La résidence fiscale est importante parce que la Géorgie n’impose les résidents que sur leurs revenus de source géorgienne et parce qu’un certificat de résidence ouvre l’accès aux conventions de non-double imposition de la Géorgie."
-seoTitle: "Résidence fiscale en Géorgie 2026 : 183 jours, HNWI et certificat"
+seoTitle: "Résidence fiscale en Géorgie 2027 : 183 jours, HNWI et certificat"
 seoDescription: "Résidence fiscale en Géorgie : 183 jours sur 12 mois — ou aucun via la voie HNWI (3 M GEL d’actifs ou 200 000 GEL de revenu). Comment obtenir le certificat."
 reviewed: 2026-08-31
 checked: 2026-12-23

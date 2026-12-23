@@ -1,10 +1,10 @@
 ---
-title: "Krankenversicherung in Georgien für Ausländer (2026)"
+title: "Krankenversicherung in Georgien für Ausländer (2027)"
 category: live
 parent: health-in-georgia
 lang: "de"
 summary: "Seit dem 1. Januar 2026 müssen Touristen, die nach Georgien einreisen – unabhängig von ihrer Staatsangehörigkeit und davon, ob sie auf dem Luft-, Land- oder Seeweg ankommen –, eine Kranken- und Unfallversicherung mit einer Mindestversicherungssumme von 30.000 GEL haben, die für ihren gesamten Aufenthalt gilt. Die Grenzbehörden können die Police kontrollieren, und ohne sie kann die Einreise verweigert werden. Langfristig ansässige Personen sind in der Regel auf eine private Versicherung angewiesen, da das staatliche Programm der allgemeinen Gesundheitsversorgung (Universal Healthcare Program) Ausländern nur begrenzt kostenlose Leistungen bietet."
-seoTitle: "Versicherung für Georgien 2026: 30.000-GEL-Regel, 6–12 Monate"
+seoTitle: "Versicherung für Georgien 2027: 30.000-GEL-Regel, 6–12 Monate"
 seoDescription: "Besucher brauchen für den ganzen Aufenthalt (bis zu ein Jahr) Kranken- und Unfallschutz ab 30.000 GEL. Was eine 6- oder 12-Monats-Police enthalten muss, wer befreit ist."
 reviewed: 2026-08-31
 checked: 2026-12-23
@@ -14,7 +14,7 @@ sources:
   - name: "Gesetz Georgiens über den Tourismus (Gesetzesanzeiger)"
     url: https://matsne.gov.ge/en/document/view/6012850
 faq:
-  - q: "Brauche ich 2026 eine Versicherung für die Einreise nach Georgien?"
+  - q: "Brauche ich 2027 eine Versicherung für die Einreise nach Georgien?"
     a: "Ja. Nach der seit dem 1. Januar 2026 geltenden Regierungsverordnung Nr. 602 muss ein Tourist, der nach Georgien einreist, für den gesamten Zeitraum von der Einreise bis zur Ausreise (höchstens ein Jahr) eine gültige Kranken- und Unfallversicherung haben."
   - q: "Wie hoch muss der Versicherungsschutz sein?"
     a: "Die Versicherungssumme der Police muss mindestens 30.000 GEL betragen. Die Verordnung legt diese eine Mindestgrenze fest; gesonderte Teilgrenzen für ambulante oder stationäre Behandlung sieht sie nicht vor."

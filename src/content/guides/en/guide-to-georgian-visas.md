@@ -1,5 +1,5 @@
 ---
-title: "Guide to Georgian Visas: All Visa Types Explained (2026)"
+title: "Guide to Georgian Visas: All Visa Types Explained (2027)"
 category: immigration
 lang: en
 summary: Many nationalities can enter Georgia visa-free for up to one year. Those who need a visa choose from short-term categories (diplomatic A, special B, ordinary C, transit) or long-term immigration visas (D1–D6, with D6 in force from 1 September 2026).

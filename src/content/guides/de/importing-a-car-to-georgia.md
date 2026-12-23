@@ -1,10 +1,10 @@
 ---
-title: "Einfuhr und Zulassung eines Fahrzeugs in Georgien (2026)"
+title: "Einfuhr und Zulassung eines Fahrzeugs in Georgien (2027)"
 category: live
 parent: everyday-essentials-georgia
 lang: "de"
 summary: "Die Einfuhr eines Fahrzeugs nach Georgien bedeutet, es bei der Finanzverwaltung (Revenue Service) zu verzollen – unter Zahlung von Einfuhrzoll, Verbrauchsteuer und Mehrwertsteuer – und es anschließend bei der Agentur für Dienstleistungen (Service Agency) des Innenministeriums zuzulassen und georgische Kennzeichen zu erhalten."
-seoTitle: "Auto nach Georgien einführen 2026: Akzise, Zoll, Kennzeichen"
+seoTitle: "Auto nach Georgien einführen 2027: Akzise, Zoll, Kennzeichen"
 seoDescription: "Akzise: 1,5 GEL/cm³ für Autos bis 6 Jahre, 4,5 GEL/cm³ für ältere, plus Zoll und MwSt. Zulassung: 20 GEL Besichtigung, 80 GEL Kennzeichen, 100 GEL Zulassungsschein."
 reviewed: 2026-08-31
 checked: 2026-12-23

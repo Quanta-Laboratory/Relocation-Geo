@@ -1,5 +1,5 @@
 ---
-title: "Gürcistan'da Personel İstihdamı: Sözleşmeler, Bordro ve Emeklilik (2026)"
+title: "Gürcistan'da Personel İstihdamı: Sözleşmeler, Bordro ve Emeklilik (2027)"
 category: work
 parent: run-a-business-in-georgia
 lang: "tr"

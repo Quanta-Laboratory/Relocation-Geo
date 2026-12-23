@@ -1,5 +1,5 @@
 ---
-title: "Bringing Pets to Georgia: Import Rules for Cats & Dogs (2026)"
+title: "Bringing Pets to Georgia: Import Rules for Cats & Dogs (2027)"
 category: live
 parent: everyday-essentials-georgia
 lang: en

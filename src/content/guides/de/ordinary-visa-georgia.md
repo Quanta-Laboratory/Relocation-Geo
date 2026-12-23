@@ -1,10 +1,10 @@
 ---
-title: "Gewöhnliches Visum (C) für Georgien: C1–C5 erklärt (2026)"
+title: "Gewöhnliches Visum (C) für Georgien: C1–C5 erklärt (2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: de
 summary: "Das gewöhnliche Visum (Kategorie C) ist das alltägliche georgische Kurzzeitvisum für Personen, die für einen Besuch ein Visum benötigen: C1 für Tourismus, C2 für Besuche bei Verwandten und Freunden, C3 für Geschäftstreffen, Konferenzen, journalistische Tätigkeit, Schiffsbesatzungen und Fahrer im internationalen Verkehr, C4 für humanitäre und medizinische Zwecke, Vormundschaft und Pilgerreisen sowie C5 für Kurzzeitbesucher, die ausschließlich für einen Gebietsfremden arbeiten (das, was einem Visum für Remote-Arbeitende in Georgien am nächsten kommt). Es ist in Artikel 7 des Gesetzes über die Rechtsstellung von Ausländern und Staatenlosen geregelt. Ein Kurzzeitvisum für die einmalige Einreise gilt bis zu 30 Tage; Varianten für die mehrfache Einreise bis zu fünf Jahre, und C5 kann mit fünfjähriger Gültigkeit und einem Aufenthalt von einem Jahr erteilt werden. Steht Ihre Staatsangehörigkeit auf der Liste der visumfreien Länder, brauchen Sie in der Regel überhaupt kein C-Visum. Seit dem 1. März 2026 erfordert bezahlte Arbeit in Georgien zudem eine gesonderte Arbeitserlaubnis."
-seoTitle: "Georgien C1–C5 Visum 2026: Tourismus, Geschäft & Remote-Arbeit"
+seoTitle: "Georgien C1–C5 Visum 2027: Tourismus, Geschäft & Remote-Arbeit"
 seoDescription: "C1 Tourismus, C2 Familienbesuch, C3 Geschäft, C4 medizinisch/humanitär, C5 Remote-Arbeit (bis 5 Jahre gültig, 1 Jahr Aufenthalt). Wer es braucht, wie man es beantragt."
 reviewed: 2026-08-31
 checked: 2026-12-23

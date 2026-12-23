@@ -1,10 +1,10 @@
 ---
-title: "Gürcistan'da Emlak Vergisi (2026)"
+title: "Gürcistan'da Emlak Vergisi (2027)"
 category: "tax"
 lang: "tr"
 notice: "1 Ekim 2026'dan itibaren bireyler için emlak vergisi muafiyet eşiği 40.000 GEL'den 100.000 GEL'e yükseltildi: Yıllık geliri 100.000 GEL'e kadar olan mukim aileler artık tamamen muaftır ve önceki %0,05–0,2'lik dilim kaldırılmıştır. Değişiklik, 2026'da beyan edilen emlak vergisine uygulanır."
 summary: "Gürcistan'da emlak vergisi, Vergi Kanunu kapsamında yerel bir vergidir. Bireyler için hane gelirine bağlıdır: Ailenin önceki yıldaki yıllık geliri 100.000 GEL'i aşmıyorsa mukim kişinin vergiye tabi mülkü muaftır (eşik, 1 Ekim 2026'dan geçerli olmak üzere 40.000 GEL'den yükseltildi); 100.000 GEL'in üzerinde oran, mülkün piyasa değerine uygulanan %0,8–%1'dir. Şirketler ve diğer tüzel kişiler, maddi duran varlıklarının ve yatırım amaçlı gayrimenkullerinin yıllık ortalama defter (net) değeri üzerinden %1'e kadar vergi öder. Arazi vergisi, yerel katsayılarla düzeltilen hektar veya metrekare başına sabit oranlar üzerinden ayrıca alınır. Bireyler 15 Kasım'a kadar beyan eder ve öder. Bu genel bilgidir, hukuki veya vergi danışmanlığı değildir."
-seoTitle: "Gürcistan'da Emlak Vergisi 2026: 100.000 GEL Muafiyeti ve Oranlar"
+seoTitle: "Gürcistan'da Emlak Vergisi 2027: 100.000 GEL Muafiyeti ve Oranlar"
 seoDescription: "Geçen yılki aile geliri 100.000 GEL'in altındaysa bireyler emlak vergisi ödemez (1 Ekim 2026'dan); üstünde piyasa değerinin %0,8–1'i. Şirketler de açıklanıyor."
 reviewed: 2026-10-09
 checked: 2026-12-23

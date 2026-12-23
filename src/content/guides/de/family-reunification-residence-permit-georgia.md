@@ -1,5 +1,5 @@
 ---
-title: "Aufenthaltserlaubnis zur Familienzusammenführung in Georgien (2026)"
+title: "Aufenthaltserlaubnis zur Familienzusammenführung in Georgien (2027)"
 category: immigration
 parent: guide-to-residence-permits
 lang: "de"

@@ -1,5 +1,5 @@
 ---
-title: "כללי כניסה לגאורגיה לפי אזרחות (2026)"
+title: "כללי כניסה לגאורגיה לפי אזרחות (2027)"
 category: "immigration"
 parent: guide-to-georgian-visas
 lang: "he"

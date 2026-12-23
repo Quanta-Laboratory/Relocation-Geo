@@ -1,11 +1,11 @@
 ---
-title: "Banken in Georgien: vollständige Liste der lizenzierten Banken und ihrer Angebote (2026)"
+title: "Banken in Georgien: vollständige Liste der lizenzierten Banken und ihrer Angebote (2027)"
 category: "live"
 parent: everyday-essentials-georgia
 lang: "de"
 notice: "Dies ist ein Verzeichnis der von der Nationalbank Georgiens lizenzierten Banken mit dem Schwerpunkt und der Produktpalette jeder Bank. Einzelheiten – Remote-Kontoeröffnung für Ausländer, Mindestguthaben, Gebühren und Zinsen – ändern sich häufig und werden von jeder Bank selbst festgelegt; prüfen Sie sie auf der Website der Bank, bevor Sie sich darauf verlassen."
 summary: "Die Nationalbank Georgiens lizenziert 17 Geschäftsbanken. Der Markt wird von zwei Universalbanken dominiert – Bank of Georgia und TBC –, wobei die Liberty Bank das größte Filialnetz hat; daneben gibt es Banken ausländischer Gruppen (ProCredit, Ziraat, Isbank, Halyk, PASHA, Basisbank), die aus der Mikrofinanz hervorgegangene Credo Bank und drei neue Digitalbanken (Paysera, Hash, Pave). Diese Seite listet jede lizenzierte Bank mit einem kurzen Profil und den angebotenen Produkten auf."
-seoTitle: "Banken in Georgien 2026: alle 17 lizenzierten Banken im Vergleich"
+seoTitle: "Banken in Georgien 2027: alle 17 lizenzierten Banken im Vergleich"
 seoDescription: "Bank of Georgia, TBC, Liberty, Basisbank, ProCredit, Credo und die Digitalbanken Paysera, Hash und Pave – alle 17 lizenzierten Banken und ihre Angebote."
 reviewed: 2026-11-25
 checked: 2026-12-23

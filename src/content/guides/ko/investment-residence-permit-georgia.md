@@ -1,5 +1,5 @@
 ---
-title: "조지아 투자 체류 허가(2026년)"
+title: "조지아 투자 체류 허가(2027년)"
 category: "immigration"
 parent: guide-to-residence-permits
 lang: "ko"

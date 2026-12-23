@@ -1,11 +1,11 @@
 ---
-title: "Public Holidays in Georgia (2026)"
+title: "Public Holidays in Georgia (2027)"
 category: "live"
 parent: everyday-essentials-georgia
 lang: "en"
-summary: "Georgia has 14 fixed public holidays plus a four-day Easter block, set by Article 30 of the Labour Code — 18 days in a typical year. Fourteen fall on the same date every year, from New Year on 1–2 January to St George's Day on 23 November; the Easter block moves with the Orthodox calendar, falling on 10–13 April in 2026 and 30 April–3 May in 2027. Because Easter moves it can collide with a fixed holiday, as in 2029, when the count drops to 17. Banks, government offices and most businesses close. An employee may ask to take other rest days instead, if the employment agreement says so, and the Government may declare further days off by ordinance. A subscribable calendar feed and JSON API are on the Georgian Holiday Calendar page."
-seoTitle: "Public Holidays in Georgia 2026: All 18 Days & Easter Dates"
-seoDescription: "All public holidays in Georgia (country) for 2026 under the Labour Code: 14 fixed dates plus the Orthodox Easter block on 10–13 April 2026."
+summary: "Georgia has 14 fixed public holidays plus a four-day Easter block, set by Article 30 of the Labour Code — 18 days in a typical year. Fourteen fall on the same date every year, from New Year on 1–2 January to St George's Day on 23 November; the Easter block moves with the Orthodox calendar, falling on 30 April–3 May in 2027 and 14–17 April in 2028. Because Easter moves it can collide with a fixed holiday, as in 2029, when the count drops to 17. Banks, government offices and most businesses close. An employee may ask to take other rest days instead, if the employment agreement says so, and the Government may declare further days off by ordinance. A subscribable calendar feed and JSON API are on the Georgian Holiday Calendar page."
+seoTitle: "Public Holidays in Georgia 2027: All 18 Days & Easter Dates"
+seoDescription: "All public holidays in Georgia (country) for 2027 under the Labour Code: 14 fixed dates plus the Orthodox Easter block on 30 April–3 May 2027."
 reviewed: 2026-08-31
 checked: 2026-12-23
 order: 10
@@ -17,8 +17,8 @@ sources:
 faq:
   - q: "How many public holidays does Georgia have?"
     a: "Eighteen days in a typical year. Article 30 of the Labour Code lists fourteen holidays on fixed dates, plus the Easter block of four consecutive days — Good Friday, Holy Saturday, Easter Sunday and Easter Monday — which moves with the Orthodox calendar. Because Easter moves, it occasionally lands on a fixed holiday: in 2029 Easter Monday falls on 9 April, the Day of National Unity, so that year has seventeen days off rather than eighteen."
-  - q: "When is Easter in Georgia in 2026?"
-    a: "Georgia follows the Orthodox calendar, so Easter falls later than in most of Western Europe. In 2026 Orthodox Easter Sunday is 12 April, making the four-day holiday block 10–13 April. In 2027 Easter Sunday is 2 May, so the block runs 30 April–3 May. Because the date moves each year, check it before booking travel around that week."
+  - q: "When is Easter in Georgia in 2027?"
+    a: "Georgia follows the Orthodox calendar, so Easter falls later than in most of Western Europe. In 2027 Orthodox Easter Sunday is 2 May, making the four-day holiday block 30 April–3 May. In 2028 Easter Sunday is 16 April, so the block runs 14–17 April. Because the date moves each year, check it before booking travel around that week."
   - q: "Can I work on a public holiday instead and take a different day off?"
     a: "You can ask. Article 30(2) gives an employee the right to request other rest days in place of the statutory holidays, and those days are then set in the employment agreement. It is a right to request and agree, not a right to demand unilaterally — the substitution has to be reflected in the contract."
   - q: "Can the Government add extra days off?"
@@ -61,8 +61,8 @@ Article 30(1)(g) treats Easter as a **single block of four consecutive days**: *
 
 | Year | Easter Sunday | The four-day block |
 | --- | --- | --- |
-| **2026** | Sunday **12 April** | **10–13 April** |
 | **2027** | Sunday **2 May** | **30 April – 3 May** |
+| **2028** | Sunday **16 April** | **14–17 April** |
 
 Because the block reaches from Friday to Monday, it produces the longest continuous shutdown of the year outside New Year. If you are planning travel, a property purchase, a bank appointment or anything at the Public Service Hall in that window, move it.
 

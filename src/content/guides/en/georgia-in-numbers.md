@@ -1,5 +1,5 @@
 ---
-title: "Georgia in Numbers: Economy, Population & Trade (2026)"
+title: "Georgia in Numbers: Economy, Population & Trade (2027)"
 category: "about"
 lang: "en"
 summary: "Georgia is a small, open, upper-middle-income economy in the South Caucasus. Its population was about 3.94 million on 1 January 2026, nominal GDP reached about GEL 108 billion (roughly USD 40 billion) in 2025, and the economy grew 8.4% in real terms that year, after 9.7% in 2024 (Geostat)."

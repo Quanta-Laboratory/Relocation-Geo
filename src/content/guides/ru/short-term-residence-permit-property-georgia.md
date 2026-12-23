@@ -1,5 +1,5 @@
 ---
-title: "Краткосрочный ВНЖ в Грузии на основании недвижимости (2026)"
+title: "Краткосрочный ВНЖ в Грузии на основании недвижимости (2027)"
 category: "immigration"
 parent: guide-to-residence-permits
 lang: "ru"

@@ -4,7 +4,7 @@ category: students
 lang: "fr"
 notice: "À partir du 1er septembre 2026, la Géorgie scinde le visa étudiant selon l’âge : les étudiants et chercheurs majeurs utilisent le visa D3, tandis que les <strong>élèves et étudiants mineurs</strong> — ainsi que leurs parents accompagnants et leurs frères et sœurs mineurs — utilisent le nouveau <a href=\"/fr/d6-visa-georgia\">visa D6</a>. Vérifiez lequel s’applique à votre situation."
 summary: "La Géorgie est une destination majeure pour les étudiants en médecine internationaux : programmes MD (MBBS) de six ans enseignés en anglais, frais de scolarité généralement compris entre 4 000 et 8 000 USD environ par an, et diplômes d’universités de premier plan répertoriées dans le World Directory of Medical Schools. La reconnaissance en vue de l’obtention d’une licence d’exercice dépend toujours de l’ordre ou de l’autorité médicale de votre pays."
-seoTitle: "Médecine en Géorgie (MD/MBBS) : frais et universités 2026"
+seoTitle: "Médecine en Géorgie (MD/MBBS) : frais et universités 2027"
 seoDescription: "MD/MBBS de six ans en anglais, frais d’environ 4 000–8 000 USD par an, universités répertoriées au WDOMS — et comment fonctionne la reconnaissance dans votre pays."
 reviewed: 2026-08-31
 checked: 2026-12-23

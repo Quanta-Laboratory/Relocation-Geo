@@ -1,5 +1,5 @@
 ---
-title: "Schulen in Georgien für Kinder: staatlich, privat und international (2026)"
+title: "Schulen in Georgien für Kinder: staatlich, privat und international (2027)"
 category: "students"
 lang: "de"
 summary: "Ein praktischer Überblick über die Schulbildung (Klassen 1–12) in Georgien für Familien, die umziehen: wie die Allgemeinbildung in Primar-, Grund- und Sekundarstufe gegliedert ist; der Unterschied zwischen staatlichen (öffentlichen), privaten und internationalen Schulen und den Lehrplänen, denen sie folgen (georgischer nationaler, britischer, IB- und amerikanischer Lehrplan); ob ausländische Kinder öffentliche Schulen besuchen können und in welcher Unterrichtssprache; das Schuljahr; und wie die bisherige Schulbildung im Ausland anerkannt wird. Dies sind allgemeine Informationen – prüfen Sie die aktuellen Regeln und die Akkreditierung jeder Schule beim Bildungsministerium."

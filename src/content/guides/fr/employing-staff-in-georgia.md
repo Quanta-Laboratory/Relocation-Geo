@@ -1,5 +1,5 @@
 ---
-title: "Embaucher du personnel en Géorgie : contrats, paie et retraite (2026)"
+title: "Embaucher du personnel en Géorgie : contrats, paie et retraite (2027)"
 category: work
 parent: run-a-business-in-georgia
 lang: "fr"

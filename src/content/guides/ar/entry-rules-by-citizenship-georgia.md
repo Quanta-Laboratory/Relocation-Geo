@@ -1,5 +1,5 @@
 ---
-title: "قواعد الدخول إلى جورجيا بحسب الجنسية (2026)"
+title: "قواعد الدخول إلى جورجيا بحسب الجنسية (2027)"
 category: "immigration"
 parent: guide-to-georgian-visas
 lang: "ar"

@@ -19,6 +19,7 @@ const DEFAULT_HOME = "/en/";
 const REDIRECTS: Record<string, string> = {
   "study-residence-permit-georgia": "student-visa-and-residence-georgia",
   "health-insurance-in-georgia": "health-insurance-in-georgia-for-foreigners",
+  "property-tax-declaration-georgia-2026": "property-tax-declaration-georgia",
 };
 
 type Assets = { fetch(input: Request | string): Promise<Response> };

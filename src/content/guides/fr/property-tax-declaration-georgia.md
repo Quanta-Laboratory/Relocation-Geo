@@ -1,10 +1,10 @@
 ---
-title: "Déclaration de l’impôt foncier en Géorgie (2026)"
+title: "Déclaration de l’impôt foncier en Géorgie (2027)"
 category: "tax"
 parent: "property-tax-georgia"
 lang: "fr"
-notice: "Pour le cycle 2026, le seuil de revenus applicable aux personnes physiques est passé de 40 000 GEL à 100 000 GEL (Code des impôts, art. 206.1.a) : une famille résidente dont les revenus de l’année précédente n’ont pas dépassé 100 000 GEL est exonérée de l’impôt foncier sur les biens imposables autres que les terrains, et l’ancienne tranche de 0,05–0,2 % a été supprimée. L’impôt sur les terrains est distinct et n’est pas couvert par cette exonération."
-summary: "En 2026, une personne physique résidente en Géorgie ne doit déclarer et payer l’impôt foncier que si les revenus de sa famille au cours de l’année civile précédente ont dépassé 100 000 GEL ; en deçà, les biens imposables autres que les terrains sont exonérés (Code des impôts, art. 206.1.a). La déclaration est déposée auprès du Service des recettes au plus tard le 1er novembre et l’impôt payé au plus tard le 15 novembre. Pour les personnes physiques, les biens imposables comprennent les biens immobiliers, les voitures particulières (SH 8703), les yachts, les bateaux à moteur, les avions et les hélicoptères. Pour le critère de revenus, un entrepreneur individuel titulaire du statut de petite entreprise (1 %) ne compte que 25 % des revenus imposés dans le cadre de ce régime, plus l’intégralité des revenus hors régime — de sorte qu’un entrepreneur dont tous les revenus relèvent du régime à 1 % devient redevable à partir d’environ 400 000 GEL de chiffre d’affaires. L’impôt sur les terrains est distinct et n’est pas couvert par l’exonération liée aux revenus. Il s’agit d’informations générales, et non d’un conseil juridique ou fiscal."
+notice: "Depuis le cycle 2026, le seuil de revenus applicable aux personnes physiques est passé de 40 000 GEL à 100 000 GEL (Code des impôts, art. 206.1.a) : une famille résidente dont les revenus de l’année précédente n’ont pas dépassé 100 000 GEL est exonérée de l’impôt foncier sur les biens imposables autres que les terrains, et l’ancienne tranche de 0,05–0,2 % a été supprimée. L’impôt sur les terrains est distinct et n’est pas couvert par cette exonération."
+summary: "En 2027, une personne physique résidente en Géorgie ne doit déclarer et payer l’impôt foncier que si les revenus de sa famille au cours de l’année civile précédente ont dépassé 100 000 GEL ; en deçà, les biens imposables autres que les terrains sont exonérés (Code des impôts, art. 206.1.a). La déclaration est déposée auprès du Service des recettes au plus tard le 1er novembre et l’impôt payé au plus tard le 15 novembre. Pour les personnes physiques, les biens imposables comprennent les biens immobiliers, les voitures particulières (SH 8703), les yachts, les bateaux à moteur, les avions et les hélicoptères. Pour le critère de revenus, un entrepreneur individuel titulaire du statut de petite entreprise (1 %) ne compte que 25 % des revenus imposés dans le cadre de ce régime, plus l’intégralité des revenus hors régime — de sorte qu’un entrepreneur dont tous les revenus relèvent du régime à 1 % devient redevable à partir d’environ 400 000 GEL de chiffre d’affaires. L’impôt sur les terrains est distinct et n’est pas couvert par l’exonération liée aux revenus. Il s’agit d’informations générales, et non d’un conseil juridique ou fiscal."
 reviewed: 2026-10-16
 checked: 2026-12-23
 order: 9
@@ -18,7 +18,7 @@ sources:
   - name: "Service des recettes de Géorgie — impôt foncier des personnes physiques"
     url: "https://www.rs.ge/"
 faq:
-  - q: "Qui doit déposer une déclaration d’impôt foncier en Géorgie en 2026 ?"
+  - q: "Qui doit déposer une déclaration d’impôt foncier en Géorgie en 2027 ?"
     a: "Une personne physique résidente ne doit déposer une déclaration que si les revenus de sa famille au cours de l’année civile précédente ont dépassé 100 000 GEL. Dans le cas contraire, les biens imposables autres que les terrains sont exonérés et, en règle générale, aucune déclaration n’est requise pour ces biens (Code des impôts, art. 206.1.a). L’impôt sur les terrains est distinct et peut tout de même s’appliquer."
   - q: "Quelle incidence le statut de petite entreprise (1 %) a-t-il sur le critère de revenus de l’impôt foncier ?"
     a: "Pour le critère des revenus de la famille de 100 000 GEL, un entrepreneur individuel titulaire du statut de petite entreprise ne compte que 25 % des revenus imposés dans le cadre du régime à 1 %, auxquels s’ajoute l’intégralité de ses éventuels revenus hors régime. Ainsi, un entrepreneur dont le seul revenu est un chiffre d’affaires imposé à 1 % ne devient redevable qu’une fois ce chiffre d’affaires supérieur à environ 400 000 GEL (25 % de 400 000 = 100 000). Il s’agit de la règle de revenus propre à l’impôt foncier, et non du calcul de l’impôt de 1 % lui-même."
@@ -32,11 +32,11 @@ faq:
     a: "Non. L’exonération liée aux revenus s’applique aux biens imposables autres que les terrains. L’impôt sur les terrains obéit à ses propres règles et taux et peut être dû même lorsque vos autres biens sont exonérés. Les propriétaires sont redevables de l’impôt pour les terrains qu’ils détiennent ou utilisent au 1er avril de l’année d’imposition."
 ---
 
-Chaque année, les personnes physiques résidentes en Géorgie peuvent être tenues de **déclarer et de payer l’impôt foncier**. Pour 2026, le changement clé concerne le **seuil de revenus** : à compter du **1er octobre 2026**, une famille résidente est exonérée de l’impôt foncier sur les **biens imposables autres que les terrains** lorsque ses revenus de l’**année civile précédente n’ont pas dépassé 100 000 GEL** — contre 40 000 GEL auparavant —, et l’ancienne tranche intermédiaire de 0,05–0,2 % a été supprimée (**Code des impôts, article 206, paragraphe 1, alinéa « a »**).
+Chaque année, les personnes physiques résidentes en Géorgie peuvent être tenues de **déclarer et de payer l’impôt foncier**. Depuis 2026, la règle clé concerne le **seuil de revenus** : à compter du **1er octobre 2026**, une famille résidente est exonérée de l’impôt foncier sur les **biens imposables autres que les terrains** lorsque ses revenus de l’**année civile précédente n’ont pas dépassé 100 000 GEL** — contre 40 000 GEL auparavant —, et l’ancienne tranche intermédiaire de 0,05–0,2 % a été supprimée (**Code des impôts, article 206, paragraphe 1, alinéa « a »**).
 
 Ce guide explique **qui doit déclarer, comment fonctionne le critère de revenus, ce que change le statut de petite entreprise et quelles sont les échéances**. Il s’agit d’**informations générales, et non d’un conseil juridique ou fiscal** — vérifiez la rédaction en vigueur et votre propre situation auprès du **[Service des recettes](https://www.rs.ge/)** avant de vous y fier. Pour estimer les montants, utilisez le **[calculateur d’impôt foncier](/en/georgia-property-tax-calculator)** ; pour le cadre général, consultez **[l’impôt foncier en Géorgie](/fr/property-tax-georgia)**.
 
-## Qui doit déclarer en 2026
+## Qui doit déclarer en 2027
 
 L’impôt foncier est un **impôt local** prévu par le Code des impôts. Pour une personne physique, l’obligation de déclarer et de payer dépend des **revenus du foyer**, et non de la seule valeur des biens.
 

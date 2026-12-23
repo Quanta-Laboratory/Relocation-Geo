@@ -1,11 +1,11 @@
 ---
-title: "Das Recht auf Arbeitstätigkeit in Georgien: die Arbeitsmigrationserlaubnis erklärt (2026)"
+title: "Das Recht auf Arbeitstätigkeit in Georgien: die Arbeitsmigrationserlaubnis erklärt (2027)"
 category: immigration
 parent: guide-to-residence-permits
 lang: "de"
 notice: "Die Regierungsverordnung Nr. 321 vom 9. Juli 2026, in Kraft seit dem 10. Juli 2026, hat das Verfahren grundlegend neu gefasst. Sie definiert nun die <strong>kurzfristige berufliche Tätigkeit</strong> (bis zu 4 Monate pro Jahr, mit verpflichtender vorheriger Registrierung durch den Arbeitgeber), schreibt für Selbstständige ein <strong>verpflichtendes Videointerview</strong> vor und verlagert <strong>Arbeitgeberquoten</strong> und <strong>Umsatzschwellen</strong> in die Phase des Rechts auf Arbeitstätigkeit selbst. Einen amtlichen englischen Text gibt es noch nicht – maßgeblich ist das georgische Original."
 summary: "Das „Recht auf Arbeitstätigkeit“ ist die Erlaubnis, die ausländische Staatsangehörige benötigen, um in Georgien eine bezahlte Beschäftigung aufzunehmen oder ein Unternehmen mit wirtschaftlicher Gewinnerzielung zu betreiben. Seit der Arbeitsmigrationsreform 2026 ist es eine eigenständige Genehmigung, die vom Arbeitsministerium über sein elektronisches Arbeitsmigrationssystem erteilt wird und von jeder Aufenthaltserlaubnis getrennt ist."
-seoTitle: "Arbeitserlaubnis Georgien 2026: Recht auf Arbeitstätigkeit"
+seoTitle: "Arbeitserlaubnis Georgien 2027: Recht auf Arbeitstätigkeit"
 seoDescription: "Seit der Arbeitsmigrationsreform 2026 brauchen Ausländer für Job oder Unternehmen eine eigene Arbeitserlaubnis des Arbeitsministeriums. Wer sie braucht."
 reviewed: 2026-08-31
 checked: 2026-12-23
@@ -45,7 +45,7 @@ faq:
   - q: "Welche Sanktionen drohen bei Arbeit ohne Recht auf Arbeitstätigkeit?"
     a: "Arbeiten oder das Organisieren von Arbeit ohne das erforderliche Recht auf Arbeitstätigkeit ist eine Ordnungswidrigkeit. Das Bußgeld beträgt 2.000 GEL für den Arbeitgeber bzw. Veranstalter der Tätigkeit und 2.000 GEL für den betroffenen Arbeitsmigranten oder Selbstständigen; bei einem Wiederholungsverstoß verdoppelt sich das Bußgeld, bei einem weiteren Wiederholungsverstoß verdreifacht es sich. Ein Wechsel des Arbeitgebers oder des Tätigkeitsbereichs ohne Erneuerung des Rechts auf Arbeitstätigkeit wird ebenfalls mit 2.000 GEL geahndet. Für die Behinderung von Arbeitsmigrationskontrollen oder die Nichtvorlage von Ausweisdokumenten gelten gesonderte Bußgelder."
   - q: "Ich lebe und arbeite bereits in Georgien. Gibt es eine Frist?"
-    a: "Ja. Nach den Übergangsregelungen muss ein Arbeitsmigrant, der am 1. März 2026 mit aktivem Status in der Datenbank des Ministeriums registriert war, bis zum 1. Januar 2027 sowohl das Recht auf Arbeitstätigkeit als auch die entsprechende Aufenthaltserlaubnis erhalten. Wenn Sie neu einreisen oder Ihren Status ändern, muss das Recht auf Arbeitstätigkeit vorliegen, bevor Sie die Arbeit aufnehmen, für die es erforderlich ist. Prüfen Sie die aktuellen Übergangsregelungen beim Ministerium, da diese Regelung neu ist und noch umgesetzt wird."
+    a: "Die Übergangsfrist ist abgelaufen. Ein Arbeitsmigrant, der am 1. März 2026 mit aktivem Status in der Datenbank des Ministeriums registriert war, musste bis zum 1. Januar 2027 sowohl das Recht auf Arbeitstätigkeit als auch die entsprechende Aufenthaltserlaubnis erhalten. Seitdem gelten für alle die allgemeinen Regeln: Das Recht auf Arbeitstätigkeit muss vorliegen, bevor Sie die Arbeit aufnehmen, für die es erforderlich ist. Wenn Sie die Übergangsfrist versäumt haben, wenden Sie sich an das Ministerium oder einen Anwalt, bevor Sie weiterarbeiten."
 tags:
   - work
 ---
@@ -233,7 +233,7 @@ Für Arbeitgeber ist das Recht auf Arbeitstätigkeit daher mehr als eine aufenth
 
 Da das System des Rechts auf Arbeitstätigkeit 2026 eingeführt wurde, enthält das Gesetz eine **Übergangsregelung** für Ausländer, die bereits in Georgien lebten und arbeiteten.
 
-Ein Arbeitsmigrant, der **am 1. März 2026** im Arbeitsmigrationssystem des Ministeriums **mit aktivem Status registriert** war, muss **bis zum 1. Januar 2027 sowohl das Recht auf Arbeitstätigkeit als auch die entsprechende Aufenthaltserlaubnis** erlangen.
+Ein Arbeitsmigrant, der **am 1. März 2026** im Arbeitsmigrationssystem des Ministeriums **mit aktivem Status registriert** war, musste **bis zum 1. Januar 2027 sowohl das Recht auf Arbeitstätigkeit als auch die entsprechende Aufenthaltserlaubnis** erlangen. Diese Übergangszeit ist beendet.
 
 Für alle anderen gelten die allgemeinen Regeln. Wo das Gesetz ein Recht auf Arbeitstätigkeit verlangt, muss es erlangt werden, **bevor** die ausländische Person die betreffende Beschäftigung oder selbstständige Tätigkeit aufnimmt.
 

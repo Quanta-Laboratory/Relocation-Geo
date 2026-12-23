@@ -1,5 +1,5 @@
 ---
-title: "Kryptosteuer für Privatpersonen in Georgien (2026)"
+title: "Kryptosteuer für Privatpersonen in Georgien (2027)"
 category: tax
 lang: "de"
 summary: "Bei Privatpersonen besteuert Georgien den Gewinn aus dem Verkauf von Kryptowährungen nicht. Diese Position beruht auf der Öffentlichen Auslegung (Public Ruling) N201 des Finanzministers vom 28. Juni 2019: Eine natürliche Person ist für Gewinne aus dem Verkauf von Krypto-Assets von der Einkommensteuer befreit, und der Umtausch von Kryptowährung in Landeswährung ist sowohl für Privatpersonen als auch für Unternehmen von der Mehrwertsteuer befreit. Auch der Verkauf von Rechenleistung (Hash-Leistung) ins Ausland ist mehrwertsteuerfrei, wobei das Recht auf Vorsteuerabzug erhalten bleibt, während ein inländischer Verkauf von Hash-Leistung zwischen Gebietsansässigen mehrwertsteuerpflichtig ist. Die Befreiung ist eine Erleichterung nach Art einer Veräußerungsgewinnbefreiung für die Veräußerung von Krypto – sie macht Krypto, das als Bezahlung für in Georgien erbrachte Arbeit empfangen wird, nicht zu steuerfreiem Einkommen, und Unternehmen werden anders besteuert. Dieser Leitfaden erklärt die Auslegung, ihre Grenzen und ihr Verhältnis zum georgischen VASP-Regime, geprüft anhand der Primärquelle."

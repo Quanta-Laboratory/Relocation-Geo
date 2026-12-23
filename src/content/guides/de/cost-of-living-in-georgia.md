@@ -1,10 +1,10 @@
 ---
-title: "Lebenshaltungskosten in Georgien (2026)"
+title: "Lebenshaltungskosten in Georgien (2027)"
 category: live
 parent: everyday-essentials-georgia
 lang: "de"
 summary: "Georgien ist nach europäischen Maßstäben günstig. In Tiflis plant eine alleinstehende Person mit Miete in der Regel rund 900–1.200 USD im Monat ein, ein Paar rund 1.300–1.800 USD und eine Familie mit einem Kind rund 1.650–2.500 USD. Die Miete ist der größte Kostenpunkt, wobei das Zentrum von Tiflis und die Strandpromenade von Batumi am teuersten sind; Lebensmittel, Verkehr und Nebenkosten sind moderat."
-seoTitle: "Lebenshaltungskosten in Georgien (Land) 2026: Budget Tiflis"
+seoTitle: "Lebenshaltungskosten in Georgien (Land) 2027: Budget Tiflis"
 seoDescription: "Monatsbudgets in Tiflis in USD: Single ~900–1.200, Paar ~1.300–1.800, Familie ~1.650–2.500. Miete, Lebensmittel, Verkehr und Nebenkosten im Vergleich."
 reviewed: 2026-08-31
 checked: 2026-12-23

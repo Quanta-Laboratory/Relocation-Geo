@@ -1,5 +1,5 @@
 ---
-title: "Gürcistan'da Şahıs Şirketinin (Bireysel Girişimci) Kapatılması (2026)"
+title: "Gürcistan'da Şahıs Şirketinin (Bireysel Girişimci) Kapatılması (2027)"
 category: work
 parent: run-a-business-in-georgia
 lang: "tr"

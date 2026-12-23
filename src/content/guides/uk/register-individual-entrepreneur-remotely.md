@@ -1,5 +1,5 @@
 ---
-title: "Як зареєструвати ФОП у Грузії дистанційно (2026)"
+title: "Як зареєструвати ФОП у Грузії дистанційно (2027)"
 category: "work"
 parent: run-a-business-in-georgia
 lang: "uk"

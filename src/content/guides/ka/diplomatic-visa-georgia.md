@@ -1,5 +1,5 @@
 ---
-title: "საქართველოს დიპლომატიური (A) ვიზა: A1–A5 განმარტებით (2026)"
+title: "საქართველოს დიპლომატიური (A) ვიზა: A1–A5 განმარტებით (2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: "ka"

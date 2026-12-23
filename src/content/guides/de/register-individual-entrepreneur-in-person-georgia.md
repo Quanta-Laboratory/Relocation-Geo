@@ -1,11 +1,11 @@
 ---
-title: "Einzelunternehmer in Georgien persönlich registrieren (2026)"
+title: "Einzelunternehmer in Georgien persönlich registrieren (2027)"
 category: "work"
 parent: run-a-business-in-georgia
 lang: "de"
 notice: "Selbstständige Ausländer: Die <strong>Verordnung Nr. 321 vom 9. Juli 2026</strong> hat geändert, wie das <strong>Recht auf Arbeitstätigkeit</strong> erlangt wird — der Antrag muss jetzt <strong>persönlich</strong> gestellt und ein <strong>verpflichtendes Videointerview</strong> absolviert werden, außerdem gilt ein Umsatznachweis. Die Betreuung gebietsfremder Kunden im Zusammenhang mit deren Tätigkeit außerhalb Georgiens bleibt davon ausgenommen, auch über einen Einzelunternehmer (IE). <a href=\"/de/right-to-work-georgia\">Mehr erfahren</a>."
 summary: "Ausländische Staatsangehörige, die sich physisch in Georgien aufhalten, können im Haus der Justiz (Public Service Hall) persönlich einen Einzelunternehmer (IE) registrieren, in der Regel innerhalb eines Arbeitstages. Sie benötigen Ihren Reisepass, eine georgische Telefonnummer und eine juristische Adresse; die Registrierung selbst wird vor Ort abgeschlossen, anschließend werden Ihre Daten an die Finanzverwaltung (Revenue Service, RS) übermittelt, wo Sie bei Erfüllung der Voraussetzungen den Kleinunternehmerstatus (Small Business) beantragen können."
-seoTitle: "Einzelunternehmer in Georgien persönlich registrieren 2026"
+seoTitle: "Einzelunternehmer in Georgien persönlich registrieren 2027"
 seoDescription: "Einzelunternehmer im Haus der Justiz registrieren: Unterlagen, Gebühr 26 GEL (nächster Tag) oder 75 GEL (gleicher Tag), Finanzverwaltung und 1-%-Status."
 reviewed: 2026-08-31
 checked: 2026-12-23

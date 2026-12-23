@@ -1,5 +1,5 @@
 ---
-title: "조지아 특별(B) 비자: B1–B4 안내(2026)"
+title: "조지아 특별(B) 비자: B1–B4 안내(2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: "ko"

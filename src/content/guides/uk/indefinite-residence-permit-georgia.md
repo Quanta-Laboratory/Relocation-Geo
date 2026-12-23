@@ -1,5 +1,5 @@
 ---
-title: "Безстрокова посвідка на проживання в Грузії (2026)"
+title: "Безстрокова посвідка на проживання в Грузії (2027)"
 category: immigration
 parent: guide-to-residence-permits
 lang: "uk"

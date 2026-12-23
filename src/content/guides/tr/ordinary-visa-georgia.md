@@ -1,10 +1,10 @@
 ---
-title: "Gürcistan Olağan (C) Vizesi: C1–C5 Açıklaması (2026)"
+title: "Gürcistan Olağan (C) Vizesi: C1–C5 Açıklaması (2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: "tr"
 summary: "Olağan vize (C kategorisi), Gürcistan'ı ziyaret etmek için vizeye ihtiyaç duyanlara yönelik günlük kısa süreli Gürcistan vizesidir: C1 turizm için, C2 akraba ve arkadaş ziyareti için, C3 iş toplantıları, konferanslar, gazetecilik, gemi mürettebatı ve uluslararası sürücüler için, C4 insani, tıbbi, vasilik ve hac amaçlı ziyaretler için ve C5 yalnızca yerleşik olmayan bir kişi için çalışan kısa süreli ziyaretçiler için (Gürcistan'ın uzaktan çalışan vizesine en yakın seçeneği). Yabancıların ve Vatansızların Hukuki Statüsü Hakkında Kanun'un 7. maddesinde tanımlanmıştır. Tek girişli kısa süreli vize 30 güne kadar geçerlidir; çok girişli türleri beş yıla kadar geçerli olabilir ve C5, beş yıl geçerlilik ve bir yıllık kalış süresiyle verilebilir. Vatandaşı olduğunuz ülke vizesiz giriş listesindeyse genellikle C vizesine hiç ihtiyacınız olmaz. 1 Mart 2026'dan bu yana Gürcistan'da ücretli çalışma ayrıca ayrı bir çalışma izni gerektirir."
-seoTitle: "Gürcistan C1–C5 Vizesi 2026: Turist, İş ve Uzaktan Çalışma"
+seoTitle: "Gürcistan C1–C5 Vizesi 2027: Turist, İş ve Uzaktan Çalışma"
 seoDescription: "C1 turizm, C2 aile ziyareti, C3 iş, C4 tıbbi/insani, C5 uzaktan çalışanlar (5 yıla kadar geçerlilik, 1 yıl kalış). Kimlerin ihtiyacı var ve nasıl başvurulur."
 reviewed: 2026-08-31
 checked: 2026-12-23

@@ -1,11 +1,11 @@
 ---
-title: "Le droit de travailler en Géorgie : l’autorisation de migration de travail expliquée (2026)"
+title: "Le droit de travailler en Géorgie : l’autorisation de migration de travail expliquée (2027)"
 category: immigration
 parent: guide-to-residence-permits
 lang: "fr"
 notice: "L’ordonnance gouvernementale n° 321 du 9 juillet 2026, en vigueur depuis le 10 juillet 2026, a profondément remanié la procédure. Elle définit désormais l’<strong>activité professionnelle de courte durée</strong> (jusqu’à 4 mois par an, avec enregistrement préalable obligatoire par l’employeur), impose un <strong>entretien vidéo obligatoire</strong> aux demandeurs indépendants et intègre les <strong>quotas d’employeur</strong> et les <strong>seuils de chiffre d’affaires</strong> à l’étape même du droit de travailler. Il n’existe pas encore de texte officiel en anglais — l’original géorgien fait foi."
 summary: "Le « droit de travailler » est l’autorisation dont un ressortissant étranger a besoin pour occuper un emploi rémunéré ou exploiter une entreprise à des fins économiques en Géorgie. Depuis la réforme de la migration de travail de 2026, il s’agit d’une autorisation distincte, accordée par le ministère du Travail via son système électronique de migration de travail, indépendamment de tout permis de séjour."
-seoTitle: "Permis de travail en Géorgie 2026 : le droit de travailler expliqué"
+seoTitle: "Permis de travail en Géorgie 2027 : le droit de travailler expliqué"
 seoDescription: "Depuis la réforme de 2026, un étranger a besoin d’un droit de travailler distinct du ministère du Travail pour un emploi ou une entreprise. Qui est concerné."
 reviewed: 2026-08-31
 checked: 2026-12-23
@@ -45,7 +45,7 @@ faq:
   - q: "Quelles sont les sanctions en cas de travail sans droit de travailler ?"
     a: "Travailler, ou organiser un travail, sans le droit de travailler requis constitue une infraction administrative. L’amende est de 2 000 GEL pour l’employeur ou l’organisateur de l’activité, et de 2 000 GEL pour l’immigré économique ou l’indépendant concerné ; en cas de récidive, l’amende est doublée, et en cas de nouvelle récidive, elle est triplée. Changer d’employeur ou de domaine d’activité sans renouveler le droit de travailler est également sanctionné d’une amende de 2 000 GEL. L’entrave au contrôle de la migration de travail ou le défaut de présentation des documents d’identité sont passibles d’amendes distinctes."
   - q: "Je vis et travaille déjà en Géorgie. Y a-t-il une date limite ?"
-    a: "Oui. En vertu des règles transitoires, un immigré économique enregistré avec un statut actif dans la base de données du ministère au 1er mars 2026 doit obtenir à la fois le droit de travailler et le permis de séjour correspondant au plus tard le 1er janvier 2027. Si vous arrivez ou changez de statut, le droit de travailler doit être obtenu avant de commencer le travail qui l’exige. Vérifiez les dispositions transitoires en vigueur auprès du ministère, car ce régime est nouveau et encore en cours de mise en œuvre."
+    a: "Le délai transitoire est écoulé. Un immigré économique enregistré avec un statut actif dans la base de données du ministère au 1er mars 2026 devait obtenir à la fois le droit de travailler et le permis de séjour correspondant au plus tard le 1er janvier 2027. Depuis, les règles ordinaires s’appliquent à tous : le droit de travailler doit être obtenu avant de commencer le travail qui l’exige. Si vous avez manqué le délai transitoire, adressez-vous au ministère ou à un avocat avant de continuer à travailler."
 tags:
   - work
 ---
@@ -233,7 +233,7 @@ Pour les employeurs, le droit de travailler est donc plus qu’une simple formal
 
 Le système du droit de travailler ayant été introduit en 2026, la loi prévoit un **dispositif transitoire** pour les étrangers qui vivaient et travaillaient déjà en Géorgie.
 
-Un immigré économique **enregistré avec un statut actif** dans le système de migration de travail du ministère **au 1er mars 2026** doit obtenir **à la fois le droit de travailler et le permis de séjour correspondant au plus tard le 1er janvier 2027**.
+Un immigré économique **enregistré avec un statut actif** dans le système de migration de travail du ministère **au 1er mars 2026** devait obtenir **à la fois le droit de travailler et le permis de séjour correspondant au plus tard le 1er janvier 2027**. Cette période transitoire est terminée.
 
 Pour toutes les autres personnes, les règles ordinaires s’appliquent. Lorsque la loi exige un droit de travailler, celui-ci doit être obtenu **avant** que le ressortissant étranger ne commence l’emploi ou l’activité indépendante concernés.
 

@@ -1,5 +1,5 @@
 ---
-title: "Vatandaşlığa Göre Gürcistan'a Giriş Kuralları (2026)"
+title: "Vatandaşlığa Göre Gürcistan'a Giriş Kuralları (2027)"
 category: "immigration"
 parent: guide-to-georgian-visas
 lang: "tr"

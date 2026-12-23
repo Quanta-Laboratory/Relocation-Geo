@@ -1,10 +1,10 @@
 ---
-title: "조지아로 자동차 수입 및 등록하기(2026)"
+title: "조지아로 자동차 수입 및 등록하기(2027)"
 category: live
 parent: everyday-essentials-georgia
 lang: "ko"
 summary: "조지아로 자동차를 수입하려면 국세청(RS)에서 통관을 거쳐 수입 관세, 소비세, 부가가치세를 납부한 뒤, 내무부 서비스청에서 차량을 등록하고 조지아 번호판을 받아야 합니다."
-seoTitle: "조지아 자동차 수입 2026: 소비세, 통관, 번호판"
+seoTitle: "조지아 자동차 수입 2027: 소비세, 통관, 번호판"
 seoDescription: "소비세는 6년 이하 차량 cm³당 GEL 1.5, 그보다 오래된 차량 GEL 4.5에 관세와 부가가치세가 더해집니다. 등록: 검사 GEL 20, 번호판 GEL 80, 등록증 GEL 100."
 reviewed: 2026-08-31
 checked: 2026-12-23

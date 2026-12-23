@@ -4,7 +4,7 @@ category: work
 parent: run-a-business-in-georgia
 lang: "tr"
 summary: "Gürcistan Girişimciler Hakkında Kanun uyarınca yabancılar, yerel kişilerle aynı koşullarla bir Gürcü şirketi kurabilir. Kayıt işlemlerini Ulusal Kamu Sicili Ajansı yürütür; kayıt hem devlet kaydı hem de vergi kaydı yerine geçer ve şirket, kaydedildiği andan itibaren var olur. Kanun beş şirket türünü tanır — kollektif şirket, komandit şirket, limited şirket (LLC), anonim şirket ve kooperatif — ve asgari sermaye şartı bulunmayan LLC en yaygın olanıdır."
-seoTitle: "Gürcistan'da Şirket (LLC) Kuruluşu 2026: Adımlar ve Harçlar"
+seoTitle: "Gürcistan'da Şirket (LLC) Kuruluşu 2027: Adımlar ve Harçlar"
 seoDescription: "Gürcistan'da asgari sermaye olmadan LLC kurun: işletme türlerinin karşılaştırması, ana sözleşme, belgeler ve harç — bir iş gününde 200 GEL, aynı gün 400 GEL."
 reviewed: 2026-08-31
 checked: 2026-12-23

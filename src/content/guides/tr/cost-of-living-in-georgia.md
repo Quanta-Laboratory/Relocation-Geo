@@ -1,10 +1,10 @@
 ---
-title: "Gürcistan'da Yaşam Maliyeti (2026)"
+title: "Gürcistan'da Yaşam Maliyeti (2027)"
 category: live
 parent: everyday-essentials-georgia
 lang: "tr"
 summary: "Gürcistan, Avrupa standartlarına göre ucuz bir ülkedir. Tiflis'te bekâr bir kişi kira dahil genellikle ayda yaklaşık 900–1.200 USD, bir çift yaklaşık 1.300–1.800 USD ve tek çocuklu bir aile yaklaşık 1.650–2.500 USD bütçe ayırır. En büyük gider kiradır; en pahalı bölgeler Tiflis'in merkezi ve Batum sahil şerididir. Gıda, ulaşım ve faturalar ise makul düzeydedir."
-seoTitle: "Gürcistan'da Yaşam Maliyeti 2026: Tiflis Bütçesi"
+seoTitle: "Gürcistan'da Yaşam Maliyeti 2027: Tiflis Bütçesi"
 seoDescription: "Tiflis'te aylık bütçeler (USD): bekâr ~900–1.200, çift ~1.300–1.800, aile ~1.650–2.500. Kira, gıda, ulaşım ve faturaların karşılaştırması."
 reviewed: 2026-08-31
 checked: 2026-12-23

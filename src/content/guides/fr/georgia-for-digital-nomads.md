@@ -1,10 +1,10 @@
 ---
-title: "La Géorgie pour les nomades numériques (2026)"
+title: "La Géorgie pour les nomades numériques (2027)"
 category: work
 lang: "fr"
 notice: "Les exemptions pour le travail à distance sont désormais explicites. Travailler <strong>entièrement à distance</strong>, ou fournir des services à un <strong>non-résident</strong> pour son activité hors de Géorgie, ne relève pas de l’obligation du droit d’exercer une activité professionnelle — y compris lorsque vous travaillez sous le statut d’entrepreneur individuel. Voir <a href=\"/fr/right-to-work-georgia\">le droit de travailler</a>."
 summary: "La Géorgie permet aux citoyens de plus de 90 pays d’entrer sans visa et de séjourner jusqu’à un an, n’impose les particuliers que sur leurs revenus de source géorgienne et propose aux entrepreneurs individuels un régime de petite entreprise à 1 %. Le grand changement de 2026 : percevoir des revenus depuis la Géorgie exige en général le droit de travailler — même si le travail entièrement à distance et le travail pour des clients étrangers (non résidents) sont en général exemptés"
-seoTitle: "La Géorgie pour les nomades numériques 2026 : un an sans visa, 1 %"
+seoTitle: "La Géorgie pour les nomades numériques 2027 : un an sans visa, 1 %"
 seoDescription: "Séjournez jusqu’à un an sans visa, ne payez l’impôt que sur vos revenus géorgiens ou optez pour le régime à 1 %. Ce que changent les règles 2026 du droit de travailler."
 reviewed: 2026-08-31
 checked: 2026-12-23

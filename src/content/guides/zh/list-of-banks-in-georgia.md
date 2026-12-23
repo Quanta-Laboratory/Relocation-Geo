@@ -1,11 +1,11 @@
 ---
-title: "格鲁吉亚银行：持牌银行完整名单及其业务（2026）"
+title: "格鲁吉亚银行：持牌银行完整名单及其业务（2027）"
 category: "live"
 parent: everyday-essentials-georgia
 lang: "zh"
 notice: "本页是格鲁吉亚国家银行颁发牌照的银行名录，列出每家银行的业务重点和产品范围。具体细节——外国人远程开户、最低余额、费用和利率——经常变化，由各银行自行规定；在依赖这些信息之前，请在银行官网上确认。"
 summary: "格鲁吉亚国家银行共向17家商业银行颁发了牌照。市场由两家综合性银行——Bank of Georgia和TBC——主导，Liberty Bank拥有最广泛的网点网络；此外还有外资集团银行（ProCredit、Ziraat、Isbank、Halyk、PASHA、Basisbank）、源自小额信贷的Credo Bank，以及三家新的数字银行（Paysera、Hash、Pave）。本页列出每家持牌银行的简介及其提供的产品。"
-seoTitle: "格鲁吉亚银行2026：全部17家持牌银行对比"
+seoTitle: "格鲁吉亚银行2027：全部17家持牌银行对比"
 seoDescription: "Bank of Georgia、TBC、Liberty、Basisbank、ProCredit、Credo以及数字银行Paysera、Hash和Pave——全部17家持牌银行及各自提供的服务。"
 reviewed: 2026-11-25
 checked: 2026-12-23
