@@ -27935,3 +27935,47 @@ Could you please provide the complete Georgian text that you'd like translated? 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7086110
 - **Relevance:** 0 | pages: — | topic: Military Hospital internal charter amendments | claude
 
+
+## 2026-12-24 08:01 UTC — doc 7083411
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the 2027 Budget of Kutaisi Municipality
+- **Title (KA):** ქალაქ ქუთაისის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Budget of Kutaisi Municipality for 2027
+- **Topic (KA):** ქალაქ ქუთაისის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7083411
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval | claude
+
+
+## 2026-12-24 08:01 UTC — doc 7084245
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Local Budget of Chkhorotsqu Municipality for 2027
+- **Title (KA):** ჩხოროწყუს მუნიციპალიტეტის 2027 წლის ადგილობრივი ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Local Budget of Chkhoroztsqu Municipality for 2027
+- **Topic (KA):** ჩხოროწყუს მუნიციპალიტეტის 2027 წლის ადგილობრივი ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7084245
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval | claude
+
+
+## 2026-12-24 08:01 UTC — doc 7085209
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution No. 36 of November 2, 2015 of the Tsalenjikha Municipality Council Regarding the Approval of the Procedure for Reimbursement of Expenses Incurred in Connection with the Performance of Duties by Members of the Tsalenjikha Municipality Council (except for officials holding positions)
+- **Title (KA):** „ჩხოროწყუს მუნიციპალიტეტის საკრებულოს წევრების (გარდა თანამდებობის პირებისა) მოვალეობის შესრულებასთან დაკავშირებით გაწეული ხარჯების ანაზღაურების წესის დამტკიცების შესახებ“ ჩხოროწყუს მუნიციპალიტეტის საკრებულოს 2015 წლის 2 ნოემბრის №36 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to Resolution No. 36 of November 2, 2015 of the Khobi Municipality Council on the approval of the procedure for reimbursement of expenses incurred in connection with the performance of duties by members of the Khobi Municipality Council (excluding officials holding office).
+- **Topic (KA):** „ჩხოროწყუს მუნიციპალიტეტის საკრებულოს წევრების (გარდა თანამდებობის პირებისა) მოვალეობის შესრულებასთან დაკავშირებით გაწეული ხარჯების ანაზღაურების წესის დამტკიცების შესახებ“ ჩხოროწყუს მუნიციპალიტეტის საკრებულოს 2015 წლის 2 ნოემბრის №36 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7085209
+- **Relevance:** 0 | pages: — | topic: Municipal council expense reimbursement procedure | claude
+
+
+## 2026-12-24 08:01 UTC — doc 7085315
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Approval of the Budget of Dedoplistsqaro Municipality for 2027
+- **Title (KA):** დედოფლისწყაროს მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Budget of Dedoplistskaro Municipality for 2027
+- **Topic (KA):** დედოფლისწყაროს მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7085315
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval | claude
+
