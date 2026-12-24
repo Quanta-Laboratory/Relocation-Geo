@@ -7,7 +7,7 @@ summary: "Un étranger peut conduire en Géorgie avec un permis étranger valide
 seoTitle: "Échanger son permis étranger en Géorgie sans examen"
 seoDescription: "Échanger un permis étranger contre un permis géorgien sans examen : documents, confirmation apostillée, certificat médical, 15 GEL, règle des 185 jours."
 reviewed: 2026-12-20
-checked: 2026-12-23
+checked: 2026-12-24
 sources:
   - name: "Service Agency du ministère de l’Intérieur — échange d’un permis délivré par un État étranger"
     url: "https://www.sa.gov.ge/p/driver-license/change-recovery/nonresident"

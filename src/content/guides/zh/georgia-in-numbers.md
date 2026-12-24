@@ -4,7 +4,7 @@ category: "about"
 lang: "zh"
 summary: "格鲁吉亚是南高加索地区一个规模较小、开放的中等偏上收入经济体。截至 2026 年 1 月 1 日，其人口约 394 万；2025 年名义 GDP 约 1,080 亿拉里（约 400 亿美元），当年实际经济增长 8.4%，2024 年为 9.7%（Geostat）。"
 reviewed: 2026-12-20
-checked: 2026-12-23
+checked: 2026-12-24
 order: 5
 sources:
   - name: "格鲁吉亚国家统计局（Geostat）——国内生产总值"
