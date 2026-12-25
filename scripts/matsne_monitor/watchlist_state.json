@@ -1,7 +1,7 @@
 {
   "nbg-high-risk-jurisdictions": {
-    "last_sweep": "2026-12-24T16:06:20.404846+00:00",
-    "last_sweep_ok": false,
+    "last_sweep": "2026-12-25T08:01:54.150832+00:00",
+    "last_sweep_ok": true,
     "known_ids": [
       "4862800",
       "5030955",

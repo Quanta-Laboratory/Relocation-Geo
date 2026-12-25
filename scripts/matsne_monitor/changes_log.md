@@ -28507,3 +28507,25 @@ Could you please provide the complete Georgian text that you'd like translated? 
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7090785
 - **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Gvar | claude
 
+
+## 2026-12-25 08:01 UTC — doc 7090925
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** JSC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Mariam Todashvili M2205)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: მარიამი თოდაშვილი M2205)
+- **Topic (EN):** JSC "Indeksi" Public Announcement Regarding Auction Appointment (Owner: Mariam Todashvili M2205)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: მარიამი თოდაშვილი M2205)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090925
+- **Relevance:** 0 | pages: — | topic: Property auction announcement for specific parcel | claude
+
+
+## 2026-12-25 08:01 UTC — doc 7091463
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Budget of Senaki Municipality for 2027
+- **Title (KA):** სენაკის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** Regarding the Approval of the Budget of Senaki Municipality for 2027
+- **Topic (KA):** სენაკის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7091463
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval | claude
+
