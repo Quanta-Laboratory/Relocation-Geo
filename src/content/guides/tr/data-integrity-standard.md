@@ -5,7 +5,7 @@ parent: "about"
 lang: "tr"
 summary: "Göç ve iş dünyasına ilişkin rehberliğin zaman içinde doğru, izlenebilir ve güvenilir kalması için Relocation.ge'nin hukuki ve düzenleyici bilgileri nasıl topladığı, yapılandırdığı, doğruladığı ve güncel tuttuğu."
 reviewed: 2026-08-31
-checked: 2026-12-24
+checked: 2026-12-25
 order: 2
 sources:
   - name: "Matsne — Gürcistan Mevzuat Bülteni"

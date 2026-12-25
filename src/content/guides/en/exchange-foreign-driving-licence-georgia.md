@@ -7,7 +7,7 @@ summary: "A foreigner can drive in Georgia on a valid foreign licence for up to 
 seoTitle: "Exchange a Foreign Driving Licence in Georgia: No Exam"
 seoDescription: "Swap a foreign driving licence for a Georgian one without exams: documents, the apostilled confirmation, medical certificate, GEL 15 fee, the 185-day rule."
 reviewed: 2026-12-20
-checked: 2026-12-24
+checked: 2026-12-25
 sources:
   - name: "Service Agency of the MIA — exchange of a foreign-issued driving licence"
     url: "https://www.sa.gov.ge/p/driver-license/change-recovery/nonresident"

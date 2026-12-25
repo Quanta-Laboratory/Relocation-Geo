@@ -7,7 +7,7 @@ summary: "Ausländer dürfen in Georgien mit einem gültigen ausländischen Füh
 seoTitle: "Führerschein in Georgien umtauschen: ohne Prüfung"
 seoDescription: "Ausländischen Führerschein ohne Prüfung in einen georgischen umtauschen: Unterlagen, apostillierte Bestätigung, ärztliches Attest, 15 GEL, 185-Tage-Regel."
 reviewed: 2026-12-20
-checked: 2026-12-24
+checked: 2026-12-25
 sources:
   - name: "Service-Agentur des Innenministeriums – Umtausch eines ausländischen Führerscheins"
     url: "https://www.sa.gov.ge/p/driver-license/change-recovery/nonresident"

@@ -7,7 +7,7 @@ summary: "外国人可以持有效的外国驾照在格鲁吉亚驾驶，最长�
 seoTitle: "在格鲁吉亚免考换领外国驾照"
 seoDescription: "如何免考将外国驾照换领为格鲁吉亚驾照：所需文件、经海牙认证的证明、体检证明、15 拉里费用及 185 天规则。"
 reviewed: 2026-12-20
-checked: 2026-12-24
+checked: 2026-12-25
 sources:
   - name: "内务部服务局——外国签发驾照的换领"
     url: "https://www.sa.gov.ge/p/driver-license/change-recovery/nonresident"
