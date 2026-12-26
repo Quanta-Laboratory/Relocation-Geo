@@ -4,7 +4,7 @@ category: "about"
 lang: "ar"
 summary: "كيف يحوّل موقع Relocation.ge الأحكام القانونية الرسمية إلى إرشادات واضحة: المصادر وعملية المراجعة وإدارة الإصدارات ونطاق المحتوى."
 reviewed: 2026-08-31
-checked: 2026-12-25
+checked: 2026-12-26
 order: 1
 sources:
   - name: "Matsne — الجريدة التشريعية لجورجيا"

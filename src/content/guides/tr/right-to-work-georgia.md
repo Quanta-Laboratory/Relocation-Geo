@@ -8,7 +8,7 @@ summary: "'Çalışma hakkı', yabancı uyruklu bir kişinin Gürcistan'da ücre
 seoTitle: "Gürcistan Çalışma İzni 2026: Çalışma Hakkı Açıklaması"
 seoDescription: "2026 işgücü göçü reformundan bu yana yabancıların iş veya ticari faaliyet için Çalışma Bakanlığı'ndan ayrı bir çalışma hakkı izni alması gerekir. Kimler muaf?"
 reviewed: 2026-08-31
-checked: 2026-12-25
+checked: 2026-12-26
 order: 5
 sources:
   - name: "Gürcistan İşgücü Göçü Kanunu (konsolide, İngilizce)"
