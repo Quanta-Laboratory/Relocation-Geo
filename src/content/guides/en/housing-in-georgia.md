@@ -59,3 +59,4 @@ In some cases, purchasing property above a certain value may also make you eligi
 
 - **[Renting a Home in Georgia](/en/renting-a-home-in-georgia)** — how leases work, deposits, tenant and landlord rights, and practical tips before signing a rental agreement.
 - **[Buying Property in Georgia](/en/buying-property-in-georgia-for-foreigners)** — what foreigners can buy, the purchase process, registration, taxes and restrictions on agricultural land.
+- **[Subsidised Mortgage for Families](/en/subsidised-mortgage-georgia)** — the state interest subsidy for families with a newborn: Georgian citizenship rule, GEL 200,000 limit, 5–7% for 5 years.

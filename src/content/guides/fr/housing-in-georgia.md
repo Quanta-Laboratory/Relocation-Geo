@@ -59,3 +59,4 @@ Dans certains cas, l’achat d’un bien d’une valeur supérieure à un certai
 
 - **[Louer un logement en Géorgie](/en/renting-a-home-in-georgia)** — le fonctionnement des baux, le dépôt de garantie, les droits des locataires et des bailleurs, et des conseils pratiques avant de signer un contrat de location.
 - **[Acheter un bien immobilier en Géorgie](/en/buying-property-in-georgia-for-foreigners)** — ce que les étrangers peuvent acheter, la procédure d’achat, l’enregistrement, les impôts et les restrictions sur les terres agricoles.
+- **[Prêt immobilier subventionné pour les familles](/fr/subsidised-mortgage-georgia)** — subvention d’État des intérêts pour les familles avec un nouveau-né : citoyenneté géorgienne, 200 000 GEL, 5–7 % sur 5 ans.

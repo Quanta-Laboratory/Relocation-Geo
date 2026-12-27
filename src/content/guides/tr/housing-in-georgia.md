@@ -59,3 +59,4 @@ Bazı durumlarda belirli bir değerin üzerinde mülk satın almak, **Gürcistan
 
 - **[Gürcistan'da Ev Kiralamak](/en/renting-a-home-in-georgia)** — kira sözleşmelerinin işleyişi, depozitolar, kiracı ve ev sahibi hakları ve kira sözleşmesi imzalamadan önce pratik ipuçları.
 - **[Gürcistan'da Mülk Satın Almak](/en/buying-property-in-georgia-for-foreigners)** — yabancıların neler satın alabileceği, satın alma süreci, tescil, vergiler ve tarım arazisine ilişkin kısıtlamalar.
+- **[Aileler İçin Sübvansiyonlu Konut Kredisi](/tr/subsidised-mortgage-georgia)** — yeni doğan çocuklu ailelere devlet faiz desteği: Gürcistan vatandaşlığı şartı, 200.000 GEL, 5 yıl %5–7.
