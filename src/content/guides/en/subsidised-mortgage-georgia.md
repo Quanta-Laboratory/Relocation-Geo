@@ -7,7 +7,7 @@ summary: "Georgia's Subsidised Mortgage Loan programme pays part of the interest
 seoTitle: "Subsidised Mortgage in Georgia: Who Qualifies, 5% or 7% Subsidy"
 seoDescription: "State mortgage interest subsidy in Georgia for families with a newborn: Georgian citizenship rule, mixed couples, GEL 200,000 limit, 5–7% subsidy for 5 years, banks."
 reviewed: 2026-12-23
-checked: 2026-12-23
+checked: 2026-12-28
 sources:
   - name: "Resolution No 388 of the Government of Georgia of 2 August 2021 — State Programme “Subsidised Mortgage Loan” (matsne)"
     url: "https://matsne.gov.ge/ka/document/view/5231778"
