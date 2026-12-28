@@ -29059,3 +29059,146 @@ Regarding the Assignment of the Name of Otia Ioseliani to Street No. 3 Located o
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7095412
 - **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Chokhatauri | claude
 
+
+## 2026-12-28 08:01 UTC — doc 7070974
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the 2027 Budget of Ajara (Upper Abkhazia) Municipality
+- **Title (KA):** აჟარის (ზემო აფხაზეთის) მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** Regarding the Approval of the Budget of Ajaria (Upper Abkhazia) Municipality for 2027
+- **Topic (KA):** აჟარის (ზემო აფხაზეთის) მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7070974
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval for Ajara | claude
+
+
+## 2026-12-28 08:01 UTC — doc 7088138
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution No. 62 of September 25, 2015 of the Zugdidi Municipality Council "On Reimbursement of Expenses Related to the Exercise of Powers by Members of the Zugdidi Municipality Council (Except for Officials Holding Positions in the Council)"
+- **Title (KA):** წყალტუბოს მუნიციპალიტეტის საკრებულოს წევრების (გარდა საკრებულოს თანამდებობის პირებისა) უფლებამოსილების განხორციელებასთან დაკავშირებული ხარჯების ანაზღაურების შესახებ“ წყალტუბოს მუნიციპალიტეტის საკრებულოს 2015 წლის 25 სექტემბრის №62 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Resolution №62 of September 25, 2015 of the Sakrebulo (Representative Body) of Valtsubo Municipality "On Reimbursement of Expenses Related to the Exercise of Powers by Members of the Sakrebulo of Valtsubo Municipality (Except for Persons Holding Positions in the Sakrebulo)"
+- **Topic (KA):** წყალტუბოს მუნიციპალიტეტის საკრებულოს წევრების (გარდა საკრებულოს თანამდებობის პირებისა) უფლებამოსილების განხორციელებასთან დაკავშირებული ხარჯების ანაზღაურების შესახებ“ წყალტუბოს მუნიციპალიტეტის საკრებულოს 2015 წლის 25 სექტემბრის №62 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7088138
+- **Relevance:** 0 | pages: — | topic: Municipal council expense reimbursement rules | claude
+
+
+## 2026-12-28 08:01 UTC — doc 7092479
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Notice by LLC "Consulting Groups" Regarding the Designation of an Auction (Owner: Araz Masimov N4217)
+- **Title (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: არაზ მასიმოვი N4217)
+- **Topic (EN):** Public Notice of LLC "Consulting Groups" Regarding the Appointment of an Auction (Owner: Araz Masimov N4217)
+- **Topic (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: არაზ მასიმოვი N4217)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7092479
+- **Relevance:** 0 | pages: — | topic: Property auction notice for specific property | claude
+
+
+## 2026-12-28 08:01 UTC — doc 7092525
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Announcement by LLC "Consulting Groups" Regarding the Designation of an Auction (Owner: Marine Iashvili N4220)
+- **Title (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: მარინე იაშვილი N4220)
+- **Topic (EN):** Limited Liability Company "Consulting Group" Public Notice on the Appointment of an Auction (Owner: Marine Iashvili N4220)
+- **Topic (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: მარინე იაშვილი N4220)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7092525
+- **Relevance:** 0 | pages: — | topic: Property auction notice for single property | claude
+
+
+## 2026-12-28 08:01 UTC — doc 7092540
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Notice of LLC "Consulting Groups" Regarding the Appointment of an Auction (Owner: Marine Iashvili N4221)
+- **Title (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: მარინე იაშვილი N4221)
+- **Topic (EN):** Public Notice of LLC "Consulting Groups" Regarding the Designation of an Auction (Owner: Marine Iashvili N4221)
+- **Topic (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: მარინე იაშვილი N4221)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7092540
+- **Relevance:** 0 | pages: — | topic: Property auction notice for specific owner | claude
+
+
+## 2026-12-28 08:01 UTC — doc 7092733
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** National Communications Commission of Georgia - Regarding the Extension of the Term of Private Radio Broadcasting License No. B18 of LLC "Evrika Teleradio Company"
+- **Title (KA):** საქართველოს კომუნიკაციების ეროვნული კომისია - შპს „ევრიკა ტელერადიოკომპანიის“ კერძო რადიომაუწყებლობის №B18 ლიცენზიის ვადის გაგრძელების თაობაზე
+- **Topic (EN):** The National Communications Commission of Georgia - On the Extension of the Term of Private Radio Broadcasting License No. B18 of LLC "Evrika Teleradio Company"
+- **Topic (KA):** საქართველოს კომუნიკაციების ეროვნული კომისია - შპს „ევრიკა ტელერადიოკომპანიის“ კერძო რადიომაუწყებლობის №B18 ლიცენზიის ვადის გაგრძელების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7092733
+- **Relevance:** 0 | pages: — | topic: Radio broadcasting license renewal for specific company | claude
+
+
+## 2026-12-28 08:02 UTC — doc 7092753
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Budget of Akhalkalaki Municipality for 2027
+- **Title (KA):** ახალქალაქის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Budget of Akhalkalaki Municipality for 2027
+- **Topic (KA):** ახალქალაქის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7092753
+- **Relevance:** 0 | pages: — | topic: Municipal budget allocation Akhalkalaki 2027 | claude
+
+
+## 2026-12-28 08:02 UTC — doc 7092786
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** National Communications Commission of Georgia - Regarding the Extension of the Term of Private Radio Broadcasting License No. B11 of LLC "Starvisia"
+- **Title (KA):** საქართველოს კომუნიკაციების ეროვნული კომისია - შპს „სტარვიზიის“ კერძო რადიომაუწყებლობის №B11 ლიცენზიის ვადის გაგრძელების თაობაზე
+- **Topic (EN):** National Communications Commission of Georgia - On Extension of the Term of Private Radio Broadcasting License No. B11 of LLC "Starvizi"
+- **Topic (KA):** საქართველოს კომუნიკაციების ეროვნული კომისია - შპს „სტარვიზიის“ კერძო რადიომაუწყებლობის №B11 ლიცენზიის ვადის გაგრძელების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7092786
+- **Relevance:** 0 | pages: — | topic: Radio broadcasting license renewal | claude
+
+
+## 2026-12-28 08:02 UTC — doc 7092985
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution No. 80 of December 28, 2018 of the Representative Body of Bagdati Municipality "On Approval of the Staffing List of Persons Holding Political Positions at the Representative Body of Bagdati Municipality and Professional Civil Servants of the Primary Structural Unit of the Representative Body - the Apparatus of the Representative Body, and the Amount of Official Benefits"
+- **Title (KA):** „ბაღდათის მუნიციპალიტეტის საკრებულოს პოლიტიკური თანამდებობის პირებისა და საკრებულოს პირველადი სტრუქტურული ერთეულის-საკრებულოს აპარატის პროფესიულ საჯარო მოხელეთა საშტატო ნუსხისა და თანამდებობრივი სარგოების ოდენობის დამტკიცების შესახებ“ ბაღდათის მუნიციპალიტეტის საკრებულოს 2018 წლის 28 დეკემბრის №80 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amending the Resolution №80 of December 28, 2018 of the Bagdati Municipality Council "On Approval of the Staff List of Political Office holders of the Bagdati Municipality Council and Professional Civil Servants of the Council's Primary Structural Unit—the Council Apparatus, and the Amount of Official Remuneration"
+- **Topic (KA):** „ბაღდათის მუნიციპალიტეტის საკრებულოს პოლიტიკური თანამდებობის პირებისა და საკრებულოს პირველადი სტრუქტურული ერთეულის-საკრებულოს აპარატის პროფესიულ საჯარო მოხელეთა საშტატო ნუსხისა და თანამდებობრივი სარგოების ოდენობის დამტკიცების შესახებ“ ბაღდათის მუნიციპალიტეტის საკრებულოს 2018 წლის 28 დეკემბრის №80 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7092985
+- **Relevance:** 0 | pages: — | topic: Municipal staffing and civil service remuneration | claude
+
+
+## 2026-12-28 08:02 UTC — doc 7093093
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** The National Communications Commission of Georgia - On the Extension of the Validity Period of Private Radio Broadcasting License No. B44 of LLC "Tele-Radio Prescompania Zari"
+- **Title (KA):** საქართველოს კომუნიკაციების ეროვნული კომისია - შპს „ტელე-რადიო პრესკომპანია ზარის“ კერძო რადიომაუწყებლობის №B44 ლიცენზიის მოქმედების ვადის გაგრძელების თაობაზე
+- **Topic (EN):** The National Communications Commission of Georgia - On the Extension of the Term of Operation of Private Radio Broadcasting License No. B44 of LLC "Tele-Radio Press Company Zari"
+- **Topic (KA):** საქართველოს კომუნიკაციების ეროვნული კომისია - შპს „ტელე-რადიო პრესკომპანია ზარის“ კერძო რადიომაუწყებლობის №B44 ლიცენზიის მოქმედების ვადის გაგრძელების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7093093
+- **Relevance:** 0 | pages: — | topic: Radio broadcast license renewal for local operator | claude
+
+
+## 2026-12-28 08:02 UTC — doc 7093433
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** The National Communications Commission of Georgia - On the Extension of the Term of Operation of Private Radio Broadcasting License No. B52 of LLC "Art Radio"
+- **Title (KA):** საქართველოს კომუნიკაციების ეროვნული კომისია - შპს „არტ რადიოს“ კერძო რადიომაუწყებლობის №B52 ლიცენზიის მოქმედების ვადის გაგრძელების თაობაზე
+- **Topic (EN):** The National Communications Commission of Georgia - On the Extension of the Term of Operation of Private Radio Broadcasting License No. B52 of LLC "Art Radio"
+- **Topic (KA):** საქართველოს კომუნიკაციების ეროვნული კომისია - შპს „არტ რადიოს“ კერძო რადიომაუწყებლობის №B52 ლიცენზიის მოქმედების ვადის გაგრძელების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7093433
+- **Relevance:** 0 | pages: — | topic: Radio broadcasting license renewal | claude
+
+
+## 2026-12-28 08:02 UTC — doc 7093795
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** The National Communications Commission of Georgia - On the Extension of the Term of Validity of Private Radio Broadcasting License No. B76 of LLC "Holding-Voice of Abkhazia"
+- **Title (KA):** საქართველოს კომუნიკაციების ეროვნული კომისია - შპს „ჰოლდინგი-აფხაზეთის ხმის“ კერძო რადიომაუწყებლობის №B76 ლიცენზიის მოქმედების ვადის გაგრძელების თაობაზე
+- **Topic (EN):** National Communications Commission of Georgia - Regarding the Extension of the Term of Operation of Private Radio Broadcasting License No. B76 of LLC "Holding-Voice of Abkhazia"
+- **Topic (KA):** საქართველოს კომუნიკაციების ეროვნული კომისია - შპს „ჰოლდინგი-აფხაზეთის ხმის“ კერძო რადიომაუწყებლობის №B76 ლიცენზიის მოქმედების ვადის გაგრძელების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7093795
+- **Relevance:** 0 | pages: — | topic: Private radio broadcasting license renewal | claude
+
+
+## 2026-12-28 08:02 UTC — doc 7095421
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Statute of the Agency for Cultural Events and Programs, a Legal Entity of Public Law
+- **Title (KA):** საჯარო სამართლის იურიდიული პირის – კულტურული ღონისძიებებისა და პროგრამების სააგენტოს დებულების დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Statute of the Agency for Cultural Events and Programs, a Legal Entity of Public Law
+- **Topic (KA):** საჯარო სამართლის იურიდიული პირის – კულტურული ღონისძიებებისა და პროგრამების სააგენტოს დებულების დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7095421
+- **Relevance:** 0 | pages: — | topic: Internal statute of cultural events agency | claude
+
