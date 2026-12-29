@@ -15,8 +15,6 @@ export interface HomeStrings {
   lede: string;
   noticeTitle: string;
   noticeLead: string;
-  /** [statement, link text] — same order as NOTICE_SLUGS in HomeLayout. */
-  notices: [string, string][];
   statsTitle: string;
   statsIntro: Linked;
   /** [value, label, source] */
@@ -41,12 +39,6 @@ export const HOME: Record<LangCode, HomeStrings> = {
     lede: 'Relocation.ge is a public, open-source project that organises official Georgian legal provisions into clear, source-based guidance on visas, residence permits, business, taxes and daily life — for international audiences.',
     noticeTitle: 'Important — 2027 legal changes',
     noticeLead: 'Several rules that affect foreigners change in 2027. The key ones:',
-    notices: [
-      ['Right to work: the transition period ended on 1 January 2027 — a residence permit alone no longer lets you work.', 'The right to work explained'],
-      ['Bank deposits are insured up to GEL 100,000 per depositor from 1 January 2027.', 'Banks in Georgia'],
-      ['Former Georgian citizens can restore citizenship with only a language test, keeping their other passport, until 1 January 2029.', 'Georgian citizenship'],
-      ['Crypto trading platforms pay 5% profit tax instead of 15% from 1 February 2027.', 'Crypto and VASP rules'],
-    ],
     statsTitle: 'Georgia at a glance',
     statsIntro: ['The economy, population and trade in a snapshot. Full picture in ', 'Georgia in Numbers', '.'],
     stats: [
@@ -82,12 +74,6 @@ export const HOME: Record<LangCode, HomeStrings> = {
     lede: 'Relocation.ge არის საჯარო, ღია კოდის პროექტი, რომელიც საქართველოს ოფიციალურ სამართლებრივ ნორმებს გასაგებ, წყაროებზე დაფუძნებულ გზამკვლევებად აქცევს ვიზების, ბინადრობის ნებართვების, ბიზნესის, გადასახადებისა და ყოველდღიური ცხოვრების შესახებ — საერთაშორისო აუდიტორიისთვის.',
     noticeTitle: 'მნიშვნელოვანია — 2027 წლის საკანონმდებლო ცვლილებები',
     noticeLead: '2027 წელს უცხოელებთან დაკავშირებული რამდენიმე წესი იცვლება. მთავარი:',
-    notices: [
-      ['შრომითი საქმიანობის უფლება: გარდამავალი პერიოდი 2027 წლის 1 იანვარს დასრულდა — მუშაობისთვის მხოლოდ ბინადრობის ნებართვა აღარ კმარა.', 'შრომითი საქმიანობის უფლება'],
-      ['2027 წლის 1 იანვრიდან საბანკო დეპოზიტები დაზღვეულია ერთ მეანაბრეზე 100 000 ლარამდე.', 'ბანკები საქართველოში'],
-      ['საქართველოს ყოფილ მოქალაქეებს 2029 წლის 1 იანვრამდე შეუძლიათ მოქალაქეობის აღდგენა მხოლოდ ენის გამოცდით, მეორე პასპორტის შენარჩუნებით.', 'საქართველოს მოქალაქეობა'],
-      ['2027 წლის 1 თებერვლიდან კრიპტოპლატფორმები მოგების გადასახადს 15%-ის ნაცვლად 5%-ით იხდიან.', 'კრიპტოვალუტა და VASP'],
-    ],
     statsTitle: 'საქართველო მოკლედ',
     statsIntro: ['ეკონომიკა, მოსახლეობა და ვაჭრობა მოკლედ. სრული სურათი იხილეთ გვერდზე ', '„საქართველო ციფრებში“', '.'],
     stats: [
@@ -123,12 +109,6 @@ export const HOME: Record<LangCode, HomeStrings> = {
     lede: 'Relocation.ge — общедоступный проект с открытым исходным кодом. Мы превращаем официальные нормы грузинского права в понятные руководства со ссылками на источники: о визах, видах на жительство, бизнесе, налогах и повседневной жизни — для международной аудитории.',
     noticeTitle: 'Важно: изменения в законах 2027 года',
     noticeLead: 'В 2027 году меняется ряд правил для иностранцев. Главное:',
-    notices: [
-      ['Право на работу: переходный период закончился 1 января 2027 года — одного ВНЖ для работы больше недостаточно.', 'Право на трудовую деятельность'],
-      ['С 1 января 2027 года вклады застрахованы до 100 000 лари на одного вкладчика.', 'Банки Грузии'],
-      ['Бывшие граждане Грузии могут восстановить гражданство только с экзаменом по языку и сохранить второй паспорт — до 1 января 2029 года.', 'Гражданство Грузии'],
-      ['С 1 февраля 2027 года криптоплатформы платят налог на прибыль 5% вместо 15%.', 'Криптовалюта и VASP'],
-    ],
     statsTitle: 'Грузия вкратце',
     statsIntro: ['Экономика, население и торговля в нескольких цифрах. Полная картина — на странице ', '«Грузия в цифрах»', '.'],
     stats: [
@@ -164,12 +144,6 @@ export const HOME: Record<LangCode, HomeStrings> = {
     lede: 'Relocation.ge — загальнодоступний проєкт із відкритим кодом. Ми перетворюємо офіційні норми грузинського права на зрозумілі посібники з посиланнями на джерела: про візи, посвідки на проживання, бізнес, податки та повсякденне життя — для міжнародної аудиторії.',
     noticeTitle: 'Важливо: зміни в законах 2027 року',
     noticeLead: 'У 2027 році змінюється низка правил для іноземців. Головне:',
-    notices: [
-      ['Право на роботу: перехідний період закінчився 1 січня 2027 року — самої посвідки на проживання для роботи вже недостатньо.', 'Право на роботу'],
-      ['З 1 січня 2027 року вклади застраховані до 100 000 ларі на одного вкладника.', 'Банки Грузії'],
-      ['Колишні громадяни Грузії можуть відновити громадянство лише з іспитом з мови та зберегти другий паспорт — до 1 січня 2029 року.', 'Громадянство Грузії'],
-      ['З 1 лютого 2027 року криптоплатформи сплачують податок на прибуток 5% замість 15%.', 'Криптовалюта та VASP'],
-    ],
     statsTitle: 'Грузія стисло',
     statsIntro: ['Економіка, населення та торгівля в кількох цифрах. Повна картина — на сторінці ', '«Грузія в цифрах»', '.'],
     stats: [
@@ -205,12 +179,6 @@ export const HOME: Record<LangCode, HomeStrings> = {
     lede: 'Relocation.ge ist ein öffentliches Open-Source-Projekt, das offizielle georgische Rechtsvorschriften zu klaren, quellenbasierten Leitfäden über Visa, Aufenthaltserlaubnisse, Unternehmen, Steuern und Alltag aufbereitet – für ein internationales Publikum.',
     noticeTitle: 'Wichtig – Gesetzesänderungen 2027',
     noticeLead: '2027 ändern sich mehrere Regeln für Ausländer. Die wichtigsten:',
-    notices: [
-      ['Recht auf Arbeitstätigkeit: Die Übergangsfrist endete am 1. Januar 2027 – eine Aufenthaltserlaubnis allein reicht zum Arbeiten nicht mehr.', 'Das Recht auf Arbeitstätigkeit erklärt'],
-      ['Bankeinlagen sind ab 1. Januar 2027 bis 100.000 GEL je Einleger versichert.', 'Banken in Georgien'],
-      ['Ehemalige georgische Staatsbürger können die Staatsbürgerschaft bis 1. Januar 2029 nur mit Sprachtest wiedererlangen und ihren anderen Pass behalten.', 'Georgische Staatsbürgerschaft'],
-      ['Krypto-Handelsplattformen zahlen ab 1. Februar 2027 5 % statt 15 % Gewinnsteuer.', 'Krypto und VASP'],
-    ],
     statsTitle: 'Georgien auf einen Blick',
     statsIntro: ['Wirtschaft, Bevölkerung und Handel in Kürze. Das vollständige Bild finden Sie unter ', 'Georgien in Zahlen', '.'],
     stats: [
@@ -246,12 +214,6 @@ export const HOME: Record<LangCode, HomeStrings> = {
     lede: 'Relocation.ge est un projet public et open source qui transforme les textes juridiques officiels géorgiens en guides clairs et sourcés sur les visas, les permis de séjour, l’entreprise, la fiscalité et la vie quotidienne — pour un public international.',
     noticeTitle: 'Important — changements législatifs de 2027',
     noticeLead: 'Plusieurs règles concernant les étrangers changent en 2027. Les principales :',
-    notices: [
-      ['Droit de travailler : la période transitoire a pris fin le 1er janvier 2027 — un permis de séjour seul ne permet plus de travailler.', 'Le droit de travailler expliqué'],
-      ['Les dépôts bancaires sont garantis jusqu’à 100 000 GEL par déposant depuis le 1er janvier 2027.', 'Banques en Géorgie'],
-      ['Les anciens citoyens géorgiens peuvent recouvrer la citoyenneté avec un simple test de langue, en gardant leur autre passeport, jusqu’au 1er janvier 2029.', 'Citoyenneté géorgienne'],
-      ['Les plateformes de négociation de cryptoactifs paient 5 % d’impôt sur les bénéfices au lieu de 15 % depuis le 1er février 2027.', 'Crypto et VASP'],
-    ],
     statsTitle: 'La Géorgie en bref',
     statsIntro: ['L’économie, la population et le commerce en un coup d’œil. Tous les détails dans ', 'La Géorgie en chiffres', '.'],
     stats: [
@@ -287,12 +249,6 @@ export const HOME: Record<LangCode, HomeStrings> = {
     lede: 'Relocation.ge הוא פרויקט ציבורי בקוד פתוח ההופך את הוראות החוק הרשמיות של גאורגיה למדריכים ברורים ומבוססי מקורות על אשרות, אישורי שהייה, עסקים, מיסים וחיי היומיום — לקהל בינלאומי.',
     noticeTitle: 'חשוב — שינויי חקיקה ב־2027',
     noticeLead: 'כמה כללים הנוגעים לזרים משתנים ב־2027. העיקריים שבהם:',
-    notices: [
-      ['הזכות לעבוד: תקופת המעבר הסתיימה ב־1 בינואר 2027 — אישור שהייה לבדו כבר אינו מאפשר לעבוד.', 'הסבר על הזכות לעבוד'],
-      ['מ־1 בינואר 2027 פיקדונות בנקאיים מבוטחים עד 100,000 לארי למפקיד.', 'בנקים בגאורגיה'],
-      ['אזרחי גאורגיה לשעבר יכולים לשחזר אזרחות במבחן שפה בלבד, תוך שמירה על הדרכון האחר, עד 1 בינואר 2029.', 'אזרחות גאורגית'],
-      ['מ־1 בפברואר 2027 פלטפורמות מסחר בקריפטו משלמות מס רווחים של 5% במקום 15%.', 'קריפטו ו־VASP'],
-    ],
     statsTitle: 'גאורגיה במבט מהיר',
     statsIntro: ['הכלכלה, האוכלוסייה והסחר בתמצית. התמונה המלאה בעמוד ', 'גאורגיה במספרים', '.'],
     stats: [
@@ -328,12 +284,6 @@ export const HOME: Record<LangCode, HomeStrings> = {
     lede: 'Relocation.ge 是一个公开的开源项目，面向国际读者，将格鲁吉亚官方法律规定整理为清晰、有据可查的指南，涵盖签证、居留许可、经商、税务和日常生活。',
     noticeTitle: '重要提示：2027 年法律变更',
     noticeLead: '2027 年，多项涉及外国人的规定发生变化。要点如下：',
-    notices: [
-      ['工作权：过渡期已于 2027 年 1 月 1 日结束——仅凭居留许可已不能工作。', '工作权详解'],
-      ['自 2027 年 1 月 1 日起，银行存款每位存款人最高保额为 100,000 拉里。', '格鲁吉亚的银行'],
-      ['2029 年 1 月 1 日前，前格鲁吉亚公民只需通过语言考试即可恢复国籍，并可保留其他护照。', '格鲁吉亚国籍'],
-      ['自 2027 年 2 月 1 日起，加密货币交易平台的利润税由 15% 降至 5%。', '加密货币与 VASP'],
-    ],
     statsTitle: '格鲁吉亚概览',
     statsIntro: ['经济、人口与贸易速览。完整数据请见', '《数说格鲁吉亚》', '。'],
     stats: [
@@ -369,12 +319,6 @@ export const HOME: Record<LangCode, HomeStrings> = {
     lede: 'Relocation.ge は、ジョージアの公式な法規定を、ビザ、在留許可、ビジネス、税金、日常生活に関する出典付きのわかりやすいガイドにまとめた、世界の読者に向けた公開のオープンソースプロジェクトです。',
     noticeTitle: '重要：2027年の法改正',
     noticeLead: '2027年に、外国人に関わる複数の規則が変わります。主な変更点：',
-    notices: [
-      ['就労権：移行期間は2027年1月1日に終了し、在留許可だけでは働けなくなりました。', '就労権の解説'],
-      ['2027年1月1日から、銀行預金は預金者1人あたり10万ラリまで保護されます。', 'ジョージアの銀行'],
-      ['元ジョージア国民は2029年1月1日まで、語学試験のみで、他国の旅券を保持したまま国籍を回復できます。', 'ジョージア国籍'],
-      ['2027年2月1日から、暗号資産取引プラットフォームの法人利益税は15％から5％になります。', '暗号資産とVASP'],
-    ],
     statsTitle: 'ひと目でわかるジョージア',
     statsIntro: ['経済、人口、貿易の概要です。詳しくは', '「数字で見るジョージア」', 'をご覧ください。'],
     stats: [
@@ -410,12 +354,6 @@ export const HOME: Record<LangCode, HomeStrings> = {
     lede: 'Relocation.ge는 조지아의 공식 법 규정을 비자, 체류 허가, 사업, 세금, 일상생활에 관한 명확하고 출처가 있는 안내로 정리하는 공개 오픈소스 프로젝트로, 전 세계 독자를 위해 만들어졌습니다.',
     noticeTitle: '중요 — 2027년 법률 변경',
     noticeLead: '2027년에 외국인에게 영향을 주는 여러 규정이 바뀝니다. 주요 내용:',
-    notices: [
-      ['취업 권리: 경과 기간이 2027년 1월 1일에 끝나, 체류 허가만으로는 더 이상 일할 수 없습니다.', '취업 권리 안내'],
-      ['2027년 1월 1일부터 은행 예금은 예금자 1인당 100,000라리까지 보호됩니다.', '조지아의 은행'],
-      ['조지아 국적을 잃은 사람은 2029년 1월 1일까지 언어 시험만으로 다른 여권을 유지한 채 국적을 회복할 수 있습니다.', '조지아 국적'],
-      ['2027년 2월 1일부터 암호화폐 거래 플랫폼의 이윤세가 15%에서 5%로 낮아집니다.', '암호화폐와 VASP'],
-    ],
     statsTitle: '한눈에 보는 조지아',
     statsIntro: ['경제, 인구, 무역을 간단히 정리했습니다. 전체 내용은 ', '숫자로 보는 조지아', '에서 확인하세요.'],
     stats: [
@@ -451,12 +389,6 @@ export const HOME: Record<LangCode, HomeStrings> = {
     lede: 'Relocation.ge, Gürcistan’ın resmî yasal düzenlemelerini vizeler, oturma izinleri, iş, vergiler ve günlük yaşam hakkında açık, kaynaklara dayalı rehberlere dönüştüren, uluslararası okurlara yönelik, herkese açık ve açık kaynaklı bir projedir.',
     noticeTitle: 'Önemli — 2027 yasal değişiklikleri',
     noticeLead: 'Yabancıları etkileyen birçok kural 2027\'de değişiyor. Başlıcaları:',
-    notices: [
-      ['Çalışma hakkı: geçiş süresi 1 Ocak 2027\'de sona erdi — tek başına oturma izni artık çalışmak için yeterli değil.', 'Çalışma hakkı rehberi'],
-      ['Banka mevduatları 1 Ocak 2027\'den itibaren mudi başına 100.000 GEL\'e kadar sigortalıdır.', 'Gürcistan\'daki bankalar'],
-      ['Eski Gürcistan vatandaşları, diğer pasaportlarını koruyarak yalnızca dil sınavıyla 1 Ocak 2029\'a kadar vatandaşlığa geri dönebilir.', 'Gürcistan vatandaşlığı'],
-      ['Kripto işlem platformları 1 Şubat 2027\'den itibaren %15 yerine %5 kurumlar vergisi öder.', 'Kripto ve VASP'],
-    ],
     statsTitle: 'Bir bakışta Gürcistan',
     statsIntro: ['Ekonomi, nüfus ve ticaretin kısa özeti. Tam tablo için: ', 'Rakamlarla Gürcistan', '.'],
     stats: [
@@ -492,12 +424,6 @@ export const HOME: Record<LangCode, HomeStrings> = {
     lede: 'Relocation.ge مشروع عام مفتوح المصدر يحوّل الأحكام القانونية الرسمية في جورجيا إلى أدلة واضحة وموثقة بالمصادر حول التأشيرات وتصاريح الإقامة والأعمال والضرائب والحياة اليومية — لجمهور دولي.',
     noticeTitle: 'مهم — التغييرات القانونية لعام 2027',
     noticeLead: 'تتغيّر عدة قواعد تخص الأجانب في عام 2027. وأهمها:',
-    notices: [
-      ['حق العمل: انتهت الفترة الانتقالية في 1 يناير 2027 — لم يعد تصريح الإقامة وحده كافيًا للعمل.', 'شرح حق العمل'],
-      ['الودائع المصرفية مؤمّنة حتى 100,000 لاري لكل مودع اعتبارًا من 1 يناير 2027.', 'البنوك في جورجيا'],
-      ['يمكن لمواطني جورجيا السابقين استعادة الجنسية باختبار لغة فقط مع الاحتفاظ بجوازهم الآخر حتى 1 يناير 2029.', 'الجنسية الجورجية'],
-      ['تدفع منصات تداول العملات المشفّرة ضريبة أرباح 5% بدلًا من 15% اعتبارًا من 1 فبراير 2027.', 'العملات المشفّرة وVASP'],
-    ],
     statsTitle: 'جورجيا في لمحة',
     statsIntro: ['الاقتصاد والسكان والتجارة باختصار. الصورة الكاملة في صفحة ', 'جورجيا بالأرقام', '.'],
     stats: [

@@ -19,6 +19,7 @@ from pathlib import Path
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import banner  # noqa: E402
 import pending  # noqa: E402
 from lib import (SITE, action_url, claude, extract_json, preview_upload, review_url,  # noqa: E402
                  sh, telegram)
@@ -235,12 +236,14 @@ def main() -> int:
     alias = f"edit-{DOC_ID}".lower()
     preview = preview_upload(alias)
     first_slug, first_lang = next(iter(changed))
+    banner_item = banner.decide(meta, act_block, plan["summary_en"], plan["reason_en"], first_slug)
     proposal = {
         "doc": meta, "branch": BRANCH, "created": dt.datetime.utcnow().isoformat(timespec="seconds") + "Z",
         "kind": "new" if new_article else "update",
         "summary_en": plan["summary_en"], "reason_en": plan["reason_en"], "problems": plan["problems"],
         "preview_url": f"{preview.rstrip('/')}/{first_lang}/{first_slug}/" if preview else "",
         "files": [{"slug": k[0], "lang": k[1], **v} for k, v in changed.items()],
+        "banner": banner_item,
     }
     (ROOT / ".edits").mkdir(exist_ok=True)
     (ROOT / ".edits/proposal.json").write_text(json.dumps(proposal, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -255,6 +258,9 @@ def main() -> int:
     msg = ("✍️ <b>Edit ready for review</b>" + (" — <b>new article</b>" if new_article else "") + "\n\n"
            f"📄 {html.escape(meta['title_en'][:300])}\n"
            f"💡 {html.escape(plan['reason_en'])}\n\n{html.escape(plan['summary_en'])}\n\n📚 {pages}")
+    if banner_item:
+        msg += ("\n\n📌 <b>Homepage banner</b> (added on publish):\n"
+                f"{html.escape(banner_item['text']['en'])}\n{html.escape(banner_item['text']['ru'])}")
     if plan["problems"]:
         msg += "\n\n⚠️ Skipped: " + html.escape("; ".join(plan["problems"]))
     buttons = [[{"text": "👀 Review edit", "url": review_url(DOC_ID, sha)}]]

@@ -12,6 +12,9 @@ Flow
   4. The review page (worker /edits/<doc>) reads proposal.json from the branch
      at an exact commit (raw.githubusercontent.com), shows a before/after diff,
      lets you edit the new text, publish or reject → apply-edit.yml.
+  5. banner.py: draft.py also asks Claude whether the change belongs on the
+     homepage banner (src/data/home-notices.json). The proposed item is shown
+     in the Telegram message and is added on publish only.
 
 Signing: HMAC-SHA256 with a key derived from ANTHROPIC_API_KEY, which both
 GitHub Actions and the Worker already hold (kept in sync by
