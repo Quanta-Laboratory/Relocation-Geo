@@ -1,0 +1,128 @@
+---
+// Home page, shared by every language: src/pages/<lang>/index.astro only passes
+// `lang`. Texts live in src/i18n/home.ts; the guide lists are built from the
+// content collection of that language.
+import BaseLayout from './BaseLayout.astro';
+import { getCollection } from 'astro:content';
+import { ui, dirFor, LANGS, type LangCode } from '../i18n/ui';
+import { HOME } from '../i18n/home';
+
+const { lang } = Astro.props as { lang: LangCode };
+const t = ui(lang);
+const h = HOME[lang];
+
+const all = await getCollection('guides', ({ data }) => data.lang === lang && !data.draft);
+const slugOf = (e: { id: string }) => e.id.replace(/^[a-z]{2}\//, '');
+// Only top-level pages appear on the homepage. Pages that declare a `parent`
+// are nested under their pillar page and are reachable from there.
+// "Georgia in Numbers" is featured at the top of the page, so it is excluded
+// from the hub lists below (it would otherwise appear under About).
+const featuredSlugs = ['georgia-in-numbers'];
+const byCat = (c: string) =>
+  all
+    .filter((e) => e.data.category === c && !e.data.parent && !featuredSlugs.includes(slugOf(e)))
+    .sort((a, b) => a.data.order - b.data.order);
+const to = (slug: string) => `/${lang}/${slug}`;
+
+const translations = LANGS.map((l) => ({
+  code: l.code,
+  native: l.native,
+  href: `/${l.code}/`,
+  active: l.code === lang,
+}));
+
+const hubIds = ['immigration', 'work', 'tax', 'students', 'live', 'about'] as const;
+// Same order as HOME[lang].notices.
+const NOTICE_SLUGS = ['right-to-work-georgia', 'd6-visa-georgia', 'short-term-residence-permit-property-georgia'];
+const notes: Record<string, { tag: string; text: [string, string, string]; href: string; hreflang?: string }> = {
+  students: { tag: h.tagNew, text: h.noteStudents, href: to('d6-visa-georgia') },
+  work: { tag: h.tagNew, text: h.noteWork, href: to('right-to-work-georgia') },
+  // The entry checker exists only in English.
+  immigration: { tag: h.tagTool, text: h.noteImmigration, href: '/en/georgia-entry-checker', hreflang: 'en' },
+};
+
+// Line icons — 24px grid, 1.75px stroke, square caps, no fills (brand iconography).
+const iconAttrs = 'viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"';
+const icons: Record<string, string> = {
+  immigration: `<svg ${iconAttrs}><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6"/><path d="M9 16h6"/></svg>`,
+  work: `<svg ${iconAttrs}><rect x="3" y="7" width="18" height="13"/><path d="M8 7V5h8v2"/><path d="M3 12h18"/></svg>`,
+  tax: `<svg ${iconAttrs}><circle cx="8" cy="8" r="2.25"/><circle cx="16" cy="16" r="2.25"/><path d="M6 18 18 6"/></svg>`,
+  students: `<svg ${iconAttrs}><path d="M12 4 22 9l-10 5L2 9z"/><path d="M6 11v5c0 1.2 2.7 2.5 6 2.5s6-1.3 6-2.5v-5"/></svg>`,
+  live: `<svg ${iconAttrs}><path d="M4 11 12 4l8 7"/><path d="M6 10v10h12V10"/></svg>`,
+  about: `<svg ${iconAttrs}><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg>`,
+};
+---
+<BaseLayout
+  seoTitle={h.seoTitle}
+  description={h.description}
+  lang={lang}
+  dir={dirFor(lang)}
+  translations={translations}
+  languageLabel={t.language}
+>
+  <main id="main" class="wrap">
+    <p class="kicker">{h.kicker}</p>
+    <h1>{h.h1}</h1>
+    <p class="lede">{h.lede}</p>
+
+    <aside class="notice-banner" role="region" aria-label={h.noticeTitle}>
+      <p class="notice-banner__title">{h.noticeTitle}</p>
+      <div class="notice-banner__content">
+        <p class="notice-banner__lead">{h.noticeLead}</p>
+        <ul class="notice-list">
+          {h.notices.map(([text, link], i) => (
+            <li>
+              <strong>{text}</strong>{' '}
+              <a href={to(NOTICE_SLUGS[i])}>{link} {dirFor(lang) === 'rtl' ? '←' : '→'}</a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </aside>
+
+    <section class="home-stats" aria-label={h.statsTitle}>
+      <h2 class="home-stats__title">{h.statsTitle}</h2>
+      <p class="home-stats__intro">{h.statsIntro[0]}<a href={to('georgia-in-numbers')}><strong>{h.statsIntro[1]}</strong></a>{h.statsIntro[2]}</p>
+      <div class="stat-cards">
+        {h.stats.map(([value, label, source]) => (
+          <div class="stat-card"><div class="stat-card__value">{value}</div><div class="stat-card__label">{label}</div><div class="stat-card__note">{source}</div></div>
+        ))}
+      </div>
+    </section>
+
+    <a href="#immigration" class="start-button">
+      {h.start}
+      <svg width="18" height="18" viewBox="0 0 33 40" fill="currentColor" aria-hidden="true">
+        <path d="M0 0h13l20 20-20 20H0l20-20z" />
+      </svg>
+    </a>
+
+    <div class="grid">
+      {hubIds.map((id) => (
+        <section class="hub" id={id}>
+          <h2><span class="hub__icon" set:html={icons[id]} />{t.categories[id]}</h2>
+          <p class="desc">{h.desc[id]}</p>
+          {notes[id] && (
+            <p class="hub-note">
+              <span class="hub-note__tag">{notes[id].tag}</span>
+              <span>{notes[id].text[0]}<a href={notes[id].href} hreflang={notes[id].hreflang}>{notes[id].text[1]}</a>{notes[id].text[2]}</span>
+            </p>
+          )}
+          <ul>
+            {byCat(id).map((e) => (
+              <li><a href={to(slugOf(e))}>{e.data.title}</a></li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
+
+    <div class="sources">
+      <h2>{t.sources}</h2>
+      <p style="color:var(--grey-1)">{h.sourcesIntro}</p>
+      <ul>
+        {h.sources.map((s) => <li>{s}</li>)}
+      </ul>
+    </div>
+  </main>
+</BaseLayout>
