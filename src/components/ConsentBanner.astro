@@ -1,19 +1,33 @@
 ---
 // Lightweight GDPR cookie-consent banner. Only renders when analytics is enabled.
 // On "Accept" it grants Consent Mode; on "Decline" it keeps everything denied.
+const { lang = 'en' } = Astro.props;
+// [dialog label, text, accept, decline]
+const TEXT: Record<string, [string, string, string, string]> = {
+  en: ['Cookie consent', 'We use cookies for analytics to understand how visitors use Relocation.ge and to improve our content. You can accept or decline.', 'Accept', 'Decline'],
+  ka: ['თანხმობა cookie-ფაილებზე', 'ჩვენ ვიყენებთ ანალიტიკურ cookie-ფაილებს, რათა გავიგოთ, როგორ იყენებენ ვიზიტორები Relocation.ge-ს, და გავაუმჯობესოთ მასალები. შეგიძლიათ დაეთანხმოთ ან უარყოთ.', 'თანხმობა', 'უარყოფა'],
+  ru: ['Согласие на cookie', 'Мы используем аналитические cookie, чтобы понимать, как посетители пользуются Relocation.ge, и улучшать материалы. Вы можете согласиться или отказаться.', 'Принять', 'Отклонить'],
+  uk: ['Згода на cookie', 'Ми використовуємо аналітичні cookie, щоб розуміти, як відвідувачі користуються Relocation.ge, і покращувати матеріали. Ви можете погодитися або відмовитися.', 'Прийняти', 'Відхилити'],
+  de: ['Cookie-Einwilligung', 'Wir verwenden Cookies zu Analysezwecken, um zu verstehen, wie Besucher Relocation.ge nutzen, und um unsere Inhalte zu verbessern. Sie können zustimmen oder ablehnen.', 'Akzeptieren', 'Ablehnen'],
+  fr: ['Consentement aux cookies', 'Nous utilisons des cookies d’analyse pour comprendre comment les visiteurs utilisent Relocation.ge et améliorer nos contenus. Vous pouvez accepter ou refuser.', 'Accepter', 'Refuser'],
+  he: ['הסכמה לעוגיות', 'אנו משתמשים בעוגיות לצורכי ניתוח כדי להבין כיצד המבקרים משתמשים ב־Relocation.ge וכדי לשפר את התוכן. אפשר לאשר או לדחות.', 'אישור', 'דחייה'],
+  zh: ['Cookie 同意', '我们使用分析类 Cookie 来了解访问者如何使用 Relocation.ge，并改进内容。您可以接受或拒绝。', '接受', '拒绝'],
+  ja: ['Cookieの同意', '訪問者による Relocation.ge の利用状況を把握し、コンテンツを改善するため、分析用のCookieを使用しています。同意または拒否を選択できます。', '同意する', '拒否する'],
+  ko: ['쿠키 동의', '방문자가 Relocation.ge를 어떻게 이용하는지 파악하고 콘텐츠를 개선하기 위해 분석용 쿠키를 사용합니다. 동의하거나 거부할 수 있습니다.', '동의', '거부'],
+  tr: ['Çerez onayı', 'Ziyaretçilerin Relocation.ge’yi nasıl kullandığını anlamak ve içeriğimizi geliştirmek için analiz çerezleri kullanıyoruz. Kabul edebilir veya reddedebilirsiniz.', 'Kabul et', 'Reddet'],
+  ar: ['الموافقة على ملفات تعريف الارتباط', 'نستخدم ملفات تعريف الارتباط لأغراض التحليل لفهم كيفية استخدام الزوار لموقع Relocation.ge ولتحسين المحتوى. يمكنك القبول أو الرفض.', 'قبول', 'رفض'],
+};
+const [label, text, accept, decline] = TEXT[lang] ?? TEXT.en;
 const GTM_ID = import.meta.env.PUBLIC_GTM_ID || '';
 const GA4_ID = import.meta.env.PUBLIC_GA4_ID || 'G-TQPWEETDJ1';
 const enabled = GTM_ID || GA4_ID;
 ---
 {enabled && (
-  <div id="consent-banner" role="dialog" aria-label="Cookie consent" hidden>
-    <p class="consent-text">
-      We use cookies for analytics to understand how visitors use Relocation.ge and to
-      improve our content. You can accept or decline.
-    </p>
+  <div id="consent-banner" role="dialog" aria-label={label} hidden>
+    <p class="consent-text">{text}</p>
     <div class="consent-actions">
-      <button id="consent-accept" type="button" class="consent-btn consent-accept">Accept</button>
-      <button id="consent-decline" type="button" class="consent-btn consent-decline">Decline</button>
+      <button id="consent-accept" type="button" class="consent-btn consent-accept">{accept}</button>
+      <button id="consent-decline" type="button" class="consent-btn consent-decline">{decline}</button>
     </div>
   </div>
 

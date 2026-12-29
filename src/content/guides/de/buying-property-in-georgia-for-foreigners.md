@@ -5,7 +5,7 @@ parent: housing-in-georgia
 lang: "de"
 summary: "Ausländer können in Georgien nahezu jede Immobilie – Wohnungen, Gewerbeflächen, Hotels und nichtlandwirtschaftliche Grundstücke – zu denselben Bedingungen wie Staatsbürger kaufen und besitzen, ohne dass eine Aufenthaltserlaubnis erforderlich ist. Das Eigentum geht erst über, wenn das Recht des Käufers im Öffentlichen Register eingetragen ist. Landwirtschaftliche Flächen sind die wichtigste Ausnahme."
 reviewed: 2026-08-31
-checked: 2026-12-23
+checked: 2026-12-29
 sources:
   - name: "Zivilgesetzbuch Georgiens (Gesetzesanzeiger)"
     url: https://matsne.gov.ge/en/document/view/31702
@@ -47,4 +47,4 @@ Die Eintragung erfolgt durch die Nationale Agentur des Öffentlichen Registers (
 ## Ein typischer Kauf, Schritt für Schritt
 
 In der Praxis läuft ein typischer Kauf so ab: Zuerst prüfen Sie anhand der Katasternummer im Öffentlichen Register das Eigentum des Verkäufers und etwaige Belastungen; anschließend vereinbaren und unterzeichnen Sie einen schriftlichen Kaufvertrag, entweder vor einem Notar oder direkt im Rahmen des Eintragungsverfahrens; und schließlich lassen Sie den Eigentumsübergang bei der Nationalen Agentur des Öffentlichen Registers (NAPR) über ein Haus der Justiz (Public Service Hall) eintragen. Das Eigentum wird im Zeitpunkt der Eintragung rechtswirksam.
-Da das Eintragungsverfahren vergleichsweise einfach und effizient ist, entstehen die größten rechtlichen Risiken in der Regel in der Phase der Due-Diligence-Prüfung. Bevor Sie eine Zahlung leisten, prüfen Sie das Eigentumsrecht des Verkäufers, kontrollieren Sie die eingetragenen Grenzen und die Fläche der Immobilie und stellen Sie sicher, dass sie frei von Hypotheken, Pfändungen, Dienstbarkeiten oder anderen eingetragenen Ansprüchen ist, die Ihre Rechte beeinträchtigen könnten.
+Da das Eintragungsverfahren vergleichsweise einfach und effizient ist, entstehen die größten rechtlichen Risiken in der Regel in der Phase der Due-Diligence-Prüfung. Bevor Sie eine Zahlung leisten, prüfen Sie das Eigentumsrecht des Verkäufers, kontrollieren Sie die eingetragenen Grenzen und die Fläche der Immobilie und stellen Sie sicher, dass sie frei von Hypotheken, Pfändungen, Dienstbarkeiten oder anderen eingetragenen Ansprüchen ist, die Ihre Rechte beeinträchtigen könnten. Familien, in denen mindestens ein Ehepartner georgischer Staatsbürger ist, können einen [staatlichen Zinszuschuss zur Hypothek](/de/subsidised-mortgage-georgia) erhalten.

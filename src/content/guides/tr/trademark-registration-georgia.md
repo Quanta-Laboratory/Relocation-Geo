@@ -5,9 +5,11 @@ parent: run-a-business-in-georgia
 lang: "tr"
 summary: "Gürcistan'da markalar, Gürcistan Markalar Hakkında Kanun uyarınca Ulusal Fikri Mülkiyet Merkezi Sakpatenti tarafından tescil edilir. Standart bir tescil yaklaşık bir yıl sürer: şekli inceleme (1 ay), esasa ilişkin inceleme (6 aya kadar), yayım ve 3 aylık itiraz süresi. Hızlandırılmış yol yaklaşık 7 iş gününde karar verilmesini sağlar. Resmî ücretler ABD doları olarak belirlenir ve lari ile ödenir: bir sınıf için standart yolda yaklaşık 420 USD, hızlandırılmış yolda 840 USD; elektronik başvuruda %20 indirim uygulanır; her ek sınıf 50 USD (hızlandırılmış yolda 300 USD) ekler. Koruma tescilden itibaren 10 yıl sürer ve 6 aylık ek süreyle sınırsız olarak yenilenebilir. Başvurular Gürcüce yapılır. Gürcistan'da ikameti veya Gürcü şirketi olmayan yabancı başvuru sahipleri genellikle Gürcistan'daki bir patent vekili aracılığıyla başvurur. Gürcistan Madrid Sistemi'ne dahildir; bu nedenle uluslararası bir tescil Gürcistan'a genişletilebilir."
 reviewed: 2026-11-25
-checked: 2026-12-23
+checked: 2026-12-29
 notice: "Markalar Hakkında Kanun'da yapılan değişiklikler 1 Ocak 2027'de yürürlüğe girdi: ret veya tescil kararlarına karşı artık doğrudan mahkemede itiraz edilebiliyor, mal listesinin Gürcüce tercümesi bir ay yerine 15 gün içinde sunulmalı ve kullanmama \"gerçek kullanım\" ölçütüne göre Gürcistan'da değerlendiriliyor."
 sources:
+  - name: "Sakpatenti Başkanının 19 Ağustos 2014 tarihli ve 05 sayılı Emrini (Marka Başvuru ve Tescil Usulleri Talimatı) değiştiren 21 Aralık 2026 tarihli ve 20 sayılı Emri"
+    url: https://matsne.gov.ge/ka/document/view/7078712
   - name: "Gürcistan Markalar Hakkında Kanun — konsolide metin (matsne)"
     url: "https://matsne.gov.ge/en/document/view/11482"
   - name: "Sakpatenti — marka ücretleri"
@@ -68,7 +70,7 @@ Sakpatenti ayrıca aynı veya benzer mallar için önceki bir markayla aynı ya 
 
 ## Başvurmadan önce
 
-1. **Sicili tarayın.** Sınıflarınız için Sakpatenti veri tabanında aynı ve benzer markaları kontrol edin. Sakpatenti ayrıca ücretli bir ön araştırma hizmeti de sunar.
+1. **Sicili tarayın.** Sınıflarınız için Sakpatenti veri tabanında aynı ve benzer markaları kontrol edin. Sakpatenti ayrıca ücretli bir ön araştırma hizmeti de sunar (Talimatın 3¹. maddesi, Sakpatenti Başkanının 21 Aralık 2026 tarihli ve 20 sayılı Emriyle eklendi): talep kâğıt üzerinde veya elektronik olarak yapılır, ücret başvurudan itibaren **15 takvim günü** içinde ödenir ve Sakpatenti sonuçları ödemeden itibaren **10 iş günü** içinde bildirir.
 2. **Sınıflarınızı seçin.** Mallar ve hizmetler uluslararası **Nis Sınıflandırması** (45 sınıf) altında gruplandırılır. Listelediğiniz sınıflar neyin korunacağını belirler ve **başvurudan sonra sınıf ekleyemezsiniz**; ek kapsam için yeni bir başvuru gerekir.
 3. **Materyalleri hazırlayın.** Markanın bir görseli, başvuru sahibinin adı ve yasal adresi, sınıflara göre mal ve hizmet listesi, temsilci kullanıyorsanız temsilcinin bilgileri ve bir imza gerekir (Madde 9(5)).
 
@@ -149,7 +151,7 @@ Gürcistan'daki bir tescil markanızı **yalnızca Gürcistan'da** korur. Koruma
 Ekim 2026'da kabul edilen değişiklikler **1 Ocak 2027**'de yürürlüğe girdi:
 
 - ret ve tescil kararlarına karşı yalnızca Temyiz Dairesi aracılığıyla değil, **doğrudan mahkemede** de itiraz edilebilecek;
-- yabancı dildeki bir mal listesinin Gürcüce tercümesi bir ay yerine **15 takvim günü** içinde sunulmalı;
+- yabancı dildeki bir mal listesinin Gürcüce tercümesi bir ay yerine **15 takvim günü** içinde sunulmalı (Sakpatenti Başkanının 21 Aralık 2026 tarihli ve 20 sayılı Emri);
 - kullanmama ve kullanımın ispatına ilişkin kurallar **Gürcistan'daki gerçek kullanıma** atıfta bulunuyor;
 - tanınmışlık gerekçesi, tanınmış markaları farklı mallar üzerindeki haksız kullanıma karşı koruyacak şekilde genişletiliyor.
 

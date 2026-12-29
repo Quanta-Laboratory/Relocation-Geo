@@ -29,8 +29,8 @@ body{
 a{color:var(--blue);}
 a:hover{color:var(--blue-dark); text-decoration-thickness:3px;}
 a:focus{background:var(--yellow); color:var(--black); box-shadow:0 -2px var(--yellow),0 4px var(--black); text-decoration:none; outline:3px solid transparent;}
-.skip-link{position:absolute; left:-9999px; top:0; background:var(--yellow); padding:10px 15px; z-index:100;}
-.skip-link:focus{left:0;}
+.skip-link{position:absolute; inset-inline-start:-9999px; top:0; background:var(--yellow); padding:10px 15px; z-index:100;}
+.skip-link:focus{inset-inline-start:0;}
 
 /* Header — black bar (nav), with the brand seal + wordmark */
 .site-header{background:var(--black); color:#fff;}
@@ -93,8 +93,6 @@ html[data-theme="dark"] .status-tag--pending{color:#e0b64d; border-color:#8a6d1e
 .notice-list{margin:0; padding-inline-start:22px; font-size:calc(17px * var(--fs)); line-height:1.45;}
 .notice-list li{margin:0 0 12px;}
 .notice-list li:last-child{margin-bottom:0;}
-.notice-list a{white-space:nowrap;}
-html[data-fs] .notice-list a{white-space:normal;}
 @media(max-width:560px){
   .notice-banner__content{font-size:calc(17px * var(--fs));}
   .notice-list{font-size:calc(16px * var(--fs));}

@@ -5,9 +5,11 @@ parent: run-a-business-in-georgia
 lang: "fr"
 summary: "En Géorgie, les marques sont enregistrées par Sakpatenti, le Centre national de la propriété intellectuelle, en vertu de la loi géorgienne sur les marques. Un enregistrement standard prend environ un an : examen de forme (1 mois), examen de fond (jusqu’à 6 mois), publication et délai d’opposition de 3 mois. Une procédure accélérée permet d’obtenir une décision en 7 jours ouvrables environ. Les taxes officielles sont fixées en dollars américains et payées en lari : pour une classe, environ 420 USD par la voie standard et 840 USD par la voie accélérée, avec 20 % de réduction pour un dépôt électronique ; chaque classe supplémentaire ajoute 50 USD (300 USD en procédure accélérée). La protection dure 10 ans à compter de l’enregistrement et peut être renouvelée indéfiniment, avec un délai de grâce de 6 mois. Les demandes sont déposées en géorgien. Les déposants étrangers sans résidence géorgienne ni société géorgienne passent généralement par un conseil en propriété industrielle géorgien. La Géorgie fait partie du système de Madrid, de sorte qu’un enregistrement international peut être étendu à la Géorgie."
 reviewed: 2026-11-25
-checked: 2026-12-23
+checked: 2026-12-29
 notice: "Des modifications de la loi sur les marques sont entrées en vigueur le 1er janvier 2027 : un refus ou une décision d’enregistrement peut désormais être contesté directement devant les tribunaux, la traduction géorgienne de la liste des produits doit être remise dans un délai de 15 jours au lieu d’un mois, et le non-usage s’apprécie au regard d’un « usage sérieux » en Géorgie."
 sources:
+  - name: "Ordonnance n° 20 du président de Sakpatenti du 21 décembre 2026 modifiant l’ordonnance n° 05 du 19 août 2014 (Instruction sur les procédures de dépôt et d’enregistrement des marques)"
+    url: https://matsne.gov.ge/ka/document/view/7078712
   - name: "Loi géorgienne sur les marques — texte consolidé (matsne)"
     url: "https://matsne.gov.ge/en/document/view/11482"
   - name: "Sakpatenti — taxes relatives aux marques"
@@ -68,7 +70,7 @@ Sakpatenti refuse aussi une marque pour des **motifs relatifs** (article 5) si e
 
 ## Avant le dépôt
 
-1. **Consultez le registre.** Recherchez les marques identiques et similaires dans la base de données de Sakpatenti pour vos classes. Sakpatenti propose aussi une recherche préalable payante.
+1. **Consultez le registre.** Recherchez les marques identiques et similaires dans la base de données de Sakpatenti pour vos classes. Sakpatenti propose aussi une recherche préalable payante (article 3¹ de l’Instruction, introduit par l’ordonnance n° 20 du président de Sakpatenti du 21 décembre 2026) : la demande se dépose sur papier ou par voie électronique, la redevance doit être payée dans les **15 jours calendaires** suivant le dépôt, et Sakpatenti communique les résultats dans les **10 jours ouvrables** suivant le paiement.
 2. **Choisissez vos classes.** Les produits et services sont regroupés selon la **classification de Nice** internationale (45 classes). Les classes indiquées définissent l’étendue de la protection, et vous **ne pouvez pas ajouter de classes après le dépôt** ; toute couverture supplémentaire nécessite une nouvelle demande.
 3. **Préparez les éléments.** Il vous faut une image de la marque, le nom et l’adresse légale du déposant, la liste des produits et services par classe, les coordonnées du représentant le cas échéant, ainsi qu’une signature (article 9, paragraphe 5).
 
@@ -149,7 +151,7 @@ Un enregistrement géorgien protège votre marque **uniquement en Géorgie**. Po
 Des modifications adoptées en octobre 2026 sont entrées en vigueur le **1er janvier 2027** :
 
 - les refus et les décisions d’enregistrement pourront être contestés **directement devant les tribunaux**, et pas seulement devant la Chambre des recours ;
-- la traduction géorgienne d’une liste de produits rédigée en langue étrangère devra être remise dans un délai de **15 jours calendaires** au lieu d’un mois ;
+- la traduction géorgienne d’une liste de produits rédigée en langue étrangère devra être remise dans un délai de **15 jours calendaires** au lieu d’un mois (ordonnance n° 20 du président de Sakpatenti du 21 décembre 2026) ;
 - les règles relatives au non-usage et à la preuve de l’usage se réfèrent à l’**usage sérieux en Géorgie** ;
 - le motif fondé sur la renommée est élargi afin de protéger les marques notoires contre un usage déloyal pour des produits différents.
 

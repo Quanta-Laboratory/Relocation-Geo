@@ -27500,3 +27500,2222 @@ The text seems to end abruptly. Could you provide the complete text so I can off
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7082245
 - **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Khulo | claude
 
+
+## 2026-12-23 08:01 UTC — doc 7075875
+
+- **Published:** Fri, 15 Mar 1940 04:00:00 +04
+- **Title (EN):** Statute of the International Institute for the Unification of Private Law (UNIDROIT)
+- **Title (KA):** „კერძო სამართლის უნიფიკაციის საერთაშორისო ინსტიტუტის (UNIDROIT)“ წესდება
+- **Topic (EN):** Statute of the International Institute for the Unification of Private Law (UNIDROIT)
+- **Topic (KA):** „კერძო სამართლის უნიფიკაციის საერთაშორისო ინსტიტუტის (UNIDROIT)“ წესდება
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7075875
+- **Relevance:** 0 | pages: — | topic: UNIDROIT internal governance statute | claude
+
+
+## 2026-12-23 08:01 UTC — doc 7077384
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** Grant Letter-Agreement between Georgia and the International Bank for Reconstruction and Development (Project for Strengthening Early Warning Systems through the Application of Genomic Surveillance and Integrated Health Approach)
+- **Title (KA):** „საქართველოსა და რეკონსტრუქციისა და განვითარების საერთაშორისო ბანკს შორის საგრანტო წერილ-შეთანხმება (გენომური ზედამხედველობისა და ერთიანი ჯანმრთელობის მიდგომის გამოყენებით ადრეული გაფრთხილების სისტემების გაძლიერების პროექტი)“
+- **Topic (EN):** "Grant Letter-Agreement between Georgia and the International Bank for Reconstruction and Development (Project for Strengthening Early Warning Systems through the Application of Genomic Surveillance and an Integrated Health Approach)"
+- **Topic (KA):** „საქართველოსა და რეკონსტრუქციისა და განვითარების საერთაშორისო ბანკს შორის საგრანტო წერილ-შეთანხმება (გენომური ზედამხედველობისა და ერთიანი ჯანმრთელობის მიდგომის გამოყენებით ადრეული გაფრთხილების სისტემების გაძლიერების პროექტი)“
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7077384
+- **Relevance:** 0 | pages: — | topic: IBRD grant for genomic surveillance health project | claude
+
+
+## 2026-12-23 08:01 UTC — doc 7081183
+
+- **Published:** Fri, 18 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 17 of the Martvili Municipality Council of November 26, 2021 "On Ranking the Positions of Political Office Holders and Professional Civil Servants of the Martvili Municipality Council Apparatus, Determining the Amount of Official Benefits, and Approving the Staffing Table"
+- **Title (KA):** ,,მარტვილის მუნიციპალიტეტის საკრებულოს პოლიტიკური თანამდებობის პირთა და საკრებულოს აპარატის პროფესიულ საჯარო მოხელეთა თანამდებობების რანგირების, თანამდებობრივი სარგოების ოდენობების განსაზღვრისა და საშტატო ნუსხის დამტკიცების თაობაზე“ მარტვილის მუნიციპალიტეტის საკრებულოს 2021 წლის 26 ნოემბრის №17 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to Resolution No. 17 of the Martvili Municipality Assembly of November 26, 2021 "On Ranking of Positions of Political Office Holders of the Martvili Municipality Assembly and Professional Civil Servants of the Assembly Apparatus, Determination of the Amount of Official Benefits, and Approval of the Staff Schedule"
+- **Topic (KA):** ,,მარტვილის მუნიციპალიტეტის საკრებულოს პოლიტიკური თანამდებობის პირთა და საკრებულოს აპარატის პროფესიულ საჯარო მოხელეთა თანამდებობების რანგირების, თანამდებობრივი სარგოების ოდენობების განსაზღვრისა და საშტატო ნუსხის დამტკიცების თაობაზე“ მარტვილის მუნიციპალიტეტის საკრებულოს 2021 წლის 26 ნოემბრის №17 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7081183
+- **Relevance:** 0 | pages: — | topic: Municipal civil service staffing and benefits | claude
+
+
+## 2026-12-23 08:01 UTC — doc 7081745
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Budget of Khulo Municipality for 2027
+- **Title (KA):** ხულოს მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Budget of Khulo Municipality for 2027
+- **Topic (KA):** ხულოს მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7081745
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval for Khulo | claude
+
+
+## 2026-12-23 08:01 UTC — doc 7082130
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution №22 of November 14, 2017 of the Khulo Municipality Assembly "On Approval of the Regulations of the Supervisory Department of the Khulo Municipality Mayor's Office"
+- **Title (KA):** „ხულოს მუნიციპალიტეტის მერიის ზედამხედველობის სამსახურის დებულების დამტკიცების შესახებ“ ხულოს მუნიციპალიტეტის საკრებულოს 2017 წლის 14 ნოემბრის №22 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Decision No. 22 of November 14, 2017 of the Khulo Municipality Council Regarding the Approval of the Regulations of the Supervisory Office of the Khulo Municipality Mayor's Office
+- **Topic (KA):** „ხულოს მუნიციპალიტეტის მერიის ზედამხედველობის სამსახურის დებულების დამტკიცების შესახებ“ ხულოს მუნიციპალიტეტის საკრებულოს 2017 წლის 14 ნოემბრის №22 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7082130
+- **Relevance:** 0 | pages: — | topic: Municipal administrative internal statute amendment | claude
+
+
+## 2026-12-23 08:01 UTC — doc 7082356
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to the Order No. 69 of March 24, 2026 of the Head of the Security Service of Georgia on "Approval of the Emblem of the Security Service of Georgia"
+- **Title (KA):** „საქართველოს სახელმწიფო უსაფრთხოების სამსახურის გერბის დამტკიცების შესახებ“ საქართველოს სახელმწიფო უსაფრთხოების სამსახურის უფროსის 2026 წლის 24 მარტის №69 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Order No. 69 of March 24, 2026 of the Head of the State Security Service of Georgia Regarding the Approval of the Emblem of the State Security Service of Georgia
+- **Topic (KA):** „საქართველოს სახელმწიფო უსაფრთხოების სამსახურის გერბის დამტკიცების შესახებ“ საქართველოს სახელმწიფო უსაფრთხოების სამსახურის უფროსის 2026 წლის 24 მარტის №69 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7082356
+- **Relevance:** 0 | pages: — | topic: State Security Service emblem design | claude
+
+
+## 2026-12-23 08:02 UTC — doc 7082791
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 16 of the Vani Municipality Council of December 24, 2025 "On Approval of the Vani Municipality Budget for 2026"
+- **Title (KA):** „ვანის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ" ვანის მუნიციპალიტეტის საკრებულოს 2025 წლის 24 დეკემბრის №16 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 16 of the Vani Municipality Council dated December 24, 2025, Concerning the Approval of the Vani Municipality Budget for 2026
+- **Topic (KA):** „ვანის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ" ვანის მუნიციპალიტეტის საკრებულოს 2025 წლის 24 დეკემბრის №16 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7082791
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Vani | claude
+
+
+## 2026-12-23 16:01 UTC — doc 7075142
+
+- **Published:** Fri, 18 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Rules for the Care and Keeping of Domestic Animals on the Territory of Qvarly Municipality
+- **Title (KA):** ყვარლის მუნიციპალიტეტის ტერიტორიაზე შინაური ბინადარი ცხოველების მოვლა-პატრონობისა და ყოლის წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Rules for the Care and Keeping of Domestic Animals in the Territory of Quareli Municipality
+- **Topic (KA):** ყვარლის მუნიციპალიტეტის ტერიტორიაზე შინაური ბინადარი ცხოველების მოვლა-პატრონობისა და ყოლის წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7075142
+- **Relevance:** 0 | pages: — | topic: Municipal animal-keeping regulations | claude
+
+
+## 2026-12-23 16:01 UTC — doc 7075300
+
+- **Published:** Fri, 18 Dec 2026 04:00:00 +04
+- **Title (EN):** I notice the text appears to be incomplete or cut off. The Georgian text translates to approximately:
+
+"Within the administrative boundaries of Kvariʻs Municipality, Article 103 of the Code of Administrative Offenses of Georgia, Article 103..."
+
+However, the text ends abruptly and doesn't contain a complete legal provision. Could you please provide the full text so I can deliver a complete and accurate translation?
+- **Title (KA):** ყვარლის მუნიციპალიტეტის ადმინისტრაციულ საზღვრებში საქართველოს ადმინისტრაციულ სამართალდარღვევათა კოდექსის 103-ე, 103
+- **Topic (EN):** I appreciate your request, but I notice the Georgian text appears to be incomplete or truncated. It begins with what seems to be a reference to administrative violations within Qvareli Municipality and mentions Article 103 of Georgia's Administrative Offenses Code, but the text cuts off mid-sentence.
+
+Could you please provide the complete Georgian text that you'd like translated? This will allow me to give you an accurate and complete English translation.
+- **Topic (KA):** ყვარლის მუნიციპალიტეტის ადმინისტრაციულ საზღვრებში საქართველოს ადმინისტრაციულ სამართალდარღვევათა კოდექსის 103-ე, 103
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7075300
+- **Relevance:** 0 | pages: — | topic: Municipal administrative violation code | claude
+
+
+## 2026-12-23 16:01 UTC — doc 7079124
+
+- **Published:** Mon, 21 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Procedure for Provision of Social Assistance from the Local Budget of Tsalka Municipality for 2027
+- **Title (KA):** თიღვის მუნიციპალიტეტის 2027 წლის ადგილობრივი ბიუჯეტიდან სოციალური დახმარების გაცემის წესის დამტკიცების შესახებ
+- **Topic (EN):** Regarding the Approval of the Procedure for Provision of Social Assistance from the Local Budget of Tighvi Municipality for 2027
+- **Topic (KA):** თიღვის მუნიციპალიტეტის 2027 წლის ადგილობრივი ბიუჯეტიდან სოციალური დახმარების გაცემის წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7079124
+- **Relevance:** 0 | pages: — | topic: Municipal social assistance budget procedure | claude
+
+
+## 2026-12-23 16:01 UTC — doc 7079770
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 3 of December 24, 2025 of the Kutaisi Municipality Assembly Regarding the Approval of the 2026 Budget of Kutaisi Municipality
+- **Title (KA):** „ქალაქ ქუთაისის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ქალაქ ქუთაისის მუნიციპალიტეტის საკრებულოს 2025 წლის 24 დეკემბრის №3 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendment to Decision No. 3 of December 24, 2025 of the Kutaisi Municipality Council "On Approval of the 2026 Budget of Kutaisi Municipality"
+- **Topic (KA):** „ქალაქ ქუთაისის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ქალაქ ქუთაისის მუნიციპალიტეტის საკრებულოს 2025 წლის 24 დეკემბრის №3 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7079770
+- **Relevance:** 0 | pages: — | topic: Kutaisi municipal budget amendment 2026 | claude
+
+
+## 2026-12-23 16:01 UTC — doc 7080636
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Introduction of Amendments to Resolution No. 25 of the Tqibuli Municipality Assembly dated December 24, 2025 "On the Approval of the Programmatic Budget of Tqibuli Municipality for 2026"
+- **Title (KA):** „ტყიბულის მუნიციპალიტეტის 2026 წლის პროგრამული ბიუჯეტის დამტკიცების შესახებ“ ტყიბულის მუნიციპალიტეტის საკრებულოს 2025 წლის 24 დეკემბრის №25 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 25 of December 24, 2025 of the Sakrebulo of Tqibuli Municipality "On Approval of the Program Budget of Tqibuli Municipality for 2026"
+- **Topic (KA):** „ტყიბულის მუნიციპალიტეტის 2026 წლის პროგრამული ბიუჯეტის დამტკიცების შესახებ“ ტყიბულის მუნიციპალიტეტის საკრებულოს 2025 წლის 24 დეკემბრის №25 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7080636
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendments for Tqibuli | claude
+
+
+## 2026-12-23 16:01 UTC — doc 7080753
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Approval of the Program Budget of Tqibuli Municipality for 2027
+- **Title (KA):** ტყიბულის მუნიციპალიტეტის 2027 წლის პროგრამული ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Program Budget of Tqibuli Municipality for 2027
+- **Topic (KA):** ტყიბულის მუნიციპალიტეტის 2027 წლის პროგრამული ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7080753
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval | claude
+
+
+## 2026-12-23 16:02 UTC — doc 7080828
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 15 of May 3, 2022 of the Tkibuli Municipality Council Regarding the Ranking of Positions of Officials and Other Employees of the Tkibuli Municipality Mayor's Office, Determination of the Amount of Official Benefits, and Approval of the Staffing Schedule
+- **Title (KA):** „ტყიბულის მუნიციპალიტეტის მერიის თანამდებობის პირთა და სხვა მოსამსახურეთა თანამდებობების რანგირების, თანამდებობრივი სარგოების ოდენობების განსაზღვრისა და საშტატო ნუსხის დამტკიცების შესახებ“ ტყიბულის მუნიციპალიტეტის საკრებულოს 2022 წლის 03 მაისის №15 დადგენილებაში ცვლილებების შეტანის თაობაზე
+- **Topic (EN):** Regarding Amendments to Resolution No. 15 of May 3, 2022 of the Tqibuli Municipality Council "On the Classification of Positions of Officials and Other Employees of the Tqibuli Municipality Mayor's Office, Determination of the Amount of Official Benefits, and Approval of the Staffing List"
+- **Topic (KA):** „ტყიბულის მუნიციპალიტეტის მერიის თანამდებობის პირთა და სხვა მოსამსახურეთა თანამდებობების რანგირების, თანამდებობრივი სარგოების ოდენობების განსაზღვრისა და საშტატო ნუსხის დამტკიცების შესახებ“ ტყიბულის მუნიციპალიტეტის საკრებულოს 2022 წლის 03 მაისის №15 დადგენილებაში ცვლილებების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7080828
+- **Relevance:** 0 | pages: — | topic: Municipal staffing and benefits in Tkibuli | claude
+
+
+## 2026-12-23 16:02 UTC — doc 7080872
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of Ranking, Staff List, and Official Benefits of Officials of the Tskaltubo Municipality Council and Employees of the Council Apparatus
+- **Title (KA):** ტყიბულის მუნიციპალიტეტის საკრებულოს თანამდებობის პირთა და საკრებულოს აპარატის მოსამსახურეთა რანგირების, საშტატო ნუსხისა და თანამდებობრივი სარგოების დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Ranking, Staffing Table, and Official Remuneration of Officials and Staff of the Tsqhibuli Municipality Assembly
+- **Topic (KA):** ტყიბულის მუნიციპალიტეტის საკრებულოს თანამდებობის პირთა და საკრებულოს აპარატის მოსამსახურეთა რანგირების, საშტატო ნუსხისა და თანამდებობრივი სარგოების დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7080872
+- **Relevance:** 0 | pages: — | topic: Municipal council staffing and administration | claude
+
+
+## 2026-12-23 16:02 UTC — doc 7080879
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 52 of the Tqibuli Municipality Council of May 10, 2018 "On Approval of the Procedure for Reimbursement of Expenses Related to the Exercise of Powers by a Member of the Tqibuli Municipality Council, Except for a Person Holding an Office in the Council"
+- **Title (KA):** „ტყიბულის მუნიციპალიტეტის საკრებულოს წევრის, გარდა საკრებულოს თანამდებობის პირისა, უფლებამოსილების განხორციელებასთან დაკავშირებული ხარჯების ანაზღაურების წესის დამტკიცების შესახებ“ ტყიბულის მუნიციპალიტეტის საკრებულოს 2018 წლის 10 მაისის №52 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Resolution №52 of May 10, 2018 of the Tkibuli Municipality Council Regarding the Approval of the Procedure for Reimbursement of Expenses Related to the Exercise of Powers by a Member of the Tkibuli Municipality Council, Except for a Person Holding an Official Position in the Council
+- **Topic (KA):** „ტყიბულის მუნიციპალიტეტის საკრებულოს წევრის, გარდა საკრებულოს თანამდებობის პირისა, უფლებამოსილების განხორციელებასთან დაკავშირებული ხარჯების ანაზღაურების წესის დამტკიცების შესახებ“ ტყიბულის მუნიციპალიტეტის საკრებულოს 2018 წლის 10 მაისის №52 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7080879
+- **Relevance:** 0 | pages: — | topic: Municipal council member expense reimbursement | claude
+
+
+## 2026-12-23 16:02 UTC — doc 7081684
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Approval of the Rules of Electronic Document Management of the Office of the Mayor of Tqibuli Municipality
+- **Title (KA):** ტყიბულის მუნიციპალიტეტის მერიის ელექტრონული საქმისწარმოების წესის დამტკიცების შესახებ
+- **Topic (EN):** Regarding the Approval of the Electronic Document Management Procedure of the Office of the Mayor of Tqibuli Municipality
+- **Topic (KA):** ტყიბულის მუნიციპალიტეტის მერიის ელექტრონული საქმისწარმოების წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7081684
+- **Relevance:** 0 | pages: — | topic: Municipal e-document rules for Tqibuli mayor's office | claude
+
+
+## 2026-12-23 16:02 UTC — doc 7081807
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the 2027 Budget of Tbilisi Municipality
+- **Title (KA):** ქალაქ თბილისის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the 2027 Budget of Tbilisi Municipality
+- **Topic (KA):** ქალაქ თბილისის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7081807
+- **Relevance:** 0 | pages: — | topic: Tbilisi municipal budget 2027 | claude
+
+
+## 2026-12-23 16:02 UTC — doc 7081845
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 324 of the Minister of Finance of Georgia of April 21, 2010 "On Approval of Special Qualification Requirements for Positions in the Investigative Service of the Ministry of Finance of Georgia"
+- **Title (KA):** „საქართველოს ფინანსთა სამინისტროს საგამოძიებო სამსახურის თანამდებობებისათვის სპეციალური საკვალიფიკაციო მოთხოვნების დამტკიცების შესახებ“ საქართველოს ფინანსთა მინისტრის 2010 წლის 21 აპრილის №324 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding Amendments to the Order No. 324 of the Minister of Finance of Georgia of April 21, 2010 "On Approval of Special Qualification Requirements for Positions at the Investigative Service of the Ministry of Finance of Georgia"
+- **Topic (KA):** „საქართველოს ფინანსთა სამინისტროს საგამოძიებო სამსახურის თანამდებობებისათვის სპეციალური საკვალიფიკაციო მოთხოვნების დამტკიცების შესახებ“ საქართველოს ფინანსთა მინისტრის 2010 წლის 21 აპრილის №324 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7081845
+- **Relevance:** 1 | pages: — | topic: Internal personnel qualifications for tax investigative service | claude
+
+
+## 2026-12-23 16:02 UTC — doc 7081872
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amending the Order No. 358 of August 24, 2012 of the Minister of Finance of Georgia on the Approval of the Regulation on the Powers, Selection, and Conditions for Completion of an Internship in the Investigative Service of the Ministry of Finance of Georgia
+- **Title (KA):** „საქართველოს ფინანსთა სამინისტროს საგამოძიებო სამსახურში სტაჟიორის უფლებამოსილებების, შერჩევის და სამსახურის გავლის პირობების შესახებ დებულების დამტკიცების თაობაზე“ საქართველოს ფინანსთა მინისტრის 2012 წლის 24 აგვისტოს N358 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to Order No. 358 of August 24, 2012 of the Minister of Finance of Georgia "On Approval of the Regulation Concerning the Authority, Selection, and Conditions for Completion of an Internship in the Investigation Bureau of the Ministry of Finance of Georgia"
+- **Topic (KA):** „საქართველოს ფინანსთა სამინისტროს საგამოძიებო სამსახურში სტაჟიორის უფლებამოსილებების, შერჩევის და სამსახურის გავლის პირობების შესახებ დებულების დამტკიცების თაობაზე“ საქართველოს ფინანსთა მინისტრის 2012 წლის 24 აგვისტოს N358 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7081872
+- **Relevance:** 1 | pages: — | topic: Internal ministry internship programme procedures | claude
+
+
+## 2026-12-23 16:02 UTC — doc 7081894
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Order No. 790 of November 30, 2009 of the Minister of Finance of Georgia Regarding the Approval of the Regulations of the Investigation Department of the Ministry of Finance of Georgia
+- **Title (KA):** „საქართველოს ფინანსთა სამინისტროს საგამოძიებო სამსახურის დებულების დამტკიცების თაობაზე“ საქართველოს ფინანსთა მინისტრის 2009 წლის 30 ნოემბრის №790 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Order No. 790 of November 30, 2009 of the Minister of Finance of Georgia Regarding the Approval of the Statute of the Investigative Department of the Ministry of Finance of Georgia
+- **Topic (KA):** „საქართველოს ფინანსთა სამინისტროს საგამოძიებო სამსახურის დებულების დამტკიცების თაობაზე“ საქართველოს ფინანსთა მინისტრის 2009 წლის 30 ნოემბრის №790 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7081894
+- **Relevance:** 1 | pages: — | topic: Internal statute of tax investigation department | claude
+
+
+## 2026-12-23 16:02 UTC — doc 7082211
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution №60 of March 29, 2018 of the Khoulo Municipality Assembly "On Approval of Official Benefits and Staff List for Persons Holding Political Positions at the Office of the Mayor of Khoulo Municipality, Professional Civil Servants, and Persons Employed by Administrative Contracts"
+- **Title (KA):** ,,ხულოს მუნიციპალიტეტის მერიის პოლიტიკური თანამდებობების პირების, პროფესიულ საჯარო მოხელეების და ადმინისტრაციული ხელშეკრულებით დასაქმებულ პირთა თანამდებობრივი სარგოებისა და საშტატო ნუსხის დამტკიცების შესახებ“ ხულოს მუნიციპალიტეტის საკრებულოს 2018 წლის 29 მარტის №60 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Resolution No. 60 of the Khulo Municipality Council of March 29, 2018 "On Approval of Official Benefits and Staff List of Persons Holding Political Positions at the Khulo Municipality Mayor's Office, Professional Civil Servants, and Persons Employed Under Administrative Contracts"
+- **Topic (KA):** ,,ხულოს მუნიციპალიტეტის მერიის პოლიტიკური თანამდებობების პირების, პროფესიულ საჯარო მოხელეების და ადმინისტრაციული ხელშეკრულებით დასაქმებულ პირთა თანამდებობრივი სარგოებისა და საშტატო ნუსხის დამტკიცების შესახებ“ ხულოს მუნიციპალიტეტის საკრებულოს 2018 წლის 29 მარტის №60 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7082211
+- **Relevance:** 0 | pages: — | topic: Municipal administrative staffing and benefits | claude
+
+
+## 2026-12-23 16:03 UTC — doc 7082312
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 36 of December 24, 2025 of the Dmanisi Municipality Council Regarding the Approval of the 2026 Budget of Dmanisi Municipality
+- **Title (KA):** „დმანისის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ დმანისის მუნიციპალიტეტის საკრებულოს 2025 წლის 24 დეკემბრის №36 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On amending the Resolution No. 36 of December 24, 2025 of the Dmanisi Municipality Council regarding the approval of the 2026 budget of Dmanisi Municipality
+- **Topic (KA):** „დმანისის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ დმანისის მუნიციპალიტეტის საკრებულოს 2025 წლის 24 დეკემბრის №36 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7082312
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Dmanisi | claude
+
+
+## 2026-12-23 16:03 UTC — doc 7082507
+
+- **Published:** Fri, 18 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 53 of July 5, 2018 of the Kvarlı Municipality Council Regarding the Approval of the Instruction for the Introduction and Payment of a Fee for the Cleaning of Populated Territory in Kvarlı Municipality
+- **Title (KA):** „ყვარლის მუნიციპალიტეტში დასახლებული ტერიტორიის დასუფთავებისათვის მოსაკრებლის შემოღების და გადახდის ინსტრუქციის დამტკიცების შესახებ“ ყვარლის მუნიციპალიტეტის საკრებულოს 2018 წლის 05 ივლისის №53 დადგენილებაში ცვლილებების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 53 of July 5, 2018 of the Gori Municipality Council Regarding the Approval of the Instruction on the Introduction and Payment of a Fee for the Cleaning of Populated Territory in Gori Municipality
+- **Topic (KA):** „ყვარლის მუნიციპალიტეტში დასახლებული ტერიტორიის დასუფთავებისათვის მოსაკრებლის შემოღების და გადახდის ინსტრუქციის დამტკიცების შესახებ“ ყვარლის მუნიციპალიტეტის საკრებულოს 2018 წლის 05 ივლისის №53 დადგენილებაში ცვლილებების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7082507
+- **Relevance:** 0 | pages: — | topic: Municipal waste-collection fee amendments | claude
+
+
+## 2026-12-23 16:03 UTC — doc 7082719
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution No. 43 of December 23, 2019 of the Sakrebulo (Representative Body) of Adygeni Municipality Regarding the Approval of the Procedure for Record-Keeping and Reporting of Documents Required for Administrative Violation Case Proceedings in Adygeni Municipality and the Approval of Samples of Required Documents
+- **Title (KA):** „ადიგენის მუნიციპალიტეტში ადმინისტრაციულ სამართალდარღვევათა საქმისწარმოებისათვის საჭირო დოკუმენტების აღრიცხვა-ანგარიშგების წესისა და საჭირო დოკუმენტების ნიმუშების დამტკიცების შესახებ“ ადიგენის მუნიციპალიტეტის საკრებულოს 2019 წლის 23 დეკემბრის №43 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 43 of December 23, 2019 of the Sakrebulo (Representative Body) of Adygeni Municipality "On Approval of the Procedure for Record-Keeping and Reporting of Documents Required for Administrative Offense Case Processing in Adygeni Municipality and Samples of Required Documents"
+- **Topic (KA):** „ადიგენის მუნიციპალიტეტში ადმინისტრაციულ სამართალდარღვევათა საქმისწარმოებისათვის საჭირო დოკუმენტების აღრიცხვა-ანგარიშგების წესისა და საჭირო დოკუმენტების ნიმუშების დამტკიცების შესახებ“ ადიგენის მუნიციპალიტეტის საკრებულოს 2019 წლის 23 დეკემბრის №43 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7082719
+- **Relevance:** 0 | pages: — | topic: Municipal administrative procedure in Adygeni | claude
+
+
+## 2026-12-23 16:03 UTC — doc 7082730
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 46 of September 2, 2014 of the Sakrebulo (Representative Body) of Adygeni Municipality "On Approval of the Social Assistance Program from the Local Budget for the Permanent Resident Population Registered in the Territory of Adygeni Municipality"
+- **Title (KA):** ,,ადიგენის მუნიციპალიტეტის ტერიტორიაზე რეგისტრირებული, მუდმივად მცხოვრები მოსახლეობის ადგილობრივი ბიუჯეტიდან დახმარების სოციალური პროგრამის დამტკიცების შესახებ“ ადიგენის მუნიციპალიტეტის საკრებულოს 2014 წლის 2 სექტემბრის №46 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 46 of September 2, 2014 of the Sakrebulo (Representative Body) of Adygeni Municipality on the Approval of a Social Assistance Program from the Local Budget for the Permanent Population Registered on the Territory of Adygeni Municipality
+- **Topic (KA):** ,,ადიგენის მუნიციპალიტეტის ტერიტორიაზე რეგისტრირებული, მუდმივად მცხოვრები მოსახლეობის ადგილობრივი ბიუჯეტიდან დახმარების სოციალური პროგრამის დამტკიცების შესახებ“ ადიგენის მუნიციპალიტეტის საკრებულოს 2014 წლის 2 სექტემბრის №46 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7082730
+- **Relevance:** 0 | pages: — | topic: Municipal social assistance programme amendment | claude
+
+
+## 2026-12-23 16:03 UTC — doc 7082969
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Approval of the Budget of Vani Municipality for 2027
+- **Title (KA):** ვანის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** Regarding the Approval of the Budget of Vani Municipality for 2027
+- **Topic (KA):** ვანის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7082969
+- **Relevance:** 0 | pages: — | topic: Vani Municipality budget 2027 | claude
+
+
+## 2026-12-23 16:03 UTC — doc 7083064
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to Resolution No. 3 of February 11, 2026 of the Vani Municipality Council on Approval of the Amounts of Official Benefits for Persons Holding Political Positions in the Vani Municipality Council, the Ranking of Council Apparatus Staff, the Staffing Table and the Amounts of Official Benefits, the List of Persons Employed by Administrative and Labor Contracts in the Council Apparatus, and the Amounts of Labor Remuneration
+- **Title (KA):** „ვანის მუნიციპალიტეტის საკრებულოს პოლიტიკურ თანამდებობის პირთა თანამდებობრივი სარგოების ოდენობების, საკრებულოს აპარატის მოსამსხურეთა რანგირების, საშტატო ნუსხისა და თანამდებობრივი სარგოების ოდენობების, საკრებულოს აპარატში ადმინისტრაციული და შრომითი ხელშეკრულებით დასაქმებულ პირთა ნუსხისა და შრომითი ანაზღაურების ოდენობების დამტკიცების შესახებ“ ვანის მუნიციპალიტეტის საკრებულოს 2026 წლის 11 თებერვლის №3 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** Regarding the Amendment to Resolution No. 3 of February 11, 2026 of the Vani Municipality Council on the Approval of the Amounts of Official Benefits for Persons Holding Political Positions in the Vani Municipality Council, the Classification of Employees of the Council Apparatus, the Staff List and the Amounts of Official Benefits, the List of Persons Employed by Administrative and Labor Contracts in the Council Apparatus, and the Amounts of Labor Remuneration
+- **Topic (KA):** „ვანის მუნიციპალიტეტის საკრებულოს პოლიტიკურ თანამდებობის პირთა თანამდებობრივი სარგოების ოდენობების, საკრებულოს აპარატის მოსამსხურეთა რანგირების, საშტატო ნუსხისა და თანამდებობრივი სარგოების ოდენობების, საკრებულოს აპარატში ადმინისტრაციული და შრომითი ხელშეკრულებით დასაქმებულ პირთა ნუსხისა და შრომითი ანაზღაურების ოდენობების დამტკიცების შესახებ“ ვანის მუნიციპალიტეტის საკრებულოს 2026 წლის 11 თებერვლის №3 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7083064
+- **Relevance:** 0 | pages: — | topic: Municipal council staff salaries and benefits | claude
+
+
+## 2026-12-23 16:03 UTC — doc 7083248
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 11 of July 8, 2026 of the Vani Municipality Council "On the Approval of the Staff List of Political Office Holders, Professional Public Officials, and Persons Employed Under Administrative Contracts at the Office of the Mayor of Vani Municipality, the Amounts of Official Remuneration, and the Determination of the Number and Labor Compensation of Persons Employed Under Labor Contracts"
+- **Title (KA):** „ვანის მუნიციპალიტეტის მერიის პოლიტიკურ თანამდებობის პირთა, პროფესიულ საჯარო მოხელეთა, ადმინისტრაციული ხელშეკრულებით დასაქმებულ პირთა საშტატო ნუსხის, თანამდებობრივი სარგოების ოდენობების დამტკიცებისა და შრომითი ხელშეკრულებით დასაქმებულ პირთა რაოდენობის და შრომითი ანაზღაურების განსაზღვრის შესახებ“ ვანის მუნიციპალიტეტის საკრებულოს 2026 წლის 08 ივლისის №11 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to Resolution No. 11 of July 8, 2026 of the Vani Municipality Assembly Regarding the Approval of the Staff List of Political Appointees and Professional Civil Servants of the Office of the Mayor of Vani Municipality, Persons Employed under Administrative Contracts, the Amount of Official Benefits, and the Determination of the Number and Labor Remuneration of Persons Employed under Labor Contracts
+- **Topic (KA):** „ვანის მუნიციპალიტეტის მერიის პოლიტიკურ თანამდებობის პირთა, პროფესიულ საჯარო მოხელეთა, ადმინისტრაციული ხელშეკრულებით დასაქმებულ პირთა საშტატო ნუსხის, თანამდებობრივი სარგოების ოდენობების დამტკიცებისა და შრომითი ხელშეკრულებით დასაქმებულ პირთა რაოდენობის და შრომითი ანაზღაურების განსაზღვრის შესახებ“ ვანის მუნიციპალიტეტის საკრებულოს 2026 წლის 08 ივლისის №11 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7083248
+- **Relevance:** 0 | pages: — | topic: Municipal staff administration and payroll | claude
+
+
+## 2026-12-23 16:03 UTC — doc 7083273
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 1 of the Minister of Defence of Georgia dated January 15, 2018 "On Approval of Conditions for Remuneration of Employees, Social Protection and Material Provision of the Ministry of Defence of Georgia"
+- **Title (KA):** საქართველოს თავდაცვის სამინისტროს მოსამსახურეთა შრომის ანაზღაურების, სოციალური დაცვისა და მატერიალური უზრუნველყოფის პირობების დამტკიცების შესახებ“ საქართველოს თავდაცვის მინისტრის 2018 წლის 15 იანვრის №1 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order №1 of January 15, 2018 of the Minister of Defence of Georgia "On Approval of the Conditions for Remuneration of Labour, Social Protection and Material Provision of Employees of the Ministry of Defence of Georgia"
+- **Topic (KA):** საქართველოს თავდაცვის სამინისტროს მოსამსახურეთა შრომის ანაზღაურების, სოციალური დაცვისა და მატერიალური უზრუნველყოფის პირობების დამტკიცების შესახებ“ საქართველოს თავდაცვის მინისტრის 2018 წლის 15 იანვრის №1 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7083273
+- **Relevance:** 0 | pages: — | topic: Ministry of Defence internal salary and benefits rules | claude
+
+
+## 2026-12-23 16:03 UTC — doc 7083330
+
+- **Published:** Fri, 18 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution N11 of April 1, 2019 of the Gvareli Municipality Assembly Regarding the Approval of the Staff List of the Gvareli Municipality Mayor's Office
+- **Title (KA):** „ყვარლის მუნიციპალიტეტის მერიის საშტატო ნუსხის დამტკიცების შესახებ“ ყვარლის მუნიციპალიტეტის საკრებულოს 2019 წლის 1 აპრილის N11 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution N11 of April 1, 2019 of the Gvareli Municipality Assembly Regarding the Approval of the Staff List of the Gvareli Municipality Mayor's Office
+- **Topic (KA):** „ყვარლის მუნიციპალიტეტის მერიის საშტატო ნუსხის დამტკიცების შესახებ“ ყვარლის მუნიციპალიტეტის საკრებულოს 2019 წლის 1 აპრილის N11 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7083330
+- **Relevance:** 0 | pages: — | topic: Municipal staff administration amendment | claude
+
+
+## 2026-12-23 16:03 UTC — doc 7084348
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Annulment of Order No. 1 dated July 18, 2025 of the Chairman of the State Grant Management Agency, a public law legal entity, regarding the Approval of the Rules for the Issuance and Monitoring of State Grants
+- **Title (KA):** „სახელმწიფო გრანტის გაცემისა და მონიტორინგის წესის დამტკიცების შესახებ“ საჯარო სამართლის იურიდიული პირის − სახელმწიფო გრანტის მართვის სააგენტოს თავმჯდომარის 2025 წლის 18 ივლისი №1 ბრძანების ძალადაკარგულად გამოცხადების შესახებ
+- **Topic (EN):** On the Declaration of Invalidity of Order No. 1 of July 18, 2025 of the Chairperson of the State Grant Management Agency, a legal entity of public law, regarding the Approval of the Rules for the Issuance and Monitoring of State Grants
+- **Topic (KA):** „სახელმწიფო გრანტის გაცემისა და მონიტორინგის წესის დამტკიცების შესახებ“ საჯარო სამართლის იურიდიული პირის − სახელმწიფო გრანტის მართვის სააგენტოს თავმჯდომარის 2025 წლის 18 ივლისი №1 ბრძანების ძალადაკარგულად გამოცხადების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7084348
+- **Relevance:** 0 | pages: — | topic: Internal procedural annulment of grant management rules | claude
+
+
+## 2026-12-23 16:04 UTC — doc 7084451
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Introduction of Amendments to Resolution No. 43 of the Sakrebulo (Representative Body) of Adygeni Municipality of December 22, 2025, "On the Approval of the 2026 Budget of Adygeni Municipality"
+- **Title (KA):** „ადიგენის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ადიგენის მუნიციპალიტეტის საკრებულოს 2025 წლის 22 დეკემბრის №43 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 43 of the Sakrebulo (Representative Body) of Adygeni Municipality of December 22, 2025, Regarding the Approval of the 2026 Budget of Adygeni Municipality
+- **Topic (KA):** „ადიგენის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ადიგენის მუნიციპალიტეტის საკრებულოს 2025 წლის 22 დეკემბრის №43 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7084451
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Adygeni | claude
+
+
+## 2026-12-23 16:04 UTC — doc 7084781
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to Resolution No. 25 of the Terjola Municipality Council dated December 24, 2025 "On Approval of the 2026 Budget of Terjola Municipality"
+- **Title (KA):** „თერჯოლის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ თერჯოლის მუნიციპალიტეტის საკრებულოს 2025 წლის 24 დეკემბრის №25 დადგენილებაში ცვლილებების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 25 of the Terjola Municipality Council of December 24, 2025 "On the Approval of the 2026 Budget of Terjola Municipality"
+- **Topic (KA):** „თერჯოლის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ თერჯოლის მუნიციპალიტეტის საკრებულოს 2025 წლის 24 დეკემბრის №25 დადგენილებაში ცვლილებების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7084781
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Terjola | claude
+
+
+## 2026-12-23 16:04 UTC — doc 7084823
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 16 of the Gardabani Municipality Council of December 26, 2025, Regarding the Approval of the 2026 Budget of Gardabani Municipality
+- **Title (KA):** „გარდაბნის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ გარდაბნის მუნიციპალიტეტის საკრებულოს 2025 წლის 26 დეკემბრის №16 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to Resolution No. 16 of the Gardabani Municipality Council of December 26, 2025, Concerning the Approval of the 2026 Budget of Gardabani Municipality
+- **Topic (KA):** „გარდაბნის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ გარდაბნის მუნიციპალიტეტის საკრებულოს 2025 წლის 26 დეკემბრის №16 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7084823
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Gardabani | claude
+
+
+## 2026-12-23 16:04 UTC — doc 7085082
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding amendments to Order No. 28/n of November 9, 2023 of the Head of the Deposit Insurance Agency of Georgia (SSiP): "On the approval of the instruction for providing information to current and potential clients of commercial banks and microbanks concerning deposit insurance"
+- **Title (KA):** სსიპ – დეპოზიტების დაზღვევის სააგენტოს უფროსის 2023 წლის 9 ნოემბრის №28/ნ ბრძანებაში: „კომერციული ბანკების და მიკრობანკების მიერ მოქმედი და პოტენციური კლიენტებისათვის დეპოზიტების დაზღვევის შესახებ ინფორმაციის მიწოდების ინსტრუქციის დამტკიცების თაობაზე“ ცვლილების შეტანის შესახებ
+- **Topic (EN):** Regarding amendments to Order No. 28/n of November 9, 2023 of the Head of the Deposit Insurance Agency of Georgia (SSiP): "On the approval of the instruction for the provision of information concerning deposit insurance by commercial banks and microbanks to current and potential clients"
+- **Topic (KA):** სსიპ – დეპოზიტების დაზღვევის სააგენტოს უფროსის 2023 წლის 9 ნოემბრის №28/ნ ბრძანებაში: „კომერციული ბანკების და მიკრობანკების მიერ მოქმედი და პოტენციური კლიენტებისათვის დეპოზიტების დაზღვევის შესახებ ინფორმაციის მიწოდების ინსტრუქციის დამტკიცების თაობაზე“ ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7085082
+- **Relevance:** 2 | pages: banking-in-georgia,list-of-banks-in-georgia | topic: Deposit insurance information disclosure rules for banks | claude
+
+
+## 2026-12-23 16:04 UTC — doc 7085338
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Procedure for Conducting Photographic, Video Recording and Audio Monitoring at Sessions of the Supreme Electoral Commission of the Autonomous Republic of Adjara by Persons Entitled to Attend Such Sessions
+- **Title (KA):** აჭარის ავტონომიური რესპუბლიკის უმაღლესი საარჩევნო კომისიის სხდომაზე დასწრების უფლების მქონე პირთა მიერ სხდომის ფოტოვიდეოგადაღებისა და აუდიომონიტორინგის განხორციელების წესის შესახებ
+- **Topic (EN):** On the Procedure for Implementation of Photo-Video Recording and Audio Monitoring of Sessions by Persons Authorized to Attend Sessions of the Supreme Electoral Commission of the Autonomous Republic of Adjara
+- **Topic (KA):** აჭარის ავტონომიური რესპუბლიკის უმაღლესი საარჩევნო კომისიის სხდომაზე დასწრების უფლების მქონე პირთა მიერ სხდომის ფოტოვიდეოგადაღებისა და აუდიომონიტორინგის განხორციელების წესის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7085338
+- **Relevance:** 0 | pages: — | topic: Electoral commission recording procedures in Adjara | claude
+
+
+## 2026-12-23 16:04 UTC — doc 7086029
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to the Order No. 465 of November 17, 2022 of the Vice-President of the National Bank of Georgia "On the Issuance of a Banking License to JSC 'Paysera Bank for Georgia'" (Identification Number: 402204841)
+- **Title (KA):** „სს „პეისერა ბანკი საქართველოსთვის“ (ს/ნ: 402204841) საბანკო საქმიანობის ლიცენზიის გაცემის თაობაზე“ საქართველოს ეროვნული ბანკის ვიცე-პრეზიდენტის 2022 წლის 17 ნოემბრის №465 განკარგულებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** "On Amendments to the Order No. 465 of November 17, 2022 of the Vice-President of the National Bank of Georgia Regarding the Issuance of a Banking License to LLC 'Paysera Bank for Georgia' (ID: 402204841)"
+- **Topic (KA):** „სს „პეისერა ბანკი საქართველოსთვის“ (ს/ნ: 402204841) საბანკო საქმიანობის ლიცენზიის გაცემის თაობაზე“ საქართველოს ეროვნული ბანკის ვიცე-პრეზიდენტის 2022 წლის 17 ნოემბრის №465 განკარგულებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7086029
+- **Relevance:** 1 | pages: — | topic: Banking license amendment for Paysera Bank | claude
+
+
+## 2026-12-23 16:04 UTC — doc 7086110
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 97 of the Minister of Defence of Georgia dated August 11, 2025, Regarding the Approval of the Charter of the Military Hospital of the Ministry of Defence of Georgia named after Giorgi Abramishvili, a Legal Entity of Public Law
+- **Title (KA):** „საჯარო სამართლის იურიდიული პირის – გიორგი აბრამიშვილის სახელობის საქართველოს თავდაცვის სამინისტროს სამხედრო ჰოსპიტალის დებულების დამტკიცების შესახებ“ საქართველოს თავდაცვის მინისტრის 2025 წლის 11 აგვისტოს №97 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to Order No. 97 of the Minister of Defence of Georgia dated August 11, 2025, on the approval of the charter of the Military Hospital of the Ministry of Defence of Georgia named after Giorgi Abramishvili, a legal entity of public law.
+- **Topic (KA):** „საჯარო სამართლის იურიდიული პირის – გიორგი აბრამიშვილის სახელობის საქართველოს თავდაცვის სამინისტროს სამხედრო ჰოსპიტალის დებულების დამტკიცების შესახებ“ საქართველოს თავდაცვის მინისტრის 2025 წლის 11 აგვისტოს №97 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7086110
+- **Relevance:** 0 | pages: — | topic: Military Hospital internal charter amendments | claude
+
+
+## 2026-12-24 08:01 UTC — doc 7083411
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the 2027 Budget of Kutaisi Municipality
+- **Title (KA):** ქალაქ ქუთაისის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Budget of Kutaisi Municipality for 2027
+- **Topic (KA):** ქალაქ ქუთაისის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7083411
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval | claude
+
+
+## 2026-12-24 08:01 UTC — doc 7084245
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Local Budget of Chkhorotsqu Municipality for 2027
+- **Title (KA):** ჩხოროწყუს მუნიციპალიტეტის 2027 წლის ადგილობრივი ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Local Budget of Chkhoroztsqu Municipality for 2027
+- **Topic (KA):** ჩხოროწყუს მუნიციპალიტეტის 2027 წლის ადგილობრივი ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7084245
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval | claude
+
+
+## 2026-12-24 08:01 UTC — doc 7085209
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution No. 36 of November 2, 2015 of the Tsalenjikha Municipality Council Regarding the Approval of the Procedure for Reimbursement of Expenses Incurred in Connection with the Performance of Duties by Members of the Tsalenjikha Municipality Council (except for officials holding positions)
+- **Title (KA):** „ჩხოროწყუს მუნიციპალიტეტის საკრებულოს წევრების (გარდა თანამდებობის პირებისა) მოვალეობის შესრულებასთან დაკავშირებით გაწეული ხარჯების ანაზღაურების წესის დამტკიცების შესახებ“ ჩხოროწყუს მუნიციპალიტეტის საკრებულოს 2015 წლის 2 ნოემბრის №36 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to Resolution No. 36 of November 2, 2015 of the Khobi Municipality Council on the approval of the procedure for reimbursement of expenses incurred in connection with the performance of duties by members of the Khobi Municipality Council (excluding officials holding office).
+- **Topic (KA):** „ჩხოროწყუს მუნიციპალიტეტის საკრებულოს წევრების (გარდა თანამდებობის პირებისა) მოვალეობის შესრულებასთან დაკავშირებით გაწეული ხარჯების ანაზღაურების წესის დამტკიცების შესახებ“ ჩხოროწყუს მუნიციპალიტეტის საკრებულოს 2015 წლის 2 ნოემბრის №36 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7085209
+- **Relevance:** 0 | pages: — | topic: Municipal council expense reimbursement procedure | claude
+
+
+## 2026-12-24 08:01 UTC — doc 7085315
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Approval of the Budget of Dedoplistsqaro Municipality for 2027
+- **Title (KA):** დედოფლისწყაროს მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Budget of Dedoplistskaro Municipality for 2027
+- **Topic (KA):** დედოფლისწყაროს მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7085315
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval | claude
+
+
+## 2026-12-24 16:01 UTC — doc 7085153
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** Order No. 29/n of November 9, 2023 of the Head of the Agency for Deposit Insurance (SDIP): "On amendments to the Instruction regarding the calculation of the base for regular insurance contributions payable by commercial banks and microbanks, the procedures for payment of contributions, and the requirements for information concerning deposits"
+- **Title (KA):** სსიპ – დეპოზიტების დაზღვევის სააგენტოს უფროსის 2023 წლის 9 ნოემბრის №29/ნ ბრძანებაში: „კომერციული ბანკების და მიკრობანკების მიერ გადასახდელი რეგულარული სადაზღვევო შენატანების ბაზის დაანგარიშების, შენატანების გადახდის პროცედურების და დეპოზიტების შესახებ ინფორმაციის მოთხოვნის ინსტრუქცია“ ცვლილების შეტანის შესახებ
+- **Topic (EN):** Order No. 29/n of November 9, 2023 of the Head of the Deposit Insurance Agency of Georgia on Amendments to the "Instruction on the Calculation of the Basis for Regular Insurance Contributions Payable by Commercial Banks and Microbanks, the Procedures for Payment of Contributions, and the Requirements for Information Regarding Deposits"
+- **Topic (KA):** სსიპ – დეპოზიტების დაზღვევის სააგენტოს უფროსის 2023 წლის 9 ნოემბრის №29/ნ ბრძანებაში: „კომერციული ბანკების და მიკრობანკების მიერ გადასახდელი რეგულარული სადაზღვევო შენატანების ბაზის დაანგარიშების, შენატანების გადახდის პროცედურების და დეპოზიტების შესახებ ინფორმაციის მოთხოვნის ინსტრუქცია“ ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7085153
+- **Relevance:** 2 | pages: banking-in-georgia | topic: Deposit insurance contribution rules for banks | claude
+
+
+## 2026-12-24 16:01 UTC — doc 7085189
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** On amendments to the resolution N18 of July 24, 2026 of the Sakrebulo (Representative Body) of Lanchkhuti Municipality "On approval of the staff list of officials holding positions in the office of the Mayor of Lanchkhuti Municipality and other employees and the amounts of official salaries"
+- **Title (KA):** „ლანჩხუთის მუნიციპალიტეტის მერიის თანამდებობის პირთა და სხვა მოსამსახურეთა საშტატო ნუსხისა და თანამდებობრივი სარგოს ოდენობების დამტკიცების შესახებ“ ლანჩხუთის მუნიციპალიტეტის საკრებულოს 2026 წლის 24 ივლისის N18 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding Amendments to Resolution No. 18 of July 24, 2026 of the Lanchkhuti Municipality Assembly "On Approval of the Staff List of Officials Holding Positions in the Office of the Mayor of Lanchkhuti Municipality and Other Employees and the Amounts of Official Salaries"
+- **Topic (KA):** „ლანჩხუთის მუნიციპალიტეტის მერიის თანამდებობის პირთა და სხვა მოსამსახურეთა საშტატო ნუსხისა და თანამდებობრივი სარგოს ოდენობების დამტკიცების შესახებ“ ლანჩხუთის მუნიციპალიტეტის საკრებულოს 2026 წლის 24 ივლისის N18 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7085189
+- **Relevance:** 0 | pages: — | topic: Municipal staff and salary administration | claude
+
+
+## 2026-12-24 16:01 UTC — doc 7085268
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the 2027 Budget of Adygeni Municipality
+- **Title (KA):** ადიგენის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the 2027 Budget of Adygeni Municipality
+- **Topic (KA):** ადიგენის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7085268
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval | claude
+
+
+## 2026-12-24 16:01 UTC — doc 7085299
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 26 of the Lanchkhuti Municipality Council of December 24, 2025 "On Approval of the 2026 Budget of Lanchkhuti Municipality"
+- **Title (KA):** „ლანჩხუთის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ლანჩხუთის მუნიციპალიტეტის საკრებულოს 2025 წლის 24 დეკემბრის N26 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 26 of the Lanchkhuti Municipality Council of December 24, 2025 "On Approval of the 2026 Budget of Lanchkhuti Municipality"
+- **Topic (KA):** „ლანჩხუთის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ლანჩხუთის მუნიციპალიტეტის საკრებულოს 2025 წლის 24 დეკემბრის N26 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7085299
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Lanchkhuti | claude
+
+
+## 2026-12-24 16:01 UTC — doc 7085357
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding amendments to Resolution No. 23 of December 24, 2025 of the Dedoplistsqaro Municipality Assembly "On approval of the 2026 program for minimum social assistance to citizens registered in the territory of Dedoplistsqaro Municipality and its budget"
+- **Title (KA):** „დედოფლისწყაროს მუნიციპალიტეტის ტერიტორიაზე რეგისტრირებული მოქალაქეების მინიმალური სოციალური დახმარების 2026 წლის პროგრამისა და მისი ბიუჯეტის დამტკიცების შესახებ“ დედოფლისწყაროს მუნიციპალიტეტის საკრებულოს 2025 წლის 24 დეკემბრის №23 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 23 of December 24, 2025 of the Didi Dighomi Municipality Assembly Regarding the Approval of the 2026 Program for Minimum Social Assistance to Citizens Registered in the Territory of Didi Dighomi Municipality and Its Budget
+- **Topic (KA):** „დედოფლისწყაროს მუნიციპალიტეტის ტერიტორიაზე რეგისტრირებული მოქალაქეების მინიმალური სოციალური დახმარების 2026 წლის პროგრამისა და მისი ბიუჯეტის დამტკიცების შესახებ“ დედოფლისწყაროს მუნიციპალიტეტის საკრებულოს 2025 წლის 24 დეკემბრის №23 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7085357
+- **Relevance:** 0 | pages: — | topic: Municipal social assistance programme budget | claude
+
+
+## 2026-12-24 16:01 UTC — doc 7085368
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Introduction of Amendments to the Resolution No. 15 of the Lanchkhuti Municipality Council dated March 30, 2018 "On the Approval of the Regulations of the Lanchkhuti Municipality Council"
+- **Title (KA):** „ლანჩხუთის მუნიციპალიტეტის საკრებულოს რეგლამენტის დამტკიცების შესახებ“ ლანჩხუთის მუნიციპალიტეტის საკრებულოს 2018 წლის 30 მარტის N15 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 15 of the Lanchkhuti Municipality Council of March 30, 2018 "On Approval of the Regulations of the Lanchkhuti Municipality Council"
+- **Topic (KA):** „ლანჩხუთის მუნიციპალიტეტის საკრებულოს რეგლამენტის დამტკიცების შესახებ“ ლანჩხუთის მუნიციპალიტეტის საკრებულოს 2018 წლის 30 მარტის N15 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7085368
+- **Relevance:** 0 | pages: — | topic: Municipal council internal regulations amendment | claude
+
+
+## 2026-12-24 16:02 UTC — doc 7085426
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the 2027 Program for Minimum Social Assistance to Citizens Registered in the Territory of Dedoplistsqaro Municipality and Its Budget
+- **Title (KA):** დედოფლისწყაროს მუნიციპალიტეტის ტერიტორიაზე რეგისტრირებული მოქალაქეების მინიმალური სოციალური დახმარების 2027 წლის პროგრამისა და მისი ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the 2027 Program for Minimum Social Assistance to Citizens Registered in the Territory of Dedoplistsqaro Municipality and Its Budget
+- **Topic (KA):** დედოფლისწყაროს მუნიციპალიტეტის ტერიტორიაზე რეგისტრირებული მოქალაქეების მინიმალური სოციალური დახმარების 2027 წლის პროგრამისა და მისი ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7085426
+- **Relevance:** 0 | pages: — | topic: Municipal social assistance programme budget | claude
+
+
+## 2026-12-24 16:02 UTC — doc 7085642
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Personal Assistant Service Program of Dedoplistsitsaro Municipality
+- **Title (KA):** დედოფლისწყაროს მუნიციპალიტეტის პერსონალური ასისტენტის სერვისის პროგრამის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Personal Assistant Service Program of Dedoplistsqaro Municipality
+- **Topic (KA):** დედოფლისწყაროს მუნიციპალიტეტის პერსონალური ასისტენტის სერვისის პროგრამის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7085642
+- **Relevance:** 0 | pages: — | topic: Municipal personal assistant service program | claude
+
+
+## 2026-12-24 16:02 UTC — doc 7085674
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 3 of January 24, 2024 of the Dedoplistsqaro Municipality Assembly "On Determination of the Amount of Official Benefits for Persons Holding Political Positions in the Municipality Assembly, Professional Public Officials of the Assembly Apparatus, and Persons Employed under Administrative Contracts, and on Approval of the Staff List of the Assembly Apparatus"
+- **Title (KA):** „დედოფლისწყაროს მუნიციპალიტეტის საკრებულოს პოლიტიკურ თანამდებობის პირთა, საკრებულოს აპარატის პროფესიულ საჯარო მოხელეთა და ადმინისტრაციული ხელშეკრულებით დასაქმებული პირის თანამდებობრივი სარგოების ოდენობის განსაზღვრისა და საკრებულოს აპარატის საშტატო ნუსხის დამტკიცების შესახებ“ დედოფლისწყაროს მუნიციპალიტეტის საკრებულოს 2024 წლის 24 იანვრის №3 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 3 of January 24, 2024 of the Dedoplistsqaro Municipality Council "On Determining the Amount of Official Benefits for Persons Holding Political Positions in the Dedoplistsqaro Municipality Council, Professional Public Employees of the Council Apparatus and Persons Employed under Administrative Contracts, and on Approving the Staff List of the Council Apparatus"
+- **Topic (KA):** „დედოფლისწყაროს მუნიციპალიტეტის საკრებულოს პოლიტიკურ თანამდებობის პირთა, საკრებულოს აპარატის პროფესიულ საჯარო მოხელეთა და ადმინისტრაციული ხელშეკრულებით დასაქმებული პირის თანამდებობრივი სარგოების ოდენობის განსაზღვრისა და საკრებულოს აპარატის საშტატო ნუსხის დამტკიცების შესახებ“ დედოფლისწყაროს მუნიციპალიტეტის საკრებულოს 2024 წლის 24 იანვრის №3 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7085674
+- **Relevance:** 0 | pages: — | topic: Municipal salary and staffing amendment | claude
+
+
+## 2026-12-24 16:02 UTC — doc 7085694
+
+- **Published:** Mon, 14 Dec 2026 04:00:00 +04
+- **Title (EN):** Constitutional Petition of Members of the Parliament of Georgia (a total of 88 members) on the Constitutionality and Prohibition of the Activities of Political Parties ("United National Movement," "Coalition for Change – Gvaram Meliashvili's Time Has Come," "Strong Georgia – Lelo, for the People, for Freedom!," "Federalist Party," "Giorgi Gakharia for Georgia")
+- **Title (KA):** საქართველოს პარლამენტის წევრების (სულ 88 წევრის) კონსტიტუციური სარჩელი პოლიტიკური პარტიების („ერთიანი ნაციონალური მოძრაობა“, „კოალიცია ცვლილებისთვის გვარამია მელია გირჩი დროა“, „ძლიერი საქართველო - ლელო, ხალხისთვის, თავისუფლებისთვის!“, „ფედერალისტური პარტია“, „გახარია საქართველოსთვის“) საქმიანობის კონსტიტუციურობისა და აკრძალვის საკითხზე
+- **Topic (EN):** Constitutional Petition of Members of the Parliament of Georgia (a total of 88 members) on the Constitutionality and Prohibition of the Activities of Political Parties ("United National Movement," "Coalition for Change – Gvaram Melia Girchi Dros," "Strong Georgia - Lelo, For the People, For Freedom!," "Federalist Party," "Gakharia for Georgia")
+- **Topic (KA):** საქართველოს პარლამენტის წევრების (სულ 88 წევრის) კონსტიტუციური სარჩელი პოლიტიკური პარტიების („ერთიანი ნაციონალური მოძრაობა“, „კოალიცია ცვლილებისთვის გვარამია მელია გირჩი დროა“, „ძლიერი საქართველო - ლელო, ხალხისთვის, თავისუფლებისთვის!“, „ფედერალისტური პარტია“, „გახარია საქართველოსთვის“) საქმიანობის კონსტიტუციურობისა და აკრძალვის საკითხზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7085694
+- **Relevance:** 0 | pages: — | topic: Constitutional petition on political party prohibition | claude
+
+
+## 2026-12-24 16:02 UTC — doc 7085712
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 13 of June 25, 2026 of the Ddedoplistsqaro Municipality Assembly Regarding the Staff List and Determination of Official Remuneration for Persons Holding Political Positions, Professional Civil Servants, and Persons Employed under Administrative Contracts in the Office of the Mayor of Dedoplistsqaro Municipality
+- **Title (KA):** ,,დედოფლისწყაროს მუნიციპალიტეტის მერიის პოლიტიკური თანამდებობის პირთა, პროფესიულ საჯარო მოხელეთა და ადმინისტრაციულ ხელშეკრულებით დასაქმებულ პირთა საშტატო ნუსხისა და თანამდებობრივი სარგოების განსაზღვრის შესახებ" დედოფლისწყაროს მუნიციპალიტეტის საკრებულოს 2026 წლის 25 ივნისის №13 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to Resolution No. 13 of June 25, 2026 of the Didi Dighomi Municipality Assembly Regarding the Staffing Table of Political Office Holders, Professional Civil Servants, and Persons Employed under Administrative Contracts at the Office of the Mayor of Didi Dighomi Municipality, and the Determination of Official Benefits
+- **Topic (KA):** ,,დედოფლისწყაროს მუნიციპალიტეტის მერიის პოლიტიკური თანამდებობის პირთა, პროფესიულ საჯარო მოხელეთა და ადმინისტრაციულ ხელშეკრულებით დასაქმებულ პირთა საშტატო ნუსხისა და თანამდებობრივი სარგოების განსაზღვრის შესახებ" დედოფლისწყაროს მუნიციპალიტეტის საკრებულოს 2026 წლის 25 ივნისის №13 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7085712
+- **Relevance:** 0 | pages: — | topic: Municipal staff and salary amendments | claude
+
+
+## 2026-12-24 16:02 UTC — doc 7085737
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 17 of November 26, 2021 of the Sakrebulo (Council) of Chkhorotsqu Municipality "Regarding the Ranking of Positions of Officials of the Sakrebulo of Chkhorotsqu Municipality and Professional Public Officials of the Sakrebulo Apparatus, Determination of the Amount of Official Benefits, and Approval of the Staffing Table"
+- **Title (KA):** „ჩხოროწყუს მუნიციპალიტეტის საკრებულოს თანამდებობის პირთა და საკრებულოს აპარატის პროფესიულ საჯარო მოხელეთა თანამდებობების რანგირების, თანამდებობრივი სარგოების ოდენობების განსაზღვრისა და საშტატო ნუსხის დამტკიცების შესახებ“ ჩხოროწყუს მუნიციპალიტეტის საკრებულოს 2021 წლის 26 ნოემბრის №17 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 17 of November 26, 2021 of the Sakrebulo (Council) of Choropitskeli Municipality "On the Ranking of Positions of Officials of the Sakrebulo of Choropitskeli Municipality and Professional Public Servants of the Sakrebulo Apparatus, Determination of the Amount of Official Benefits, and Approval of the Staffing List"
+- **Topic (KA):** „ჩხოროწყუს მუნიციპალიტეტის საკრებულოს თანამდებობის პირთა და საკრებულოს აპარატის პროფესიულ საჯარო მოხელეთა თანამდებობების რანგირების, თანამდებობრივი სარგოების ოდენობების განსაზღვრისა და საშტატო ნუსხის დამტკიცების შესახებ“ ჩხოროწყუს მუნიციპალიტეტის საკრებულოს 2021 წლის 26 ნოემბრის №17 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7085737
+- **Relevance:** 0 | pages: — | topic: Municipal administrative staffing and salaries | claude
+
+
+## 2026-12-24 16:02 UTC — doc 7085773
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amending the Resolution №3 of January 18, 2018 of the Sakrebulo of Tskaltubo Municipality "On Approval of the Staff List of the Office of the Mayor of Tskaltubo Municipality and Determination of the Amount of Official Benefits for Persons Holding Political Positions, Professional Public Officials, and Persons Employed under Administrative Contracts in the Office of the Mayor of Tskaltubo Municipality"
+- **Title (KA):** „ჩხოროწყუს მუნიციპალიტეტის მერიის საშტატო ნუსხის დამტკიცებისა და ჩხოროწყუს მუნიციპალიტეტის მერიის პოლიტიკურ თანამდებობის პირთა, პროფესიულ საჯარო მოხელეთა და ადმინისტრაციული ხელშეკრულებით დასაქმებულ პირთა თანამდებობრივი სარგოების ოდენობების განსაზღვრის შესახებ“ ჩხოროწყუს მუნიციპალიტეტის საკრებულოს 2018 წლის 18 იანვრის №3 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to Resolution No. 3 of January 18, 2018 of the Tsageri Municipality Assembly "On the approval of the staffing table of the office of the mayor of Tsageri Municipality and determination of the amounts of official benefits for persons holding political positions, professional civil servants, and persons employed by administrative contracts in the office of the mayor of Tsageri Municipality"
+- **Topic (KA):** „ჩხოროწყუს მუნიციპალიტეტის მერიის საშტატო ნუსხის დამტკიცებისა და ჩხოროწყუს მუნიციპალიტეტის მერიის პოლიტიკურ თანამდებობის პირთა, პროფესიულ საჯარო მოხელეთა და ადმინისტრაციული ხელშეკრულებით დასაქმებულ პირთა თანამდებობრივი სარგოების ოდენობების განსაზღვრის შესახებ“ ჩხოროწყუს მუნიციპალიტეტის საკრებულოს 2018 წლის 18 იანვრის №3 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7085773
+- **Relevance:** 0 | pages: — | topic: Municipal staff and benefits amendment | claude
+
+
+## 2026-12-24 16:02 UTC — doc 7085987
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 996 of December 31, 2010 of the Minister of Finance of Georgia "On the Administration of Taxes"
+- **Title (KA):** „გადასახადების ადმინისტრირების შესახებ“ საქართველოს ფინანსთა მინისტრის 2010 წლის 31 დეკემბრის №996 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order No. 996 of the Minister of Finance of Georgia of December 31, 2010 Regarding the Administration of Taxes
+- **Topic (KA):** „გადასახადების ადმინისტრირების შესახებ“ საქართველოს ფინანსთა მინისტრის 2010 წლის 31 დეკემბრის №996 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7085987
+- **Relevance:** 1 | pages: — | topic: Tax administration procedures and internal rules | claude
+
+
+## 2026-12-24 16:02 UTC — doc 7086474
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** On the naming of geographical objects (a bend) lacking a name in the village of Sartikhala, in the administrative unit of Sartikhala of Gardabani Municipality, using Arabic numerals
+- **Title (KA):** გარდაბნის მუნიციპალიტეტის სართიჭალის ადმინისტრაციულ ერთეულში, სოფელ სართიჭალაში სახელწოდების არმქონე გეოგრაფიული ობიექტების (შესახვევი) არაბული ციფრების გამოყენებით სახელდების შესახებ
+- **Topic (EN):** Regarding the naming of unnamed geographical objects (a bend) in the village of Sartikhala, the administrative unit of Sartikhala in Gardabani Municipality, using Arabic numerals
+- **Topic (KA):** გარდაბნის მუნიციპალიტეტის სართიჭალის ადმინისტრაციულ ერთეულში, სოფელ სართიჭალაში სახელწოდების არმქონე გეოგრაფიული ობიექტების (შესახვევი) არაბული ციფრების გამოყენებით სახელდების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7086474
+- **Relevance:** 0 | pages: — | topic: Municipal geographical naming in Gardabani | claude
+
+
+## 2026-12-24 16:03 UTC — doc 7086511
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Declaration of Invalidity of Order No. 122 of the Minister of Justice of Georgia dated April 18, 2008 "On the Approval of the Blank Form of a Stateless Person's Travel Document"
+- **Title (KA):** „ლტოლვილის სამგზავრო დოკუმენტის ბლანკის დამტკიცების შესახებ“ საქართველოს იუსტიციის მინისტრის 2008 წლის 18 აპრილის №122 ბრძანების ძალადაკარგულად გამოცხადების თაობაზე
+- **Topic (EN):** On the Declaration of Invalidity of Order No. 122 of the Minister of Justice of Georgia dated April 18, 2008 "On the Approval of the Blank Form of a Stateless Person's Travel Document"
+- **Topic (KA):** „ლტოლვილის სამგზავრო დოკუმენტის ბლანკის დამტკიცების შესახებ“ საქართველოს იუსტიციის მინისტრის 2008 წლის 18 აპრილის №122 ბრძანების ძალადაკარგულად გამოცხადების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7086511
+- **Relevance:** 1 | pages: — | topic: Invalidation of 2008 stateless person travel document order | claude
+
+
+## 2026-12-24 16:03 UTC — doc 7086539
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the 2027 Budget of Lanchkhuti Municipality
+- **Title (KA):** ლანჩხუთის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** Regarding the Approval of the 2027 Budget of Lanchkhuti Municipality
+- **Topic (KA):** ლანჩხუთის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7086539
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval | claude
+
+
+## 2026-12-24 16:03 UTC — doc 7086552
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Naming of a Geographical Object (a bend in a river) in the village of Krtsanis, an administrative unit of Gardabani Municipality, using Arabic numerals
+- **Title (KA):** გარდაბნის მუნიციპალიტეტის კრწანისის ადმინისტრაციულ ერთეულში, სოფელ კრწანისში, სახელწოდების არმქონე გეოგრაფიული ობიექტის (შესახვევი) არაბული ციფრების გამოყენებით სახელდების შესახებ
+- **Topic (EN):** Regarding the naming of a geographical object (bend) lacking a designation in the village of Krtsanisi, an administrative unit of Garda­bani Municipality, using Arabic numerals
+- **Topic (KA):** გარდაბნის მუნიციპალიტეტის კრწანისის ადმინისტრაციულ ერთეულში, სოფელ კრწანისში, სახელწოდების არმქონე გეოგრაფიული ობიექტის (შესახვევი) არაბული ციფრების გამოყენებით სახელდების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7086552
+- **Relevance:** 0 | pages: — | topic: Municipal naming of geographical feature | claude
+
+
+## 2026-12-24 16:03 UTC — doc 7086567
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 381 of the Minister of Justice of Georgia dated February 15, 2019 "On Approval of Standards for the Provision of Medical Services in a Penitentiary Institution, Additional Standards for the Provision of Medical Services to Persons with Specific Needs, a Package of Preventive Services, and a List of Essential Basic Medications Necessary for Medical Services"
+- **Title (KA):** „პენიტენციურ დაწესებულებაში სამედიცინო მომსახურების გაწევის სტანდარტების, სპეციფიკური საჭიროებების მქონე პირისთვის სამედიცინო მომსახურების გაწევის დამატებითი სტანდარტების, პრევენციული მომსახურების პაკეტისა და სამედიცინო მომსახურებისთვის აუცილებელი საბაზისო მედიკამენტების ნუსხის დამტკიცების შესახებ“ საქართველოს იუსტიციის მინისტრის 2019 წლის 15 თებერვლის №381 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order of the Minister of Justice of Georgia No. 381 of February 15, 2019 "On Approval of Standards for Provision of Medical Services in Penitentiary Institutions, Additional Standards for Provision of Medical Services to Persons with Specific Needs, a Package of Preventive Services, and a List of Essential Basic Medications Necessary for Medical Services"
+- **Topic (KA):** „პენიტენციურ დაწესებულებაში სამედიცინო მომსახურების გაწევის სტანდარტების, სპეციფიკური საჭიროებების მქონე პირისთვის სამედიცინო მომსახურების გაწევის დამატებითი სტანდარტების, პრევენციული მომსახურების პაკეტისა და სამედიცინო მომსახურებისთვის აუცილებელი საბაზისო მედიკამენტების ნუსხის დამტკიცების შესახებ“ საქართველოს იუსტიციის მინისტრის 2019 წლის 15 თებერვლის №381 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7086567
+- **Relevance:** 0 | pages: — | topic: Medical standards in penitentiary institutions | claude
+
+
+## 2026-12-24 16:03 UTC — doc 7086645
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the naming of a geographical object (street) without a name in the administrative unit of Teleti in Gardabani Municipality, in the village of Kvemo Teleti, using Arabic numerals
+- **Title (KA):** გარდაბნის მუნიციპალიტეტის თელეთის ადმინისტრაციულ ერთეულში, სოფელ ქვემო თელეთში, სახელწოდების არმქონე გეოგრაფიული ობიექტის (ქუჩა) არაბული ციფრების გამოყენებით სახელდების შესახებ
+- **Topic (EN):** On the Naming of a Geographic Object (Street) Without a Designated Name in the Settlement of Kvemo Teleti, in the Administrative Unit of Teleti in the Municipality of Gardabani, Using Arabic Numerals
+- **Topic (KA):** გარდაბნის მუნიციპალიტეტის თელეთის ადმინისტრაციულ ერთეულში, სოფელ ქვემო თელეთში, სახელწოდების არმქონე გეოგრაფიული ობიექტის (ქუჩა) არაბული ციფრების გამოყენებით სახელდების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7086645
+- **Relevance:** 0 | pages: — | topic: Municipal street naming in Gardabani | claude
+
+
+## 2026-12-24 16:03 UTC — doc 7086660
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order №9 of the Minister of Justice of Georgia of January 12, 2012 "On Approval of the Forms of an Administrative Offense Report and an Administrative Detention Report, the Rules for Their Completion and Submission to the Body Considering an Administrative Offense Case"
+- **Title (KA):** „ადმინისტრაციული სამართალდარღვევის ოქმის, ადმინისტრაციული დაკავების ოქმის ფორმების, მათი შევსებისა და ადმინისტრაციული სამართალდარღვევის საქმის განმხილველ ორგანოში წარდგენის წესის დამტკიცების თაობაზე“ საქართველოს იუსტიციის მინისტრის 2012 წლის 12 იანვრის №9 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On amending the order No. 9 of the Minister of Justice of Georgia dated January 12, 2012 "On approval of the forms of the protocol on administrative offense and the protocol on administrative detention, the rules for their completion and submission to the body considering the administrative offense case"
+- **Topic (KA):** „ადმინისტრაციული სამართალდარღვევის ოქმის, ადმინისტრაციული დაკავების ოქმის ფორმების, მათი შევსებისა და ადმინისტრაციული სამართალდარღვევის საქმის განმხილველ ორგანოში წარდგენის წესის დამტკიცების თაობაზე“ საქართველოს იუსტიციის მინისტრის 2012 წლის 12 იანვრის №9 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7086660
+- **Relevance:** 1 | pages: — | topic: Administrative offense and detention report forms | claude
+
+
+## 2026-12-24 16:03 UTC — doc 7086686
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order №144 of July 30, 2010 of the Minister of Justice of Georgia on the Approval of the Procedure for Determining the Amount of Fees and Payment Provided for by the Law of Georgia "On Enforcement Proceedings," as well as the Remuneration for the Performance of Functions of the Administrator and Supervisor
+- **Title (KA):** „სააღსრულებო წარმოებათა შესახებ“ საქართველოს კანონით გათვალისწინებული საფასურების ოდენობისა და გადახდის, აგრეთვე მმართველის და ზედამხედველის ფუნქციების შესრულებისათვის საზღაურის განსაზღვრის წესის დამტკიცების თაობაზე“ საქართველოს იუსტიციის მინისტრის 2010 წლის 30 ივლისის №144 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Order No. 144 of the Minister of Justice of Georgia dated July 30, 2010, Regarding the Approval of the Procedure for Determining the Amount and Payment of Fees Provided for by the Law of Georgia "On Enforcement Proceedings," as well as the Remuneration for the Performance of Functions of a Manager and Supervisor
+- **Topic (KA):** „სააღსრულებო წარმოებათა შესახებ“ საქართველოს კანონით გათვალისწინებული საფასურების ოდენობისა და გადახდის, აგრეთვე მმართველის და ზედამხედველის ფუნქციების შესრულებისათვის საზღაურის განსაზღვრის წესის დამტკიცების თაობაზე“ საქართველოს იუსტიციის მინისტრის 2010 წლის 30 ივლისის №144 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7086686
+- **Relevance:** 1 | pages: — | topic: Enforcement proceedings fees and administrator remuneration | claude
+
+
+## 2026-12-24 16:03 UTC — doc 7086720
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 220 of the Minister of Justice of Georgia of December 4, 2009 "On the Approval of the Rules and Conditions for the Preservation of Documentation Related to Completed Enforcement Proceedings"
+- **Title (KA):** „დასრულებულ სააღსრულებო წარმოებასთან დაკავშირებული დოკუმენტაციის შენახვის წესისა და პირობების დამტკიცების თაობაზე“ საქართველოს იუსტიციის მინისტრის 2009 წლის 4 დეკემბრის №220 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amending the Order No. 220 of the Minister of Justice of Georgia of December 4, 2009 "On Approval of the Rules and Conditions for Preservation of Documentation Related to Completed Enforcement Proceedings"
+- **Topic (KA):** „დასრულებულ სააღსრულებო წარმოებასთან დაკავშირებული დოკუმენტაციის შენახვის წესისა და პირობების დამტკიცების თაობაზე“ საქართველოს იუსტიციის მინისტრის 2009 წლის 4 დეკემბრის №220 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7086720
+- **Relevance:** 1 | pages: — | topic: Internal enforcement documentation retention procedures | claude
+
+
+## 2026-12-24 16:03 UTC — doc 7086741
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the naming of unnamed geographical objects (streets, alleys) in the village of Akhaltsikhe in the Akhaltsikhe administrative unit of Gardabani Municipality using Arabic numerals
+- **Title (KA):** გარდაბნის მუნიციპალიტეტის ახალი სამგორის ადმინისტრაციულ ერთეულში, სოფელ ახალ სამგორში სახელწოდების არმქონე გეოგრაფიული ობიექტების (ქუჩა, შესახვევი) არაბული ციფრების გამოყენებით სახელდების შესახებ
+- **Topic (EN):** On the naming of geographical objects (streets, lanes) without names in the village of Akhaltsikhe in the administrative unit of Akhaltsikhe in the municipality of Gardabani using Arabic numerals
+- **Topic (KA):** გარდაბნის მუნიციპალიტეტის ახალი სამგორის ადმინისტრაციულ ერთეულში, სოფელ ახალ სამგორში სახელწოდების არმქონე გეოგრაფიული ობიექტების (ქუჩა, შესახვევი) არაბული ციფრების გამოყენებით სახელდების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7086741
+- **Relevance:** 0 | pages: — | topic: Municipal street naming in Gardabani | claude
+
+
+## 2026-12-24 16:04 UTC — doc 7086788
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the naming of a nameless geographical object (street) in the village of Aghtakli, in the administrative unit of Aghtakli of Gardabani Municipality, using Arabic numerals
+- **Title (KA):** გარდაბნის მუნიციპალიტეტის აღთაკლიის ადმინისტრაციულ ერთეულში,სოფელ აღთაკლიაში, სახელწოდების არმქონე გეოგრაფიული ობიექტის (ქუჩა) არაბული ციფრების გამოყენებით სახელდების შესახებ
+- **Topic (EN):** Regarding the naming of a nameless geographical object (street) in the village of Aghtakli, in the administrative unit of Aghtakli of Gardabani Municipality, using Arabic numerals
+- **Topic (KA):** გარდაბნის მუნიციპალიტეტის აღთაკლიის ადმინისტრაციულ ერთეულში,სოფელ აღთაკლიაში, სახელწოდების არმქონე გეოგრაფიული ობიექტის (ქუჩა) არაბული ციფრების გამოყენებით სახელდების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7086788
+- **Relevance:** 0 | pages: — | topic: Municipal street naming in Gardabani | claude
+
+
+## 2026-12-24 16:04 UTC — doc 7087137
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of Rules for Monitoring the Issuance and Receipt of Grants Without Grant Agreement
+- **Title (KA):** გრანტის თანხმობის გარეშე გაცემისა და მიღების მონიტორინგის წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Rules for Monitoring the Issuance and Receipt of Grants Without Grant Agreement
+- **Topic (KA):** გრანტის თანხმობის გარეშე გაცემისა და მიღების მონიტორინგის წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7087137
+- **Relevance:** 0 | pages: — | topic: Internal grant-monitoring procedures | claude
+
+
+## 2026-12-24 16:04 UTC — doc 7087186
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of Special Rules for the Procurement of Services Related to Training, Preparation/Retraining of Personnel Employed at LLC Georgian Air Navigation Outside the Country
+- **Title (KA):** შპს საქაერონავიგაციაში დასაქმებული პერსონალის საზღვარგარეთ სწავლებასთან, მომზადებასთან/გადამზადებასთან დაკავშირებული მომსახურების შესყიდვის სპეციალური წესის დამტკიცების შესახებ
+- **Topic (EN):** On Approval of Special Rules for Procurement of Services Related to Training, Preparation/Retraining of Personnel Employed at LLC Sakaeeronavigation Abroad
+- **Topic (KA):** შპს საქაერონავიგაციაში დასაქმებული პერსონალის საზღვარგარეთ სწავლებასთან, მომზადებასთან/გადამზადებასთან დაკავშირებული მომსახურების შესყიდვის სპეციალური წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7087186
+- **Relevance:** 0 | pages: — | topic: Internal procurement rules for airline staff training | claude
+
+
+## 2026-12-24 16:04 UTC — doc 7087199
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution №591 of the Government of Georgia of December 2, 2019 "On Approval of Urban Planning Plans for the Bakuriani Recreation Territory"
+- **Title (KA):** „ბაკურიანის სარეკრეაციო ტერიტორიის ქალაქთმშენებლობითი გეგმების დამტკიცების თაობაზე“ საქართველოს მთავრობის 2019 წლის 2 დეკემბრის №591 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Government of Georgia Resolution No. 591 of December 2, 2019 "On the Approval of Urban Development Plans for the Bakuriani Recreation Area"
+- **Topic (KA):** „ბაკურიანის სარეკრეაციო ტერიტორიის ქალაქთმშენებლობითი გეგმების დამტკიცების თაობაზე“ საქართველოს მთავრობის 2019 წლის 2 დეკემბრის №591 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7087199
+- **Relevance:** 0 | pages: — | topic: Urban planning amendment for Bakuriani ski resort | claude
+
+
+## 2026-12-24 16:04 UTC — doc 7087219
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** On Approval of the Special Procedure for Procurement of Goods and Services to be Implemented by the Cascade of LLC Enguri HES and LLC Vardnil HES
+- **Title (KA):** შპს ენგურჰესისა და შპს ვარდნილჰესების კასკადის მიერ განსახორციელებელი საქონლისა და მომსახურების შესყიდვების სპეციალური წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of Special Procedures for Procurement of Goods and Services to be Implemented by the Cascade of LLC Enguri HES and LLC Vardnil HES
+- **Topic (KA):** შპს ენგურჰესისა და შპს ვარდნილჰესების კასკადის მიერ განსახორციელებელი საქონლისა და მომსახურების შესყიდვების სპეციალური წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7087219
+- **Relevance:** 0 | pages: — | topic: Procurement procedure for hydroelectric companies | claude
+
+
+## 2026-12-24 16:04 UTC — doc 7087236
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of Special Rules for the Purchase of Goods and Services by Anaklia Sea Port LLC
+- **Title (KA):** შპს ანაკლიის საზღვაო ნავსადგურის მიერ საქონლისა და მომსახურების შესყიდვების სპეციალური წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Special Procedure for the Procurement of Goods and Services by LLC Anaklia Sea Port
+- **Topic (KA):** შპს ანაკლიის საზღვაო ნავსადგურის მიერ საქონლისა და მომსახურების შესყიდვების სპეციალური წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7087236
+- **Relevance:** 0 | pages: — | topic: Anaklia Sea Port procurement rules | claude
+
+
+## 2026-12-24 16:04 UTC — doc 7087247
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Rules for the Search of Uncontrolled (Ownerless) Radioactive Sources and the Restoration of Regulatory Control
+- **Title (KA):** უკონტროლო (უპატრონო) რადიოაქტიური წყაროების მოძიებისა და მარეგულირებელი კონტროლის აღდგენის წესის დამტკიცების თაობაზე
+- **Topic (EN):** On the Approval of the Procedure for the Search of Uncontrolled (Ownerless) Radioactive Sources and the Restoration of Regulatory Control
+- **Topic (KA):** უკონტროლო (უპატრონო) რადიოაქტიური წყაროების მოძიებისა და მარეგულირებელი კონტროლის აღდგენის წესის დამტკიცების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7087247
+- **Relevance:** 0 | pages: — | topic: Radioactive source search and control procedures | claude
+
+
+## 2026-12-24 16:04 UTC — doc 7088200
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Approval of the Procedure for the Provision of Social Assistance from the 2027 Budget of Akhaltsikhe Municipality
+- **Title (KA):** ახალციხის მუნიციპალიტეტის 2027 წლის ბიუჯეტიდან სოციალური დახმარების გაცემის წესის დამტკიცების შესახებ
+- **Topic (EN):** On Approval of the Procedure for Provision of Social Assistance from the 2027 Budget of Akhaltsikhe Municipality
+- **Topic (KA):** ახალციხის მუნიციპალიტეტის 2027 წლის ბიუჯეტიდან სოციალური დახმარების გაცემის წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7088200
+- **Relevance:** 0 | pages: — | topic: Municipal social assistance budget procedure | claude
+
+
+## 2026-12-24 16:04 UTC — doc 7088874
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Approval of the Budget of Samtredis Municipality for 2027
+- **Title (KA):** სამტრედიის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the 2027 Budget of Samtskhe-Javakheti Municipality
+- **Topic (KA):** სამტრედიის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7088874
+- **Relevance:** 0 | pages: — | topic: Municipal budget approvals for 2027 | claude
+
+
+## 2026-12-24 16:04 UTC — doc 7089810
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 15 of the Akhaltsikhe Municipality Council of December 29, 2025, "On Approval of the 2026 Budget of Akhaltsikhe Municipality"
+- **Title (KA):** ,,ახალგორის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ’’ ახალგორის მუნიციპალიტეტის საკრებულოს 2025 წლის 29 დეკემბრის N15 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to Resolution No. 15 of the Akhaltsikhe Municipality Council of December 29, 2025 "On Approval of the 2026 Budget of Akhaltsikhe Municipality"
+- **Topic (KA):** ,,ახალგორის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ’’ ახალგორის მუნიციპალიტეტის საკრებულოს 2025 წლის 29 დეკემბრის N15 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7089810
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Akhaltsikhe | claude
+
+
+## 2026-12-24 16:04 UTC — doc 7089883
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding amendments to Government of Georgia Resolution No. 242 of March 18, 2014 "On approval of the list of officials who have the right to carry official firearms"
+- **Title (KA):** „იმ თანამდებობის პირთა ნუსხის დამტკიცების შესახებ, რომლებსაც აქვთ სამსახურებრივ-საშტატო იარაღის ტარების უფლება“ საქართველოს მთავრობის 2014 წლის 18 მარტის №242 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Government of Georgia Decree No. 242 of March 18, 2014 "On Approval of the List of Positions Whose Holders Have the Right to Carry Official Service Weapons"
+- **Topic (KA):** „იმ თანამდებობის პირთა ნუსხის დამტკიცების შესახებ, რომლებსაც აქვთ სამსახურებრივ-საშტატო იარაღის ტარების უფლება“ საქართველოს მთავრობის 2014 წლის 18 მარტის №242 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7089883
+- **Relevance:** 0 | pages: — | topic: Official firearms authorization for Georgian state officials | claude
+
+
+## 2026-12-24 16:05 UTC — doc 7089996
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Government of Georgia Resolution No. 263 of April 24, 2020 Regarding the Approval of the State Program for Technical Assistance
+- **Title (KA):** „ტექნიკური დახმარების სახელმწიფო პროგრამის დამტკიცების შესახებ“ საქართველოს მთავრობის 2020 წლის 24 აპრილის №263 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendment to the Resolution No. 263 of the Government of Georgia of April 24, 2020 Concerning the Approval of the State Program of Technical Assistance
+- **Topic (KA):** „ტექნიკური დახმარების სახელმწიფო პროგრამის დამტკიცების შესახებ“ საქართველოს მთავრობის 2020 წლის 24 აპრილის №263 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7089996
+- **Relevance:** 0 | pages: — | topic: State technical assistance program amendments | claude
+
+
+## 2026-12-24 16:05 UTC — doc 7090025
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Government of Georgia Resolution No. 144 of March 29, 2016 "On the Rules and Conditions for Registration of Collection, Transportation, Pre-treatment and Temporary Storage of Waste"
+- **Title (KA):** „ნარჩენების შეგროვების, ტრანსპორტირების, წინასწარი დამუშავებისა და დროებითი შენახვის რეგისტრაციის წესისა და პირობების შესახებ“ საქართველოს მთავრობის 2016 წლის 29 მარტის №144 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding Amendments to Government of Georgia Resolution No. 144 of March 29, 2016 "On the Procedure and Conditions for Registration of Waste Collection, Transportation, Preliminary Treatment, and Temporary Storage"
+- **Topic (KA):** „ნარჩენების შეგროვების, ტრანსპორტირების, წინასწარი დამუშავებისა და დროებითი შენახვის რეგისტრაციის წესისა და პირობების შესახებ“ საქართველოს მთავრობის 2016 წლის 29 მარტის №144 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090025
+- **Relevance:** 0 | pages: — | topic: Waste management registration procedures | claude
+
+
+## 2026-12-24 16:05 UTC — doc 7090045
+
+- **Published:** Fri, 18 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Decision No. 63 of December 9, 2020 of the National Regulatory Commission for Energy and Water Supply of Georgia "On Approval of the Procedure for Determining, Calculating, and Paying the Amount of Regulatory Fee"
+- **Title (KA):** „რეგულირების საფასურის ოდენობის განსაზღვრის, გაანგარიშებისა და გადახდის წესის დამტკიცების შესახებ“ საქართველოს ენერგეტიკისა და წყალმომარაგების მარეგულირებელი ეროვნული კომისიის 2020 წლის 9 დეკემბრის №63 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Decision No. 63 of December 9, 2020 of the National Regulatory Commission for Energy and Water Supply of Georgia "On the Approval of the Procedure for Determining, Calculating, and Payment of Regulatory Tariffs"
+- **Topic (KA):** „რეგულირების საფასურის ოდენობის განსაზღვრის, გაანგარიშებისა და გადახდის წესის დამტკიცების შესახებ“ საქართველოს ენერგეტიკისა და წყალმომარაგების მარეგულირებელი ეროვნული კომისიის 2020 წლის 9 დეკემბრის №63 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090045
+- **Relevance:** 0 | pages: — | topic: Energy regulator fee procedure amendment | claude
+
+
+## 2026-12-24 16:05 UTC — doc 7090060
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Government of Georgia Resolution No. 45 of January 26, 2011 "On Approval of the Term and Fee for Services Provided by the Wine National Agency, a Legal Entity of Public Law"
+- **Title (KA):** „საჯარო სამართლის იურიდიული პირის – ღვინის ეროვნული სააგენტოს მიერ გაწეული მომსახურების ვადისა და საფასურის დამტკიცების შესახებ“ საქართველოს მთავრობის 2011 წლის 26 იანვარის №45 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Government of Georgia Decree №45 of January 26, 2011 "On Approval of the Term and Fee for Services Rendered by the National Wine Agency, a Public Law Legal Entity"
+- **Topic (KA):** „საჯარო სამართლის იურიდიული პირის – ღვინის ეროვნული სააგენტოს მიერ გაწეული მომსახურების ვადისა და საფასურის დამტკიცების შესახებ“ საქართველოს მთავრობის 2011 წლის 26 იანვარის №45 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090060
+- **Relevance:** 0 | pages: — | topic: Wine National Agency service fees and terms | claude
+
+
+## 2026-12-24 16:05 UTC — doc 7090094
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of Special Rules for the Procurement of Goods and Services by LLC Poti Free Industrial Zone and LLC Poti FIZ Communal Management
+- **Title (KA):** შპს ფოთის თავისუფალი ინდუსტრიული ზონისა და შპს ფოთი თიზ კომუნალური მართვა თზკ-ის მიერ საქონლისა და მომსახურების შესყიდვების სპეციალური წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of Special Rules for the Procurement of Goods and Services by LLC Poti Free Industrial Zone and LLC Poti FIZ Communal Management
+- **Topic (KA):** შპს ფოთის თავისუფალი ინდუსტრიული ზონისა და შპს ფოთი თიზ კომუნალური მართვა თზკ-ის მიერ საქონლისა და მომსახურების შესყიდვების სპეციალური წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090094
+- **Relevance:** 0 | pages: — | topic: Procurement rules for Poti FIZ management companies | claude
+
+
+## 2026-12-24 16:05 UTC — doc 7090127
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Decree of the Government of Georgia No. 79 of April 25, 2005 "On the Establishment of the Batumi State Maritime Academy, a Public Legal Entity – an Educational University"
+- **Title (KA):** „საჯარო სამართლის იურიდიული პირის – სასწავლო უნივერსიტეტის – ბათუმის სახელმწიფო საზღვაო აკადემიის დაფუძნების შესახებ“ საქართველოს მთავრობის 2005 წლის 25 აპრილის №79 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Resolution of the Government of Georgia No. 79 of April 25, 2005 "On the Establishment of Batumi State Maritime Academy, a Public Legal Entity – an Educational University"
+- **Topic (KA):** „საჯარო სამართლის იურიდიული პირის – სასწავლო უნივერსიტეტის – ბათუმის სახელმწიფო საზღვაო აკადემიის დაფუძნების შესახებ“ საქართველოს მთავრობის 2005 წლის 25 აპრილის №79 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090127
+- **Relevance:** 0 | pages: — | topic: Batumi State Maritime Academy internal governance | claude
+
+
+## 2026-12-24 16:05 UTC — doc 7090140
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution of the Government of Georgia of July 13, 2021 No. 354 "On Approval of Minimum Energy Efficiency Requirements for Buildings, Building Parts, or Building Elements"
+- **Title (KA):** „შენობების, შენობების ნაწილების ან შენობების ელემენტების ენერგოეფექტურობის მინიმალური მოთხოვნების დამტკიცების შესახებ“ საქართველოს მთავრობის 2021 წლის 13 ივლისის №354 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Government of Georgia Resolution No. 354 of July 13, 2021 "On Approval of Minimum Requirements for Energy Efficiency of Buildings, Parts of Buildings, or Building Elements"
+- **Topic (KA):** „შენობების, შენობების ნაწილების ან შენობების ელემენტების ენერგოეფექტურობის მინიმალური მოთხოვნების დამტკიცების შესახებ“ საქართველოს მთავრობის 2021 წლის 13 ივლისის №354 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090140
+- **Relevance:** 0 | pages: — | topic: Building energy efficiency standards | claude
+
+
+## 2026-12-24 16:05 UTC — doc 7090151
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On amendments to the Government of Georgia Resolution No. 107 of April 8, 2025 "On approval of the rules for certification of energy auditors, independent experts issuing energy efficiency certificates, and independent experts conducting periodic inspections of building heating and air conditioning systems"
+- **Title (KA):** „ენერგოაუდიტორების, ენერგოეფექტურობის სერტიფიკატების გამცემი დამოუკიდებელი ექსპერტებისა და შენობების გათბობისა და ჰაერის კონდიცირების სისტემების პერიოდული ინსპექტირების განმახორციელებელი დამოუკიდებელი ექსპერტების სერტიფიცირების წესის დამტკიცების თაობაზე“ საქართველოს მთავრობის 2025 წლის 8 აპრილის №107 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** Regarding Amendments to the Decree No. 107 of the Government of Georgia of April 8, 2025 on the Approval of the Rules for Certification of Energy Auditors, Independent Experts Issuing Energy Efficiency Certificates, and Independent Experts Conducting Periodic Inspections of Building Heating and Air Conditioning Systems
+- **Topic (KA):** „ენერგოაუდიტორების, ენერგოეფექტურობის სერტიფიკატების გამცემი დამოუკიდებელი ექსპერტებისა და შენობების გათბობისა და ჰაერის კონდიცირების სისტემების პერიოდული ინსპექტირების განმახორციელებელი დამოუკიდებელი ექსპერტების სერტიფიცირების წესის დამტკიცების თაობაზე“ საქართველოს მთავრობის 2025 წლის 8 აპრილის №107 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090151
+- **Relevance:** 0 | pages: — | topic: Energy auditor certification rules | claude
+
+
+## 2026-12-24 16:05 UTC — doc 7090168
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution of the Government of Georgia No. 59 of January 15, 2014 "On the Approval of the Basic Provisions of the Technical Regulations - the Regulation of the Use and Development of Settlements' Territories"
+- **Title (KA):** „ტექნიკური რეგლამენტის − დასახლებათა ტერიტორიების გამოყენებისა და განაშენიანების რეგულირების ძირითადი დებულებების დამტკიცების თაობაზე“ საქართველოს მთავრობის 2014 წლის 15 იანვრის №59 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** Regarding Amendments to the Government of Georgia Resolution No. 59 of January 15, 2014 on the Approval of the Technical Regulations − Basic Provisions for the Regulation of Land Use and Development of Settlements
+- **Topic (KA):** „ტექნიკური რეგლამენტის − დასახლებათა ტერიტორიების გამოყენებისა და განაშენიანების რეგულირების ძირითადი დებულებების დამტკიცების თაობაზე“ საქართველოს მთავრობის 2014 წლის 15 იანვრის №59 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090168
+- **Relevance:** 0 | pages: — | topic: Land use and settlement development regulations | claude
+
+
+## 2026-12-24 16:06 UTC — doc 7090376
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendment to the Decision No. 9 of August 11, 2020 of the Supreme Council of Justice of Georgia Regarding the Determination of Narrow Specialization of Judges in the Collegiums for Civil Cases, Administrative Cases and Criminal Cases, Investigation, Pre-Trial Session and Substantive Review of Tbilisi City Court
+- **Title (KA):** „თბილისის საქალაქო სასამართლოს სამოქალაქო საქმეთა, ადმინისტრაციულ საქმეთა და სისხლის სამართლის საქმეთა საგამოძიებო, წინასასამართლო სხდომისა და არსებითი განხილვის კოლეგიებში მოსამართლეთა ვიწრო სპეციალიზაციის განსაზღვრის შესახებ“ საქართველოს იუსტიციის უმაღლესი საბჭოს 2020 წლის 11 აგვისტოს №9 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 9 of August 11, 2020 of the Supreme Council of Justice of Georgia Regarding the Determination of Narrow Specialization of Judges in the Collegiums of Civil Cases, Administrative Cases, and Criminal Cases, Investigation, Pre-Trial Proceedings, and Substantive Consideration of Tbilisi City Court
+- **Topic (KA):** „თბილისის საქალაქო სასამართლოს სამოქალაქო საქმეთა, ადმინისტრაციულ საქმეთა და სისხლის სამართლის საქმეთა საგამოძიებო, წინასასამართლო სხდომისა და არსებითი განხილვის კოლეგიებში მოსამართლეთა ვიწრო სპეციალიზაციის განსაზღვრის შესახებ“ საქართველოს იუსტიციის უმაღლესი საბჭოს 2020 წლის 11 აგვისტოს №9 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090376
+- **Relevance:** 1 | pages: — | topic: Internal judicial administration and judge specialization | claude
+
+
+## 2026-12-24 16:06 UTC — doc 7090420
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to Resolution No. 10 of the Supreme Council of Justice of Georgia dated August 11, 2020 "On Determining the Narrow Specialization of Judges in the Civil Cases, Administrative Cases, and Criminal Cases Chambers of the Tbilisi Court of Appeal"
+- **Title (KA):** „თბილისის სააპელაციო სასამართლოს სამოქალაქო საქმეთა, ადმინისტრაციულ საქმეთა და სისხლის სამართლის საქმეთა პალატებში მოსამართლეთა ვიწრო სპეციალიზაციის განსაზღვრის შესახებ“ საქართველოს იუსტიციის უმაღლესი საბჭოს 2020 წლის 11 აგვისტოს №10 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding Amendments to the Decision No. 10 of the Supreme Council of Justice of Georgia dated August 11, 2020 "On the Determination of Narrow Specialization of Judges in the Civil Cases, Administrative Cases, and Criminal Cases Chambers of the Tbilisi Court of Appeals"
+- **Topic (KA):** „თბილისის სააპელაციო სასამართლოს სამოქალაქო საქმეთა, ადმინისტრაციულ საქმეთა და სისხლის სამართლის საქმეთა პალატებში მოსამართლეთა ვიწრო სპეციალიზაციის განსაზღვრის შესახებ“ საქართველოს იუსტიციის უმაღლესი საბჭოს 2020 წლის 11 აგვისტოს №10 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090420
+- **Relevance:** 0 | pages: — | topic: Internal court administration and judge specialization | claude
+
+
+## 2026-12-24 16:06 UTC — doc 7090519
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Determination of Public Holidays
+- **Title (KA):** უქმე დღეების განსაზღვრის შესახებ
+- **Topic (EN):** On the Determination of Public Holidays
+- **Topic (KA):** უქმე დღეების განსაზღვრის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090519
+- **Relevance:** 1 | pages: public-holidays-in-georgia | topic: Public holidays calendar and designation | claude
+
+
+## 2026-12-24 16:06 UTC — doc 7090785
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 20 of the Gvar Municipality Council of December 23, 2025 "On Approval of the 2026 Budget of Gvar Municipality"
+- **Title (KA):** „ყვარლის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ყვარლის მუნიციპალიტეტის საკრებულოს 2025 წლის 23 დეკემბრის N20 დადგენილებში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution N20 of the Gvareli Municipality Council of December 23, 2025 Regarding the Approval of the 2026 Budget of Gvareli Municipality
+- **Topic (KA):** „ყვარლის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ყვარლის მუნიციპალიტეტის საკრებულოს 2025 წლის 23 დეკემბრის N20 დადგენილებში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090785
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Gvar | claude
+
+
+## 2026-12-25 08:01 UTC — doc 7090925
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** JSC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Mariam Todashvili M2205)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: მარიამი თოდაშვილი M2205)
+- **Topic (EN):** JSC "Indeksi" Public Announcement Regarding Auction Appointment (Owner: Mariam Todashvili M2205)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: მარიამი თოდაშვილი M2205)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090925
+- **Relevance:** 0 | pages: — | topic: Property auction announcement for specific parcel | claude
+
+
+## 2026-12-25 08:01 UTC — doc 7091463
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Budget of Senaki Municipality for 2027
+- **Title (KA):** სენაკის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** Regarding the Approval of the Budget of Senaki Municipality for 2027
+- **Topic (KA):** სენაკის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7091463
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval | claude
+
+
+## 2026-12-25 16:01 UTC — doc 7089690
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Staff List and the Amount of Official Salaries for Officials in Positions at the Senaki Municipality Council and Professional Civil Servants and Persons Employed by Administrative Contract in the Council's Apparatus
+- **Title (KA):** სენაკის მუნიციპალიტეტის საკრებულოს თანამდებობის პირთა და საკრებულოს აპარატის პროფესიულ საჯარო მოხელეთა და ადმინისტრაციული ხელშეკრულებით დასაქმებულ პირთა საშტატო ნუსხისა და თანამდებობრივი სარგოს ოდენობის დამტკიცების თაობაზე
+- **Topic (EN):** On the Approval of the Staff List and the Amount of Official Salaries for Officials in Positions at the Senaki Municipality Council, Professional Civil Servants of the Council Apparatus, and Persons Employed under Administrative Contracts
+- **Topic (KA):** სენაკის მუნიციპალიტეტის საკრებულოს თანამდებობის პირთა და საკრებულოს აპარატის პროფესიულ საჯარო მოხელეთა და ადმინისტრაციული ხელშეკრულებით დასაქმებულ პირთა საშტატო ნუსხისა და თანამდებობრივი სარგოს ოდენობის დამტკიცების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7089690
+- **Relevance:** 0 | pages: — | topic: Municipal council payroll and staffing | claude
+
+
+## 2026-12-25 16:01 UTC — doc 7089790
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 23 of the Senaki Municipality Council of December 21, 2023 "On Approval of the Procedure for Reimbursement of Expenses Related to the Exercise of Powers by Members of the Senaki Municipality Council (Except Officials)"
+- **Title (KA):** ,,სენაკის მუნიციპალიტეტის საკრებულოს წევრების (გარდა თანამდებობის პირებისა) უფლებამოსილების განხორციელებასთან დაკავშირებული ხარჯების ანაზღაურების წესის დამტკიცების შესახებ“ სენაკის მუნიციპალიტეტის საკრებულოს 2023 წლის 21 დეკემბრის №23 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 23 of December 21, 2023 of the Senaki Municipality Council "On Approval of the Procedure for Reimbursement of Expenses Related to the Exercise of Authority by Members of the Senaki Municipality Council (Excluding Official Persons)"
+- **Topic (KA):** ,,სენაკის მუნიციპალიტეტის საკრებულოს წევრების (გარდა თანამდებობის პირებისა) უფლებამოსილების განხორციელებასთან დაკავშირებული ხარჯების ანაზღაურების წესის დამტკიცების შესახებ“ სენაკის მუნიციპალიტეტის საკრებულოს 2023 წლის 21 დეკემბრის №23 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7089790
+- **Relevance:** 0 | pages: — | topic: Municipal council member expense reimbursement procedure | claude
+
+
+## 2026-12-25 16:01 UTC — doc 7089909
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Staffing List of the Office of the Mayor of Senaki Municipality and the Amounts of Official Benefits for Persons Holding Positions, Professional Civil Servants, and Persons Employed under Administrative Contracts
+- **Title (KA):** სენაკის მუნიციპალიტეტის მერიის საშტატო ნუსხის და თანამდებობის პირთა, პროფესიულ საჯარო მოხელეთა და ადმინისტრაციული ხელშეკრულებით დასაქმებულ პირთა თანამდებობრივი სარგოების ოდენობების დამტკიცების თაობაზე
+- **Topic (EN):** On the Approval of the Staffing List of the Office of the Mayor of Senaki Municipality and the Amounts of Official Benefits for Persons in Official Positions, Professional Public Officials, and Persons Employed under Administrative Contracts
+- **Topic (KA):** სენაკის მუნიციპალიტეტის მერიის საშტატო ნუსხის და თანამდებობის პირთა, პროფესიულ საჯარო მოხელეთა და ადმინისტრაციული ხელშეკრულებით დასაქმებულ პირთა თანამდებობრივი სარგოების ოდენობების დამტკიცების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7089909
+- **Relevance:** 0 | pages: — | topic: Municipal staffing and civil service benefits | claude
+
+
+## 2026-12-25 16:01 UTC — doc 7090114
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** Disposition No. 39 of the Khobi Municipality Council regarding the assignment of the name of Otia Ioselidze to Street No. 3 located in the territory of the village of Gimozgondzhili in the administrative unit of Lower Kvaloni of Khobi Municipality.
+- **Title (KA):** ხობის მუნიციპალიტეტის საკრებულოს განკარგულება №39 ხობის მუნიციპალიტეტის ქვემო ქვალონის ადმინისტრაციული ერთეულის სოფელ გიმოზგონჯილის ტერიტორიაზე არსებული N3 ქუჩისთვის ოტია იოსელიანის სახელის მინიჭების თაობაზე
+- **Topic (EN):** Disposition No. 39 of the Khobi Municipality Council
+
+Regarding the Assignment of the Name of Otia Ioseliani to Street No. 3 Located on the Territory of the Village of Gimozgondzhili in the Lower Kvaloni Administrative Unit of Khobi Municipality
+- **Topic (KA):** ხობის მუნიციპალიტეტის საკრებულოს განკარგულება №39 ხობის მუნიციპალიტეტის ქვემო ქვალონის ადმინისტრაციული ერთეულის სოფელ გიმოზგონჯილის ტერიტორიაზე არსებული N3 ქუჩისთვის ოტია იოსელიანის სახელის მინიჭების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090114
+- **Relevance:** 0 | pages: — | topic: Municipal street naming in Khobi | claude
+
+
+## 2026-12-25 16:01 UTC — doc 7090224
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 2-282 of July 7, 2026 of the Minister of Environmental Protection and Agriculture of Georgia on the Approval of the Regulations of the Information Technologies, Environmental Protection and Agroservices Agency, a Legal Entity of Public Law
+- **Title (KA):** „საჯარო სამართლის იურიდიული პირის ინფორმაციული ტექნოლოგიების, გარემოსდაცვითი და აგროსერვისების სააგენტოს დებულების დამტკიცების შესახებ“ საქართველოს გარემოს დაცვისა და სოფლის მეურნეობის მინისტრის 2026 წლის 7 ივლისის №2-282 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order No. 2-282 of July 7, 2026 of the Minister of Environmental Protection and Agriculture of Georgia "On Approval of the Regulations of the Information Technologies, Environmental Protection and Agroservices Agency, a Legal Entity of Public Law"
+- **Topic (KA):** „საჯარო სამართლის იურიდიული პირის ინფორმაციული ტექნოლოგიების, გარემოსდაცვითი და აგროსერვისების სააგენტოს დებულების დამტკიცების შესახებ“ საქართველოს გარემოს დაცვისა და სოფლის მეურნეობის მინისტრის 2026 წლის 7 ივლისის №2-282 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090224
+- **Relevance:** 0 | pages: — | topic: Internal statute amendments for state agency | claude
+
+
+## 2026-12-25 16:02 UTC — doc 7090353
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Procedure for Provision of Social Assistance from the 2027 Budget of Samtredis Municipality
+- **Title (KA):** სამტრედიის მუნიციპალიტეტის 2027 წლის ბიუჯეტიდან სოციალური დახმარების გაცემის წესის დამტკიცების თაობაზე
+- **Topic (EN):** On the Approval of the Procedure for Provision of Social Assistance from the 2027 Budget of Samtskhe Municipality
+- **Topic (KA):** სამტრედიის მუნიციპალიტეტის 2027 წლის ბიუჯეტიდან სოციალური დახმარების გაცემის წესის დამტკიცების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090353
+- **Relevance:** 0 | pages: — | topic: Municipal social assistance budget procedure | claude
+
+
+## 2026-12-25 16:02 UTC — doc 7090399
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** "On the Approval of the 2027 Budget of Qazбegi Municipality"
+- **Title (KA):** „ყაზბეგის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ“
+- **Topic (EN):** "On the Approval of the Budget of Kazbegi Municipality for 2027"
+- **Topic (KA):** „ყაზბეგის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ“
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090399
+- **Relevance:** 0 | pages: — | topic: Municipal budget allocation | claude
+
+
+## 2026-12-25 16:02 UTC — doc 7090461
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** Ordinance No. 120 of the Rustavi Municipality Assembly regarding the naming of geographical objects in the city of Rustavi
+- **Title (KA):** ქალაქ რუსთავის მუნიციპალიტეტის საკრებულოს განკარგულება №120 ქალაქ რუსთავში გეოგრაფიული ობიექტების სახელდების შესახებ
+- **Topic (EN):** Resolution No. 120 of the Rustavi Municipality Council Regarding the Naming of Geographical Objects in the City of Rustavi
+- **Topic (KA):** ქალაქ რუსთავის მუნიციპალიტეტის საკრებულოს განკარგულება №120 ქალაქ რუსთავში გეოგრაფიული ობიექტების სახელდების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090461
+- **Relevance:** 0 | pages: — | topic: Municipal naming of geographical objects | claude
+
+
+## 2026-12-25 16:02 UTC — doc 7090501
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** On amendments to Resolution No. 22 of December 30, 2025 of the Sakrebulo (Representative Body) of Valenji Municipality regarding the approval of the 2026 budget of Valenji Municipality
+- **Title (KA):** „წალენჯიხის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ წალენჯიხის მუნიციპალიტეტის საკრებულოს 2025 წლის 30 დეკემბრის №22 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 22 of the Zugdidi Municipality Council of December 30, 2025, Regarding the Approval of the 2026 Budget of Zugdidi Municipality
+- **Topic (KA):** „წალენჯიხის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ წალენჯიხის მუნიციპალიტეტის საკრებულოს 2025 წლის 30 დეკემბრის №22 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090501
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendments | claude
+
+
+## 2026-12-25 16:02 UTC — doc 7090558
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Announcement by LLC "Index" Regarding the Appointment of an Auction (Owner: Mr. Vakhtang Mujirishvili M2202)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ი/მ ვახტანგ მუჯირიშვილი M2202)
+- **Topic (EN):** JSC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Mr. Vakhtang Mujirishvili M2202)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ი/მ ვახტანგ მუჯირიშვილი M2202)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090558
+- **Relevance:** 0 | pages: — | topic: Municipal property auction announcement | claude
+
+
+## 2026-12-25 16:02 UTC — doc 7090578
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 36 of the Dusheti Municipality Council of December 26, 2025 "Regarding the Approval of the 2026 Budget of Dusheti Municipality"
+- **Title (KA):** „დუშეთის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ დუშეთის მუნიციპალიტეტის საკრებულოს 2025 წლის 26 დეკემბრის №36 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On amending the resolution No. 36 of the Dusheti Municipality Council of December 26, 2025, concerning the approval of the 2026 budget of Dusheti Municipality
+- **Topic (KA):** „დუშეთის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ დუშეთის მუნიციპალიტეტის საკრებულოს 2025 წლის 26 დეკემბრის №36 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090578
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Dusheti | claude
+
+
+## 2026-12-25 16:02 UTC — doc 7090584
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the 2027 Budget of Bagdati Municipality
+- **Title (KA):** ბაღდათის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On Approval of the 2027 Budget of Bagdati Municipality
+- **Topic (KA):** ბაღდათის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090584
+- **Relevance:** 0 | pages: — | topic: Municipal budget appropriation | claude
+
+
+## 2026-12-25 16:02 UTC — doc 7090625
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** JSC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Badirkhan Kuliyev M2203)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ბადირხან კულიევი M2203)
+- **Topic (EN):** JSC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Badirkhan Kuliyev M2203)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ბადირხან კულიევი M2203)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090625
+- **Relevance:** 0 | pages: — | topic: Property auction announcement by private company | claude
+
+
+## 2026-12-25 16:02 UTC — doc 7090664
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** JSC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Mariam Todashvili M2204)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: მარიამი თოდაშვილი M2204)
+- **Topic (EN):** Limited Liability Company "Index" Public Announcement Regarding the Designation of an Auction (Owner: Mariam Todashvili M2204)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: მარიამი თოდაშვილი M2204)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090664
+- **Relevance:** 0 | pages: — | topic: Property auction announcement for specific property | claude
+
+
+## 2026-12-25 16:02 UTC — doc 7090675
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On Determining the Amount of Official Salary Rates for Officials of the Kazbegi Municipality Council and Public Servants of the Council Apparatus and Approving the Staff List of the Council Apparatus
+- **Title (KA):** ყაზბეგის მუნიციპალიტეტის საკრებულოს თანამდებობის პირებისა და საკრებულოს აპარატის საჯარო მოსამსახურეთა თანამდებობრივი სარგოს განაკვეთების ოდენობის განსაზღვრისა და საკრებულოს აპარატის საშტატო ნუსხის დამტკიცების შესახებ
+- **Topic (EN):** On Determining the Amount of Official Salary Rates for Officials of the Kazbegi Municipality Council and Public Servants of the Council Apparatus and Approving the Staff List of the Council Apparatus
+- **Topic (KA):** ყაზბეგის მუნიციპალიტეტის საკრებულოს თანამდებობის პირებისა და საკრებულოს აპარატის საჯარო მოსამსახურეთა თანამდებობრივი სარგოს განაკვეთების ოდენობის განსაზღვრისა და საკრებულოს აპარატის საშტატო ნუსხის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090675
+- **Relevance:** 0 | pages: — | topic: Municipal salary scales and staff list | claude
+
+
+## 2026-12-25 16:02 UTC — doc 7090693
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding amendments to the resolution of the Rustavi Municipality Assembly No. 1 of August 4, 2014 on the approval of the regulations of the Rustavi Municipality Assembly
+- **Title (KA):** „ქალაქ რუსთავის მუნიციპალიტეტის საკრებულოს რეგლამენტის დამტკიცების შესახებ“ ქალაქ რუსთავის მუნიციპალიტეტის საკრებულოს 2014 წლის 4 აგვისტოს №1 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding the Amendment to the Resolution No. 1 of the Rustavi Municipality Assembly dated August 4, 2014 "On Approval of the Regulations of the Rustavi Municipality Assembly"
+- **Topic (KA):** „ქალაქ რუსთავის მუნიციპალიტეტის საკრებულოს რეგლამენტის დამტკიცების შესახებ“ ქალაქ რუსთავის მუნიციპალიტეტის საკრებულოს 2014 წლის 4 აგვისტოს №1 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090693
+- **Relevance:** 0 | pages: — | topic: Rustavi Municipality Assembly internal procedural rules | claude
+
+
+## 2026-12-25 16:03 UTC — doc 7090762
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution No. 32 of the Akhmet Municipality Council of December 24, 2025 "On Approval of the 2026 Budget of Akhmet Municipality"
+- **Title (KA):** ,,ახმეტის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ახმეტის მუნიციპალიტეტის საკრებულოს 2025 წლის 24 დეკემბრის №32 დადგენილებაში ცვლილების შეტანის თაობაზე“
+- **Topic (EN):** On Amendments to Resolution No. 32 of the Akhmeta Municipality Council of December 24, 2025 "On Approval of the Akhmeta Municipality Budget for 2026"
+- **Topic (KA):** ,,ახმეტის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ახმეტის მუნიციპალიტეტის საკრებულოს 2025 წლის 24 დეკემბრის №32 დადგენილებაში ცვლილების შეტანის თაობაზე“
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090762
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Akhmeta | claude
+
+
+## 2026-12-25 16:03 UTC — doc 7090769
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Budget of Zugdidi Municipality for 2027
+- **Title (KA):** წყალტუბოს მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Budget of Tskaltubo Municipality for 2027
+- **Topic (KA):** წყალტუბოს მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7090769
+- **Relevance:** 0 | pages: — | topic: Municipal budgets for 2027 | claude
+
+
+## 2026-12-25 16:03 UTC — doc 7091016
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Government of Georgia Resolution No. 182 of July 3, 2010 "On Approval of the Fee for Services Related to Patenting, Registration, and Deposit of Objects of Intellectual Property"
+- **Title (KA):** „ინტელექტუალური საკუთრების ობიექტების დაპატენტებასთან, რეგისტრაციასთან და დეპონირებასთან დაკავშირებული მომსახურების საფასურების დამტკიცების შესახებ“ საქართველოს მთავრობის 2010 წლის 3 ივლისის №182 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Resolution of the Government of Georgia No. 182 of July 3, 2010 "On Approval of the Fee for Services Related to Patenting, Registration and Deposition of Intellectual Property Objects"
+- **Topic (KA):** „ინტელექტუალური საკუთრების ობიექტების დაპატენტებასთან, რეგისტრაციასთან და დეპონირებასთან დაკავშირებული მომსახურების საფასურების დამტკიცების შესახებ“ საქართველოს მთავრობის 2010 წლის 3 ივლისის №182 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7091016
+- **Relevance:** 1 | pages: — | topic: Intellectual property registration fees | claude
+
+
+## 2026-12-25 16:03 UTC — doc 7091054
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Government of Georgia Decree No. 177 of February 19, 2014 "On the Establishment of a Public Law Legal Entity – the State Agency for Religious Issues and Approval of its Statute"
+- **Title (KA):** „საჯარო სამართლის იურიდიული პირის − რელიგიის საკითხთა სახელმწიფო სააგენტოს შექმნისა და დებულების დამტკიცების შესახებ“ საქართველოს მთავრობის 2014 წლის 19 თებერვლის №177 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Resolution №177 of the Government of Georgia of February 19, 2014 "On the Establishment of a Legal Entity of Public Law – the State Agency for Religious Issues and the Approval of Its Statute"
+- **Topic (KA):** „საჯარო სამართლის იურიდიული პირის − რელიგიის საკითხთა სახელმწიფო სააგენტოს შექმნისა და დებულების დამტკიცების შესახებ“ საქართველოს მთავრობის 2014 წლის 19 თებერვლის №177 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7091054
+- **Relevance:** 0 | pages: — | topic: Internal statute amendments to religious affairs agency | claude
+
+
+## 2026-12-25 16:03 UTC — doc 7091144
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Issuance of a Water Supply License by the National Regulatory Commission for Energy and Water Supply of Georgia
+- **Title (KA):** საქართველოს ენერგეტიკისა და წყალმომარაგების მარეგულირებელი ეროვნული კომისიის მიერ წყალმომარაგების ლიცენზიის გაცემის შესახებ
+- **Topic (EN):** On the Issuance of a Water Supply License by the National Regulatory Commission for Energy and Water Supply of Georgia
+- **Topic (KA):** საქართველოს ენერგეტიკისა და წყალმომარაგების მარეგულირებელი ეროვნული კომისიის მიერ წყალმომარაგების ლიცენზიის გაცემის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7091144
+- **Relevance:** 0 | pages: — | topic: Water supply licensing by energy regulator | claude
+
+
+## 2026-12-25 16:03 UTC — doc 7091293
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the 2027 Budget of Akhmet Municipality
+- **Title (KA):** ახმეტის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Budget of Akhmeta Municipality for 2027
+- **Topic (KA):** ახმეტის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7091293
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval for Akhmeta | claude
+
+
+## 2026-12-25 16:03 UTC — doc 7091479
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** LLC "Index" Public Notice on the Designation of an Auction (Owner: Irma Tebidze G 1726)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ირმა თებიძე G 1726)
+- **Topic (EN):** JSC "Index" Public Announcement Regarding Auction Assignment (Owner: Irma Tebidze G 1726)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ირმა თებიძე G 1726)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7091479
+- **Relevance:** 0 | pages: — | topic: Property auction notice for specific individual | claude
+
+
+## 2026-12-25 16:03 UTC — doc 7091545
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** LLC "Index" Public Announcement Regarding the Appointment of an Auction (Owner: Nodar Mdzinarashvili G 1725)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ნოდარ მძინარაშვილი G 1725)
+- **Topic (EN):** LLC "Index" Public Announcement Regarding the Appointment of an Auction (Owner: Nodar Mdzinarashvili G 1725)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: ნოდარ მძინარაშვილი G 1725)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7091545
+- **Relevance:** 0 | pages: — | topic: Municipal property auction announcement | claude
+
+
+## 2026-12-25 16:03 UTC — doc 7092213
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Amendment to the Order №53 of April 25, 2018 of the Minister of Internal Affairs of Georgia on the Approval of the Regulations of the Department of Patrol Police of the Ministry of Internal Affairs of Georgia
+- **Title (KA):** „საქართველოს შინაგან საქმეთა სამინისტროს საპატრულო პოლიციის დეპარტამენტის დებულების დამტკიცების შესახებ“ საქართველოს შინაგან საქმეთა მინისტრის 2018 წლის 25 აპრილის №53 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Order No. 53 of the Minister of Internal Affairs of Georgia of April 25, 2018 Regarding the Approval of the Regulations of the Patrol Police Department of the Ministry of Internal Affairs of Georgia
+- **Topic (KA):** „საქართველოს შინაგან საქმეთა სამინისტროს საპატრულო პოლიციის დეპარტამენტის დებულების დამტკიცების შესახებ“ საქართველოს შინაგან საქმეთა მინისტრის 2018 წლის 25 აპრილის №53 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7092213
+- **Relevance:** 1 | pages: — | topic: Internal police department regulations amendment | claude
+
+
+## 2026-12-25 16:03 UTC — doc 7092249
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amending Order No. 121 of the Minister of Internal Affairs of Georgia dated December 26, 2022, on the Approval of the Regulations of the Department of Police of Samegrelo-Zemo Svaneti of the Ministry of Internal Affairs of Georgia
+- **Title (KA):** „საქართველოს შინაგან საქმეთა სამინისტროს სამეგრელო-ზემო სვანეთის პოლიციის დეპარტამენტის დებულების დამტკიცების შესახებ“ საქართველოს შინაგან საქმეთა მინისტრის 2022 წლის 26 დეკემბრის №121 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order №121 of December 26, 2022 of the Minister of Internal Affairs of Georgia Regarding the Approval of the Regulation of the Department of Police of Samegrelo-Zemo Svaneti of the Ministry of Internal Affairs of Georgia
+- **Topic (KA):** „საქართველოს შინაგან საქმეთა სამინისტროს სამეგრელო-ზემო სვანეთის პოლიციის დეპარტამენტის დებულების დამტკიცების შესახებ“ საქართველოს შინაგან საქმეთა მინისტრის 2022 წლის 26 დეკემბრის №121 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7092249
+- **Relevance:** 0 | pages: — | topic: Police department internal regulations amendment | claude
+
+
+## 2026-12-25 16:04 UTC — doc 7092283
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On the assignment of the name "Mtavrangelos" to Khotevi Street No. 9, the First Lane of Khotevi Street No. 9, and Khotevi Street No. 9 Alleys I, II, III, IV and V, located in the village of Khotevi of the Khotevi Administrative Unit of Ambrolauri Municipality
+- **Title (KA):** ამბროლაურის მუნიციპალიტეტის ხოტევის ადმინისტრაციული ერთეულის სოფელ ხოტევში არსებული, სახელწოდების არმქონე, არაბული ციფრების გამოყენებით სახელდებულ მე-9 ქუჩისათვის, მე-9 ქუჩის I შესახვევისა და მე-9 ქუჩის I, II, III, IV და V ჩიხებისათვის „მთავარანგელოზის“ სახელის მინიჭების შესახებ
+- **Topic (EN):** Regarding the assignment of the name "Mtavrangelos" to Khotevi Street No. 9, which exists in the village of Khotevi in the Khotevi administrative unit of Ambrolauri Municipality, unnamed and designated using Arabic numerals, to Khotevi Street No. 9, First Lane, and to Khotevi Street No. 9, Lanes I, II, III, IV, and V.
+- **Topic (KA):** ამბროლაურის მუნიციპალიტეტის ხოტევის ადმინისტრაციული ერთეულის სოფელ ხოტევში არსებული, სახელწოდების არმქონე, არაბული ციფრების გამოყენებით სახელდებულ მე-9 ქუჩისათვის, მე-9 ქუჩის I შესახვევისა და მე-9 ქუჩის I, II, III, IV და V ჩიხებისათვის „მთავარანგელოზის“ სახელის მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7092283
+- **Relevance:** 0 | pages: — | topic: Municipal street naming in Ambrolauri | claude
+
+
+## 2026-12-25 16:04 UTC — doc 7092375
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Budget of Dusheti Municipality for 2027
+- **Title (KA):** დუშეთის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the 2027 Budget of Dusheti Municipality
+- **Topic (KA):** დუშეთის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7092375
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval | claude
+
+
+## 2026-12-25 16:04 UTC — doc 7092437
+
+- **Published:** Tue, 22 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Assignment of the Name of Boris Chighvaria to the Bridge Located on the Mtkvari River in the Village of Tsrebaloe of Ambrolauri Municipality
+- **Title (KA):** ამბროლაურის მუნიციპალიტეტის სოფელ ჭრებალოში მდინარე რიონზე მდებარე ხიდისათვის ბორის ჭიღვარიას სახელის მინიჭების შესახებ
+- **Topic (EN):** On the Naming of the Bridge Located on the River Rioni in the Village of Chrebalo in the Municipality of Ambrolauri after Bori Chighvaria
+- **Topic (KA):** ამბროლაურის მუნიციპალიტეტის სოფელ ჭრებალოში მდინარე რიონზე მდებარე ხიდისათვის ბორის ჭიღვარიას სახელის მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7092437
+- **Relevance:** 0 | pages: — | topic: Municipal bridge naming decision | claude
+
+
+## 2026-12-25 16:04 UTC — doc 7092462
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Program of the Social and Healthcare Protection Department of Bagdati Municipality Mayor's Office for 2027 and on Approval of the Procedure for Provision of Social Assistance
+- **Title (KA):** ბაღდათის მუნიციპალიტეტის მერიის სოციალური და ჯანმრთელობის დაცვის სამსახურის 2027 წლის პროგრამა და სოციალური დახმარების გაცემის წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the 2027 Program of the Department of Social Affairs and Health Protection of the Office of the Mayor of Bagdati Municipality and the Rules for Provision of Social Assistance
+- **Topic (KA):** ბაღდათის მუნიციპალიტეტის მერიის სოციალური და ჯანმრთელობის დაცვის სამსახურის 2027 წლის პროგრამა და სოციალური დახმარების გაცემის წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7092462
+- **Relevance:** 0 | pages: — | topic: Municipal social assistance programme for Bagdati | claude
+
+
+## 2026-12-25 16:04 UTC — doc 7092660
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Program for Personal Assistant Services in Bagdati Municipality
+- **Title (KA):** ბაღდათის მუნიციპალიტეტის პერსონალური ასისტენტის სერვისის პროგრამის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Personal Assistant Service Program of Bagdati Municipality
+- **Topic (KA):** ბაღდათის მუნიციპალიტეტის პერსონალური ასისტენტის სერვისის პროგრამის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7092660
+- **Relevance:** 0 | pages: — | topic: Municipal personal assistant services program | claude
+
+
+## 2026-12-25 16:04 UTC — doc 7092861
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Amendment to Resolution No. 16 of December 23, 2025 of the Abasha Municipality Council Regarding the Approval of the 2026 Budget of Abasha Municipality
+- **Title (KA):** „აბაშის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ აბაშის მუნიციპალიტეტის საკრებულოს 2025 წლის 23 დეკემბრის №16 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amending the Resolution №16 of the Sakrebulo (Representative Body) of Abasha Municipality dated December 23, 2025, Regarding the Approval of the 2026 Budget of Abasha Municipality
+- **Topic (KA):** „აბაშის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ აბაშის მუნიციპალიტეტის საკრებულოს 2025 წლის 23 დეკემბრის №16 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7092861
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Abasha | claude
+
+
+## 2026-12-25 16:04 UTC — doc 7092871
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 15 of December 13, 2023 of the Bagdati Municipality Council Regarding the Approval of the Staff List of Officials of the Office of the Mayor of Bagdati Municipality and Professional Civil Servants and Official Remuneration
+- **Title (KA):** “ბაღდათის მუნიციპალიტეტის მერიის თანამდებობის პირთა და პროფესიულ საჯარო მოხელეთა საშტატო ნუსხისა და თანამდებობრივი სარგოების დამტკიცების შესახებ“ ბაღდათის მუნიციპალიტეტის საკრებულოს 2023 წლის 13 დეკემბრის №15 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 15 of December 13, 2023 of the Bagdati Municipality Council "On Approval of the Staff List of Officials and Professional Public Servants of the Bagdati Municipality Mayor's Office and Official Remuneration"
+- **Topic (KA):** “ბაღდათის მუნიციპალიტეტის მერიის თანამდებობის პირთა და პროფესიულ საჯარო მოხელეთა საშტატო ნუსხისა და თანამდებობრივი სარგოების დამტკიცების შესახებ“ ბაღდათის მუნიციპალიტეტის საკრებულოს 2023 წლის 13 დეკემბრის №15 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7092871
+- **Relevance:** 0 | pages: — | topic: Municipal staff reorganisation | claude
+
+
+## 2026-12-25 16:04 UTC — doc 7092877
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Staff List of the Office of the Mayor of Qazbeqi Municipality and the Determination of Official Benefits for Persons Holding Positions and Other Employees
+- **Title (KA):** ყაზბეგის მუნიციპალიტეტის მერიის საშტატო ნუსხის დამტკიცებისა და თანამდებობის პირთა და სხვა მოსამსახურეთა თანამდებობრივი სარგოების განსაზღვრის შესახებ
+- **Topic (EN):** On the Approval of the Staff List of the Office of the Mayor of Qazvin Municipality and the Determination of Official Benefits for Persons Holding Positions and Other Employees
+- **Topic (KA):** ყაზბეგის მუნიციპალიტეტის მერიის საშტატო ნუსხის დამტკიცებისა და თანამდებობის პირთა და სხვა მოსამსახურეთა თანამდებობრივი სარგოების განსაზღვრის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7092877
+- **Relevance:** 0 | pages: — | topic: Municipal staff and benefits administration | claude
+
+
+## 2026-12-25 16:04 UTC — doc 7093027
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Local Program Budget of Qobuleti Municipality for 2027
+- **Title (KA):** ქობულეთის მუნიციპალიტეტის 2027 წლის ადგილობრივი პროგრამული ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Local Program Budget of Qobuleti Municipality for 2027
+- **Topic (KA):** ქობულეთის მუნიციპალიტეტის 2027 წლის ადგილობრივი პროგრამული ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7093027
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval for Qobuleti | claude
+
+
+## 2026-12-25 16:04 UTC — doc 7093043
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution No. 72 of the Bagdati Municipality Council of August 31, 2018 "On the Procedure for Reimbursement of Expenses Related to the Exercise of Powers by Members of the Bagdati Municipality Council (Excluding Officials)"
+- **Title (KA):** „ბაღდათის მუნიციპალიტეტის საკრებულოს წევრების (გარდა თანამდებობის პირებისა) უფლებამოსილების განხორციელებასთან დაკავშირებული ხარჯების ანაზღაურების წესის შესახებ“ ბაღდათის მუნიციპალიტეტის საკრებულოს 2018 წლის 31 აგვისტოს №72 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to Resolution No. 72 of the Bagdati Municipality Council of August 31, 2018 Regarding the Procedure for Reimbursement of Expenses Related to the Exercise of Authority by Members of the Bagdati Municipality Council (Excluding Official Persons)
+- **Topic (KA):** „ბაღდათის მუნიციპალიტეტის საკრებულოს წევრების (გარდა თანამდებობის პირებისა) უფლებამოსილების განხორციელებასთან დაკავშირებული ხარჯების ანაზღაურების წესის შესახებ“ ბაღდათის მუნიციპალიტეტის საკრებულოს 2018 წლის 31 აგვისტოს №72 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7093043
+- **Relevance:** 0 | pages: — | topic: Municipal expense reimbursement for council members | claude
+
+
+## 2026-12-25 16:05 UTC — doc 7093122
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Staff List and Official Salaries of the Sakrebulo of Kobuleti Municipality
+- **Title (KA):** ქობულეთის მუნიციპალიტეტის საკრებულოს საშტატო ნუსხისა და თანამდებობრივი სარგოს დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Staff List and Salary Scale of the Kobuleti Municipality Council
+- **Topic (KA):** ქობულეთის მუნიციპალიტეტის საკრებულოს საშტატო ნუსხისა და თანამდებობრივი სარგოს დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7093122
+- **Relevance:** 0 | pages: — | topic: Municipal council payroll and staffing | claude
+
+
+## 2026-12-25 16:05 UTC — doc 7093279
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of Forms of Documents Related to Construction Activities (Directive, Inspection Report, Inspection Report without Directive, Certificate, Inspection Protocol, Construction Stage Completion Protocol, Enforcement Sheet) in the Territory of Bagdati Municipality
+- **Title (KA):** ბაღდათის მუნიციპალიტეტის ტერიტორიაზე სამშენებლო საქმიანობასთან დაკავშირებული დოკუმენტების (მითითება, შემოწმების აქტი, შემოწმების აქტი -მითითების გარეშე, უწყება, დათვალიერების ოქმი, მშენებლობის ეტაპის დასრულების ოქმი, სააღსრულებო ფურცელი) ფორმების დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of Forms of Documents Related to Construction Activities (Directive, Inspection Act, Inspection Act Without Directive, Certificate, Inspection Record, Construction Stage Completion Record, Writ of Execution) on the Territory of Bagdati Municipality
+- **Topic (KA):** ბაღდათის მუნიციპალიტეტის ტერიტორიაზე სამშენებლო საქმიანობასთან დაკავშირებული დოკუმენტების (მითითება, შემოწმების აქტი, შემოწმების აქტი -მითითების გარეშე, უწყება, დათვალიერების ოქმი, მშენებლობის ეტაპის დასრულების ოქმი, სააღსრულებო ფურცელი) ფორმების დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7093279
+- **Relevance:** 0 | pages: — | topic: Municipal construction document forms | claude
+
+
+## 2026-12-25 16:05 UTC — doc 7093290
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Approval of the Staff List and Official Salary of the Office of the Mayor of Gonio Municipality
+- **Title (KA):** ქობულეთის მუნიციპალიტეტის მერიის საშტატო ნუსხისა და თანამდებობრივი სარგოს დამტკიცების შესახებ
+- **Topic (EN):** Regarding the Approval of the Staff List and Official Salary of the Office of the Mayor of Gonio Municipality
+- **Topic (KA):** ქობულეთის მუნიციპალიტეტის მერიის საშტატო ნუსხისა და თანამდებობრივი სარგოს დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7093290
+- **Relevance:** 0 | pages: — | topic: Municipal staff and salary administration | claude
+
+
+## 2026-12-25 16:05 UTC — doc 7093372
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Decision No. 31 of December 24, 2025 of the Akhalkalaki Municipality Council Regarding the Approval of the 2026 Budget of Akhalkalaki Municipality
+- **Title (KA):** „ახალქალაქის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ახალქალაქის მუნიციპალიტეტის საკრებულოს 2025 წლის 24დეკემბრის №31 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On amending the decision No. 31 of the Akhalkalaki Municipality Council dated December 24, 2025, regarding the approval of the Akhalkalaki Municipality budget for 2026
+- **Topic (KA):** „ახალქალაქის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ახალქალაქის მუნიციპალიტეტის საკრებულოს 2025 წლის 24დეკემბრის №31 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7093372
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Akhalkalaki | claude
+
+
+## 2026-12-25 16:05 UTC — doc 7093460
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** "On the Annulment of Resolution No. 03 of January 30, 2026 of the Kobuleti Municipality Council Regarding the Procedure for Determining Compensatory Measures in Cases of Exceeding the Construction Intensity Coefficient (K-2) Provided for by the Code of Spatial Planning, Architectural and Construction Activities of Georgia and the Use of the Multi-Apartment Residential House Function by Way of Exception"
+- **Title (KA):** ,,საქართველოს სივრცის დაგეგმარების, არქიტექტურული და სამშენებლო საქმიანობის კოდექსით გათვალისწინებული განაშენიანების ინტენსივობის კოეფიციენტის (კ-2) გადამეტებისა და მრავალბინიანი საცხოვრებელი სახლის ფუნქციის საგამონაკლისო წესით გამოყენების შემთხვევაში მაკომპენსირებელი ღონისძიებების განსაზღვრის წესის შესახებ’’ქობულეთის მუნიციპალიტეტის საკრებულოს 2026 წლის 30 იანვრის №03 დადგენილების ძაკადაკარგულად გამოცხადების შესახებ
+- **Topic (EN):** Regarding the Declaration as Void of Resolution No. 03 of January 30, 2026 of the Kobuleti Municipality Council on "On the Procedure for Determining Compensatory Measures in Cases of Exceeding the Construction Intensity Coefficient (K-2) Provided for by the Code of Georgia on Spatial Planning, Architectural and Construction Activities and the Use of the Multi-Apartment Residential Building Function in an Exceptional Manner"
+- **Topic (KA):** ,,საქართველოს სივრცის დაგეგმარების, არქიტექტურული და სამშენებლო საქმიანობის კოდექსით გათვალისწინებული განაშენიანების ინტენსივობის კოეფიციენტის (კ-2) გადამეტებისა და მრავალბინიანი საცხოვრებელი სახლის ფუნქციის საგამონაკლისო წესით გამოყენების შემთხვევაში მაკომპენსირებელი ღონისძიებების განსაზღვრის წესის შესახებ’’ქობულეთის მუნიციპალიტეტის საკრებულოს 2026 წლის 30 იანვრის №03 დადგენილების ძაკადაკარგულად გამოცხადების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7093460
+- **Relevance:** 0 | pages: — | topic: Municipal construction zoning annulment | claude
+
+
+## 2026-12-25 16:05 UTC — doc 7093776
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution №29 of the Khoni Municipality Council of December 26, 2025, Regarding the Approval of the 2026 Budget of Khoni Municipality
+- **Title (KA):** ხონის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ ხონის მუნიციპალიტეტის საკრებულოს 2025 წლის 26 დეკემბრის №29 დადგენილებაში ცვლილებების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Resolution No. 29 of the Khoni Municipality Council of December 26, 2025 on the Approval of the 2026 Budget of Khoni Municipality
+- **Topic (KA):** ხონის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ ხონის მუნიციპალიტეტის საკრებულოს 2025 წლის 26 დეკემბრის №29 დადგენილებაში ცვლილებების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7093776
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Khoni | claude
+
+
+## 2026-12-25 16:05 UTC — doc 7094137
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Local Budget of Shida-Kartli Municipality for 2027
+- **Title (KA):** შუახევის მუნიციპალიტეტის 2027 წლის ადგილობრივი ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Local Budget of Shida Kartli Municipality for 2027
+- **Topic (KA):** შუახევის მუნიციპალიტეტის 2027 წლის ადგილობრივი ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7094137
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval for 2027 | claude
+
+
+## 2026-12-25 16:05 UTC — doc 7094183
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 60 of the Tianeti Municipality Council of December 29, 2025 Regarding the Approval of the 2026 Budget of Tianeti Municipality
+- **Title (KA):** „თიანეთის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ თიანეთის მუნიციპალიტეტის საკრებულოს 2025 წლის 29 დეკემბრის №60 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to Resolution No. 60 of the Tianeti Municipality Council of December 29, 2025 "On the approval of the 2026 budget of Tianeti Municipality"
+- **Topic (KA):** „თიანეთის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ თიანეთის მუნიციპალიტეტის საკრებულოს 2025 წლის 29 დეკემბრის №60 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7094183
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Tianeti | claude
+
+
+## 2026-12-25 16:05 UTC — doc 7094439
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Approval of the Budget of Tianeti Municipality for 2027
+- **Title (KA):** თიანეთის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** Regarding the Approval of the Budget of Tianeti Municipality for 2027
+- **Topic (KA):** თიანეთის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7094439
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval for Tianeti | claude
+
+
+## 2026-12-25 16:05 UTC — doc 7094686
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Local Budget of Kedi Municipality for 2027
+- **Title (KA):** ქედის მუნიციპალიტეტის 2027 წლის ადგილობრივი ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Local Budget of Kedi Municipality for 2027
+- **Topic (KA):** ქედის მუნიციპალიტეტის 2027 წლის ადგილობრივი ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7094686
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval for Kedi | claude
+
+
+## 2026-12-25 16:06 UTC — doc 7094756
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Regulations for the Promotion and Encouragement of Higher Education for Distinguished Students
+- **Title (KA):** წარჩინებული სტუდენტებისთვის უმაღლესი განათლების მიღების ხელშეწყობის და წახალისების წესის დამტკიცების შესახებ
+- **Topic (EN):** Regulations on the Approval of Rules for Supporting and Encouraging Distinguished Students in Obtaining Higher Education
+- **Topic (KA):** წარჩინებული სტუდენტებისთვის უმაღლესი განათლების მიღების ხელშეწყობის და წახალისების წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7094756
+- **Relevance:** 1 | pages: — | topic: Scholarship programme for high-performing Georgian students | claude
+
+
+## 2026-12-25 16:06 UTC — doc 7095412
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments and Additions to Resolution No. 22 of December 26, 2025 of the Chokhatauri Municipality Council "On the 2026 Budget of Chokhatauri Municipality"
+- **Title (KA):** ,,ჩოხატაურის მუნიციპალიტეტის 2026 წლის ბიუჯეტის შესახებ’’ ჩოხატაურის მუნიციპალიტეტის საკრებულოს 2025 წლის 26 დეკემბრის №22 დადგენილებაში ცვლილებებისა და დამატებების შეტანის თაობაზე
+- **Topic (EN):** On Amendments and Additions to the Resolution No. 22 of December 26, 2025 of the Chokhatauri Municipality Council "On the 2026 Budget of Chokhatauri Municipality"
+- **Topic (KA):** ,,ჩოხატაურის მუნიციპალიტეტის 2026 წლის ბიუჯეტის შესახებ’’ ჩოხატაურის მუნიციპალიტეტის საკრებულოს 2025 წლის 26 დეკემბრის №22 დადგენილებაში ცვლილებებისა და დამატებების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7095412
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Chokhatauri | claude
+
+
+## 2026-12-28 08:01 UTC — doc 7070974
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the 2027 Budget of Ajara (Upper Abkhazia) Municipality
+- **Title (KA):** აჟარის (ზემო აფხაზეთის) მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** Regarding the Approval of the Budget of Ajaria (Upper Abkhazia) Municipality for 2027
+- **Topic (KA):** აჟარის (ზემო აფხაზეთის) მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7070974
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval for Ajara | claude
+
+
+## 2026-12-28 08:01 UTC — doc 7088138
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution No. 62 of September 25, 2015 of the Zugdidi Municipality Council "On Reimbursement of Expenses Related to the Exercise of Powers by Members of the Zugdidi Municipality Council (Except for Officials Holding Positions in the Council)"
+- **Title (KA):** წყალტუბოს მუნიციპალიტეტის საკრებულოს წევრების (გარდა საკრებულოს თანამდებობის პირებისა) უფლებამოსილების განხორციელებასთან დაკავშირებული ხარჯების ანაზღაურების შესახებ“ წყალტუბოს მუნიციპალიტეტის საკრებულოს 2015 წლის 25 სექტემბრის №62 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Resolution №62 of September 25, 2015 of the Sakrebulo (Representative Body) of Valtsubo Municipality "On Reimbursement of Expenses Related to the Exercise of Powers by Members of the Sakrebulo of Valtsubo Municipality (Except for Persons Holding Positions in the Sakrebulo)"
+- **Topic (KA):** წყალტუბოს მუნიციპალიტეტის საკრებულოს წევრების (გარდა საკრებულოს თანამდებობის პირებისა) უფლებამოსილების განხორციელებასთან დაკავშირებული ხარჯების ანაზღაურების შესახებ“ წყალტუბოს მუნიციპალიტეტის საკრებულოს 2015 წლის 25 სექტემბრის №62 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7088138
+- **Relevance:** 0 | pages: — | topic: Municipal council expense reimbursement rules | claude
+
+
+## 2026-12-28 08:01 UTC — doc 7092479
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Notice by LLC "Consulting Groups" Regarding the Designation of an Auction (Owner: Araz Masimov N4217)
+- **Title (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: არაზ მასიმოვი N4217)
+- **Topic (EN):** Public Notice of LLC "Consulting Groups" Regarding the Appointment of an Auction (Owner: Araz Masimov N4217)
+- **Topic (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: არაზ მასიმოვი N4217)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7092479
+- **Relevance:** 0 | pages: — | topic: Property auction notice for specific property | claude
+
+
+## 2026-12-28 08:01 UTC — doc 7092525
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Announcement by LLC "Consulting Groups" Regarding the Designation of an Auction (Owner: Marine Iashvili N4220)
+- **Title (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: მარინე იაშვილი N4220)
+- **Topic (EN):** Limited Liability Company "Consulting Group" Public Notice on the Appointment of an Auction (Owner: Marine Iashvili N4220)
+- **Topic (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: მარინე იაშვილი N4220)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7092525
+- **Relevance:** 0 | pages: — | topic: Property auction notice for single property | claude
+
+
+## 2026-12-28 08:01 UTC — doc 7092540
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Notice of LLC "Consulting Groups" Regarding the Appointment of an Auction (Owner: Marine Iashvili N4221)
+- **Title (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: მარინე იაშვილი N4221)
+- **Topic (EN):** Public Notice of LLC "Consulting Groups" Regarding the Designation of an Auction (Owner: Marine Iashvili N4221)
+- **Topic (KA):** შპს „კონსალტინგ გრუპსის“ საჯარო შეტყობინება აუქციონის დანიშვნის შესახებ (მესაკუთრე: მარინე იაშვილი N4221)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7092540
+- **Relevance:** 0 | pages: — | topic: Property auction notice for specific owner | claude
+
+
+## 2026-12-28 08:01 UTC — doc 7092733
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** National Communications Commission of Georgia - Regarding the Extension of the Term of Private Radio Broadcasting License No. B18 of LLC "Evrika Teleradio Company"
+- **Title (KA):** საქართველოს კომუნიკაციების ეროვნული კომისია - შპს „ევრიკა ტელერადიოკომპანიის“ კერძო რადიომაუწყებლობის №B18 ლიცენზიის ვადის გაგრძელების თაობაზე
+- **Topic (EN):** The National Communications Commission of Georgia - On the Extension of the Term of Private Radio Broadcasting License No. B18 of LLC "Evrika Teleradio Company"
+- **Topic (KA):** საქართველოს კომუნიკაციების ეროვნული კომისია - შპს „ევრიკა ტელერადიოკომპანიის“ კერძო რადიომაუწყებლობის №B18 ლიცენზიის ვადის გაგრძელების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7092733
+- **Relevance:** 0 | pages: — | topic: Radio broadcasting license renewal for specific company | claude
+
+
+## 2026-12-28 08:02 UTC — doc 7092753
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Budget of Akhalkalaki Municipality for 2027
+- **Title (KA):** ახალქალაქის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Budget of Akhalkalaki Municipality for 2027
+- **Topic (KA):** ახალქალაქის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7092753
+- **Relevance:** 0 | pages: — | topic: Municipal budget allocation Akhalkalaki 2027 | claude
+
+
+## 2026-12-28 08:02 UTC — doc 7092786
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** National Communications Commission of Georgia - Regarding the Extension of the Term of Private Radio Broadcasting License No. B11 of LLC "Starvisia"
+- **Title (KA):** საქართველოს კომუნიკაციების ეროვნული კომისია - შპს „სტარვიზიის“ კერძო რადიომაუწყებლობის №B11 ლიცენზიის ვადის გაგრძელების თაობაზე
+- **Topic (EN):** National Communications Commission of Georgia - On Extension of the Term of Private Radio Broadcasting License No. B11 of LLC "Starvizi"
+- **Topic (KA):** საქართველოს კომუნიკაციების ეროვნული კომისია - შპს „სტარვიზიის“ კერძო რადიომაუწყებლობის №B11 ლიცენზიის ვადის გაგრძელების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7092786
+- **Relevance:** 0 | pages: — | topic: Radio broadcasting license renewal | claude
+
+
+## 2026-12-28 08:02 UTC — doc 7092985
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution No. 80 of December 28, 2018 of the Representative Body of Bagdati Municipality "On Approval of the Staffing List of Persons Holding Political Positions at the Representative Body of Bagdati Municipality and Professional Civil Servants of the Primary Structural Unit of the Representative Body - the Apparatus of the Representative Body, and the Amount of Official Benefits"
+- **Title (KA):** „ბაღდათის მუნიციპალიტეტის საკრებულოს პოლიტიკური თანამდებობის პირებისა და საკრებულოს პირველადი სტრუქტურული ერთეულის-საკრებულოს აპარატის პროფესიულ საჯარო მოხელეთა საშტატო ნუსხისა და თანამდებობრივი სარგოების ოდენობის დამტკიცების შესახებ“ ბაღდათის მუნიციპალიტეტის საკრებულოს 2018 წლის 28 დეკემბრის №80 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amending the Resolution №80 of December 28, 2018 of the Bagdati Municipality Council "On Approval of the Staff List of Political Office holders of the Bagdati Municipality Council and Professional Civil Servants of the Council's Primary Structural Unit—the Council Apparatus, and the Amount of Official Remuneration"
+- **Topic (KA):** „ბაღდათის მუნიციპალიტეტის საკრებულოს პოლიტიკური თანამდებობის პირებისა და საკრებულოს პირველადი სტრუქტურული ერთეულის-საკრებულოს აპარატის პროფესიულ საჯარო მოხელეთა საშტატო ნუსხისა და თანამდებობრივი სარგოების ოდენობის დამტკიცების შესახებ“ ბაღდათის მუნიციპალიტეტის საკრებულოს 2018 წლის 28 დეკემბრის №80 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7092985
+- **Relevance:** 0 | pages: — | topic: Municipal staffing and civil service remuneration | claude
+
+
+## 2026-12-28 08:02 UTC — doc 7093093
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** The National Communications Commission of Georgia - On the Extension of the Validity Period of Private Radio Broadcasting License No. B44 of LLC "Tele-Radio Prescompania Zari"
+- **Title (KA):** საქართველოს კომუნიკაციების ეროვნული კომისია - შპს „ტელე-რადიო პრესკომპანია ზარის“ კერძო რადიომაუწყებლობის №B44 ლიცენზიის მოქმედების ვადის გაგრძელების თაობაზე
+- **Topic (EN):** The National Communications Commission of Georgia - On the Extension of the Term of Operation of Private Radio Broadcasting License No. B44 of LLC "Tele-Radio Press Company Zari"
+- **Topic (KA):** საქართველოს კომუნიკაციების ეროვნული კომისია - შპს „ტელე-რადიო პრესკომპანია ზარის“ კერძო რადიომაუწყებლობის №B44 ლიცენზიის მოქმედების ვადის გაგრძელების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7093093
+- **Relevance:** 0 | pages: — | topic: Radio broadcast license renewal for local operator | claude
+
+
+## 2026-12-28 08:02 UTC — doc 7093433
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** The National Communications Commission of Georgia - On the Extension of the Term of Operation of Private Radio Broadcasting License No. B52 of LLC "Art Radio"
+- **Title (KA):** საქართველოს კომუნიკაციების ეროვნული კომისია - შპს „არტ რადიოს“ კერძო რადიომაუწყებლობის №B52 ლიცენზიის მოქმედების ვადის გაგრძელების თაობაზე
+- **Topic (EN):** The National Communications Commission of Georgia - On the Extension of the Term of Operation of Private Radio Broadcasting License No. B52 of LLC "Art Radio"
+- **Topic (KA):** საქართველოს კომუნიკაციების ეროვნული კომისია - შპს „არტ რადიოს“ კერძო რადიომაუწყებლობის №B52 ლიცენზიის მოქმედების ვადის გაგრძელების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7093433
+- **Relevance:** 0 | pages: — | topic: Radio broadcasting license renewal | claude
+
+
+## 2026-12-28 08:02 UTC — doc 7093795
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** The National Communications Commission of Georgia - On the Extension of the Term of Validity of Private Radio Broadcasting License No. B76 of LLC "Holding-Voice of Abkhazia"
+- **Title (KA):** საქართველოს კომუნიკაციების ეროვნული კომისია - შპს „ჰოლდინგი-აფხაზეთის ხმის“ კერძო რადიომაუწყებლობის №B76 ლიცენზიის მოქმედების ვადის გაგრძელების თაობაზე
+- **Topic (EN):** National Communications Commission of Georgia - Regarding the Extension of the Term of Operation of Private Radio Broadcasting License No. B76 of LLC "Holding-Voice of Abkhazia"
+- **Topic (KA):** საქართველოს კომუნიკაციების ეროვნული კომისია - შპს „ჰოლდინგი-აფხაზეთის ხმის“ კერძო რადიომაუწყებლობის №B76 ლიცენზიის მოქმედების ვადის გაგრძელების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7093795
+- **Relevance:** 0 | pages: — | topic: Private radio broadcasting license renewal | claude
+
+
+## 2026-12-28 08:02 UTC — doc 7095421
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Statute of the Agency for Cultural Events and Programs, a Legal Entity of Public Law
+- **Title (KA):** საჯარო სამართლის იურიდიული პირის – კულტურული ღონისძიებებისა და პროგრამების სააგენტოს დებულების დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Statute of the Agency for Cultural Events and Programs, a Legal Entity of Public Law
+- **Topic (KA):** საჯარო სამართლის იურიდიული პირის – კულტურული ღონისძიებებისა და პროგრამების სააგენტოს დებულების დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7095421
+- **Relevance:** 0 | pages: — | topic: Internal statute of cultural events agency | claude
+
+
+## 2026-12-28 16:01 UTC — doc 7093548
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 7 of the Mtskheta Municipality Assembly dated December 30, 2021 "On Approval of the Amount of Official Benefits for Persons Holding Political Positions and Public Servants of the Mtskheta Municipality Assembly and the Staff Schedule"
+- **Title (KA):** „მცხეთის მუნიციპალიტეტის საკრებულოს პოლიტიკურ თანამდებობის პირთა და საჯარო მოსამსახურეთა თანამდებობრივი სარგოების ოდენობისა და საშტატო ნუსხის დამტკიცების შესახებ“ მცხეთის მუნიციპალიტეტის საკრებულოს 2021 წლის 30 დეკემბრის №7 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to Resolution No. 7 of the Mtskheta Municipality Assembly of December 30, 2021 "On approval of the amount of official benefits for holders of political positions and civil servants of the Mtskheta Municipality Assembly and the staff list"
+- **Topic (KA):** „მცხეთის მუნიციპალიტეტის საკრებულოს პოლიტიკურ თანამდებობის პირთა და საჯარო მოსამსახურეთა თანამდებობრივი სარგოების ოდენობისა და საშტატო ნუსხის დამტკიცების შესახებ“ მცხეთის მუნიციპალიტეტის საკრებულოს 2021 წლის 30 დეკემბრის №7 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7093548
+- **Relevance:** 0 | pages: — | topic: Municipal civil service benefits and staffing | claude
+
+
+## 2026-12-28 16:01 UTC — doc 7093574
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 21 of the Mtskheta Municipality Council dated December 29, 2017 "On the Approval of the Procedure for Reimbursement of Expenses Related to the Activities of Council Members (Except for Persons Holding Council Positions) of the Mtskheta Municipality Council"
+- **Title (KA):** „მცხეთის მუნიციპალიტეტის საკრებულოს წევრთათვის (გარდა საკრებულოს თანამდებობის პირებისა) საკრებულოს წევრის საქმიანობის განხორციელებასთან დაკავშირებული ხარჯების ანაზღაურების წესის დამტკიცების შესახებ“ მცხეთის მუნიციპალიტეტის საკრებულოს 2017 წლის 29 დეკემბრის №21 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Decision №21 of December 29, 2017 of the Mtskheta Municipality Council "On Approval of the Procedure for Reimbursement of Expenses Related to the Performance of Activities of a Member of the Council for Members of the Mtskheta Municipality Council (Except for Persons Holding Council Positions)"
+- **Topic (KA):** „მცხეთის მუნიციპალიტეტის საკრებულოს წევრთათვის (გარდა საკრებულოს თანამდებობის პირებისა) საკრებულოს წევრის საქმიანობის განხორციელებასთან დაკავშირებული ხარჯების ანაზღაურების წესის დამტკიცების შესახებ“ მცხეთის მუნიციპალიტეტის საკრებულოს 2017 წლის 29 დეკემბრის №21 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7093574
+- **Relevance:** 0 | pages: — | topic: Municipal council member expense reimbursement | claude
+
+
+## 2026-12-28 16:01 UTC — doc 7093606
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution No. 4 of February 25, 2025 of the Mtskheta Municipality Council Regarding the Approval of the Personal Assistant Service Program in Mtskheta Municipality
+- **Title (KA):** „მცხეთის მუნიციპალიტეტში პერსონალური ასისტენტის სერვისის პროგრამის დამტკიცების შესახებ“ მცხეთის მუნიციპალიტეტის საკრებულოს 2025 წლის 25 თებერვლის №4 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 4 of February 25, 2025 of the Mtskheta Municipality Council "On the Approval of the Personal Assistant Service Program in Mtskheta Municipality"
+- **Topic (KA):** „მცხეთის მუნიციპალიტეტში პერსონალური ასისტენტის სერვისის პროგრამის დამტკიცების შესახებ“ მცხეთის მუნიციპალიტეტის საკრებულოს 2025 წლის 25 თებერვლის №4 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7093606
+- **Relevance:** 0 | pages: — | topic: Municipal personal assistant service program | claude
+
+
+## 2026-12-28 16:02 UTC — doc 7093731
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** The National Communications Commission of Georgia - On the Extension of the Validity Period of Private Radio Broadcasting License No. B48 of LLC "Association Athinatis"
+- **Title (KA):** საქართველოს კომუნიკაციების ეროვნული კომისია - ააიპ „ასოციაცია ათინათის“ კერძო რადიომაუწყებლობის №B48 ლიცენზიის მოქმედების ვადის გაგრძელების თაობაზე
+- **Topic (EN):** National Communications Commission of Georgia - Extension of the Validity Period of Private Radio Broadcasting License No. B48 of Association "Atinati" (LEPL)
+- **Topic (KA):** საქართველოს კომუნიკაციების ეროვნული კომისია - ააიპ „ასოციაცია ათინათის“ კერძო რადიომაუწყებლობის №B48 ლიცენზიის მოქმედების ვადის გაგრძელების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7093731
+- **Relevance:** 0 | pages: — | topic: Radio broadcasting licence renewal | claude
+
+
+## 2026-12-28 16:02 UTC — doc 7093756
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 13 of July 24, 2026 of the Mtskheta Municipality Assembly "On Approval of the Staffing List of Officials of the Office of the Mayor of Mtskheta Municipality, Other Public Officials and Persons Employed under Administrative Contracts, and Official Benefits"
+- **Title (KA):** „მცხეთის მუნიციპალიტეტის მერიის თანამდებობის პირთა, სხვა საჯარო მოხელეთა და ადმინისტრაციული ხელშეკრულებით დასაქმებულ პირთა საშტატო ნუსხისა და თანამდებობრივი სარგოების დამტკიცების შესახებ“ მცხეთის მუნიციპალიტეტის საკრებულოს 2026 წლის 24 ივლისის №13 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Resolution №13 of July 24, 2026 of the Mtskheta Municipality Assembly Regarding the Approval of the Staff List of Officials of the Mtskheta Municipality Mayor's Office, Other Public Officials and Persons Employed by Administrative Contract, and Official Benefits
+- **Topic (KA):** „მცხეთის მუნიციპალიტეტის მერიის თანამდებობის პირთა, სხვა საჯარო მოხელეთა და ადმინისტრაციული ხელშეკრულებით დასაქმებულ პირთა საშტატო ნუსხისა და თანამდებობრივი სარგოების დამტკიცების შესახებ“ მცხეთის მუნიციპალიტეტის საკრებულოს 2026 წლის 24 ივლისის №13 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7093756
+- **Relevance:** 0 | pages: — | topic: Municipal staffing and administrative budget | claude
+
+
+## 2026-12-28 16:02 UTC — doc 7093841
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Procedure for Provision of Municipal Social Programs and Assistance Defined by the 2027 Budget of Abasha Municipality
+- **Title (KA):** აბაშის მუნიციპალიტეტის 2027 წლის ბიუჯეტით განსაზღვრული მუნიციპალური სოციალური პროგრამებისა და დახმარების გაცემის წესის დამტკიცების შესახებ
+- **Topic (EN):** On the approval of the procedure for the provision of municipal social programs and assistance as determined by the 2027 budget of Abasha Municipality
+- **Topic (KA):** აბაშის მუნიციპალიტეტის 2027 წლის ბიუჯეტით განსაზღვრული მუნიციპალური სოციალური პროგრამებისა და დახმარების გაცემის წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7093841
+- **Relevance:** 0 | pages: — | topic: Municipal social programmes in Abasha | claude
+
+
+## 2026-12-28 16:02 UTC — doc 7093998
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Approval of the Budget of Sagarejos Municipality for 2027
+- **Title (KA):** საგარეჯოს მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Budget of Sagarejo Municipality for 2027
+- **Topic (KA):** საგარეჯოს მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7093998
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval for 2027 | claude
+
+
+## 2026-12-28 16:02 UTC — doc 7094790
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** "On the Approval of the 2027 Budget of Ozurgeti Municipality"
+- **Title (KA):** „ოზურგეთის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ“
+- **Topic (EN):** "On the Approval of the 2027 Budget of Ozurgeti Municipality"
+- **Topic (KA):** „ოზურგეთის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ“
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7094790
+- **Relevance:** 0 | pages: — | topic: Municipal budget allocation | claude
+
+
+## 2026-12-28 16:02 UTC — doc 7094849
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 57 of December 29, 2025 of the Tianeti Municipality Council "On Determining the Amount of Official Remuneration for Officials of the Tianeti Municipality Council and the Apparatus of the Council and Approving the Staffing Table of the Council Apparatus"
+- **Title (KA):** „თიანეთის მუნიციპალიტეტის საკრებულოს თანამდებობის პირების და საკრებულოს აპარატის თანამდებობრივი სარგოების ოდენობის განსაზღვრის და საკრებულოს აპარატის საშტატო ნუსხის დამტკიცების შესახებ“ თიანეთის მუნიციპალიტეტის საკრებულოს 2025 წლის 29 დეკემბრის №57 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 57 of December 29, 2025 of the Tianeti Municipality Council "On Determining the Amount of Official Remuneration for Officials of the Tianeti Municipality Council and the Apparatus of the Council and Approving the Staffing Table of the Council Apparatus"
+- **Topic (KA):** „თიანეთის მუნიციპალიტეტის საკრებულოს თანამდებობის პირების და საკრებულოს აპარატის თანამდებობრივი სარგოების ოდენობის განსაზღვრის და საკრებულოს აპარატის საშტატო ნუსხის დამტკიცების შესახებ“ თიანეთის მუნიციპალიტეტის საკრებულოს 2025 წლის 29 დეკემბრის №57 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7094849
+- **Relevance:** 0 | pages: — | topic: Municipal salary and staffing amendment | claude
+
+
+## 2026-12-28 16:02 UTC — doc 7094925
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 15 of the Kedi Municipality Council of September 20, 2022 "On Approval of the Staff List and Official Benefits of the Kedi Municipality Mayor's Office"
+- **Title (KA):** „ქედის მუნიციპალიტეტის მერიის საშტატო ნუსხისა და თანამდებობრივი სარგოების დამტკიცების შესახებ“ ქედის მუნიციპალიტეტის საკრებულოს 2022 წლის 20 სექტემბრის №15 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 15 of the Keda Municipality Council dated September 20, 2022 "On Approval of the Staffing Table and Official Benefits of the Keda Municipality Mayor's Office"
+- **Topic (KA):** „ქედის მუნიციპალიტეტის მერიის საშტატო ნუსხისა და თანამდებობრივი სარგოების დამტკიცების შესახებ“ ქედის მუნიციპალიტეტის საკრებულოს 2022 წლის 20 სექტემბრის №15 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7094925
+- **Relevance:** 0 | pages: — | topic: Municipal staff and benefits restructuring | claude
+
+
+## 2026-12-28 16:02 UTC — doc 7094966
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Personal Assistant Service Program of Abasha Municipality
+- **Title (KA):** აბაშის მუნიციპალიტეტის პერსონალური ასისტენტის სერვისის პროგრამის დამტკიცების შესახებ
+- **Topic (EN):** Regarding the Approval of the Personal Assistant Service Program of Abasha Municipality
+- **Topic (KA):** აბაშის მუნიციპალიტეტის პერსონალური ასისტენტის სერვისის პროგრამის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7094966
+- **Relevance:** 0 | pages: — | topic: Municipal personal assistant service program | claude
+
+
+## 2026-12-28 16:02 UTC — doc 7095002
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding amendments to Resolution No. 18 of December 29, 2023 of the Kedi Municipality Council "On approval of official salaries and staffing lists for officials of the Kedi Municipality Council and civil servants of the Council apparatus"
+- **Title (KA):** „ქედის მუნიციპალიტეტის საკრებულოს თანამდებობის პირთა, საკრებულოს აპარატის საჯარო მოსამსახურეთა თანამდებობრივი სარგოს და საშტატო ნუსხის დამტკიცების შესახებ“ ქედის მუნიციპალიტეტის საკრებულოს 2023 წლის 29 დეკემბრის №18 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 18 of December 29, 2023 of the Kedi Municipality Council "On Approval of Official Salaries and Staffing Lists for Officials of the Kedi Municipality Council, Public Servants of the Council Apparatus"
+- **Topic (KA):** „ქედის მუნიციპალიტეტის საკრებულოს თანამდებობის პირთა, საკრებულოს აპარატის საჯარო მოსამსახურეთა თანამდებობრივი სარგოს და საშტატო ნუსხის დამტკიცების შესახებ“ ქედის მუნიციპალიტეტის საკრებულოს 2023 წლის 29 დეკემბრის №18 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7095002
+- **Relevance:** 0 | pages: — | topic: Municipal salary and staffing amendments | claude
+
+
+## 2026-12-28 16:02 UTC — doc 7095051
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Introduction of Changes to Resolution No. 11 of May 19, 2023 of the Abasha Municipality Council "On the Approval of the Procedure and Amount of Reimbursement of Expenses Related to the Exercise of Powers by Members of the Abasha Municipality Council (Except for Officials Holding Council Positions)"
+- **Title (KA):** ,,აბაშის მუნიციპალიტეტის საკრებულოს წევრების (გარდა საკრებულოს თანამდებობის პირებისა) უფლებამოსილების განხორციელებასთან დაკავშირებული ხარჯების ანაზღაურების წესისა და ოდენობის დამტკიცების შესახებ“ აბაშის მუნიციპალიტეტის საკრებულოს 2023 წლის 19 მაისის №11 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Resolution No. 11 of May 19, 2023 of the Abasha Municipality Council "On Approval of the Procedure and Amount of Reimbursement of Expenses Related to the Exercise of Powers of Members of the Abasha Municipality Council (Except for Officials Holding Council Positions)"
+- **Topic (KA):** ,,აბაშის მუნიციპალიტეტის საკრებულოს წევრების (გარდა საკრებულოს თანამდებობის პირებისა) უფლებამოსილების განხორციელებასთან დაკავშირებული ხარჯების ანაზღაურების წესისა და ოდენობის დამტკიცების შესახებ“ აბაშის მუნიციპალიტეტის საკრებულოს 2023 წლის 19 მაისის №11 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7095051
+- **Relevance:** 0 | pages: — | topic: Municipal council member expense reimbursement | claude
+
+
+## 2026-12-28 16:03 UTC — doc 7095204
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 15 of July 20, 2026 of the Tianeti Municipality Council on Approval of the Staff List and Official Remuneration of Persons Holding Political Positions, Professional Civil Servants, and Persons Employed under Administrative Contracts in the Office of the Mayor of Tianeti Municipality
+- **Title (KA):** „თიანეთის მუნიციპალიტეტის მერიის პოლიტიკურ თანამდებობის პირთა, პროფესიულ საჯარო მოხელეთა და ადმინისტრაციული ხელშეკრულებით დასაქმებულ პირთა საშტატო ნუსხისა და თანამდებობრივი სარგოების დამტკიცების შესახებ“ თიანეთის მუნიციპალიტეტის საკრებულოს 2026 წლის 20 ივლისის №15 დადგენილებაში ცვლილებების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 15 of July 20, 2026 of the Tianeti Municipality Council on Approval of the Staff List and Official Duties of Political Appointees, Professional Civil Servants, and Persons Employed Under Administrative Contracts at the Office of the Mayor of Tianeti Municipality
+- **Topic (KA):** „თიანეთის მუნიციპალიტეტის მერიის პოლიტიკურ თანამდებობის პირთა, პროფესიულ საჯარო მოხელეთა და ადმინისტრაციული ხელშეკრულებით დასაქმებულ პირთა საშტატო ნუსხისა და თანამდებობრივი სარგოების დამტკიცების შესახებ“ თიანეთის მუნიციპალიტეტის საკრებულოს 2026 წლის 20 ივლისის №15 დადგენილებაში ცვლილებების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7095204
+- **Relevance:** 0 | pages: — | topic: Municipal staff and payroll amendment | claude
+
+
+## 2026-12-28 16:03 UTC — doc 7095293
+
+- **Published:** Mon, 28 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 257 of the Minister of Finance of Georgia of August 29, 2019 on the Approval of Instructions Concerning the Movement and Clearance of Goods in the Customs Territory of Georgia
+- **Title (KA):** „საქართველოს საბაჟო ტერიტორიაზე საქონლის გადაადგილებისა და გაფორმების შესახებ ინსტრუქციების დამტკიცების თაობაზე“ საქართველოს ფინანსთა მინისტრის 2019 წლის 29 აგვისტოს №257 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** Regarding Amendments to Order No. 257 of the Minister of Finance of Georgia dated August 29, 2019 "On Approval of Instructions Concerning the Movement and Clearance of Goods in the Customs Territory of Georgia"
+- **Topic (KA):** „საქართველოს საბაჟო ტერიტორიაზე საქონლის გადაადგილებისა და გაფორმების შესახებ ინსტრუქციების დამტკიცების თაობაზე“ საქართველოს ფინანსთა მინისტრის 2019 წლის 29 აგვისტოს №257 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7095293
+- **Relevance:** 0 | pages: — | topic: Customs procedures for goods movement and clearance | claude
+
+
+## 2026-12-28 16:03 UTC — doc 7095939
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amending the Resolution No. 1 of November 27, 2017 of the Ozurgeti Municipality Council Regarding the Approval of the Regulation of the Ozurgeti Municipality Council
+- **Title (KA):** „ოზურგეთის მუნიციპალიტეტის საკრებულოს რეგლამენტის დამტკიცების შესახებ“ - ოზურგეთის მუნიციპალიტეტის საკრებულოს 2017 წლის 27 ნოემბრის №1 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On amending the Resolution No. 1 of November 27, 2017 of the Ozurgeti Municipality Council "On the approval of the Regulations of the Ozurgeti Municipality Council"
+- **Topic (KA):** „ოზურგეთის მუნიციპალიტეტის საკრებულოს რეგლამენტის დამტკიცების შესახებ“ - ოზურგეთის მუნიციპალიტეტის საკრებულოს 2017 წლის 27 ნოემბრის №1 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7095939
+- **Relevance:** 0 | pages: — | topic: Municipal council internal regulations amendment | claude
+
+
+## 2026-12-28 16:03 UTC — doc 7096052
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Budget of Chokhatauri Municipality for 2027
+- **Title (KA):** ჩოხატაურის მუნიციპალიტეტის 2027 წლის ბიუჯეტის შესახებ
+- **Topic (EN):** On the Budget of Chokhatauri Municipality for 2027
+- **Topic (KA):** ჩოხატაურის მუნიციპალიტეტის 2027 წლის ბიუჯეტის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7096052
+- **Relevance:** 0 | pages: — | topic: Municipal budget allocation | claude
+
+
+## 2026-12-28 16:03 UTC — doc 7096058
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Introduction of Amendments to Resolution No. 10 of the Qobuleti Municipality Council of April 26, 2024 "On the Reimbursement of Expenses Related to the Exercise of Official Authority by a Member of the Qobuleti Municipality Council Who Does Not Hold a Position in the Council"
+- **Title (KA):** „ქობულეთის მუნიციპალიტეტის საკრებულოს წევრის, რომელიც არ არის საკრებულოს თანამდებობის პირი სამსახურებრივი უფლებამოსილების განხორციელებასთან დაკავშირებული ხარჯების ანაზღაურების შესახებ“ ქობულეთის მუნიციპალიტეტის საკრებულოს 2024 წლის 26 აპრილის №10 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 10 of the Qobuleti Municipality Council dated April 26, 2024 "On Reimbursement of Expenses Related to the Exercise of Official Authority by a Member of the Qobuleti Municipality Council Who Does Not Hold a Council Office Position"
+- **Topic (KA):** „ქობულეთის მუნიციპალიტეტის საკრებულოს წევრის, რომელიც არ არის საკრებულოს თანამდებობის პირი სამსახურებრივი უფლებამოსილების განხორციელებასთან დაკავშირებული ხარჯების ანაზღაურების შესახებ“ ქობულეთის მუნიციპალიტეტის საკრებულოს 2024 წლის 26 აპრილის №10 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7096058
+- **Relevance:** 0 | pages: — | topic: Municipal council member expense reimbursement | claude
+
+
+## 2026-12-28 16:03 UTC — doc 7096085
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Staffing List of Structural Units of the Municipality of Tbilisi City Hall
+- **Title (KA):** ქალაქ თბილისის მუნიციპალიტეტის მერიის სტრუქტურული ერთეულების საშტატო ნუსხის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Staff List of Structural Units of the Office of the Mayor of Tbilisi Municipality
+- **Topic (KA):** ქალაქ თბილისის მუნიციპალიტეტის მერიის სტრუქტურული ერთეულების საშტატო ნუსხის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7096085
+- **Relevance:** 0 | pages: — | topic: Municipal staffing allocation | claude
+
+
+## 2026-12-28 16:03 UTC — doc 7096115
+
+- **Published:** Mon, 28 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding amendments to the Order of the Minister of Finance of Georgia No. 394 of December 1, 2022 "On approval of the procedure for awarding state special ranks to the head of the Revenue Service, the deputy head of the Revenue Service overseeing the activities of the Customs Department, and an employee of the Customs Department"
+- **Title (KA):** „სსიპ – შემოსავლების სამსახურის უფროსისთვის, საბაჟო დეპარტამენტის საქმიანობაზე ზედამხედველი შემოსავლების სამსახურის უფროსის მოადგილისა და საბაჟო დეპარტამენტის თანამშრომლისთვის სახელმწიფო სპეციალური წოდებების მინიჭების წესის დამტკიცების შესახებ“ საქართველოს ფინანსთა მინისტრის 2022 წლის 1 დეკემბრის №394 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On amendments to the Order of the Minister of Finance of Georgia No. 394 of December 1, 2022 "On approval of the procedure for conferring state special ranks to the head of the Revenue Service, the deputy head of the Revenue Service overseeing the activities of the Customs Department, and an employee of the Customs Department"
+- **Topic (KA):** „სსიპ – შემოსავლების სამსახურის უფროსისთვის, საბაჟო დეპარტამენტის საქმიანობაზე ზედამხედველი შემოსავლების სამსახურის უფროსის მოადგილისა და საბაჟო დეპარტამენტის თანამშრომლისთვის სახელმწიფო სპეციალური წოდებების მინიჭების წესის დამტკიცების შესახებ“ საქართველოს ფინანსთა მინისტრის 2022 წლის 1 დეკემბრის №394 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7096115
+- **Relevance:** 1 | pages: — | topic: Internal personnel ranks for Revenue Service officials | claude
+
+
+## 2026-12-28 16:03 UTC — doc 7096182
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Public Announcement by LLC "Index" Regarding the Appointment of an Auction (Owner: Akaki Sharashidze G 1727)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: აკაკი შარაშიძე G 1727)
+- **Topic (EN):** Public Announcement by LLC "Index" Regarding the Appointment of an Auction (Owner: Akaki Sharashidze G 1727)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: აკაკი შარაშიძე G 1727)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7096182
+- **Relevance:** 0 | pages: — | topic: Municipal property auction announcement | claude
+
+
+## 2026-12-28 16:03 UTC — doc 7096193
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Staff Lists of the District Administrations of Tbilisi Municipality
+- **Title (KA):** ქალაქ თბილისის მუნიციპალიტეტის რაიონის გამგეობების საშტატო ნუსხის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Staff List of the District Administrations of Tbilisi Municipality
+- **Topic (KA):** ქალაქ თბილისის მუნიციპალიტეტის რაიონის გამგეობების საშტატო ნუსხის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7096193
+- **Relevance:** 0 | pages: — | topic: Municipal staff administration | claude
+
+
+## 2026-12-28 16:03 UTC — doc 7096260
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** JSC "Index" Public Announcement Regarding the Designation of an Auction (Owner: Mikheil Jincharadze M2206)
+- **Title (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: მიხეილ ჯინჭარაძე M2206)
+- **Topic (EN):** LLC "Index" Public Announcement Regarding Auction Assignment (Owner: Mikheil Jincharadze M2206)
+- **Topic (KA):** შპს „ინდექსის“ საჯარო განცხადება აუქციონის დანიშვნის შესახებ (მესაკუთრე: მიხეილ ჯინჭარაძე M2206)
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7096260
+- **Relevance:** 0 | pages: — | topic: Municipal property auction announcement | claude
+
+
+## 2026-12-28 16:04 UTC — doc 7096378
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Assignment of the Name of Public Figure Vakhtang Gorgasali to Nameless Geographic Object - 17th Street - Located in the Village of Saguramo in Mtskheta Municipality
+- **Title (KA):** მცხეთის მუნიციპალიტეტის სოფელ საგურამოში მდებარე, სახელწოდების არმქონე გეოგრაფიული ობიექტის - მე-17 ქუჩისათვის - საზოგადო მოღვაწის ვახტან გორგასალის სახელის მინიჭების შესახებ
+- **Topic (EN):** On the Assignment of the Name of Public Figure Vakhtang Gorgasali to the Unnamed Geographical Object - 17th Street - Located in the Village of Saguramo in Mtskheta Municipality
+- **Topic (KA):** მცხეთის მუნიციპალიტეტის სოფელ საგურამოში მდებარე, სახელწოდების არმქონე გეოგრაფიული ობიექტის - მე-17 ქუჩისათვის - საზოგადო მოღვაწის ვახტან გორგასალის სახელის მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7096378
+- **Relevance:** 0 | pages: — | topic: Street naming in Mtskheta Municipality | claude
+
+
+## 2026-12-28 16:04 UTC — doc 7096441
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Disposition No. G-49 of the Sakrebulo (Council) of Tskaltubo Municipality. 49263592 On the naming of a geographical object in the village of Gumbra, Tskaltubo Municipality.
+- **Title (KA):** წყალტუბოს მუნიციპალიტეტის საკრებულოს განკარგულება №გ-49. 49263592 წყალტუბოს მუნიციპალიტეტის სოფელ გუმბრაში გეოგრაფიული ობიექტის სახელდების შესახებ
+- **Topic (EN):** Disposal No. G-49 of the Tskaltubo Municipality Council. 49263592 Regarding the naming of a geographical object in the village of Gumbra of Tskaltubo Municipality
+- **Topic (KA):** წყალტუბოს მუნიციპალიტეტის საკრებულოს განკარგულება №გ-49. 49263592 წყალტუბოს მუნიციპალიტეტის სოფელ გუმბრაში გეოგრაფიული ობიექტის სახელდების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7096441
+- **Relevance:** 0 | pages: — | topic: Municipal geographical naming | claude
+
+
+## 2026-12-28 16:04 UTC — doc 7096494
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Disposition No. G-49 of the Sakrebulo (Council) of Tskaltubo Municipality. 49263593 Regarding the naming of a geographical object in the village of Banoja, Tskaltubo Municipality.
+- **Title (KA):** წყალტუბოს მუნიციპალიტეტის საკრებულოს განკარგულება №გ-49. 49263593 წყალტუბოს მუნიციპალიტეტის სოფელ ბანოჯაში გეოგრაფიული ობიექტის სახელდების შესახებ
+- **Topic (EN):** Disposition No. G-49 of the Sakrebulo of Valtsubo Municipality. 49263593 Regarding the naming of a geographical object in the village of Banoja of Valtsubo Municipality
+- **Topic (KA):** წყალტუბოს მუნიციპალიტეტის საკრებულოს განკარგულება №გ-49. 49263593 წყალტუბოს მუნიციპალიტეტის სოფელ ბანოჯაში გეოგრაფიული ობიექტის სახელდების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7096494
+- **Relevance:** 0 | pages: — | topic: Municipal geographical naming in Tskaltubo | claude
+
+
+## 2026-12-28 16:04 UTC — doc 7096529
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Assignment of the Name of Public Figure Mirza Gelovan to Alley No. 6, an Unnamed Geographical Object Located in the Village of Mamkoda in Mtskheta Municipality
+- **Title (KA):** მცხეთის მუნიციპალიტეტის სოფელ მამკოდაში მდებარე, სახელწოდების არმქონე გეოგრაფიული ობიექტის - მე-6 ქუჩისათვის - საზოგადო მოღვაწის მირზა გელოვანის სახელის მინიჭების შესახებ
+- **Topic (EN):** On the Assignment of the Name of Public Figure Mirza Gelovan to Unnamed Geographic Object - 6th Street - Located in the Village of Mamkoda in Mtskheta Municipality
+- **Topic (KA):** მცხეთის მუნიციპალიტეტის სოფელ მამკოდაში მდებარე, სახელწოდების არმქონე გეოგრაფიული ობიექტის - მე-6 ქუჩისათვის - საზოგადო მოღვაწის მირზა გელოვანის სახელის მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7096529
+- **Relevance:** 0 | pages: — | topic: Municipal street naming in Mtskheta | claude
+
+
+## 2026-12-28 16:04 UTC — doc 7096568
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding amendments to Resolution No. 39 of the Zugdidi Municipality Council of December 29, 2025 on the approval of the Zugdidi Municipality budget for 2026
+- **Title (KA):** „ზუგდიდის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ზუგდიდის მუნიციპალიტეტის საკრებულოს 2025 წლის 29 დეკემბრის №39 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to Resolution No. 39 of the Zugdidi Municipality Council of December 29, 2025 Regarding the Approval of the 2026 Budget of Zugdidi Municipality
+- **Topic (KA):** „ზუგდიდის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ზუგდიდის მუნიციპალიტეტის საკრებულოს 2025 წლის 29 დეკემბრის №39 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7096568
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Zugdidi | claude
+
+
+## 2026-12-28 16:04 UTC — doc 7097179
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 5-8 of December 23, 2025 of the Tbilisi Municipality Assembly Regarding the Approval of the 2026 Budget of Tbilisi Municipality
+- **Title (KA):** "ქალაქ თბილისის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ" ქალაქ თბილისის მუნიციპალიტეტის საკრებულოს 2025 წლის 23 დეკემბრის №5-8 დადგენილებაში ცვლილებების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Decision No. 5-8 of December 23, 2025 of the Sakrebulo (Representative Body) of Tbilisi Municipality "On Approval of the 2026 Budget of Tbilisi Municipality"
+- **Topic (KA):** "ქალაქ თბილისის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ" ქალაქ თბილისის მუნიციპალიტეტის საკრებულოს 2025 წლის 23 დეკემბრის №5-8 დადგენილებაში ცვლილებების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7097179
+- **Relevance:** 0 | pages: — | topic: Tbilisi municipal budget amendments 2026 | claude
+
+
+## 2026-12-28 16:04 UTC — doc 7097327
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 39-18 of March 15, 2019 of the Tbilisi Municipality Council "On Approval of the General Plan for Land Use of the Capital"
+- **Title (KA):** „დედაქალაქის მიწათსარგებლობის გენერალური გეგმის დამტკიცების შესახებ” ქალაქ თბილისის მუნიციპალიტეტის საკრებულოს 2019 წლის 15 მარტის №39-18 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Resolution No. 39-18 of March 15, 2019 of the Tbilisi Municipality Council "On Approval of the General Plan for Land Use of the Capital"
+- **Topic (KA):** „დედაქალაქის მიწათსარგებლობის გენერალური გეგმის დამტკიცების შესახებ” ქალაქ თბილისის მუნიციპალიტეტის საკრებულოს 2019 წლის 15 მარტის №39-18 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7097327
+- **Relevance:** 0 | pages: — | topic: Tbilisi municipal land-use planning amendment | claude
+
+
+## 2026-12-28 16:04 UTC — doc 7097427
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the 2027 Budget of Kaspi Municipality
+- **Title (KA):** კასპის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the 2027 Budget of Kaspi Municipality
+- **Topic (KA):** კასპის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7097427
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval for Kaspi | claude
+
+
+## 2026-12-28 16:04 UTC — doc 7097777
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding amendments to the resolution No. 17/20 of July 28, 2017 of the Poti Municipality Council on the ranking of positions of officials and other employees of the Mayor's Office of Poti Municipality, determination of the amounts of official benefits, and approval of the staff roster
+- **Title (KA):** „ქალაქ ფოთის მუნიციპალიტეტის მერიის თანამდებობის პირთა და სხვა მოსამსახურეთა თანამდებობების რანგირების, თანამდებობრივი სარგოების ოდენობების განსაზღვრისა და საშტატო ნუსხის დამტკიცების თაობაზე“ ქალაქ ფოთის მუნიციპალიტეტის საკრებულოს 2017 წლის 28 ივლისის №17/20 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** Regarding amendments to Resolution No. 17/20 of July 28, 2017 of the Poti Municipality Council on the ranking of officials and other employees of the Mayor's Office of Poti Municipality, determination of the amounts of official benefits, and approval of the staff list
+- **Topic (KA):** „ქალაქ ფოთის მუნიციპალიტეტის მერიის თანამდებობის პირთა და სხვა მოსამსახურეთა თანამდებობების რანგირების, თანამდებობრივი სარგოების ოდენობების განსაზღვრისა და საშტატო ნუსხის დამტკიცების თაობაზე“ ქალაქ ფოთის მუნიციპალიტეტის საკრებულოს 2017 წლის 28 ივლისის №17/20 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7097777
+- **Relevance:** 0 | pages: — | topic: Municipal staff administration in Poti | claude
+
+
+## 2026-12-28 16:04 UTC — doc 7097837
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the 2027 Budget of Zugdidi Municipality
+- **Title (KA):** ზუგდიდის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Budget of Zugdidi Municipality for 2027
+- **Topic (KA):** ზუგდიდის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7097837
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval for Zugdidi | claude
+
+
+## 2026-12-28 16:05 UTC — doc 7097851
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the declaration of invalidity of Resolution No. 8/12 of the Sakrebulo (Municipal Assembly) of Poti Municipality dated August 27, 2025, regarding "the procedure for determining compensatory measures in cases of exceeding the development intensity coefficient (K-2) provided for by the Code of Spatial Planning, Architectural and Construction Activities of Georgia and the exceptional use of the function of a multi-apartment residential building."
+- **Title (KA):** „საქართველოს სივრცის დაგეგმარების, არქიტექტურული და სამშენებლო საქმიანობის კოდექსით გათვალისწინებული განაშენიანების ინტენსივობის კოეფიციენტის (კ-2) გადამეტებისა და მრავალბინიანი საცხოვრებელი სახლის ფუნქციის საგამონაკლისო წესით გამოყენების შემთხვევაში მაკომპენსირებელი ღონისძიებების განსაზღვრის წესის შესახებ“ ქალაქ ფოთის მუნიციპალიტეტის საკრებულოს 2025 წლის 27 აგვისტოს №8/12 დადგენილების ძალადაკარგულად გამოცხადების თაობაზე
+- **Topic (EN):** On the Declaration of Invalidity of Resolution No. 8/12 of the Kutaisi Municipality Council dated August 27, 2025, Regarding the Procedure for Determining Compensatory Measures in Cases of Exceeding the Construction Intensity Coefficient (K-2) Provided for by the Code of Spatial Planning, Architectural and Construction Activities of Georgia and the Use of the Multi-Apartment Residential Building Function in an Exceptional Manner
+- **Topic (KA):** „საქართველოს სივრცის დაგეგმარების, არქიტექტურული და სამშენებლო საქმიანობის კოდექსით გათვალისწინებული განაშენიანების ინტენსივობის კოეფიციენტის (კ-2) გადამეტებისა და მრავალბინიანი საცხოვრებელი სახლის ფუნქციის საგამონაკლისო წესით გამოყენების შემთხვევაში მაკომპენსირებელი ღონისძიებების განსაზღვრის წესის შესახებ“ ქალაქ ფოთის მუნიციპალიტეტის საკრებულოს 2025 წლის 27 აგვისტოს №8/12 დადგენილების ძალადაკარგულად გამოცხადების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7097851
+- **Relevance:** 0 | pages: — | topic: Municipal zoning resolution invalidity declaration | claude
+
+
+## 2026-12-28 16:05 UTC — doc 7097893
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amending the Resolution №1/5 of January 31, 2022 of the Kutaisi Municipality Assembly Concerning the Approval of the Regulations of the Kutaisi Municipality Assembly
+- **Title (KA):** „ქალაქ ფოთის მუნიციპალიტეტის საკრებულოს რეგლამენტის დამტკიცების შესახებ“ ქალაქ ფოთის მუნიციპალიტეტის საკრებულოს 2022 წლის 31 იანვრის №1/5 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 1/5 of January 31, 2022 of the Kutaisi Municipality Council Regarding the Approval of the Regulations of the Kutaisi Municipality Council
+- **Topic (KA):** „ქალაქ ფოთის მუნიციპალიტეტის საკრებულოს რეგლამენტის დამტკიცების შესახებ“ ქალაქ ფოთის მუნიციპალიტეტის საკრებულოს 2022 წლის 31 იანვრის №1/5 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7097893
+- **Relevance:** 0 | pages: — | topic: Kutaisi municipal assembly internal procedure rules | claude
+
+
+## 2026-12-28 16:05 UTC — doc 7098014
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Financing of Public Institutions of Preschool Education and Care Existing Under the Administration of Tbilisi Municipality, the Implementation of the Educational State Standard for School Readiness, and the Approval of the Rules for Registration and Admission-Dismissal of a Child/Pupil in Public Institutions of Preschool Education and Care Existing Under the Administration of the Municipality
+- **Title (KA):** ქალაქ თბილისის მუნიციპალიტეტის მართვაში არსებული სკოლამდელი აღზრდისა და განათლების საჯარო დაწესებულებების დაფინანსების, სასკოლო მზაობის საგანმანათლებლო სახელმწიფო სტანდარტის დანერგვის, მუნიციპალიტეტის მართვაში არსებული სკოლამდელი აღზრდისა და განათლების საჯარო დაწესებულებებში ბავშვის/აღსაზრდელის რეგისტრაციისა და მიღება-ამორიცხვის წესის დამტკიცების თაობაზე
+- **Topic (EN):** On the Financing of Public Institutions of Preschool Education and Care under the Administration of the Municipality of Tbilisi, the Implementation of the Educational State Standard for School Readiness, and the Approval of the Procedure for Registration and Admission-Dismissal of Children/Pupils in Public Institutions of Preschool Education and Care under the Administration of the Municipality
+- **Topic (KA):** ქალაქ თბილისის მუნიციპალიტეტის მართვაში არსებული სკოლამდელი აღზრდისა და განათლების საჯარო დაწესებულებების დაფინანსების, სასკოლო მზაობის საგანმანათლებლო სახელმწიფო სტანდარტის დანერგვის, მუნიციპალიტეტის მართვაში არსებული სკოლამდელი აღზრდისა და განათლების საჯარო დაწესებულებებში ბავშვის/აღსაზრდელის რეგისტრაციისა და მიღება-ამორიცხვის წესის დამტკიცების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7098014
+- **Relevance:** 0 | pages: — | topic: Tbilisi municipal preschool financing and admission rules | claude
+
+
+## 2026-12-28 16:05 UTC — doc 7098124
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding amendments to Resolution №17/19 of July 28, 2017 of the Sakrebulo (Representative Body) of the Municipality of the City of Poti "On the ranking of official positions of members and other employees of the Sakrebulo, the determination of the amounts of official benefits, and the approval of the staffing list of employees of the Sakrebulo apparatus"
+- **Title (KA):** „ქალაქ ფოთის მუნიციპალიტეტის საკრებულოს თანამდებობის პირთა და სხვა მოსამსახურეთა თანამდებობების რანგირების, თანამდებობრივი სარგოების ოდენობების განსაზღვრისა და საკრებულოს აპარატის მოსამსახურეთა საშტატო ნუსხის დამტკიცების თაობაზე“ ქალაქ ფოთის მუნიციპალიტეტის საკრებულოს 2017 წლის 28 ივლისის №17/19 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** Regarding amendments to Resolution №17/19 of July 28, 2017 of the Sakrebulo (Council) of Kutaisi Municipality "On the ranking of positions of officials and other employees of the Sakrebulo of Kutaisi Municipality, determination of the amount of official benefits, and approval of the staff list of employees of the Sakrebulo apparatus"
+- **Topic (KA):** „ქალაქ ფოთის მუნიციპალიტეტის საკრებულოს თანამდებობის პირთა და სხვა მოსამსახურეთა თანამდებობების რანგირების, თანამდებობრივი სარგოების ოდენობების განსაზღვრისა და საკრებულოს აპარატის მოსამსახურეთა საშტატო ნუსხის დამტკიცების თაობაზე“ ქალაქ ფოთის მუნიციპალიტეტის საკრებულოს 2017 წლის 28 ივლისის №17/19 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7098124
+- **Relevance:** 0 | pages: — | topic: Municipal staff administration and benefits | claude
+
+
+## 2026-12-28 16:05 UTC — doc 7098292
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to the Decree No. 14-39 of May 24, 2016 of the Tbilisi Municipal Assembly "On Approval of the Rules for Regulation of Land Use and Development of Municipal Territories of the City of Tbilisi"
+- **Title (KA):** „ქ. თბილისის მუნიციპალიტეტის ტერიტორიების გამოყენებისა და განაშენიანების რეგულირების წესების დამტკიცების შესახებ“ ქალაქ თბილისის მუნიციპალიტეტის საკრებულოს 2016 წლის 24 მაისის №14-39 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding Amendments to Resolution No. 14-39 of May 24, 2016 of the Tbilisi Municipality Assembly "On Approval of Rules for Regulation of Use and Development of Territories of Tbilisi Municipality"
+- **Topic (KA):** „ქ. თბილისის მუნიციპალიტეტის ტერიტორიების გამოყენებისა და განაშენიანების რეგულირების წესების დამტკიცების შესახებ“ ქალაქ თბილისის მუნიციპალიტეტის საკრებულოს 2016 წლის 24 მაისის №14-39 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7098292
+- **Relevance:** 0 | pages: — | topic: Tbilisi municipal land-use and zoning rules | claude
+
+
+## 2026-12-28 16:05 UTC — doc 7098640
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order №17 of January 15, 2020 of the Minister of Finance of Georgia "On the Approval of the Instruction Regarding the Chart of Accounts for Accounting Records of Budget Organizations and Its Application"
+- **Title (KA):** „საბიუჯეტო ორგანიზაციების ბუღალტრული აღრიცხვის ანგარიშთა გეგმის და მისი გამოყენების შესახებ ინსტრუქციის დამტკიცების თაობაზე“ საქართველოს ფინანსთა მინისტრის 2020 წლის 15 იანვრის №17 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Order №17 of January 15, 2020 of the Minister of Finance of Georgia "On Approval of the Instructions Regarding the Plan of Accounts for Accounting Records of Budget Organizations and Its Application"
+- **Topic (KA):** „საბიუჯეტო ორგანიზაციების ბუღალტრული აღრიცხვის ანგარიშთა გეგმის და მისი გამოყენების შესახებ ინსტრუქციის დამტკიცების თაობაზე“ საქართველოს ფინანსთა მინისტრის 2020 წლის 15 იანვრის №17 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7098640
+- **Relevance:** 0 | pages: — | topic: Internal accounting chart for budget organizations | claude
+
+
+## 2026-12-28 16:05 UTC — doc 7098788
+
+- **Published:** Mon, 28 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding amendments to Resolution No. 17 of the Oni Municipality Council dated December 25, 2025 "On approval of the 2026 budget of Oni Municipality"
+- **Title (KA):** ,,ონის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ონის მუნიციპალიტეტის საკრებულოს 2025 წლის 25 დეკემბრის N17 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to Resolution No. 17 of December 25, 2025 of the Oni Municipality Assembly on the approval of the 2026 budget of Oni Municipality
+- **Topic (KA):** ,,ონის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ონის მუნიციპალიტეტის საკრებულოს 2025 წლის 25 დეკემბრის N17 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7098788
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Oni | claude
+
+
+## 2026-12-28 16:05 UTC — doc 7099080
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Budget of Gori Municipality for 2027
+- **Title (KA):** გორის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Budget of Gori Municipality for 2027
+- **Topic (KA):** გორის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7099080
+- **Relevance:** 0 | pages: — | topic: Municipal budget approval for Gori | claude
+
+
+## 2026-12-28 16:05 UTC — doc 7099107
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On amendments to Resolution No. 33 of December 30, 2025 of the Gori Municipality Assembly regarding the approval of the 2026 budget of Gori Municipality
+- **Title (KA):** „გორის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ გორის მუნიციპალიტეტის საკრებულოს 2025 წლის 30 დეკემბრის №33 დადგენილებაში ცვლილებების შეტანის შესახებ
+- **Topic (EN):** Regarding Amendments to Resolution No. 33 of December 30, 2025 of the Gori Municipality Council on the Approval of the 2026 Budget of Gori Municipality
+- **Topic (KA):** „გორის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ გორის მუნიციპალიტეტის საკრებულოს 2025 წლის 30 დეკემბრის №33 დადგენილებაში ცვლილებების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7099107
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Gori | claude
+
+
+## 2026-12-28 16:06 UTC — doc 7100105
+
+- **Published:** Mon, 28 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 31 of December 26, 2025 of the Martvili Municipality Council on the Approval of the 2026 Budget of Martvili Municipality
+- **Title (KA):** ,,მარტვილის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ მარტვილის მუნიციპალიტეტის საკრებულოს 2025 წლის 26 დეკემბრის №31 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 31 of the Martvili Municipality Council of December 26, 2025, Regarding the Approval of the Martvili Municipality Budget for 2026
+- **Topic (KA):** ,,მარტვილის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ მარტვილის მუნიციპალიტეტის საკრებულოს 2025 წლის 26 დეკემბრის №31 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7100105
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Martvili | claude
+
+
+## 2026-12-28 16:06 UTC — doc 7100337
+
+- **Published:** Mon, 28 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Decision No. 19 of the Kharagauli Municipality Council of December 19, 2025 "On Approval of the 2026 Budget of the Self-Governing Unit of Kharagauli Municipality"
+- **Title (KA):** „ხარაგაულის მუნიციპალიტეტის თვითმმართველი ერთეულის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ხარაგაულის მუნიციპალიტეტის საკრებულოს 2025 წლის 19 დეკემბრის №19 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to the decision No. 19 of the Karagauli Municipality Council dated December 19, 2025 "On approval of the 2026 budget of the self-governing unit of Karagauli Municipality"
+- **Topic (KA):** „ხარაგაულის მუნიციპალიტეტის თვითმმართველი ერთეულის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ხარაგაულის მუნიციპალიტეტის საკრებულოს 2025 წლის 19 დეკემბრის №19 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7100337
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Kharagauli | claude
+
+
+## 2026-12-28 16:06 UTC — doc 7101010
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Decree No. 174 of the President of the National Bank of Georgia "On the Issuance of a Banking License to LLC 'PAEV Bank Georgia' (I.D.: 404668436)" regarding amendments to Decree No. 305 of the President of the National Bank of Georgia dated December 14, 2023
+- **Title (KA):** საქართველოს ეროვნული ბანკის პრეზიდენტის განკარგულება №174 „სს „პეივ ბანკ ჯორჯიასთვის“ (ს/ნ: 404668436) საბანკო საქმიანობის ლიცენზიის გაცემის თაობაზე“ საქართველოს ეროვნული ბანკის პრეზიდენტის 2023 წლის 14 დეკემბრის №305 განკარგულებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** Presidential Decree No. 174 of the President of the National Bank of Georgia "On the Issuance of a Banking License to LLC 'Pave Bank Georgia' (ID: 404668436)" Regarding Amendments to Presidential Decree No. 305 of the National Bank of Georgia of December 14, 2023
+- **Topic (KA):** საქართველოს ეროვნული ბანკის პრეზიდენტის განკარგულება №174 „სს „პეივ ბანკ ჯორჯიასთვის“ (ს/ნ: 404668436) საბანკო საქმიანობის ლიცენზიის გაცემის თაობაზე“ საქართველოს ეროვნული ბანკის პრეზიდენტის 2023 წლის 14 დეკემბრის №305 განკარგულებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7101010
+- **Relevance:** 1 | pages: — | topic: Banking license issued to new bank | claude
+
+
+## 2026-12-28 16:06 UTC — doc 7101096
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Order No. 58 of the Vice-President of the National Bank of Georgia regarding the issuance of a brokerage license to LLC "Rioni Capital" (ID No. 405664017)
+- **Title (KA):** საქართველოს ეროვნული ბანკის ვიცე-პრეზიდენტის განკარგულება №58 შპს „რიონი კაპიტალი“-სთვის (ს/ნ 405664017) საბროკერო საქმიანობის ლიცენზიის გაცემის თაობაზე
+- **Topic (EN):** Order No. 58 of the Vice-President of the National Bank of Georgia on the issuance of a brokerage license to LLC "Rioni Capital" (ID No. 405664017)
+- **Topic (KA):** საქართველოს ეროვნული ბანკის ვიცე-პრეზიდენტის განკარგულება №58 შპს „რიონი კაპიტალი“-სთვის (ს/ნ 405664017) საბროკერო საქმიანობის ლიცენზიის გაცემის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7101096
+- **Relevance:** 0 | pages: — | topic: Brokerage license issued to specific company | claude
+
+
+## 2026-12-28 16:06 UTC — doc 7102304
+
+- **Published:** Thu, 10 Dec 2026 04:00:00 +04
+- **Title (EN):** The National Communications Commission of Georgia - On the Extension of the Validity Period of Private Radio Broadcasting License No. B51 of LLC "Radio Palitra"
+- **Title (KA):** საქართველოს კომუნიკაციების ეროვნული კომისია - შპს „რადიო პალიტრას“ კერძო რადიომაუწყებლობის №B51 ლიცენზიის მოქმედების ვადის გაგრძელების თაობაზე
+- **Topic (EN):** The National Communications Commission of Georgia - On the Extension of the Validity Period of Private Radio Broadcasting License No. B51 of LLC "Radio Palitra"
+- **Topic (KA):** საქართველოს კომუნიკაციების ეროვნული კომისია - შპს „რადიო პალიტრას“ კერძო რადიომაუწყებლობის №B51 ლიცენზიის მოქმედების ვადის გაგრძელების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7102304
+- **Relevance:** 0 | pages: — | topic: Radio broadcasting license renewal | claude
+

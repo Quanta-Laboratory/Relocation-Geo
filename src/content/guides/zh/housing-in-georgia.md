@@ -4,7 +4,7 @@ category: live
 lang: "zh"
 summary: "简要介绍外国人在格鲁吉亚的住房问题：租房快捷灵活，而购房方面，除农业用地外，外国人几乎可以购买所有房地产。本页面说明哪种方式适合哪类人，并链接到关于租房和购房的详细指南。"
 reviewed: 2026-08-31
-checked: 2026-12-23
+checked: 2026-12-29
 order: 1
 sources:
   - name: "格鲁吉亚民法典（立法公报）"
@@ -59,3 +59,4 @@ tags:
 
 - **[在格鲁吉亚租房](/en/renting-a-home-in-georgia)**——租约如何运作、押金、租户和房东的权利，以及签订租赁协议前的实用建议。
 - **[在格鲁吉亚购买房产](/en/buying-property-in-georgia-for-foreigners)**——外国人可以购买什么、购买流程、登记、税费以及对农业用地的限制。
+- **[家庭贴息房贷](/zh/subsidised-mortgage-georgia)**——面向有新生儿家庭的国家利息补贴：格鲁吉亚公民身份要求、20 万拉里上限、5 年 5–7%。

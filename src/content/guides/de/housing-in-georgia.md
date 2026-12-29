@@ -4,7 +4,7 @@ category: live
 lang: "de"
 summary: "Ein kurzer Überblick über das Wohnen in Georgien für Ausländer: Mieten geht schnell und ist flexibel, während Ausländer fast alle Immobilien kaufen können, mit Ausnahme landwirtschaftlicher Flächen. Diese Seite erklärt, welcher Weg zu wem passt, und verweist auf die ausführlichen Leitfäden zum Mieten und zum Immobilienkauf."
 reviewed: 2026-08-31
-checked: 2026-12-23
+checked: 2026-12-29
 order: 1
 sources:
   - name: "Zivilgesetzbuch Georgiens (Gesetzesanzeiger)"
@@ -59,3 +59,4 @@ In manchen Fällen kann der Kauf einer Immobilie oberhalb eines bestimmten Werts
 
 - **[Eine Wohnung in Georgien mieten](/en/renting-a-home-in-georgia)** – wie Mietverträge funktionieren, Kautionen, Rechte von Mietern und Vermietern sowie praktische Tipps vor der Unterzeichnung eines Mietvertrags.
 - **[Immobilienkauf in Georgien](/en/buying-property-in-georgia-for-foreigners)** – was Ausländer kaufen können, der Kaufprozess, Eintragung, Steuern und Beschränkungen bei landwirtschaftlichen Flächen.
+- **[Geförderte Hypothek für Familien](/de/subsidised-mortgage-georgia)** – staatlicher Zinszuschuss für Familien mit Neugeborenem: georgische Staatsbürgerschaft, 200.000 GEL, 5–7 % für 5 Jahre.

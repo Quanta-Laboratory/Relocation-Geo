@@ -4,7 +4,7 @@ category: live
 lang: "fr"
 summary: "Un bref aperçu du logement en Géorgie pour les étrangers : la location est rapide et souple, tandis que l’achat est ouvert aux étrangers pour presque tous les biens, à l’exception des terres agricoles. Cette page explique quelle option convient à qui et renvoie aux guides détaillés sur la location et sur l’achat d’un bien immobilier."
 reviewed: 2026-08-31
-checked: 2026-12-23
+checked: 2026-12-29
 order: 1
 sources:
   - name: "Code civil de Géorgie (Journal législatif)"
@@ -59,3 +59,4 @@ Dans certains cas, l’achat d’un bien d’une valeur supérieure à un certai
 
 - **[Louer un logement en Géorgie](/en/renting-a-home-in-georgia)** — le fonctionnement des baux, le dépôt de garantie, les droits des locataires et des bailleurs, et des conseils pratiques avant de signer un contrat de location.
 - **[Acheter un bien immobilier en Géorgie](/en/buying-property-in-georgia-for-foreigners)** — ce que les étrangers peuvent acheter, la procédure d’achat, l’enregistrement, les impôts et les restrictions sur les terres agricoles.
+- **[Prêt immobilier subventionné pour les familles](/fr/subsidised-mortgage-georgia)** — subvention d’État des intérêts pour les familles avec un nouveau-né : citoyenneté géorgienne, 200 000 GEL, 5–7 % sur 5 ans.

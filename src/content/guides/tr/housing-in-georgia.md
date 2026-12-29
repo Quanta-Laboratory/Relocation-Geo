@@ -4,7 +4,7 @@ category: live
 lang: "tr"
 summary: "Yabancılar için Gürcistan'da konuta kısa bir genel bakış: Kiralamak hızlı ve esnektir; satın alma ise tarım arazisi dışındaki neredeyse tüm mülkler için yabancılara açıktır. Bu sayfa hangi yolun kime uygun olduğunu açıklar ve kiralama ile mülk satın alma hakkındaki ayrıntılı rehberlere bağlantı verir."
 reviewed: 2026-08-31
-checked: 2026-12-23
+checked: 2026-12-29
 order: 1
 sources:
   - name: "Gürcistan Medeni Kanunu (Mevzuat Bülteni)"
@@ -59,3 +59,4 @@ Bazı durumlarda belirli bir değerin üzerinde mülk satın almak, **Gürcistan
 
 - **[Gürcistan'da Ev Kiralamak](/en/renting-a-home-in-georgia)** — kira sözleşmelerinin işleyişi, depozitolar, kiracı ve ev sahibi hakları ve kira sözleşmesi imzalamadan önce pratik ipuçları.
 - **[Gürcistan'da Mülk Satın Almak](/en/buying-property-in-georgia-for-foreigners)** — yabancıların neler satın alabileceği, satın alma süreci, tescil, vergiler ve tarım arazisine ilişkin kısıtlamalar.
+- **[Aileler İçin Sübvansiyonlu Konut Kredisi](/tr/subsidised-mortgage-georgia)** — yeni doğan çocuklu ailelere devlet faiz desteği: Gürcistan vatandaşlığı şartı, 200.000 GEL, 5 yıl %5–7.

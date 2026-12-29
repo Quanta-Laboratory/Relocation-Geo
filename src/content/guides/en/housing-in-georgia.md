@@ -4,7 +4,7 @@ category: live
 lang: en
 summary: "A short overview of housing in Georgia for foreigners: renting is quick and flexible, while buying is open to foreigners for almost all property except agricultural land. This page explains which route fits whom and links to the detailed guides on renting and on buying property."
 reviewed: 2026-08-31
-checked: 2026-12-23
+checked: 2026-12-29
 order: 1
 sources:
   - name: Civil Code of Georgia (Legislative Herald)
@@ -59,3 +59,4 @@ In some cases, purchasing property above a certain value may also make you eligi
 
 - **[Renting a Home in Georgia](/en/renting-a-home-in-georgia)** — how leases work, deposits, tenant and landlord rights, and practical tips before signing a rental agreement.
 - **[Buying Property in Georgia](/en/buying-property-in-georgia-for-foreigners)** — what foreigners can buy, the purchase process, registration, taxes and restrictions on agricultural land.
+- **[Subsidised Mortgage for Families](/en/subsidised-mortgage-georgia)** — the state interest subsidy for families with a newborn: Georgian citizenship rule, GEL 200,000 limit, 5–7% for 5 years.
