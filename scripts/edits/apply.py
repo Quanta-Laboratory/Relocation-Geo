@@ -17,6 +17,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import banner  # noqa: E402
 import pending  # noqa: E402
 from lib import SITE, action_url, preview_upload, review_url, sh, telegram  # noqa: E402
 
@@ -70,6 +71,8 @@ def publish() -> int:
     sh("git", "checkout", "main")
     sh("git", "pull", "--ff-only", "origin", "main")
     merge_squash()
+    if prop.get("banner") and banner.insert(prop["banner"]):
+        sh("git", "add", banner.REL)
     sh("git", "rm", "-r", "-q", "--cached", "--ignore-unmatch", ".edits")
     sh("rm", "-rf", ".edits")
     if pending.remove(DOC_ID):
@@ -82,7 +85,8 @@ def publish() -> int:
     sh("gh", "workflow", "run", "deploy.yml", "--ref", "main")
     pages = ", ".join(f'<a href="{SITE}/{f["lang"]}/{f["slug"]}/">{f["slug"]} ({f["lang"]})</a>'
                       for f in prop.get("files", []))
-    telegram(f"✅ <b>Published</b> — document {DOC_ID}\n{pages}\nThe site will update in 2–3 minutes.")
+    note = "\n📌 Added to the homepage banner." if prop.get("banner") else ""
+    telegram(f"✅ <b>Published</b> — document {DOC_ID}\n{pages}{note}\nThe site will update in 2–3 minutes.")
     return 0
 
 

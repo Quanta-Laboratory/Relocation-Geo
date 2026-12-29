@@ -1,0 +1,138 @@
+{
+  "_comment": "Homepage banner 'Important — legal changes'. Newest first, at most MAX items. Maintained by scripts/edits/banner.py (matsne monitor) — edit by hand or via an approved Telegram edit.",
+  "max": 4,
+  "items": [
+    {
+      "slug": "right-to-work-georgia",
+      "added": "2026-12-29",
+      "source": "",
+      "text": {
+        "en": "Right to work: the transition period ended on 1 January 2027 — a residence permit alone no longer lets you work.",
+        "ka": "შრომითი საქმიანობის უფლება: გარდამავალი პერიოდი 2027 წლის 1 იანვარს დასრულდა — მუშაობისთვის მხოლოდ ბინადრობის ნებართვა აღარ კმარა.",
+        "ru": "Право на работу: переходный период закончился 1 января 2027 года — одного ВНЖ для работы больше недостаточно.",
+        "uk": "Право на роботу: перехідний період закінчився 1 січня 2027 року — самої посвідки на проживання для роботи вже недостатньо.",
+        "de": "Recht auf Arbeitstätigkeit: Die Übergangsfrist endete am 1. Januar 2027 – eine Aufenthaltserlaubnis allein reicht zum Arbeiten nicht mehr.",
+        "fr": "Droit de travailler : la période transitoire a pris fin le 1er janvier 2027 — un permis de séjour seul ne permet plus de travailler.",
+        "he": "הזכות לעבוד: תקופת המעבר הסתיימה ב־1 בינואר 2027 — אישור שהייה לבדו כבר אינו מאפשר לעבוד.",
+        "zh": "工作权：过渡期已于 2027 年 1 月 1 日结束——仅凭居留许可已不能工作。",
+        "ja": "就労権：移行期間は2027年1月1日に終了し、在留許可だけでは働けなくなりました。",
+        "ko": "취업 권리: 경과 기간이 2027년 1월 1일에 끝나, 체류 허가만으로는 더 이상 일할 수 없습니다.",
+        "tr": "Çalışma hakkı: geçiş süresi 1 Ocak 2027'de sona erdi — tek başına oturma izni artık çalışmak için yeterli değil.",
+        "ar": "حق العمل: انتهت الفترة الانتقالية في 1 يناير 2027 — لم يعد تصريح الإقامة وحده كافيًا للعمل."
+      },
+      "link": {
+        "en": "The right to work explained",
+        "ka": "შრომითი საქმიანობის უფლება",
+        "ru": "Право на трудовую деятельность",
+        "uk": "Право на роботу",
+        "de": "Das Recht auf Arbeitstätigkeit erklärt",
+        "fr": "Le droit de travailler expliqué",
+        "he": "הסבר על הזכות לעבוד",
+        "zh": "工作权详解",
+        "ja": "就労権の解説",
+        "ko": "취업 권리 안내",
+        "tr": "Çalışma hakkı rehberi",
+        "ar": "شرح حق العمل"
+      }
+    },
+    {
+      "slug": "list-of-banks-in-georgia",
+      "added": "2026-12-29",
+      "source": "",
+      "text": {
+        "en": "Bank deposits are insured up to GEL 100,000 per depositor from 1 January 2027.",
+        "ka": "2027 წლის 1 იანვრიდან საბანკო დეპოზიტები დაზღვეულია ერთ მეანაბრეზე 100 000 ლარამდე.",
+        "ru": "С 1 января 2027 года вклады застрахованы до 100 000 лари на одного вкладчика.",
+        "uk": "З 1 січня 2027 року вклади застраховані до 100 000 ларі на одного вкладника.",
+        "de": "Bankeinlagen sind ab 1. Januar 2027 bis 100.000 GEL je Einleger versichert.",
+        "fr": "Les dépôts bancaires sont garantis jusqu’à 100 000 GEL par déposant depuis le 1er janvier 2027.",
+        "he": "מ־1 בינואר 2027 פיקדונות בנקאיים מבוטחים עד 100,000 לארי למפקיד.",
+        "zh": "自 2027 年 1 月 1 日起，银行存款每位存款人最高保额为 100,000 拉里。",
+        "ja": "2027年1月1日から、銀行預金は預金者1人あたり10万ラリまで保護されます。",
+        "ko": "2027년 1월 1일부터 은행 예금은 예금자 1인당 100,000라리까지 보호됩니다.",
+        "tr": "Banka mevduatları 1 Ocak 2027'den itibaren mudi başına 100.000 GEL'e kadar sigortalıdır.",
+        "ar": "الودائع المصرفية مؤمّنة حتى 100,000 لاري لكل مودع اعتبارًا من 1 يناير 2027."
+      },
+      "link": {
+        "en": "Banks in Georgia",
+        "ka": "ბანკები საქართველოში",
+        "ru": "Банки Грузии",
+        "uk": "Банки Грузії",
+        "de": "Banken in Georgien",
+        "fr": "Banques en Géorgie",
+        "he": "בנקים בגאורגיה",
+        "zh": "格鲁吉亚的银行",
+        "ja": "ジョージアの銀行",
+        "ko": "조지아의 은행",
+        "tr": "Gürcistan'daki bankalar",
+        "ar": "البنوك في جورجيا"
+      }
+    },
+    {
+      "slug": "georgian-citizenship-and-naturalisation",
+      "added": "2026-12-29",
+      "source": "https://matsne.gov.ge/ka/document/view/7063718",
+      "text": {
+        "en": "Former Georgian citizens can restore citizenship with only a language test, keeping their other passport, until 1 January 2029.",
+        "ka": "საქართველოს ყოფილ მოქალაქეებს 2029 წლის 1 იანვრამდე შეუძლიათ მოქალაქეობის აღდგენა მხოლოდ ენის გამოცდით, მეორე პასპორტის შენარჩუნებით.",
+        "ru": "Бывшие граждане Грузии могут восстановить гражданство только с экзаменом по языку и сохранить второй паспорт — до 1 января 2029 года.",
+        "uk": "Колишні громадяни Грузії можуть відновити громадянство лише з іспитом з мови та зберегти другий паспорт — до 1 січня 2029 року.",
+        "de": "Ehemalige georgische Staatsbürger können die Staatsbürgerschaft bis 1. Januar 2029 nur mit Sprachtest wiedererlangen und ihren anderen Pass behalten.",
+        "fr": "Les anciens citoyens géorgiens peuvent recouvrer la citoyenneté avec un simple test de langue, en gardant leur autre passeport, jusqu’au 1er janvier 2029.",
+        "he": "אזרחי גאורגיה לשעבר יכולים לשחזר אזרחות במבחן שפה בלבד, תוך שמירה על הדרכון האחר, עד 1 בינואר 2029.",
+        "zh": "2029 年 1 月 1 日前，前格鲁吉亚公民只需通过语言考试即可恢复国籍，并可保留其他护照。",
+        "ja": "元ジョージア国民は2029年1月1日まで、語学試験のみで、他国の旅券を保持したまま国籍を回復できます。",
+        "ko": "조지아 국적을 잃은 사람은 2029년 1월 1일까지 언어 시험만으로 다른 여권을 유지한 채 국적을 회복할 수 있습니다.",
+        "tr": "Eski Gürcistan vatandaşları, diğer pasaportlarını koruyarak yalnızca dil sınavıyla 1 Ocak 2029'a kadar vatandaşlığa geri dönebilir.",
+        "ar": "يمكن لمواطني جورجيا السابقين استعادة الجنسية باختبار لغة فقط مع الاحتفاظ بجوازهم الآخر حتى 1 يناير 2029."
+      },
+      "link": {
+        "en": "Georgian citizenship",
+        "ka": "საქართველოს მოქალაქეობა",
+        "ru": "Гражданство Грузии",
+        "uk": "Громадянство Грузії",
+        "de": "Georgische Staatsbürgerschaft",
+        "fr": "Citoyenneté géorgienne",
+        "he": "אזרחות גאורגית",
+        "zh": "格鲁吉亚国籍",
+        "ja": "ジョージア国籍",
+        "ko": "조지아 국적",
+        "tr": "Gürcistan vatandaşlığı",
+        "ar": "الجنسية الجورجية"
+      }
+    },
+    {
+      "slug": "vasp-georgia",
+      "added": "2026-12-29",
+      "source": "https://matsne.gov.ge/ka/document/view/7068776",
+      "text": {
+        "en": "Crypto trading platforms pay 5% profit tax instead of 15% from 1 February 2027.",
+        "ka": "2027 წლის 1 თებერვლიდან კრიპტოპლატფორმები მოგების გადასახადს 15%-ის ნაცვლად 5%-ით იხდიან.",
+        "ru": "С 1 февраля 2027 года криптоплатформы платят налог на прибыль 5% вместо 15%.",
+        "uk": "З 1 лютого 2027 року криптоплатформи сплачують податок на прибуток 5% замість 15%.",
+        "de": "Krypto-Handelsplattformen zahlen ab 1. Februar 2027 5 % statt 15 % Gewinnsteuer.",
+        "fr": "Les plateformes de négociation de cryptoactifs paient 5 % d’impôt sur les bénéfices au lieu de 15 % depuis le 1er février 2027.",
+        "he": "מ־1 בפברואר 2027 פלטפורמות מסחר בקריפטו משלמות מס רווחים של 5% במקום 15%.",
+        "zh": "自 2027 年 2 月 1 日起，加密货币交易平台的利润税由 15% 降至 5%。",
+        "ja": "2027年2月1日から、暗号資産取引プラットフォームの法人利益税は15％から5％になります。",
+        "ko": "2027년 2월 1일부터 암호화폐 거래 플랫폼의 이윤세가 15%에서 5%로 낮아집니다.",
+        "tr": "Kripto işlem platformları 1 Şubat 2027'den itibaren %15 yerine %5 kurumlar vergisi öder.",
+        "ar": "تدفع منصات تداول العملات المشفّرة ضريبة أرباح 5% بدلًا من 15% اعتبارًا من 1 فبراير 2027."
+      },
+      "link": {
+        "en": "Crypto and VASP rules",
+        "ka": "კრიპტოვალუტა და VASP",
+        "ru": "Криптовалюта и VASP",
+        "uk": "Криптовалюта та VASP",
+        "de": "Krypto und VASP",
+        "fr": "Crypto et VASP",
+        "he": "קריפטו ו־VASP",
+        "zh": "加密货币与 VASP",
+        "ja": "暗号資産とVASP",
+        "ko": "암호화폐와 VASP",
+        "tr": "Kripto ve VASP",
+        "ar": "العملات المشفّرة وVASP"
+      }
+    }
+  ]
+}
