@@ -1,12 +1,14 @@
 ---
-import { ui } from '../i18n/ui';
+import { ui, LANG_MAP } from '../i18n/ui';
 const { lang = 'en' } = Astro.props;
 const t = ui(lang);
+// These pages exist in every language.
+const base = LANG_MAP[lang] ? lang : 'en';
 const support = [
-  { href: '/en/methodology', label: t.methodology },
-  { href: '/en/data-integrity-standard', label: t.dataIntegrity },
-  { href: '/en/use-of-materials', label: t.useOfMaterials },
-  { href: '/en/ai-compliance-disclosure', label: t.aiDisclosure },
+  { href: `/${base}/methodology`, label: t.methodology },
+  { href: `/${base}/data-integrity-standard`, label: t.dataIntegrity },
+  { href: `/${base}/use-of-materials`, label: t.useOfMaterials },
+  { href: `/${base}/ai-compliance-disclosure`, label: t.aiDisclosure },
   { href: '/sitemap-index.xml', label: t.sitemap },
   // AGPL-3.0 §13: a public deployment must offer users the source.
   { href: 'https://github.com/Quanta-Laboratory/Relocation-Geo', label: t.sourceCode, external: true },
