@@ -1,5 +1,5 @@
 ---
-title: "L’assurance automobile en Géorgie (2027)"
+title: "L’assurance automobile en Géorgie (2026)"
 category: "live"
 parent: everyday-essentials-georgia
 lang: "fr"

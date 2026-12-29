@@ -1,5 +1,5 @@
 ---
-title: "ביטוח רכב בגאורגיה (2027)"
+title: "ביטוח רכב בגאורגיה (2026)"
 category: "live"
 parent: everyday-essentials-georgia
 lang: "he"

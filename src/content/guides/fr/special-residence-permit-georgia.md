@@ -1,5 +1,5 @@
 ---
-title: "Permis de séjour spécial en Géorgie (2027)"
+title: "Permis de séjour spécial en Géorgie (2026)"
 category: immigration
 parent: guide-to-residence-permits
 lang: "fr"

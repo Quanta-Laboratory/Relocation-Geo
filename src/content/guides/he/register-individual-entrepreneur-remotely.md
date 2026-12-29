@@ -1,5 +1,5 @@
 ---
-title: "כיצד לרשום עוסק יחיד מרחוק (2027)"
+title: "כיצד לרשום עוסק יחיד מרחוק (2026)"
 category: "work"
 parent: run-a-business-in-georgia
 lang: "he"

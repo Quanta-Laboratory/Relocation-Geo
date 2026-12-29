@@ -1,5 +1,5 @@
 ---
-title: "Посвідка на проживання для колишніх громадян Грузії (2027)"
+title: "Посвідка на проживання для колишніх громадян Грузії (2026)"
 category: immigration
 parent: guide-to-residence-permits
 lang: "uk"

@@ -1,5 +1,5 @@
 ---
-title: "조지아 가정폭력 피해자를 위한 임시 체류 허가(2027)"
+title: "조지아 가정폭력 피해자를 위한 임시 체류 허가(2026)"
 category: immigration
 parent: guide-to-residence-permits
 lang: "ko"

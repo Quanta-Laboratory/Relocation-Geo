@@ -1,5 +1,5 @@
 ---
-title: "אשרה מיוחדת (B) לגאורגיה: הסבר על B1–B4 (2027)"
+title: "אשרה מיוחדת (B) לגאורגיה: הסבר על B1–B4 (2026)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: he

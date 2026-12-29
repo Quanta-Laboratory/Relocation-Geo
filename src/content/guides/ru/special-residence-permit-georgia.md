@@ -1,5 +1,5 @@
 ---
-title: "Специальный ВНЖ в Грузии (2027)"
+title: "Специальный ВНЖ в Грузии (2026)"
 category: immigration
 parent: guide-to-residence-permits
 lang: ru

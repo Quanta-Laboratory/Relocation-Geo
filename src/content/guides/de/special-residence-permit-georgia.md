@@ -1,5 +1,5 @@
 ---
-title: "Besondere Aufenthaltserlaubnis in Georgien (2027)"
+title: "Besondere Aufenthaltserlaubnis in Georgien (2026)"
 category: immigration
 parent: guide-to-residence-permits
 lang: "de"

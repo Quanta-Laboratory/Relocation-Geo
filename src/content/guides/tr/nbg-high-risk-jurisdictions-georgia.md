@@ -1,5 +1,5 @@
 ---
-title: "Gürcistan AML Mevzuatına Göre Yüksek Riskli Ülkeler: 19. Madde ve Gürcistan Ulusal Bankası Listesi (2027)"
+title: "Gürcistan AML Mevzuatına Göre Yüksek Riskli Ülkeler: 19. Madde ve Gürcistan Ulusal Bankası Listesi (2026)"
 category: "live"
 parent: banking-in-georgia
 lang: "tr"

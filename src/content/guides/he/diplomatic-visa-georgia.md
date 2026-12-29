@@ -1,5 +1,5 @@
 ---
-title: "אשרה דיפלומטית (A) לגאורגיה: הסבר על A1–A5 (2027)"
+title: "אשרה דיפלומטית (A) לגאורגיה: הסבר על A1–A5 (2026)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: he

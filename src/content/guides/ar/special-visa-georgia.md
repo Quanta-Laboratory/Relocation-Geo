@@ -1,5 +1,5 @@
 ---
-title: "التأشيرة الخاصة (B) لجورجيا: شرح الفئات B1–B4 (2027)"
+title: "التأشيرة الخاصة (B) لجورجيا: شرح الفئات B1–B4 (2026)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: "ar"

@@ -1,5 +1,5 @@
 ---
-title: "სპეციალური ბინადრობის ნებართვა საქართველოში (2027)"
+title: "სპეციალური ბინადრობის ნებართვა საქართველოში (2026)"
 category: immigration
 parent: guide-to-residence-permits
 lang: "ka"

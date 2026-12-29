@@ -1,5 +1,5 @@
 ---
-title: "كيفية تسجيل رائد أعمال فردي (IE) عن بُعد (2027)"
+title: "كيفية تسجيل رائد أعمال فردي (IE) عن بُعد (2026)"
 category: "work"
 parent: run-a-business-in-georgia
 lang: "ar"

@@ -9,7 +9,6 @@
 // enumerated explicitly for a rolling window of years.
 import type { APIRoute } from "astro";
 import { FIXED, easterBlock, LABOUR_CODE_URL } from "../data/georgia-holidays";
-import { SITE_YEAR } from "../lib/site-year";
 
 export const prerender = true;
 
@@ -44,7 +43,7 @@ function nextDay(iso: string): string {
 
 export const GET: APIRoute = () => {
   const stamp = new Date().toISOString().replace(/[-:]/g, "").split(".")[0] + "Z";
-  const thisYear = SITE_YEAR;
+  const thisYear = new Date().getUTCFullYear();
 
   const lines: string[] = [
     "BEGIN:VCALENDAR",

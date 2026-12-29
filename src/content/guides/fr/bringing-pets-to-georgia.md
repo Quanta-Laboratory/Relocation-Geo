@@ -1,5 +1,5 @@
 ---
-title: "Venir en Géorgie avec un animal : règles d’importation des chats et des chiens (2027)"
+title: "Venir en Géorgie avec un animal : règles d’importation des chats et des chiens (2026)"
 category: live
 parent: everyday-essentials-georgia
 lang: "fr"

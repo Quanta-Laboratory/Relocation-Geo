@@ -1,5 +1,5 @@
 ---
-title: "Mit Haustieren nach Georgien: Einfuhrregeln für Katzen und Hunde (2027)"
+title: "Mit Haustieren nach Georgien: Einfuhrregeln für Katzen und Hunde (2026)"
 category: live
 parent: everyday-essentials-georgia
 lang: "de"

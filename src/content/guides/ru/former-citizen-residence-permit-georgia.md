@@ -1,5 +1,5 @@
 ---
-title: "Вид на жительство для бывших граждан Грузии (2027)"
+title: "Вид на жительство для бывших граждан Грузии (2026)"
 category: immigration
 parent: guide-to-residence-permits
 lang: ru

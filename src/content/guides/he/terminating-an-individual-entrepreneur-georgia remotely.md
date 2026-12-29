@@ -1,5 +1,5 @@
 ---
-title: "סגירת עוסק יחיד בגאורגיה (2027)"
+title: "סגירת עוסק יחיד בגאורגיה (2026)"
 category: work
 parent: run-a-business-in-georgia
 lang: "he"

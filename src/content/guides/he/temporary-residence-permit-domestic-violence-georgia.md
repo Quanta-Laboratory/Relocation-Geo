@@ -1,5 +1,5 @@
 ---
-title: "אישור שהייה זמני לנפגעי אלימות במשפחה בגאורגיה (2027)"
+title: "אישור שהייה זמני לנפגעי אלימות במשפחה בגאורגיה (2026)"
 category: immigration
 parent: guide-to-residence-permits
 lang: he

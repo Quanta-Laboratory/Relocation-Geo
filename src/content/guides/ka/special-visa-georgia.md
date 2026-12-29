@@ -1,5 +1,5 @@
 ---
-title: "სპეციალური (B) ვიზა საქართველოში: B1–B4 განმარტებით (2027)"
+title: "სპეციალური (B) ვიზა საქართველოში: B1–B4 განმარტებით (2026)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: "ka"

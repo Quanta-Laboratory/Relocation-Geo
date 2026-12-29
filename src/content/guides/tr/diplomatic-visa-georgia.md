@@ -1,5 +1,5 @@
 ---
-title: "Gürcistan Diplomatik (A) Vizesi: A1–A5 Açıklaması (2027)"
+title: "Gürcistan Diplomatik (A) Vizesi: A1–A5 Açıklaması (2026)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: "tr"

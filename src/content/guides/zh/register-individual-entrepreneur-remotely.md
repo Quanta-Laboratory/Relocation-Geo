@@ -1,5 +1,5 @@
 ---
-title: "如何远程注册个人企业家（2027）"
+title: "如何远程注册个人企业家（2026）"
 category: "work"
 parent: run-a-business-in-georgia
 lang: "zh"

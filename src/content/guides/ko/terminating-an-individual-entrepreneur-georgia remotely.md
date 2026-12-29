@@ -1,5 +1,5 @@
 ---
-title: "조지아 개인사업자(IE) 폐업 방법 (2027)"
+title: "조지아 개인사업자(IE) 폐업 방법 (2026)"
 category: work
 parent: run-a-business-in-georgia
 lang: "ko"

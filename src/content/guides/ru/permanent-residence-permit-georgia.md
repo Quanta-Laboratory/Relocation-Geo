@@ -1,5 +1,5 @@
 ---
-title: "Постоянный вид на жительство в Грузии (2027)"
+title: "Постоянный вид на жительство в Грузии (2026)"
 category: immigration
 parent: guide-to-residence-permits
 lang: ru

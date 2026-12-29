@@ -1,5 +1,5 @@
 ---
-title: "Gürcistan'da Araç Sigortası (2027)"
+title: "Gürcistan'da Araç Sigortası (2026)"
 category: "live"
 parent: everyday-essentials-georgia
 lang: "tr"

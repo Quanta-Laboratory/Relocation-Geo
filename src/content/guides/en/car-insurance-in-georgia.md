@@ -1,5 +1,5 @@
 ---
-title: "Car Insurance in Georgia (2027)"
+title: "Car Insurance in Georgia (2026)"
 category: "live"
 parent: everyday-essentials-georgia
 lang: "en"
