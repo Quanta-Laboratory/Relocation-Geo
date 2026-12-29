@@ -1,5 +1,5 @@
 ---
-title: "Permis de séjour pour anciens citoyens en Géorgie (2027)"
+title: "Permis de séjour pour anciens citoyens en Géorgie (2026)"
 category: immigration
 parent: guide-to-residence-permits
 lang: "fr"

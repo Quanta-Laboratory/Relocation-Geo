@@ -1,5 +1,5 @@
 ---
-title: "IT ბინადრობის ნებართვა საქართველოში (2027)"
+title: "IT ბინადრობის ნებართვა საქართველოში (2026)"
 category: immigration
 parent: guide-to-residence-permits
 lang: "ka"

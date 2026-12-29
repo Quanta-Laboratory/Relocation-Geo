@@ -1,5 +1,5 @@
 ---
-title: "ジョージアの通過（T）ビザ（2027年）"
+title: "ジョージアの通過（T）ビザ（2026年）"
 category: immigration
 parent: guide-to-georgian-visas
 lang: ja

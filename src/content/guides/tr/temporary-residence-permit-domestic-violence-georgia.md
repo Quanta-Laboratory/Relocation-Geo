@@ -1,5 +1,5 @@
 ---
-title: "Gürcistan'da Aile İçi Şiddet Mağdurlarına Yönelik Geçici Oturma İzni (2027)"
+title: "Gürcistan'da Aile İçi Şiddet Mağdurlarına Yönelik Geçici Oturma İzni (2026)"
 category: immigration
 parent: guide-to-residence-permits
 lang: "tr"

@@ -1,5 +1,5 @@
 ---
-title: "Transitvisum (T) für Georgien (2027)"
+title: "Transitvisum (T) für Georgien (2026)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: "de"

@@ -1,5 +1,5 @@
 ---
-title: "Soutien aux startups en Géorgie : statuts fiscaux d’innovation, subventions et accélérateurs (2027)"
+title: "Soutien aux startups en Géorgie : statuts fiscaux d’innovation, subventions et accélérateurs (2026)"
 category: work
 parent: business-statuses-georgia
 lang: "fr"

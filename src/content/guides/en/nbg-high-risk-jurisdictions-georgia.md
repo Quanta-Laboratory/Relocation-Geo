@@ -1,5 +1,5 @@
 ---
-title: "High-risk jurisdictions under Georgian AML law: Article 19 and the National Bank of Georgia list (2027)"
+title: "High-risk jurisdictions under Georgian AML law: Article 19 and the National Bank of Georgia list (2026)"
 category: "live"
 parent: banking-in-georgia
 lang: "en"

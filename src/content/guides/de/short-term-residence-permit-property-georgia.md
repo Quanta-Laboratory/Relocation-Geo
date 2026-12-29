@@ -1,5 +1,5 @@
 ---
-title: "Kurzfristige Aufenthaltserlaubnis in Georgien durch Immobilienbesitz (2027)"
+title: "Kurzfristige Aufenthaltserlaubnis in Georgien durch Immobilienbesitz (2026)"
 category: "immigration"
 parent: guide-to-residence-permits
 lang: "de"

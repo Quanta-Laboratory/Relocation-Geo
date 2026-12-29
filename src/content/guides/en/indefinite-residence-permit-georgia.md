@@ -1,5 +1,5 @@
 ---
-title: Indefinite Residence Permit in Georgia (2027)
+title: Indefinite Residence Permit in Georgia (2026)
 category: immigration
 parent: guide-to-residence-permits
 lang: en

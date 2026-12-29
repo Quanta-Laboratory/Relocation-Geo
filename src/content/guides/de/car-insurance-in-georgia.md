@@ -1,5 +1,5 @@
 ---
-title: "Kfz-Versicherung in Georgien (2027)"
+title: "Kfz-Versicherung in Georgien (2026)"
 category: "live"
 parent: everyday-essentials-georgia
 lang: "de"

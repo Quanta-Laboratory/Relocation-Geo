@@ -1,5 +1,5 @@
 ---
-title: "تصريح الإقامة قصيرة الأجل في جورجيا عن طريق العقار (2027)"
+title: "تصريح الإقامة قصيرة الأجل في جورجيا عن طريق العقار (2026)"
 category: "immigration"
 parent: guide-to-residence-permits
 lang: "ar"

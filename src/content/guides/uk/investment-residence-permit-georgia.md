@@ -1,5 +1,5 @@
 ---
-title: "Інвестиційна посвідка на проживання в Грузії (2027)"
+title: "Інвестиційна посвідка на проживання в Грузії (2026)"
 category: "immigration"
 parent: guide-to-residence-permits
 lang: "uk"

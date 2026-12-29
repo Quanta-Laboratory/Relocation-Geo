@@ -1,5 +1,5 @@
 ---
-title: "Рабочий ВНЖ в Грузии (2027)"
+title: "Рабочий ВНЖ в Грузии (2026)"
 category: immigration
 parent: guide-to-residence-permits
 lang: ru

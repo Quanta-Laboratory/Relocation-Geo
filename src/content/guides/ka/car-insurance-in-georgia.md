@@ -1,5 +1,5 @@
 ---
-title: "ავტომობილის დაზღვევა საქართველოში (2027)"
+title: "ავტომობილის დაზღვევა საქართველოში (2026)"
 category: "live"
 parent: everyday-essentials-georgia
 lang: "ka"

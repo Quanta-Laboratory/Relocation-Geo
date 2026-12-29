@@ -1,5 +1,5 @@
 ---
-title: "ジョージアの外交（A）ビザ：A1〜A5を解説（2027年）"
+title: "ジョージアの外交（A）ビザ：A1〜A5を解説（2026年）"
 category: immigration
 parent: guide-to-georgian-visas
 lang: ja

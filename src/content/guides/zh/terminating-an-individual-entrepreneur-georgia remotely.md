@@ -1,5 +1,5 @@
 ---
-title: "在格鲁吉亚注销个人企业家（2027）"
+title: "在格鲁吉亚注销个人企业家（2026）"
 category: work
 parent: run-a-business-in-georgia
 lang: "zh"

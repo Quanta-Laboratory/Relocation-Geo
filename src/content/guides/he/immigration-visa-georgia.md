@@ -1,5 +1,5 @@
 ---
-title: "ויזת הגירה (D) לגאורגיה: הסבר על D1–D5 (2027)"
+title: "ויזת הגירה (D) לגאורגיה: הסבר על D1–D5 (2026)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: "he"

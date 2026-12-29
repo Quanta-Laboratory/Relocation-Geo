@@ -1,5 +1,5 @@
 ---
-title: "Gürcistan'da Daimi Oturma İzni (2027)"
+title: "Gürcistan'da Daimi Oturma İzni (2026)"
 category: immigration
 parent: guide-to-residence-permits
 lang: "tr"

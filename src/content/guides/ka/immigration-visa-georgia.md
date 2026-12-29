@@ -1,5 +1,5 @@
 ---
-title: "საქართველოს საიმიგრაციო (D) ვიზა: D1–D5 განმარტებით (2027)"
+title: "საქართველოს საიმიგრაციო (D) ვიზა: D1–D5 განმარტებით (2026)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: "ka"

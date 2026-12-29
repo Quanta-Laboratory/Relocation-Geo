@@ -1,5 +1,5 @@
 ---
-title: "הבאת חיות מחמד לגאורגיה: כללי הכניסה לחתולים ולכלבים (2027)"
+title: "הבאת חיות מחמד לגאורגיה: כללי הכניסה לחתולים ולכלבים (2026)"
 category: live
 parent: everyday-essentials-georgia
 lang: "he"

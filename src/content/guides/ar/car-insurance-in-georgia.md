@@ -1,5 +1,5 @@
 ---
-title: "تأمين السيارات في جورجيا (2027)"
+title: "تأمين السيارات في جورجيا (2026)"
 category: "live"
 parent: everyday-essentials-georgia
 lang: "ar"

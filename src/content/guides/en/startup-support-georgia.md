@@ -1,5 +1,5 @@
 ---
-title: "Startup Support in Georgia: Innovation Tax Statuses, Grants & Accelerators (2027)"
+title: "Startup Support in Georgia: Innovation Tax Statuses, Grants & Accelerators (2026)"
 category: work
 parent: business-statuses-georgia
 lang: en

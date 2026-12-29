@@ -1,5 +1,5 @@
 ---
-title: "IT-Aufenthaltserlaubnis in Georgien (2027)"
+title: "IT-Aufenthaltserlaubnis in Georgien (2026)"
 category: immigration
 parent: guide-to-residence-permits
 lang: de
