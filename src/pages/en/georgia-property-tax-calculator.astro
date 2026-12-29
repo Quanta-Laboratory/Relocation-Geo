@@ -1,10 +1,11 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { SITE_YEAR } from '../../lib/site-year';
 
 const checked = new Date().toISOString().slice(0, 10);
 const DATA_AS_OF = '2026-10-09';
-const curY = new Date().getFullYear();
+const curY = SITE_YEAR;
 const taxYears = [curY - 1, curY];
 
 // Municipal rates are set by each Sakrebulo's decree and are NOT published in one
@@ -42,7 +43,7 @@ const jsonLd = {
   isBasedOn: 'https://matsne.gov.ge/en/document/view/1043717',
 };
 ---
-<BaseLayout title="Georgia Property Tax Calculator (2026)" description={description} jsonLd={[jsonLd]}>
+<BaseLayout title={`Georgia Property Tax Calculator (${SITE_YEAR})`} description={description} jsonLd={[jsonLd]}>
   <Breadcrumbs items={crumbs} />
   <main id="main" class="wrap">
     <h1>Georgia Property Tax Calculator</h1>

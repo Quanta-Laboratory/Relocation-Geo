@@ -1,5 +1,5 @@
 ---
-title: "אשרת מעבר (T) לגאורגיה (2026)"
+title: "אשרת מעבר (T) לגאורגיה (2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: he

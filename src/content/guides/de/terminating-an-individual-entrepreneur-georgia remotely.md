@@ -1,5 +1,5 @@
 ---
-title: "Einzelunternehmer in Georgien abmelden (2026)"
+title: "Einzelunternehmer in Georgien abmelden (2027)"
 category: work
 parent: run-a-business-in-georgia
 lang: "de"

@@ -1,5 +1,5 @@
 ---
-title: "Gürcistan'da Çocuklar İçin Okullar: Devlet, Özel ve Uluslararası (2026)"
+title: "Gürcistan'da Çocuklar İçin Okullar: Devlet, Özel ve Uluslararası (2027)"
 category: "students"
 lang: "tr"
 summary: "Gürcistan'a taşınan aileler için K-12 okul eğitimine pratik bir genel bakış: genel eğitimin ilk, temel ve orta öğretim kademelerine nasıl ayrıldığı; devlet okulları, özel okullar ve uluslararası okullar arasındaki fark ile bunların izlediği müfredatlar (Gürcistan ulusal, İngiliz, IB ve Amerikan); yabancı çocukların devlet okullarına kaydolup kaydolamayacağı ve öğretim dili; eğitim-öğretim yılı; ve yurt dışında alınan önceki okul eğitiminin nasıl tanındığı. Bu genel bir bilgilendirmedir — güncel kuralları ve herhangi bir okulun akreditasyonunu Eğitim Bakanlığı ile teyit edin."

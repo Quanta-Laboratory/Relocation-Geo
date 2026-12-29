@@ -1,5 +1,5 @@
 ---
-title: "სატრანზიტო (T) ვიზა საქართველოში (2026)"
+title: "სატრანზიტო (T) ვიზა საქართველოში (2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: "ka"

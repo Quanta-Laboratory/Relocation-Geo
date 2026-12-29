@@ -1,5 +1,5 @@
 ---
-title: "조지아 개인사업자(IE)를 원격으로 등록하는 방법 (2026)"
+title: "조지아 개인사업자(IE)를 원격으로 등록하는 방법 (2027)"
 category: "work"
 parent: run-a-business-in-georgia
 lang: "ko"

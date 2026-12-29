@@ -1,5 +1,5 @@
 ---
-title: "Leitfaden zu georgischen Visa: Alle Visumarten erklärt (2026)"
+title: "Leitfaden zu georgischen Visa: Alle Visumarten erklärt (2027)"
 category: immigration
 lang: "de"
 summary: "Viele Staatsangehörige können bis zu einem Jahr visumfrei nach Georgien einreisen. Wer ein Visum benötigt, wählt zwischen kurzfristigen Kategorien (Diplomatenvisum A, Sondervisum B, gewöhnliches Visum C, Transitvisum) und langfristigen Einwanderungsvisa (D1–D6, wobei D6 ab dem 1. September 2026 gilt)."

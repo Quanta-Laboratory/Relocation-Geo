@@ -33,7 +33,7 @@ const translations = LANGS.map((l) => ({
 
 const hubIds = ['immigration', 'work', 'tax', 'students', 'live', 'about'] as const;
 // Same order as HOME[lang].notices.
-const NOTICE_SLUGS = ['right-to-work-georgia', 'd6-visa-georgia', 'short-term-residence-permit-property-georgia'];
+const NOTICE_SLUGS = ['right-to-work-georgia', 'list-of-banks-in-georgia', 'georgian-citizenship-and-naturalisation', 'vasp-georgia'];
 const notes: Record<string, { tag: string; text: [string, string, string]; href: string; hreflang?: string }> = {
   students: { tag: h.tagNew, text: h.noteStudents, href: to('d6-visa-georgia') },
   work: { tag: h.tagNew, text: h.noteWork, href: to('right-to-work-georgia') },

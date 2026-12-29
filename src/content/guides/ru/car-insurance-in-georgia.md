@@ -1,5 +1,5 @@
 ---
-title: "Автострахование в Грузии (2026)"
+title: "Автострахование в Грузии (2027)"
 category: "live"
 parent: everyday-essentials-georgia
 lang: "ru"

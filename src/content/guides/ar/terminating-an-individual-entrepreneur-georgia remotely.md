@@ -1,5 +1,5 @@
 ---
-title: "إنهاء تسجيل رائد أعمال فردي (IE) في جورجيا (2026)"
+title: "إنهاء تسجيل رائد أعمال فردي (IE) في جورجيا (2027)"
 category: work
 parent: run-a-business-in-georgia
 lang: "ar"

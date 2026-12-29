@@ -1,5 +1,5 @@
 ---
-title: "Einkommensteuer und territoriale Besteuerung in Georgien (2026)"
+title: "Einkommensteuer und territoriale Besteuerung in Georgien (2027)"
 category: tax
 lang: "de"
 summary: "Georgien besteuert das Einkommen natürlicher Personen pauschal mit 20 % und wendet auf Privatpersonen ein territoriales System an: Ein Ansässiger wird grundsätzlich nur mit Einkünften aus georgischer Quelle besteuert, während ausländische Einkünfte einer ansässigen natürlichen Person nach Artikel 82 des Steuergesetzbuchs befreit sind und Nichtansässige nach Artikel 79 nur mit Einkünften aus georgischer Quelle besteuert werden. Artikel 104 legt fest, wie die Quelle von Einkünften bestimmt wird – und die praktische Falle ist, dass physisch in Georgien geleistete Arbeit in der Regel als Einkunft aus georgischer Quelle gilt, auch wenn Kunde und Geld im Ausland sind. Dieser Leitfaden erklärt den Satz von 20 %, das Territorialitätsprinzip, die Zuordnung der Einkünfte zu ihrer Quelle und wie sich die Niedrigsteuerregelungen für Einzelunternehmer neben dem Regelsatz einordnen – alles geprüft anhand des georgischen Primärrechts."

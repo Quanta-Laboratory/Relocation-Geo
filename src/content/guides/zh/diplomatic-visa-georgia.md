@@ -1,5 +1,5 @@
 ---
-title: "格鲁吉亚外交（A）签证：A1–A5 详解（2026）"
+title: "格鲁吉亚外交（A）签证：A1–A5 详解（2027）"
 category: immigration
 parent: guide-to-georgian-visas
 lang: zh

@@ -1,5 +1,5 @@
 ---
-title: "Правила в’їзду до Грузії залежно від громадянства (2026)"
+title: "Правила в’їзду до Грузії залежно від громадянства (2027)"
 category: "immigration"
 parent: guide-to-georgian-visas
 lang: "uk"

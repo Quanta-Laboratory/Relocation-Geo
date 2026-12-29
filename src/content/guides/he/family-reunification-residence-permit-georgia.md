@@ -1,5 +1,5 @@
 ---
-title: "אישור שהייה לאיחוד משפחות בגאורגיה (2026)"
+title: "אישור שהייה לאיחוד משפחות בגאורגיה (2027)"
 category: immigration
 parent: guide-to-residence-permits
 lang: he

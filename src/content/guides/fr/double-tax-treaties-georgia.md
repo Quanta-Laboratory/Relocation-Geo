@@ -1,5 +1,5 @@
 ---
-title: "Conventions de non-double imposition (DTAA) en Géorgie : liste complète des pays et fonctionnement (2026)"
+title: "Conventions de non-double imposition (DTAA) en Géorgie : liste complète des pays et fonctionnement (2027)"
 category: tax
 lang: "fr"
 summary: "La Géorgie compte 58 conventions de non-double imposition en vigueur, toutes fondées sur le Modèle de convention de l’OCDE. Elles empêchent qu’un même revenu soit imposé deux fois en répartissant le droit d’imposer entre la Géorgie et l’État partenaire, en plafonnant la retenue à la source sur les dividendes, les intérêts et les redevances, et en prévoyant des règles de départage lorsqu’une personne est résidente des deux pays. Pour bénéficier d’une convention, il faut en général un certificat de résidence fiscale géorgien, et les avantages sont demandés selon la procédure prévue par le décret du ministre des Finances. Trente-quatre des 58 conventions sont également modifiées par l’instrument multilatéral BEPS (MLI), qui ajoute des règles anti-abus."

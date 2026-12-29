@@ -1,5 +1,5 @@
 ---
-title: "Evcil Hayvanlarla Gürcistan'a Giriş: Kedi ve Köpekler İçin İthalat Kuralları (2026)"
+title: "Evcil Hayvanlarla Gürcistan'a Giriş: Kedi ve Köpekler İçin İthalat Kuralları (2027)"
 category: live
 parent: everyday-essentials-georgia
 lang: "tr"

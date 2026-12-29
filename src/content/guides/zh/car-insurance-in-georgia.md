@@ -1,5 +1,5 @@
 ---
-title: "格鲁吉亚汽车保险（2026）"
+title: "格鲁吉亚汽车保险（2027）"
 category: "live"
 parent: everyday-essentials-georgia
 lang: "zh"

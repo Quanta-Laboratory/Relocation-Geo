@@ -1,5 +1,5 @@
 ---
-title: "ジョージアのAML法における高リスク国・地域：第19条とジョージア国立銀行のリスト（2026年）"
+title: "ジョージアのAML法における高リスク国・地域：第19条とジョージア国立銀行のリスト（2027年）"
 category: "live"
 parent: banking-in-georgia
 lang: "ja"

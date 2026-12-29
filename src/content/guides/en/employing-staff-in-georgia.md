@@ -1,5 +1,5 @@
 ---
-title: "Employing Staff in Georgia: Contracts, Payroll & Pension (2026)"
+title: "Employing Staff in Georgia: Contracts, Payroll & Pension (2027)"
 category: work
 parent: run-a-business-in-georgia
 lang: en

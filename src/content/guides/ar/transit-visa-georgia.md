@@ -1,5 +1,5 @@
 ---
-title: "تأشيرة العبور (T) لجورجيا (2026)"
+title: "تأشيرة العبور (T) لجورجيا (2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: "ar"

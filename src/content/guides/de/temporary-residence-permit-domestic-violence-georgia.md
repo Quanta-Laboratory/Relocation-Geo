@@ -1,5 +1,5 @@
 ---
-title: "Befristete Aufenthaltserlaubnis für Opfer häuslicher Gewalt in Georgien (2026)"
+title: "Befristete Aufenthaltserlaubnis für Opfer häuslicher Gewalt in Georgien (2027)"
 category: immigration
 parent: guide-to-residence-permits
 lang: "de"

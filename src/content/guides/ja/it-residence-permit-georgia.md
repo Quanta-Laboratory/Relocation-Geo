@@ -1,5 +1,5 @@
 ---
-title: "ジョージアのIT在留許可（2026年）"
+title: "ジョージアのIT在留許可（2027年）"
 category: immigration
 parent: guide-to-residence-permits
 lang: ja

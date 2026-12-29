@@ -1,5 +1,5 @@
 ---
-title: "Einwanderungsvisum (D) für Georgien: D1–D5 erklärt (2026)"
+title: "Einwanderungsvisum (D) für Georgien: D1–D5 erklärt (2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: de

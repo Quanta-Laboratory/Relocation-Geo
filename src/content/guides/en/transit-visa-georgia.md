@@ -1,5 +1,5 @@
 ---
-title: Transit (T) Visa for Georgia (2026)
+title: Transit (T) Visa for Georgia (2027)
 category: immigration
 parent: guide-to-georgian-visas
 lang: en

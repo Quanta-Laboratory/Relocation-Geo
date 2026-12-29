@@ -1,5 +1,5 @@
 ---
-title: "Guide des visas géorgiens : tous les types de visas expliqués (2026)"
+title: "Guide des visas géorgiens : tous les types de visas expliqués (2027)"
 category: immigration
 lang: "fr"
 summary: "De nombreuses nationalités peuvent entrer en Géorgie sans visa pour une durée maximale d’un an. Celles qui ont besoin d’un visa choisissent entre les catégories de court séjour (diplomatique A, spécial B, ordinaire C, transit) et les visas d’immigration de long séjour (D1–D6, le D6 étant en vigueur à partir du 1er septembre 2026)."

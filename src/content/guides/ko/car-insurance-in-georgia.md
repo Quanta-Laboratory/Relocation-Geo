@@ -1,5 +1,5 @@
 ---
-title: "조지아의 자동차 보험(2026)"
+title: "조지아의 자동차 보험(2027)"
 category: "live"
 parent: everyday-essentials-georgia
 lang: "ko"

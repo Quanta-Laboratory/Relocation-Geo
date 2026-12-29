@@ -1,5 +1,5 @@
 ---
-title: "조지아로 반려동물 데려오기: 고양이·개 반입 규정(2026)"
+title: "조지아로 반려동물 데려오기: 고양이·개 반입 규정(2027)"
 category: live
 parent: everyday-essentials-georgia
 lang: "ko"

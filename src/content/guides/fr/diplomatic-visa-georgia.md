@@ -1,5 +1,5 @@
 ---
-title: "Visa diplomatique (A) pour la Géorgie : les catégories A1 à A5 expliquées (2026)"
+title: "Visa diplomatique (A) pour la Géorgie : les catégories A1 à A5 expliquées (2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: "fr"

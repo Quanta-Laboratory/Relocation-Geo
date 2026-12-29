@@ -1,5 +1,5 @@
 ---
-title: "조지아 외교(A) 비자: A1~A5 설명(2026년)"
+title: "조지아 외교(A) 비자: A1~A5 설명(2027년)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: "ko"

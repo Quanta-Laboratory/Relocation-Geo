@@ -1,5 +1,5 @@
 ---
-title: "Дипломатическая виза (A) в Грузию: категории A1–A5 (2026)"
+title: "Дипломатическая виза (A) в Грузию: категории A1–A5 (2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: "ru"

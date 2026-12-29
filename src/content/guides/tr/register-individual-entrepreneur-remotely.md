@@ -1,5 +1,5 @@
 ---
-title: "Şahıs Şirketi (Bireysel Girişimci) Uzaktan Nasıl Kurulur (2026)"
+title: "Şahıs Şirketi (Bireysel Girişimci) Uzaktan Nasıl Kurulur (2027)"
 category: "work"
 parent: run-a-business-in-georgia
 lang: "tr"

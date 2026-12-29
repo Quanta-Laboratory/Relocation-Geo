@@ -1,9 +1,9 @@
 ---
-title: "Gürcistan'da KDV: Oranlar, Kayıt ve Sorumlu Sıfatıyla Beyan (2026)"
+title: "Gürcistan'da KDV: Oranlar, Kayıt ve Sorumlu Sıfatıyla Beyan (2027)"
 category: "tax"
 lang: "tr"
 summary: "Gürcistan'da standart KDV oranı %18'dir. Herhangi bir kesintisiz 12 aylık dönemde vergiye tabi ciro 100.000 GEL'i aştığında kişinin KDV kaydı yaptırması zorunludur; bunun altında kayıt isteğe bağlıdır. Teslimler %18 oranında vergiye tabi, muaf (örneğin birçok finansal, tıbbi ve eğitim hizmeti) veya sıfır oranlı (özellikle ihracat) olabilir. Mukim olmayanlardan satın alınan hizmetlere ilişkin KDV, sorumlu sıfatıyla beyan (reverse charge) mekanizması kapsamında Gürcistan'daki alıcı tarafından hesaplanır; Gürcistan'daki tüketicilere dijital hizmet sunan mukim olmayan sağlayıcılar ise burada kayıt yaptırmak ve KDV ödemek zorundadır. Kayıtlı mükellefler, rs.ge üzerinden aylık olarak, genellikle izleyen ayın 15'ine kadar beyanname verir. Bu rehber; oranı, kayıt eşiğini, teslim kategorilerini, sorumlu sıfatıyla beyanı ve beyannameyi Vergi Kanunu ve Gelir İdaresi (RS) ile karşılaştırarak ortaya koyar."
-seoTitle: "Gürcistan'da KDV 2026: %18 Oran, 100.000 GEL Eşiği"
+seoTitle: "Gürcistan'da KDV 2027: %18 Oran, 100.000 GEL Eşiği"
 seoDescription: "Gürcistan'da KDV %18'dir. 12 aylık ciro 100.000 GEL'i geçince kayıt zorunlu. Muaf ve sıfır oranlı teslimler, yurt dışı hizmetlerde sorumlu sıfatıyla beyan."
 reviewed: 2026-08-31
 checked: 2026-12-16

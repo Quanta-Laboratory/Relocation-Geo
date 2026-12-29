@@ -1,5 +1,5 @@
 ---
-title: "אישור שהייה קצר טווח בגאורגיה על בסיס נכס (2026)"
+title: "אישור שהייה קצר טווח בגאורגיה על בסיס נכס (2027)"
 category: "immigration"
 parent: guide-to-residence-permits
 lang: "he"

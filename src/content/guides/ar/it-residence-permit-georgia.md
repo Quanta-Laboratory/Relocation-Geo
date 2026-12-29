@@ -1,5 +1,5 @@
 ---
-title: "تصريح الإقامة لتقنية المعلومات (IT) في جورجيا (2026)"
+title: "تصريح الإقامة لتقنية المعلومات (IT) في جورجيا (2027)"
 category: immigration
 parent: guide-to-residence-permits
 lang: "ar"

@@ -1,5 +1,5 @@
 ---
-title: "La Géorgie en chiffres : économie, population et commerce (2026)"
+title: "La Géorgie en chiffres : économie, population et commerce (2027)"
 category: "about"
 lang: "fr"
 summary: "La Géorgie est une petite économie ouverte à revenu intermédiaire supérieur du Caucase du Sud. Elle comptait environ 3,94 millions d’habitants au 1er janvier 2026, son PIB nominal a atteint environ 108 milliards de GEL (près de 40 milliards de USD) en 2025, et l’économie a progressé de 8,4 % en volume cette année-là, après 9,7 % en 2024 (Geostat)."

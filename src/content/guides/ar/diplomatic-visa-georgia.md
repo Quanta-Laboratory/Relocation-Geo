@@ -1,5 +1,5 @@
 ---
-title: "التأشيرة الدبلوماسية (A) لجورجيا: شرح الفئات من A1 إلى A5 (2026)"
+title: "التأشيرة الدبلوماسية (A) لجورجيا: شرح الفئات من A1 إلى A5 (2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: "ar"

@@ -1,5 +1,5 @@
 ---
-title: "ყოფილი მოქალაქის ბინადრობის ნებართვა საქართველოში (2026)"
+title: "ყოფილი მოქალაქის ბინადრობის ნებართვა საქართველოში (2027)"
 category: immigration
 parent: guide-to-residence-permits
 lang: "ka"

@@ -1,5 +1,5 @@
 ---
-title: "Entry Rules for Georgia by Citizenship (2026)"
+title: "Entry Rules for Georgia by Citizenship (2027)"
 category: "immigration"
 parent: guide-to-georgian-visas
 lang: "en"
