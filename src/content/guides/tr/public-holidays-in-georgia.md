@@ -74,6 +74,10 @@ Blok Cuma'dan Pazartesi'ye uzandığı için Yılbaşı dışında yılın en uz
 
 **Hükümet ek tatil günleri ekleyebilir — ancak bunlar daha zayıftır.** **30. maddenin 3. fıkrasına** göre Hükümet **kararnameyle ek tatil günleri** ilan edebilir; uygulamada hafta sonuna bitişik bir tatil bu şekilde köprülenir. Püf noktası aynı fıkradadır: Tatil günü İş Kanunu'nun kendisinden değil de bir **hükümet kararnamesinden** kaynaklanıyorsa **işveren, çalışandan bunun yerine bir sonraki dinlenme gününde çalışmasını isteyebilir** (24. maddenin 7. fıkrası). Dolayısıyla kararnameyle ilan edilen ek bir gün, 30. maddede sayılan bir tatille tam olarak aynı şey değildir — size kaydırılabilir.
 
+## Yılbaşı 2027: kamu sektörüne ek tatil günleri
+
+Hükümet, 30(3). madde uyarınca **4, 5, 6 ve 8 Ocak 2027** tarihlerini **idari organ** çalışanları için tatil ilan etti. 1–2 ve 7 Ocak'taki yasal tatiller ve hafta sonlarıyla birlikte kamu sektörü **1–10 Ocak 2027** tarihleri arasında tatilde olacak. Her kurum acil işler için personeli görevde tutabilir; karar, Milli Banka denetimindeki kurumlara karşı mali yükümlülükleri ve kamu alımlarını kapsamaz. **Özel işverenler bağlı değildir**: onlar için 4, 5, 6 ve 8 Ocak, işveren aksini kararlaştırmadıkça olağan iş günleridir. Gitmeden önce Kamu Hizmetleri Salonu ve diğer kurumların çalışma saatlerini kontrol edin. Kaynaklar: [Georgia Today](https://georgiatoday.ge/public-sector-employees-to-have-new-year-break-until-january-10/), [SOVA](https://sovanews.tv/en/2026/12/24/georgia-declares-january-4-5-6-and-8-2027-official-non-working-days/).
+
 ## Neler kapanır
 
 Kanun istihdamı düzenler; hangi mağazanın kapalı olacağını söylemez. Uygulamada:

@@ -74,6 +74,10 @@ Article 30 is short, and two of its three paragraphs are about **flexibility** r
 
 **The Government can add days off — but those are weaker.** Under **Article 30(3)**, the Government may declare **further days off by ordinance**, which in practice is how a holiday falling next to a weekend gets bridged. The catch is in the same paragraph: where a day off comes from a **government ordinance** rather than from the Labour Code itself, the **employer may require the employee to work instead on their next rest day** (Article 24(7)). So a bonus day announced by ordinance is not quite the same thing as a holiday listed in Article 30 — it can be moved onto you.
 
+## New Year 2027: extra days off for the public sector
+
+Using Article 30(3), the Government declared **4, 5, 6 and 8 January 2027** non-working days for employees of **administrative bodies**. With the statutory holidays on 1–2 and 7 January and the weekends, the public sector is off from **1 to 10 January 2027**. Each body may keep staff on duty where work is urgent, and the decree does not cover financial obligations towards institutions supervised by the National Bank or public procurement. **Private employers are not bound**: for them 4, 5, 6 and 8 January are ordinary working days unless the employer decides otherwise. Check the opening hours of the Public Service Hall and other agencies before you go. Sources: [Georgia Today](https://georgiatoday.ge/public-sector-employees-to-have-new-year-break-until-january-10/), [SOVA](https://sovanews.tv/en/2026/12/24/georgia-declares-january-4-5-6-and-8-2027-official-non-working-days/).
+
 ## What closes
 
 The statute governs employment; it does not tell you which shop will be shut. In practice:
