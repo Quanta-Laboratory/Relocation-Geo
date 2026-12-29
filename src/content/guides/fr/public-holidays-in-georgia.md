@@ -74,6 +74,10 @@ L’article 30 est court, et deux de ses trois paragraphes portent sur la **flex
 
 **Le Gouvernement peut ajouter des jours chômés — mais ils sont moins protégés.** En vertu de l’**article 30(3)**, le Gouvernement peut décréter **des jours chômés supplémentaires par ordonnance**, ce qui, en pratique, permet de faire le pont lorsqu’un jour férié est accolé à un week-end. La contrepartie figure dans le même paragraphe : lorsqu’un jour chômé résulte d’une **ordonnance du Gouvernement** et non du Code du travail lui-même, l’**employeur peut exiger que le salarié travaille à la place lors de son prochain jour de repos** (article 24(7)). Un jour chômé supplémentaire annoncé par ordonnance n’équivaut donc pas tout à fait à un jour férié inscrit à l’article 30 — il peut vous être reporté.
 
+## Nouvel An 2027 : jours chômés supplémentaires dans le secteur public
+
+En vertu de l’article 30(3), le Gouvernement a déclaré les **4, 5, 6 et 8 janvier 2027** jours chômés pour les agents des **organes administratifs**. Avec les jours fériés légaux des 1er–2 et 7 janvier et les week-ends, le secteur public est en congé **du 1er au 10 janvier 2027**. Chaque organe peut maintenir du personnel en service pour les tâches urgentes ; le décret ne s’applique ni aux obligations financières envers les établissements supervisés par la Banque nationale ni aux marchés publics. **Les employeurs privés ne sont pas tenus de suivre** : pour eux, les 4, 5, 6 et 8 janvier sont des jours ouvrables ordinaires, sauf décision contraire de l’employeur. Vérifiez les horaires de la Maison de la justice et des autres administrations avant de vous déplacer. Sources : [Georgia Today](https://georgiatoday.ge/public-sector-employees-to-have-new-year-break-until-january-10/), [SOVA](https://sovanews.tv/en/2026/12/24/georgia-declares-january-4-5-6-and-8-2027-official-non-working-days/).
+
 ## Ce qui ferme
 
 La loi régit les relations de travail ; elle ne vous dit pas quel magasin sera fermé. En pratique :

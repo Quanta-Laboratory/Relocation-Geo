@@ -74,6 +74,10 @@ Artikel 30 ist kurz, und zwei seiner drei Absätze betreffen die **Flexibilität
 
 **Die Regierung kann freie Tage hinzufügen – doch diese sind schwächer.** Nach **Artikel 30 Abs. 3** kann die Regierung **durch Verordnung weitere freie Tage festlegen**; in der Praxis wird so ein Feiertag neben einem Wochenende überbrückt. Der Haken steht im selben Absatz: Beruht ein freier Tag auf einer **Regierungsverordnung** und nicht auf dem Arbeitsgesetzbuch selbst, **kann der Arbeitgeber verlangen, dass der Arbeitnehmer stattdessen an seinem nächsten Ruhetag arbeitet** (Artikel 24 Abs. 7). Ein per Verordnung angekündigter zusätzlicher Tag ist also nicht ganz dasselbe wie ein in Artikel 30 aufgeführter Feiertag – er kann auf Sie verlagert werden.
 
+## Neujahr 2027: zusätzliche freie Tage im öffentlichen Dienst
+
+Gestützt auf Artikel 30(3) hat die Regierung den **4., 5., 6. und 8. Januar 2027** für Beschäftigte von **Verwaltungsbehörden** zu arbeitsfreien Tagen erklärt. Zusammen mit den gesetzlichen Feiertagen am 1.–2. und 7. Januar und den Wochenenden ist der öffentliche Dienst vom **1. bis 10. Januar 2027** frei. Jede Behörde kann Personal für dringende Aufgaben im Dienst behalten; die Verordnung gilt nicht für finanzielle Verpflichtungen gegenüber von der Nationalbank beaufsichtigten Instituten und nicht für öffentliche Beschaffungen. **Private Arbeitgeber sind nicht gebunden**: Für sie sind der 4., 5., 6. und 8. Januar normale Arbeitstage, sofern der Arbeitgeber nichts anderes beschließt. Prüfen Sie vor einem Besuch die Öffnungszeiten der Public Service Hall und anderer Behörden. Quellen: [Georgia Today](https://georgiatoday.ge/public-sector-employees-to-have-new-year-break-until-january-10/), [SOVA](https://sovanews.tv/en/2026/12/24/georgia-declares-january-4-5-6-and-8-2027-official-non-working-days/).
+
 ## Was geschlossen ist
 
 Das Gesetz regelt das Arbeitsverhältnis; es sagt Ihnen nicht, welches Geschäft geschlossen hat. In der Praxis gilt:
