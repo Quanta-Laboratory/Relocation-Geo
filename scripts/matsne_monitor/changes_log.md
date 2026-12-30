@@ -30825,3 +30825,531 @@ The text seems to end abruptly mid-sentence. Could you please provide the comple
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7108188
 - **Relevance:** 0 | pages: — | topic: Municipal street naming in Senaki | claude
 
+
+## 2026-12-30 16:01 UTC — doc 7107518
+
+- **Published:** Tue, 29 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 25 of December 29, 2025 of the Lagodekhi Municipality Council Concerning the Approval of the 2026 Budget of Lagodekhi Municipality
+- **Title (KA):** „ლაგოდეხის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ლაგოდეხის მუნიციპალიტეტის საკრებულოს 2025 წლის 29 დეკემბრის №25 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** Regarding amendments to Decision No. 25 of the Lagodekhi Municipality Council of December 29, 2025, on the approval of the 2026 budget of Lagodekhi Municipality
+- **Topic (KA):** „ლაგოდეხის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ლაგოდეხის მუნიციპალიტეტის საკრებულოს 2025 წლის 29 დეკემბრის №25 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7107518
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Lagodekhi | claude
+
+
+## 2026-12-30 16:01 UTC — doc 7107597
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Naming of an Unnamed Street Located in the Village of Kubriantkari, the Administrative Unit of Chopurti, Dusheti Municipality
+- **Title (KA):** დუშეთის მუნიციპალიტეტის ჭოპორტის ადმინისტრაციული ერთეულის სოფელ ქუბრიაანთკარში მდებარე უსახელო ქუჩის სახელდების შესახებ
+- **Topic (EN):** On the Naming of an Unnamed Street Located in the Village of Kubriaantqari in the Administrative Unit of Chaporti of Dushet Municipality
+- **Topic (KA):** დუშეთის მუნიციპალიტეტის ჭოპორტის ადმინისტრაციული ერთეულის სოფელ ქუბრიაანთკარში მდებარე უსახელო ქუჩის სახელდების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7107597
+- **Relevance:** 0 | pages: — | topic: Municipal street naming in rural village | claude
+
+
+## 2026-12-30 16:01 UTC — doc 7107640
+
+- **Published:** Tue, 29 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Budget of Lagodekhi Municipality for 2027
+- **Title (KA):** ლაგოდეხის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Budget of Lagodekhi Municipality for 2027
+- **Topic (KA):** ლაგოდეხის მუნიციპალიტეტის 2027 წლის ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7107640
+- **Relevance:** 0 | pages: — | topic: Municipal budget allocation | claude
+
+
+## 2026-12-30 16:01 UTC — doc 7107682
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Naming of an Unnamed Street Located in the Village of Arbachkhan in the Administrative Unit of Magharostsqari of Dusheti Municipality
+- **Title (KA):** დუშეთის მუნიციპალიტეტის მაღაროსკარის ადმინისტრაციული ერთეულის სოფელ არბაჩხანში მდებარე უსახელო ქუჩის სახელდების შესახებ
+- **Topic (EN):** Regarding the Naming of an Unnamed Street Located in the Village of Arbachkhan in the Administrative Unit of Magharoskari of Dusheti Municipality
+- **Topic (KA):** დუშეთის მუნიციპალიტეტის მაღაროსკარის ადმინისტრაციული ერთეულის სოფელ არბაჩხანში მდებარე უსახელო ქუჩის სახელდების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7107682
+- **Relevance:** 0 | pages: — | topic: Municipal street naming in rural Georgia | claude
+
+
+## 2026-12-30 16:01 UTC — doc 7107755
+
+- **Published:** Tue, 29 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the 2027 Program for the Protection of Public Health and Social Security of the Population of Lagodekhi Municipality and Its Budget
+- **Title (KA):** ლაგოდეხის მუნიციპალიტეტის მოსახლეობის ჯანმრთელობის დაცვისა და სოციალური უზრუნველყოფის 2027 წლის პროგრამისა და მისი ბიუჯეტის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the 2027 Program for the Protection of Public Health and Social Security of the Population of Lagodekhi Municipality and Its Budget
+- **Topic (KA):** ლაგოდეხის მუნიციპალიტეტის მოსახლეობის ჯანმრთელობის დაცვისა და სოციალური უზრუნველყოფის 2027 წლის პროგრამისა და მისი ბიუჯეტის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7107755
+- **Relevance:** 0 | pages: — | topic: Municipal health and social security budget | claude
+
+
+## 2026-12-30 16:01 UTC — doc 7107807
+
+- **Published:** Tue, 29 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Personal Assistant Service Program of Lagodekhi Municipality
+- **Title (KA):** ლაგოდეხის მუნიციპალიტეტის პერსონალური ასისტენტის სერვისის პროგრამის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Personal Assistant Service Program of Lagodekhi Municipality
+- **Topic (KA):** ლაგოდეხის მუნიციპალიტეტის პერსონალური ასისტენტის სერვისის პროგრამის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7107807
+- **Relevance:** 0 | pages: — | topic: Municipal personal assistant service program | claude
+
+
+## 2026-12-30 16:01 UTC — doc 7107832
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution of the Central Election Commission of Georgia No. 54/2015 of November 25, 2015 Regarding the Approval of the Regulations of the Central Election Commission of Georgia
+- **Title (KA):** „საქართველოს ცენტრალური საარჩევნო კომისიის რეგლამენტის დამტკიცების შესახებ” საქართველოს ცენტრალური საარჩევნო კომისიის 2015 წლის 25 ნოემბრის №54/2015 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** Regarding Amendments to the Resolution of the Central Election Commission of Georgia No. 54/2015 of November 25, 2015 on the Approval of the Regulations of the Central Election Commission of Georgia
+- **Topic (KA):** „საქართველოს ცენტრალური საარჩევნო კომისიის რეგლამენტის დამტკიცების შესახებ” საქართველოს ცენტრალური საარჩევნო კომისიის 2015 წლის 25 ნოემბრის №54/2015 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7107832
+- **Relevance:** 0 | pages: — | topic: Central Election Commission internal regulations | claude
+
+
+## 2026-12-30 16:02 UTC — doc 7107909
+
+- **Published:** Thu, 24 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Naming of Streets in the Village of Sachikobao in the Old Senaki Administrative Unit of Senaki Municipality
+- **Title (KA):** სენაკის მუნიციპალიტეტის ძველი სენაკის ადმინისტრაციულ ერთეულში სოფელ საჩიქობაოს ქუჩების სახელდების თაობაზე
+- **Topic (EN):** Regarding the Naming of Streets in the Village of Sachikobao in the Old Senaki Administrative Unit of Senaki Municipality
+- **Topic (KA):** სენაკის მუნიციპალიტეტის ძველი სენაკის ადმინისტრაციულ ერთეულში სოფელ საჩიქობაოს ქუჩების სახელდების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7107909
+- **Relevance:** 0 | pages: — | topic: Municipal street naming in Senaki | claude
+
+
+## 2026-12-30 16:02 UTC — doc 7107967
+
+- **Published:** Tue, 29 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 43 of the Lagodekhi Municipality Council of August 19, 2014 "On the Procedure for Reimbursement of Expenses Related to the Exercise of Powers by Members of the Lagodekhi Municipality Council (Except for Officials)"
+- **Title (KA):** „ლაგოდეხის მუნიციპალიტეტის საკრებულოს წევრების (გარდა თანამდებობის პირებისა) უფლებამოსილების განხორციელებასთან დაკავშირებული ხარჯების ანაზღაურების წესის შესახებ“ ლაგოდეხის მუნიციპალიტეტის საკრებულოს 2014 წლის 19 აგვისტოს №43 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Decision No. 43 of the Lagodekhi Municipality Council of August 19, 2014 "On the Procedure for Reimbursement of Expenses Related to the Exercise of Powers by Members of the Lagodekhi Municipality Council (Except for Officials Holding Office)"
+- **Topic (KA):** „ლაგოდეხის მუნიციპალიტეტის საკრებულოს წევრების (გარდა თანამდებობის პირებისა) უფლებამოსილების განხორციელებასთან დაკავშირებული ხარჯების ანაზღაურების წესის შესახებ“ ლაგოდეხის მუნიციპალიტეტის საკრებულოს 2014 წლის 19 აგვისტოს №43 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7107967
+- **Relevance:** 0 | pages: — | topic: Municipal council expense reimbursement procedure | claude
+
+
+## 2026-12-30 16:02 UTC — doc 7108050
+
+- **Published:** Tue, 29 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Decision No. 14 of the Lagodekhi Municipality Council of July 3, 2026, Concerning the Approval of the Staff List and Official Remuneration of the Lagodekhi Municipality Mayor's Office, Persons Holding Political Positions, and Professional Civil Servants
+- **Title (KA):** „ლაგოდეხის მუნიციპალიტეტის მერიის, პოლიტიკურ თანამდებობის პირთა და პროფესიულ საჯარო მოხელეთა საშტატო ნუსხისა და თანამდებობრივი სარგოების დამტკიცების შესახებ“ ლაგოდეხის მუნიციპალიტეტის საკრებულოს 2026 წლის 3 ივლისის №14 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendment to the Resolution No. 14 of July 3, 2026 of the Lagodekhi Municipality Assembly Regarding Approval of the Staff List and Official Remuneration of the Lagodekhi Municipality Mayor's Office, Political Office Holders and Professional Civil Servants
+- **Topic (KA):** „ლაგოდეხის მუნიციპალიტეტის მერიის, პოლიტიკურ თანამდებობის პირთა და პროფესიულ საჯარო მოხელეთა საშტატო ნუსხისა და თანამდებობრივი სარგოების დამტკიცების შესახებ“ ლაგოდეხის მუნიციპალიტეტის საკრებულოს 2026 წლის 3 ივლისის №14 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7108050
+- **Relevance:** 0 | pages: — | topic: Municipal staff and payroll administration | claude
+
+
+## 2026-12-30 16:02 UTC — doc 7108333
+
+- **Published:** Tue, 29 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 39 of the Zugdidi Municipality Council of December 29, 2025 Regarding the Approval of the 2026 Budget of Zugdidi Municipality
+- **Title (KA):** „ზუგდიდის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ზუგდიდის მუნიციპალიტეტის საკრებულოს 2025 წლის 29 დეკემბრის №39 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to Resolution No. 39 of the Zugdidi Municipality Council of December 29, 2025, Regarding the Approval of the 2026 Budget of Zugdidi Municipality
+- **Topic (KA):** „ზუგდიდის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ზუგდიდის მუნიციპალიტეტის საკრებულოს 2025 წლის 29 დეკემბრის №39 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7108333
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Zugdidi | claude
+
+
+## 2026-12-30 16:02 UTC — doc 7108382
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Order No. 1 of August 1, 2015 of the Head of the State Security Service of Georgia Regarding the Approval of the Rules of Service in the State Security Service of Georgia
+- **Title (KA):** „საქართველოს სახელმწიფო უსაფრთხოების სამსახურში სამსახურის გავლის წესის დამტკიცების შესახებ“ საქართველოს სახელმწიფო უსაფრთხოების სამსახურის უფროსის 2015 წლის 1 აგვისტოს №1 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order No. 1 of August 1, 2015 of the Head of the State Security Service of Georgia Regarding the Approval of the Rules of Service in the State Security Service of Georgia
+- **Topic (KA):** „საქართველოს სახელმწიფო უსაფრთხოების სამსახურში სამსახურის გავლის წესის დამტკიცების შესახებ“ საქართველოს სახელმწიფო უსაფრთხოების სამსახურის უფროსის 2015 წლის 1 აგვისტოს №1 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7108382
+- **Relevance:** 0 | pages: — | topic: Internal service rules for State Security Service | claude
+
+
+## 2026-12-30 16:02 UTC — doc 7108676
+
+- **Published:** Tue, 29 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 17 of the Marneuli Municipality Council of May 28, 2024 "On Approval of the Staff List of the Office of the Mayor of Marneuli Municipality and Determination of the Amounts of Official Benefits for Persons Holding Political Positions at the Office of the Mayor, Professional Civil Servants, and Persons Employed under Administrative Contracts"
+- **Title (KA):** „მარნეულის მუნიციპალიტეტის მერიის საშტატო ნუსხის დამტკიცებისა და მერიის პოლიტიკური თანამდებობის პირთა, პროფესიული საჯარო მოხელეთა და ადმინისტრაციული ხელშეკრულებით დასაქმებულ პირთა თანამდებობრივი სარგოების ოდენობების განსაზღვრის შესახებ“ მარნეულის მუნიციპალიტეტის საკრებულოს 2024 წლის 28 მაისის №17 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amending Resolution No. 17 of May 28, 2024 of the Marneuli Municipality Council "On Approval of the Staff List of the Marneuli Municipality Mayor's Office and Determination of the Amount of Official Benefits for Persons Holding Political Positions at the Mayor's Office, Professional Civil Servants, and Persons Employed under Administrative Contracts"
+- **Topic (KA):** „მარნეულის მუნიციპალიტეტის მერიის საშტატო ნუსხის დამტკიცებისა და მერიის პოლიტიკური თანამდებობის პირთა, პროფესიული საჯარო მოხელეთა და ადმინისტრაციული ხელშეკრულებით დასაქმებულ პირთა თანამდებობრივი სარგოების ოდენობების განსაზღვრის შესახებ“ მარნეულის მუნიციპალიტეტის საკრებულოს 2024 წლის 28 მაისის №17 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7108676
+- **Relevance:** 0 | pages: — | topic: Municipal staff and benefits administration | claude
+
+
+## 2026-12-30 16:02 UTC — doc 7109462
+
+- **Published:** Tue, 29 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 77 of August 30, 2006 of the Minister of Energy of Georgia Regarding the Approval of the "Rules of the Electricity (Capacity) Market"
+- **Title (KA):** „ელექტროენერგიის (სიმძლავრის) ბაზრის წესების დამტკიცების შესახებ“ საქართველოს ენერგეტიკის მინისტრის 2006 წლის 30 აგვისტოს №77 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order No. 77 of August 30, 2006 of the Minister of Energy of Georgia on the Approval of the Rules of the Electricity (Power) Market
+- **Topic (KA):** „ელექტროენერგიის (სიმძლავრის) ბაზრის წესების დამტკიცების შესახებ“ საქართველოს ენერგეტიკის მინისტრის 2006 წლის 30 აგვისტოს №77 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7109462
+- **Relevance:** 0 | pages: — | topic: Electricity capacity market rules amendment | claude
+
+
+## 2026-12-30 16:02 UTC — doc 7109610
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 28 of the Sakrebulo (Municipal Council) of Lentekhi Municipality dated December 25, 2025 "On Approval of the Budget of Lentekhi Municipality for 2026"
+- **Title (KA):** „ლენტეხის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ლენტეხის მუნიციპალიტეტის საკრებულოს 2025 წლის 25 დეკემბრის №28 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 28 of December 25, 2025 of the Lentekhi Municipality Assembly Regarding the Approval of the 2026 Budget of Lentekhi Municipality
+- **Topic (KA):** „ლენტეხის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ლენტეხის მუნიციპალიტეტის საკრებულოს 2025 წლის 25 დეკემბრის №28 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7109610
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Lentekhi | claude
+
+
+## 2026-12-30 16:02 UTC — doc 7109828
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order №97 of August 11, 2025 of the Minister of Defence of Georgia Approving the Charter of the Military Hospital of the Ministry of Defence of Georgia named after Giorgi Abramishvili, a Legal Entity of Public Law
+- **Title (KA):** „საჯარო სამართლის იურიდიული პირის – გიორგი აბრამიშვილის სახელობის საქართველოს თავდაცვის სამინისტროს სამხედრო ჰოსპიტალის დებულების დამტკიცების შესახებ“ საქართველოს თავდაცვის მინისტრის 2025 წლის 11 აგვისტოს №97 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendment to the Order No. 97 of the Minister of Defense of Georgia of August 11, 2025 Approving the Charter of the Military Hospital of the Ministry of Defense of Georgia named after Giorgi Abramishvili, a Legal Entity of Public Law
+- **Topic (KA):** „საჯარო სამართლის იურიდიული პირის – გიორგი აბრამიშვილის სახელობის საქართველოს თავდაცვის სამინისტროს სამხედრო ჰოსპიტალის დებულების დამტკიცების შესახებ“ საქართველოს თავდაცვის მინისტრის 2025 წლის 11 აგვისტოს №97 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7109828
+- **Relevance:** 0 | pages: — | topic: Military hospital internal governance charter | claude
+
+
+## 2026-12-30 16:03 UTC — doc 7109955
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amending the Order №4/n of January 26, 2023 of the Minister of Internally Displaced Persons from the Occupied Territories of Georgia, Labour, Health and Social Protection "On Approval of the Conditions for International Accreditation of Medical Service Provider Institutions"
+- **Title (KA):** „სამედიცინო მომსახურების მიმწოდებელი დაწესებულებების საერთაშორისო აკრედიტაციის პირობების დამტკიცების შესახებ“ საქართველოს ოკუპირებული ტერიტორიებიდან დევნილთა, შრომის, ჯანმრთელობისა და სოციალური დაცვის მინისტრის 2023 წლის 26 იანვრის №4/ნ ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On amending the Order No. 4/n dated January 26, 2023 of the Minister for Internally Displaced Persons from the Occupied Territories of Georgia, Labour, Health and Social Protection "On approval of the conditions for international accreditation of healthcare service providers"
+- **Topic (KA):** „სამედიცინო მომსახურების მიმწოდებელი დაწესებულებების საერთაშორისო აკრედიტაციის პირობების დამტკიცების შესახებ“ საქართველოს ოკუპირებული ტერიტორიებიდან დევნილთა, შრომის, ჯანმრთელობისა და სოციალური დაცვის მინისტრის 2023 წლის 26 იანვრის №4/ნ ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7109955
+- **Relevance:** 1 | pages: — | topic: Medical provider international accreditation conditions | claude
+
+
+## 2026-12-30 16:03 UTC — doc 7109990
+
+- **Published:** Thu, 02 Jul 2026 04:00:00 +04
+- **Title (EN):** Decision of the European Court of Human Rights in the case "Lado Ulumberashvili v. Georgia"
+- **Title (KA):** ადამიანის უფლებათა ევროპული სასამართლოს გადაწყვეტილება საქმეზე „ლადო ულუმბერაშვილი საქართველოს წინააღმდეგ“
+- **Topic (EN):** Decision of the European Court of Human Rights in the case "Lado Ulumberi­ashvili v. Georgia"
+- **Topic (KA):** ადამიანის უფლებათა ევროპული სასამართლოს გადაწყვეტილება საქმეზე „ლადო ულუმბერაშვილი საქართველოს წინააღმდეგ“
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7109990
+- **Relevance:** 0 | pages: — | topic: ECHR judgment in individual case | claude
+
+
+## 2026-12-30 16:03 UTC — doc 7110009
+
+- **Published:** Tue, 29 Dec 2026 04:00:00 +04
+- **Title (EN):** On amending the Resolution №9 of January 17, 2018 of the Lagodekhi Municipality Council regarding the approval of the staffing list and official remuneration of political office holders of the Lagodekhi Municipality Council, persons employed by an administrative contract in the apparatus of the Council, and professional civil servants of the Council apparatus.
+- **Title (KA):** ,,ლაგოდეხის მუნიციპალიტეტის საკრებულოს პოლიტიკურ თანამდებობის პირთა, საკრებულოს აპარატში ადმინისტრაციული ხელშეკრულებით დასაქმებულ პირთა, საკრებულოს აპარატის პროფესიულ საჯარო მოხელეთა საშტატო ნუსხისა და თანამდებობრივი სარგოების დამტკიცების შესახებ“ლაგოდეხის მუნიციპალიტეტის საკრებულოს 2018 წლის 17 იანვრის №9 დადენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 9 of January 17, 2018 of the Lagodekhi Municipality Council Regarding the Approval of the List of Political Office Holders of the Lagodekhi Municipality Council, Persons Employed by Administrative Contract in the Council Apparatus, the Staff List of Professional Civil Servants of the Council Apparatus, and Official Remuneration
+- **Topic (KA):** ,,ლაგოდეხის მუნიციპალიტეტის საკრებულოს პოლიტიკურ თანამდებობის პირთა, საკრებულოს აპარატში ადმინისტრაციული ხელშეკრულებით დასაქმებულ პირთა, საკრებულოს აპარატის პროფესიულ საჯარო მოხელეთა საშტატო ნუსხისა და თანამდებობრივი სარგოების დამტკიცების შესახებ“ლაგოდეხის მუნიციპალიტეტის საკრებულოს 2018 წლის 17 იანვრის №9 დადენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7110009
+- **Relevance:** 0 | pages: — | topic: Municipal staffing and salaries | claude
+
+
+## 2026-12-30 16:03 UTC — doc 7110088
+
+- **Published:** Tue, 08 Sep 2026 04:00:00 +04
+- **Title (EN):** Decision of the European Court of Human Rights in the case "Nadashvili v. Georgia"
+- **Title (KA):** ადამიანის უფლებათა ევროპული სასამართლოს გადაწყვეტილება საქმეზე „ნადაშვილი საქართველოს წინააღმდეგ“
+- **Topic (EN):** Decision of the European Court of Human Rights in the case "Nadashvili v. Georgia"
+- **Topic (KA):** ადამიანის უფლებათა ევროპული სასამართლოს გადაწყვეტილება საქმეზე „ნადაშვილი საქართველოს წინააღმდეგ“
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7110088
+- **Relevance:** 0 | pages: — | topic: ECHR judgment in Nadashvili v. Georgia case | claude
+
+
+## 2026-12-30 16:03 UTC — doc 7110111
+
+- **Published:** Tue, 29 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Amendment to the Resolution No. 52 of December 22, 2017 of the Lagodekhi Municipality Council Concerning the Approval of the Regulation of the Legal Support and Supervisory Department of the Office of the Mayor of Lagodekhi Municipality
+- **Title (KA):** ლაგოდეხის მუნიციპალიტეტის მერიის „სამართლებრივი უზრუნველყოფისა და ზედამხედველობის სამსახურის დებულების დამტკიცების შესახებ“ ლაგოდეხის მუნიციპალიტეტის საკრებულოს 2017 წლის 22 დეკემბრის №52 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Resolution №52 of December 22, 2017 of the Lagodekhi Municipality Assembly Regarding the Approval of the Regulation of the Department of Legal Support and Supervision of the Lagodekhi Municipality Mayor's Office
+- **Topic (KA):** ლაგოდეხის მუნიციპალიტეტის მერიის „სამართლებრივი უზრუნველყოფისა და ზედამხედველობის სამსახურის დებულების დამტკიცების შესახებ“ ლაგოდეხის მუნიციპალიტეტის საკრებულოს 2017 წლის 22 დეკემბრის №52 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7110111
+- **Relevance:** 0 | pages: — | topic: Municipal department internal statute amendment | claude
+
+
+## 2026-12-30 16:03 UTC — doc 7110155
+
+- **Published:** Tue, 20 Oct 2026 04:00:00 +04
+- **Title (EN):** Decision of the European Court of Human Rights in the case "Chigladze v. Georgia"
+- **Title (KA):** ადამიანის უფლებათა ევროპული სასამართლოს გადაწყვეტილება საქმეზე „ჭიღლაძე საქართველოს წინააღმდეგ“
+- **Topic (EN):** Decision of the European Court of Human Rights in the case "Chigladze v. Georgia"
+- **Topic (KA):** ადამიანის უფლებათა ევროპული სასამართლოს გადაწყვეტილება საქმეზე „ჭიღლაძე საქართველოს წინააღმდეგ“
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7110155
+- **Relevance:** 0 | pages: — | topic: ECHR judgment in individual case | claude
+
+
+## 2026-12-30 16:03 UTC — doc 7110164
+
+- **Published:** Tue, 29 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amending the Resolution No. 17 of May 5, 2023 of the Lagodekhi Municipality Council on Approval of the Form of a Fine Receipt – an Administrative Violation Report, the Rules for Its Compilation, Use and Record-Keeping, Regarding Certain Violations Provided for by the Law of Georgia "Code of Administrative Violations of Georgia" and the Law of Georgia "Waste Management Code"
+- **Title (KA):** „საქართველოს კანონით „საქართველოს ადმინისტრაციულ სამართალდარღვევათა კოდექსი“, საქართველოს კანონით „ნარჩენების მართვის კოდექსი“ გათვალისწინებულ ცალკეულ სამართალდარღვევაზე საჯარიმო ქვითრის – ადმინისტრაციული სამართალდარღვევის ოქმის ფორმის, მისი შედგენის, გამოყენებისა და აღრიცხვა-ანგარიშგების წესის დამტკიცების შესახებ” ლაგოდეხის მუნიციპალიტეტის საკრებულოს 2023 წლის 5 მაისის №17 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to Resolution No. 17 of May 5, 2023 of the Lagodekhi Municipality Assembly on the approval of the fine receipt form – the form of an administrative offense report, the procedure for its compilation, use and record-keeping and reporting, in relation to individual violations provided for by the Law of Georgia "Code of Administrative Offenses of Georgia" and the Law of Georgia "Waste Management Code"
+- **Topic (KA):** „საქართველოს კანონით „საქართველოს ადმინისტრაციულ სამართალდარღვევათა კოდექსი“, საქართველოს კანონით „ნარჩენების მართვის კოდექსი“ გათვალისწინებულ ცალკეულ სამართალდარღვევაზე საჯარიმო ქვითრის – ადმინისტრაციული სამართალდარღვევის ოქმის ფორმის, მისი შედგენის, გამოყენებისა და აღრიცხვა-ანგარიშგების წესის დამტკიცების შესახებ” ლაგოდეხის მუნიციპალიტეტის საკრებულოს 2023 წლის 5 მაისის №17 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7110164
+- **Relevance:** 0 | pages: — | topic: Municipal administrative fine receipt procedures | claude
+
+
+## 2026-12-30 16:03 UTC — doc 7110301
+
+- **Published:** Tue, 29 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Rules of Administrative Offense Proceedings in Relation to Administrative Violations Provided for in Articles 103, 103², and 103³ of the Code of Administrative Offenses of Georgia, and in the First and Second Parts of Article 103⁴, Within the Administrative Boundaries of Lagodekhi Municipality
+- **Title (KA):** ლაგოდეხი მუნიციპალიტეტის ადმინისტრაციულ საზღვრებში საქართველოს ადმინისტრაციულ სამართალდარღვევათა კოდექსის 103-ე, 103² და103³ მუხლებით, 103⁴ მუხლის პირველი და მე-2 ნაწილებით გათვალისწინებულ სამართალდარღვევებზე ადმინისტრაციული სამართალდარღვევის საქმისწარმოების წესის დამტკიცების შესახებ
+- **Topic (EN):** Within the administrative boundaries of Lagodekhi Municipality, regarding the approval of the procedure for administrative proceedings on violations provided for in Articles 103, 103², and 103³ of the Code of Administrative Offenses of Georgia, and in the first and second parts of Article 103⁴.
+- **Topic (KA):** ლაგოდეხი მუნიციპალიტეტის ადმინისტრაციულ საზღვრებში საქართველოს ადმინისტრაციულ სამართალდარღვევათა კოდექსის 103-ე, 103² და103³ მუხლებით, 103⁴ მუხლის პირველი და მე-2 ნაწილებით გათვალისწინებულ სამართალდარღვევებზე ადმინისტრაციული სამართალდარღვევის საქმისწარმოების წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7110301
+- **Relevance:** 0 | pages: — | topic: Municipal administrative offense procedures | claude
+
+
+## 2026-12-30 16:03 UTC — doc 7110681
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to Resolution No. 25 of the Senaki Municipality Council of December 24, 2025 "On the Approval of the 2026 Budget of Senaki Municipality"
+- **Title (KA):** „სენაკის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ სენაკის მუნიციპალიტეტის საკრებულოს 2025 წლის 24 დეკემბრის №25 დადგენილებაში ცვლილებების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 25 of the Senaki Municipality Council of December 24, 2025, Regarding the Approval of the 2026 Budget of Senaki Municipality
+- **Topic (KA):** „სენაკის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ სენაკის მუნიციპალიტეტის საკრებულოს 2025 წლის 24 დეკემბრის №25 დადგენილებაში ცვლილებების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7110681
+- **Relevance:** 0 | pages: — | topic: Senaki municipal budget amendments 2026 | claude
+
+
+## 2026-12-30 16:03 UTC — doc 7111242
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Assignment of the Name of Pianist Tengiz Amirejbi to an Unnamed Street Located onAndro Bitsadze Street in the Vake District of Tbilisi
+- **Title (KA):** ქალაქ თბილისში, ვაკის რაიონში, ანდრო ბიწაძის ქუჩასთან მდებარე უსახელო ქუჩისთვის პიანისტის თენგიზ ამირეჯიბის სახელის მინიჭების შესახებ
+- **Topic (EN):** On the Assignment of the Name of Pianist Tengiz Amirejbi to an Unnamed Street Located onAndro Bitsadze Street in the Vake District of Tbilisi
+- **Topic (KA):** ქალაქ თბილისში, ვაკის რაიონში, ანდრო ბიწაძის ქუჩასთან მდებარე უსახელო ქუჩისთვის პიანისტის თენგიზ ამირეჯიბის სახელის მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7111242
+- **Relevance:** 0 | pages: — | topic: Street naming in Tbilisi Vake district | claude
+
+
+## 2026-12-30 16:04 UTC — doc 7111276
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Assignment of the Name of Pianist Roman Gorelashvili to an Unnamed Street Located onAndro Bitsadze Street in the Vake District of Tbilisi
+- **Title (KA):** ქალაქ თბილისში, ვაკის რაიონში, ანდრო ბიწაძის ქუჩასთან მდებარე უსახელო ქუჩისთვის პიანისტის რომან გორელაშვილის სახელის მინიჭების შესახებ
+- **Topic (EN):** On the assignment of the name of pianist Roman Gorelashvili to the unnamed street located nearAndro Bitsadze Street in the Vake district of Tbilisi
+- **Topic (KA):** ქალაქ თბილისში, ვაკის რაიონში, ანდრო ბიწაძის ქუჩასთან მდებარე უსახელო ქუჩისთვის პიანისტის რომან გორელაშვილის სახელის მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7111276
+- **Relevance:** 0 | pages: — | topic: Street naming in Tbilisi Vake district | claude
+
+
+## 2026-12-30 16:04 UTC — doc 7111318
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Extension of Ilia Chavchavadze Avenue in the Vake District of Tbilisi
+- **Title (KA):** ქალაქ თბილისში, ვაკის რაიონში, ილია ჭავჭავაძის გამზირის გაგრძელების შესახებ
+- **Topic (EN):** In the city of Tbilisi, in the Vake district, regarding the continuation of Ilia Chavchavadze Avenue
+- **Topic (KA):** ქალაქ თბილისში, ვაკის რაიონში, ილია ჭავჭავაძის გამზირის გაგრძელების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7111318
+- **Relevance:** 0 | pages: — | topic: Municipal infrastructure project in Tbilisi | claude
+
+
+## 2026-12-30 16:04 UTC — doc 7111344
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Assignment of the Names "Svetnitskvli I" and "Svetnitskvli II" Passage to Two Unnamed Passages Located on Svetnitskvli Street in the Agaraki Settlement, Vake District, Tbilisi
+- **Title (KA):** ქალაქ თბილისში, ვაკის რაიონში, აგარაკის დასახლებაში, წმინდაწყლის ქუჩასთან არსებული ორი უსახელო გასასვლელისთვის წმინდაწყლის I და II გასასვლელის სახელის მინიჭების შესახებ
+- **Topic (EN):** Regarding the Assignment of the Names "Svetnitskvli I and II Passage" to Two Unnamed Passages Located on Svetnitskvli Street in the Agaraki Settlement, Vake District, Tbilisi
+- **Topic (KA):** ქალაქ თბილისში, ვაკის რაიონში, აგარაკის დასახლებაში, წმინდაწყლის ქუჩასთან არსებული ორი უსახელო გასასვლელისთვის წმინდაწყლის I და II გასასვლელის სახელის მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7111344
+- **Relevance:** 0 | pages: — | topic: Municipal street naming in Tbilisi | claude
+
+
+## 2026-12-30 16:04 UTC — doc 7111356
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to Resolution No. 655 of the Government of Georgia dated December 31, 2025 on the Approval of State Healthcare Protection Programs for 2026
+- **Title (KA):** „2026 წლის ჯანმრთელობის დაცვის სახელმწიფო პროგრამების დამტკიცების შესახებ“ საქართველოს მთავრობის 2025 წლის 31 დეკემბრის №655 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Government of Georgia Resolution No. 655 of December 31, 2025 "On Approval of State Healthcare Protection Programs for 2026"
+- **Topic (KA):** „2026 წლის ჯანმრთელობის დაცვის სახელმწიფო პროგრამების დამტკიცების შესახებ“ საქართველოს მთავრობის 2025 წლის 31 დეკემბრის №655 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7111356
+- **Relevance:** 1 | pages: — | topic: State healthcare protection programs budget allocation | claude
+
+
+## 2026-12-30 16:04 UTC — doc 7111367
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Government of Georgia Decree No. 624 of December 17, 2026 Regarding Amendments to Government of Georgia Decree No. 261 of June 3, 2019 "On the Basic Provisions for Regulating the Use and Development of Territories"
+- **Title (KA):** „ტერიტორიების გამოყენების და განაშენიანების რეგულირების ძირითადი დებულებების შესახებ“ საქართველოს მთავრობის 2019 წლის 3 ივნისის №261 დადგენილებაში ცვლილების შეტანის თაობაზე“ საქართველოს მთავრობის 2026 წლის 17 დეკემბრის №624 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On amending Government of Georgia Decree No. 624 of December 17, 2026, concerning amendments to Government of Georgia Decree No. 261 of June 3, 2019 on the basic provisions regulating the use and development of territories.
+- **Topic (KA):** „ტერიტორიების გამოყენების და განაშენიანების რეგულირების ძირითადი დებულებების შესახებ“ საქართველოს მთავრობის 2019 წლის 3 ივნისის №261 დადგენილებაში ცვლილების შეტანის თაობაზე“ საქართველოს მთავრობის 2026 წლის 17 დეკემბრის №624 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7111367
+- **Relevance:** 0 | pages: — | topic: Land-use and territorial development regulations | claude
+
+
+## 2026-12-30 16:04 UTC — doc 7111420
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** In Tbilisi, in the Samgori District, regarding the continuation of Giorgi Melikishvili Street
+- **Title (KA):** ქალაქ თბილისში, სამგორის რაიონში, გიორგი მელიქიშვილის ქუჩის გაგრძელების შესახებ
+- **Topic (EN):** Regarding the extension of Giorgi Melikishvili Street in the Samgorsky District of Tbilisi
+- **Topic (KA):** ქალაქ თბილისში, სამგორის რაიონში, გიორგი მელიქიშვილის ქუჩის გაგრძელების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7111420
+- **Relevance:** 0 | pages: — | topic: Municipal street infrastructure project | claude
+
+
+## 2026-12-30 16:04 UTC — doc 7111443
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the assignment of the name "Giorgi Chikvaidze II Lane" to an unnamed alley located in Didlilo, Samgori District, Tbilisi, on Giorgi Chikvaidze Street.
+- **Title (KA):** ქალაქ თბილისში, სამგორის რაიონში, დიდ ლილოში, გიორგი ჩიკვაიძის ქუჩასთან არსებული უსახელო ჩიხისთვის, გიორგი ჩიკვაიძის II ჩიხის სახელის მინიჭების შესახებ
+- **Topic (EN):** Regarding the Assignment of the Name "Giorgi Chikvaidze II Lane" to the Unnamed Alley Located in Samgorsky District of Tbilisi, on Giorgi Chikvaidze Street, in Didi Lilo
+- **Topic (KA):** ქალაქ თბილისში, სამგორის რაიონში, დიდ ლილოში, გიორგი ჩიკვაიძის ქუჩასთან არსებული უსახელო ჩიხისთვის, გიორგი ჩიკვაიძის II ჩიხის სახელის მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7111443
+- **Relevance:** 0 | pages: — | topic: Municipal street naming in Tbilisi | claude
+
+
+## 2026-12-30 16:04 UTC — doc 7111460
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the assignment of the names of Korneli Sanadze IV and Korneli Sanadze V to two unnamed alleys located on Korneli Sanadze Street in the Samgori district of Tbilisi.
+- **Title (KA):** ქალაქ თბილისში, სამგორის რაიონში, კორნელი სანაძის ქუჩასთან არსებული ორი უსახელო ჩიხისთვის კორნელი სანაძის IV და V ჩიხის სახელის მინიჭების შესახებ
+- **Topic (EN):** Regarding the Assignment of the Names "Korneli Sanadze IV Alley" and "Korneli Sanadze V Alley" to Two Unnamed Alleyways Located Near Korneli Sanadze Street in the Samgori District of Tbilisi
+- **Topic (KA):** ქალაქ თბილისში, სამგორის რაიონში, კორნელი სანაძის ქუჩასთან არსებული ორი უსახელო ჩიხისთვის კორნელი სანაძის IV და V ჩიხის სახელის მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7111460
+- **Relevance:** 0 | pages: — | topic: Municipal street naming in Tbilisi | claude
+
+
+## 2026-12-30 16:04 UTC — doc 7111489
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Assignment of the Name "David the Builder I Lane" to an Unnamed Lane Located on David the Builder Street in the Village of Gldan, Gldan District, Tbilisi
+- **Title (KA):** ქალაქ თბილისში, გლდანის რაიონში, სოფელ გლდანში, დავით აღმაშენებლის ქუჩასთან არსებული უსახელო შესახვევისთვის დავით აღმაშენებლის I შესახვევის სახელის მინიჭების შესახებ
+- **Topic (EN):** On the Assignment of the Name of David the Builder I Lane to an Unnamed Lane Located in David the Builder Street in the Village of Gldan, Gldani District, Tbilisi
+- **Topic (KA):** ქალაქ თბილისში, გლდანის რაიონში, სოფელ გლდანში, დავით აღმაშენებლის ქუჩასთან არსებული უსახელო შესახვევისთვის დავით აღმაშენებლის I შესახვევის სახელის მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7111489
+- **Relevance:** 0 | pages: — | topic: Municipal street naming in Tbilisi | claude
+
+
+## 2026-12-30 16:04 UTC — doc 7111584
+
+- **Published:** Tue, 29 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Grant of the Right of Expropriation to the Department of Automobile Roads of Georgia, a state subordinate institution under the jurisdiction of the Ministry of Regional Development and Infrastructure of Georgia, for Essential Public Needs and Regional Development of Georgia
+- **Title (KA):** აუცილებელი საზოგადოებრივი საჭიროებისათვის, საქართველოს რეგიონული განვითარებისა და ინფრასტრუქტურის სამინისტროს გამგებლობაში არსებული სახელმწიფო საქვეუწყებო დაწესებულების - საქართველოს საავტომობილო გზების დეპარტამენტისათვის ექსპროპრიაციის უფლების მინიჭების თაობაზე
+- **Topic (EN):** Regarding the Granting of the Right of Expropriation to the Department of Automobile Roads of Georgia, a state subordinate institution under the jurisdiction of the Ministry of Regional Development and Infrastructure of Georgia, for Essential Public Needs and the Development and Infrastructure of Georgia
+- **Topic (KA):** აუცილებელი საზოგადოებრივი საჭიროებისათვის, საქართველოს რეგიონული განვითარებისა და ინფრასტრუქტურის სამინისტროს გამგებლობაში არსებული სახელმწიფო საქვეუწყებო დაწესებულების - საქართველოს საავტომობილო გზების დეპარტამენტისათვის ექსპროპრიაციის უფლების მინიჭების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7111584
+- **Relevance:** 0 | pages: — | topic: Road infrastructure expropriation authority | claude
+
+
+## 2026-12-30 16:05 UTC — doc 7111762
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Procedure for Provision and Receipt of Social Assistance from the 2027 Budget of Tsageri Municipality
+- **Title (KA):** ცაგერის მუნიციპალიტეტის 2027 წლის ბიუჯეტიდან სოციალური დახმარების გაცემისა და მიღების წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Rules for the Provision and Receipt of Social Assistance from the 2027 Budget of Tsageri Municipality
+- **Topic (KA):** ცაგერის მუნიციპალიტეტის 2027 წლის ბიუჯეტიდან სოციალური დახმარების გაცემისა და მიღების წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7111762
+- **Relevance:** 0 | pages: — | topic: Municipal social assistance budget procedure | claude
+
+
+## 2026-12-30 16:05 UTC — doc 7111893
+
+- **Published:** Mon, 21 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Granting of the Right of Expropriation to the Department of Automobile Roads of Georgia, a state subordinate institution under the jurisdiction of the Ministry of Regional Development and Infrastructure of Georgia, for Essential Public Needs and Infrastructure Development of Georgia
+- **Title (KA):** აუცილებელი საზოგადოებრივი საჭიროებისათვის, საქართველოს რეგიონული განვითარებისა და ინფრასტრუქტურის სამინისტროს გამგებლობაში არსებული სახელმწიფო საქვეუწყებო დაწესებულების - საქართველოს საავტომობილო გზების დეპარტამენტისათვის ექსპროპრიაციის უფლების მინიჭების თაობაზე
+- **Topic (EN):** On the Granting of the Right of Expropriation to the Department of Automobile Roads of Georgia, a State Subordinate Institution Under the Administration of the Ministry of Regional Development and Infrastructure of Georgia, for Essential Public Needs and Regional Development of Georgia
+- **Topic (KA):** აუცილებელი საზოგადოებრივი საჭიროებისათვის, საქართველოს რეგიონული განვითარებისა და ინფრასტრუქტურის სამინისტროს გამგებლობაში არსებული სახელმწიფო საქვეუწყებო დაწესებულების - საქართველოს საავტომობილო გზების დეპარტამენტისათვის ექსპროპრიაციის უფლების მინიჭების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7111893
+- **Relevance:** 0 | pages: — | topic: Expropriation rights for road infrastructure | claude
+
+
+## 2026-12-30 16:05 UTC — doc 7112163
+
+- **Published:** Tue, 29 Dec 2026 04:00:00 +04
+- **Title (EN):** On Granting Expropriation Rights to JSC "Georgia's State Electrical System" for Essential Public Needs
+- **Title (KA):** აუცილებელი საზოგადოებრივი საჭიროებისათვის სს „საქართველოს სახელმწიფო ელექტროსისტემისათვის“ ექსპროპრიაციის უფლების მინიჭების თაობაზე
+- **Topic (EN):** On the Grant of the Right of Expropriation to JSC "Georgian State Electrosystem" for Essential Public Necessity
+- **Topic (KA):** აუცილებელი საზოგადოებრივი საჭიროებისათვის სს „საქართველოს სახელმწიფო ელექტროსისტემისათვის“ ექსპროპრიაციის უფლების მინიჭების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7112163
+- **Relevance:** 0 | pages: — | topic: Expropriation rights for state electricity company | claude
+
+
+## 2026-12-30 16:05 UTC — doc 7112191
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Amendment to Resolution No. 38 of the Khashuri Municipality Council of December 18, 2025 "On the Approval of the Khashuri Municipality Budget for 2026"
+- **Title (KA):** „ხაშურის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ხაშურის მუნიციპალიტეტის საკრებულოს 2025 წლის 18 დეკემბრის N38 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to Resolution No. 38 of the Khashuri Municipality Council dated December 18, 2025, "On the approval of the 2026 budget of Khashuri Municipality"
+- **Topic (KA):** „ხაშურის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ხაშურის მუნიციპალიტეტის საკრებულოს 2025 წლის 18 დეკემბრის N38 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7112191
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Khashuri | claude
+
+
+## 2026-12-30 16:05 UTC — doc 7112213
+
+- **Published:** Wed, 23 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Grant of the Right of Expropriation to the State Subordinate Institution - the Department of Automobile Roads of Georgia, existing under the jurisdiction of the Ministry of Regional Development and Infrastructure of Georgia, for Essential Public Needs and Infrastructure Development of Georgia
+- **Title (KA):** აუცილებელი საზოგადოებრივი საჭიროებისათვის, საქართველოს რეგიონული განვითარებისა და ინფრასტრუქტურის სამინისტროს გამგებლობაში არსებული სახელმწიფო საქვეუწყებო დაწესებულების - საქართველოს საავტომობილო გზების დეპარტამენტისათვის ექსპროპრიაციის უფლების მინიჭების თაობაზე
+- **Topic (EN):** On the grant of the right of expropriation to the Department of Automobile Roads of Georgia, a state subordinate institution under the jurisdiction of the Ministry of Regional Development and Infrastructure of Georgia, for essential public needs and the development of infrastructure in Georgia.
+- **Topic (KA):** აუცილებელი საზოგადოებრივი საჭიროებისათვის, საქართველოს რეგიონული განვითარებისა და ინფრასტრუქტურის სამინისტროს გამგებლობაში არსებული სახელმწიფო საქვეუწყებო დაწესებულების - საქართველოს საავტომობილო გზების დეპარტამენტისათვის ექსპროპრიაციის უფლების მინიჭების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7112213
+- **Relevance:** 0 | pages: — | topic: Expropriation rights for road department | claude
+
+
+## 2026-12-30 16:05 UTC — doc 7112386
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Decision No. 33 of December 4, 2008 of the National Regulatory Commission for Energy and Water Supply of Georgia on "Electricity Tariffs"
+- **Title (KA):** „ელექტროენერგიის ტარიფების შესახებ“ საქართველოს ენერგეტიკისა და წყალმომარაგების მარეგულირებელი ეროვნული კომისიის 2008 წლის 4 დეკემბრის N33 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Decision No. 33 of December 4, 2008 of the National Regulatory Commission for Energy and Water Supply of Georgia Regarding Electricity Tariffs
+- **Topic (KA):** „ელექტროენერგიის ტარიფების შესახებ“ საქართველოს ენერგეტიკისა და წყალმომარაგების მარეგულირებელი ეროვნული კომისიის 2008 წლის 4 დეკემბრის N33 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7112386
+- **Relevance:** 0 | pages: — | topic: Electricity tariffs regulatory amendment | claude
+
+
+## 2026-12-30 16:05 UTC — doc 7112411
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Decision No. 17 of August 17, 2010 of the National Commission for Energy and Water Supply Regulation of Georgia "On Water Supply Tariffs"
+- **Title (KA):** „წყალმომარაგების ტარიფების შესახებ“ საქართველოს ენერგეტიკისა და წყალმომარაგების მარეგულირებელი ეროვნული კომისიის 2010 წლის 17 აგვისტოს №17 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Decision No. 17 of August 17, 2010 of the National Commission for Energy and Water Supply Regulation of Georgia Regarding Water Supply Tariffs
+- **Topic (KA):** „წყალმომარაგების ტარიფების შესახებ“ საქართველოს ენერგეტიკისა და წყალმომარაგების მარეგულირებელი ეროვნული კომისიის 2010 წლის 17 აგვისტოს №17 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7112411
+- **Relevance:** 0 | pages: — | topic: Water supply tariff regulation | claude
+
+
+## 2026-12-30 16:05 UTC — doc 7112497
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** "On Amendments to Resolution No. 17 of the National Regulatory Commission for Energy and Water Supply of Georgia dated August 17, 2010 'On Water Supply Tariffs'"
+- **Title (KA):** „წყალმომარაგების ტარიფების შესახებ“ საქართველოს ენერგეტიკისა და წყალმომარაგების მარეგულირებელი ეროვნული კომისიის 2010 წლის 17 აგვისტოს №17 დადგენილებაში ცვლილების შეტანის თაობაზე“
+- **Topic (EN):** "On Amending the Decision No. 17 of August 17, 2010 of the National Regulatory Commission for Energy and Water Supply of Georgia on Water Supply Tariffs"
+- **Topic (KA):** „წყალმომარაგების ტარიფების შესახებ“ საქართველოს ენერგეტიკისა და წყალმომარაგების მარეგულირებელი ეროვნული კომისიის 2010 წლის 17 აგვისტოს №17 დადგენილებაში ცვლილების შეტანის თაობაზე“
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7112497
+- **Relevance:** 0 | pages: — | topic: Water supply tariff regulation | claude
+
+
+## 2026-12-30 16:05 UTC — doc 7112523
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Decision No. 17 of August 17, 2010 of the National Regulatory Commission for Energy and Water Supply of Georgia "On Water Supply Tariffs"
+- **Title (KA):** „წყალმომარაგების ტარიფების შესახებ“ საქართველოს ენერგეტიკისა და წყალმომარაგების მარეგულირებელი ეროვნული კომისიის 2010 წლის 17 აგვისტოს №17 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to Resolution No. 17 of August 17, 2010 of the National Commission for Energy Regulation and Water Supply of Georgia "On Water Supply Tariffs"
+- **Topic (KA):** „წყალმომარაგების ტარიფების შესახებ“ საქართველოს ენერგეტიკისა და წყალმომარაგების მარეგულირებელი ეროვნული კომისიის 2010 წლის 17 აგვისტოს №17 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7112523
+- **Relevance:** 0 | pages: — | topic: Water supply tariff regulation | claude
+
+
+## 2026-12-30 16:06 UTC — doc 7112911
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** GNTA - On the approval of the form of an administrative violation report of the National Tourism Administration of Georgia, the form of a journal for recording administrative violation reports, the procedure for recording and reporting administrative violation reports, and the form of an act on the write-off of administrative violation reports deemed unsuitable for use.
+- **Title (KA):** სსიპ - საქართველოს ტურიზმის ეროვნული ადმინისტრაციის ადმინისტრაციული სამართალდარღვევის ოქმის ფორმის, ადმინისტრაციულ სამართალდარღვევათა ოქმის აღრიცხვის ჟურნალის ფორმის, ადმინისტრაციულ სამართალდარღვევათა ოქმის აღრიცხვა-ანგარიშგების წესისა და გამოსაყენებლად უვარგისი ადმინისტრაციულ სამართალდარღვევათა ოქმის ჩამოწერის აქტის ფორმის დამტკიცების შესახებ
+- **Topic (EN):** GNTA - On the approval of the form of an administrative violation report of the National Tourism Administration of Georgia, the form of a journal for recording administrative violation reports, the procedure for recording and reporting of administrative violation reports, and the form of an act on the write-off of administrative violation reports deemed unfit for use.
+- **Topic (KA):** სსიპ - საქართველოს ტურიზმის ეროვნული ადმინისტრაციის ადმინისტრაციული სამართალდარღვევის ოქმის ფორმის, ადმინისტრაციულ სამართალდარღვევათა ოქმის აღრიცხვის ჟურნალის ფორმის, ადმინისტრაციულ სამართალდარღვევათა ოქმის აღრიცხვა-ანგარიშგების წესისა და გამოსაყენებლად უვარგისი ადმინისტრაციულ სამართალდარღვევათა ოქმის ჩამოწერის აქტის ფორმის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7112911
+- **Relevance:** 0 | pages: — | topic: GNTA administrative violation reporting procedures | claude
+
+
+## 2026-12-30 16:06 UTC — doc 7113708
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Decree of the Government of Georgia No. 385 of December 17, 2010 "On Approval of Regulations Concerning the Procedure and Conditions for Issuing Licenses for Medical Activities and Permits for Inpatient Facilities"
+- **Title (KA):** „სამედიცინო საქმიანობის ლიცენზიისა და სტაციონარული დაწესებულების ნებართვის გაცემის წესისა და პირობების შესახებ დებულებების დამტკიცების თაობაზე“ საქართველოს მთავრობის 2010 წლის 17 დეკემბრის №385 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Resolution of the Government of Georgia No. 385 of December 17, 2010 "On Approval of Regulations Concerning the Procedure and Conditions for Issuing Medical Activity Licenses and Permits for Inpatient Facilities"
+- **Topic (KA):** „სამედიცინო საქმიანობის ლიცენზიისა და სტაციონარული დაწესებულების ნებართვის გაცემის წესისა და პირობების შესახებ დებულებების დამტკიცების თაობაზე“ საქართველოს მთავრობის 2010 წლის 17 დეკემბრის №385 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7113708
+- **Relevance:** 1 | pages: — | topic: Medical licensing and inpatient facility permits | claude
+
+
+## 2026-12-30 16:06 UTC — doc 7113721
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 309 of the Government of Georgia of June 10, 2022 "On Approval of the Procedure for Implementation of State Fire Supervision and Supervision of Vital Infrastructure Facilities"
+- **Title (KA):** „სახელმწიფო სახანძრო ზედამხედველობისა და სასიცოცხლო მნიშვნელობის ობიექტების ზედამხედველობის განხორციელების წესის დამტკიცების შესახებ“ საქართველოს მთავრობის 2022 წლის 10 ივნისის №309 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Resolution of the Government of Georgia No. 309 of June 10, 2022 "On Approval of the Procedure for Implementation of State Fire Supervision and Supervision of Objects of Vital Importance"
+- **Topic (KA):** „სახელმწიფო სახანძრო ზედამხედველობისა და სასიცოცხლო მნიშვნელობის ობიექტების ზედამხედველობის განხორციელების წესის დამტკიცების შესახებ“ საქართველოს მთავრობის 2022 წლის 10 ივნისის №309 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7113721
+- **Relevance:** 0 | pages: — | topic: Fire supervision and critical infrastructure oversight | claude
+
