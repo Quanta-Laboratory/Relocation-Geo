@@ -31353,3 +31353,201 @@ The text seems to end abruptly mid-sentence. Could you please provide the comple
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7113721
 - **Relevance:** 0 | pages: — | topic: Fire supervision and critical infrastructure oversight | claude
 
+
+## 2026-12-31 08:01 UTC — doc 7110734
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Annulment of Order No. 762 of September 8, 2008 of the Minister of Education and Science of Georgia Regarding the Approval of the Charter of the Public Legal Entity – Batumi Maritime Academy
+- **Title (KA):** „საჯარო სამართლის იურიდიული პირის – ბათუმის საზღვაო აკადემიის წესდების დამტკიცების შესახებ“ საქართველოს განათლებისა და მეცნიერების მინისტრის 2008 წლის 8 სექტემბრის №762 ბრძანების ძალადაკარგულად გამოცხადების თაობაზე
+- **Topic (EN):** On the Repeal of Order No. 762 of September 8, 2008 of the Minister of Education and Science of Georgia "On the Approval of the Charter of Batumi Maritime Academy, a Legal Entity of Public Law"
+- **Topic (KA):** „საჯარო სამართლის იურიდიული პირის – ბათუმის საზღვაო აკადემიის წესდების დამტკიცების შესახებ“ საქართველოს განათლებისა და მეცნიერების მინისტრის 2008 წლის 8 სექტემბრის №762 ბრძანების ძალადაკარგულად გამოცხადების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7110734
+- **Relevance:** 0 | pages: — | topic: Annulment of Batumi Maritime Academy charter order | claude
+
+
+## 2026-12-31 08:01 UTC — doc 7112447
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 17 of August 17, 2010 of the National Regulatory Commission of Energy and Water Supply of Georgia "On Water Supply Tariffs"
+- **Title (KA):** „წყალმომარაგების ტარიფების შესახებ“ საქართველოს ენერგეტიკისა და წყალმომარაგების მარეგულირებელი ეროვნული კომისიის 2010 წლის 17 აგვისტოს №17 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Resolution №17 of August 17, 2010 of the National Regulatory Commission for Energy and Water Supply of Georgia "On Water Supply Tariffs"
+- **Topic (KA):** „წყალმომარაგების ტარიფების შესახებ“ საქართველოს ენერგეტიკისა და წყალმომარაგების მარეგულირებელი ეროვნული კომისიის 2010 წლის 17 აგვისტოს №17 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7112447
+- **Relevance:** 0 | pages: — | topic: Water supply tariff adjustments | claude
+
+
+## 2026-12-31 08:01 UTC — doc 7113603
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Procedure and Conditions for Financing Based on the Performance of State Orders, as well as the Catalog of Key Performance Indicators
+- **Title (KA):** სახელმწიფო დაკვეთის შესრულებაზე დაფუძნებული დაფინანსების წესისა და პირობების, ასევე ძირითადი შესრულების ინდიკატორების კატალოგის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Rules and Conditions of Financing Based on the Performance of State Orders, as well as the Catalog of Key Performance Indicators
+- **Topic (KA):** სახელმწიფო დაკვეთის შესრულებაზე დაფუძნებული დაფინანსების წესისა და პირობების, ასევე ძირითადი შესრულების ინდიკატორების კატალოგის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7113603
+- **Relevance:** 0 | pages: — | topic: State order financing and performance metrics | claude
+
+
+## 2026-12-31 08:01 UTC — doc 7113755
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding Amendments to the Government of Georgia Resolution No. 246 of May 31, 2021 "On Determination of Small Enterprise Indicators in the Electricity Sector"
+- **Title (KA):** „ელექტროენერგეტიკის სექტორში მცირე საწარმოს მაჩვენებლების განსაზღვრის შესახებ“ საქართველოს მთავრობის 2021 წლის 31 მაისის №246 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Government of Georgia Resolution No. 246 of May 31, 2021 "On the Determination of Small Enterprise Indicators in the Electro-Energy Sector"
+- **Topic (KA):** „ელექტროენერგეტიკის სექტორში მცირე საწარმოს მაჩვენებლების განსაზღვრის შესახებ“ საქართველოს მთავრობის 2021 წლის 31 მაისის №246 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7113755
+- **Relevance:** 0 | pages: — | topic: Small enterprise thresholds in electricity sector | claude
+
+
+## 2026-12-31 08:01 UTC — doc 7113767
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Government of Georgia Resolution No. 24 of January 29, 2025 "On Approval of the Procedures for Implementation of State Control and Other Official Activities in the Spheres of Food/Animal Feed Safety, Veterinary Medicine, and Plant Protection"
+- **Title (KA):** „სურსათის/ცხოველის საკვების უვნებლობის, ვეტერინარიისა და მცენარეთა დაცვის სფეროებში სახელმწიფო კონტროლისა და სხვა ოფიციალური საქმიანობის განხორციელების წესების დამტკიცების შესახებ“ საქართველოს მთავრობის 2025 წლის 29 იანვრის №24 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On the Introduction of Amendments to Resolution No. 24 of the Government of Georgia of January 29, 2025 "On the Approval of Procedures for the Implementation of State Control and Other Official Activities in the Spheres of Food/Animal Feed Safety, Veterinary Medicine and Plant Protection"
+- **Topic (KA):** „სურსათის/ცხოველის საკვების უვნებლობის, ვეტერინარიისა და მცენარეთა დაცვის სფეროებში სახელმწიფო კონტროლისა და სხვა ოფიციალური საქმიანობის განხორციელების წესების დამტკიცების შესახებ“ საქართველოს მთავრობის 2025 წლის 29 იანვრის №24 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7113767
+- **Relevance:** 1 | pages: — | topic: Food safety and veterinary control procedures | claude
+
+
+## 2026-12-31 08:01 UTC — doc 7113778
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Government of Georgia Resolution No. 232 of May 19, 2021 Regarding the Approval of the Procedure for Issuing Aquaculture Permits and License Conditions
+- **Title (KA):** „აკვაკულტურის ნებართვის გაცემის წესისა და სანებართვო პირობების დამტკიცების შესახებ“ საქართველოს მთავრობის 2021 წლის 19 მაისის №232 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Government of Georgia Resolution No. 232 of May 19, 2021 Regarding Approval of the Procedure for Issuance of Aquaculture Permits and Licensing Conditions
+- **Topic (KA):** „აკვაკულტურის ნებართვის გაცემის წესისა და სანებართვო პირობების დამტკიცების შესახებ“ საქართველოს მთავრობის 2021 წლის 19 მაისის №232 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7113778
+- **Relevance:** 0 | pages: — | topic: Aquaculture permits and licensing procedures | claude
+
+
+## 2026-12-31 08:01 UTC — doc 7113792
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Amendment to the Decree No. 810 of the Government of Georgia of December 30, 2020 on "The Approval of Georgia's Migration Strategy for 2021-2030"
+- **Title (KA):** „საქართველოს 2021 – 2030 წლების მიგრაციის სტრატეგიის დამტკიცების შესახებ“ საქართველოს მთავრობის 2020 წლის 30 დეკემბრის №810 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding Amendments to the Decree No. 810 of the Government of Georgia of December 30, 2020 on the Approval of Georgia's Migration Strategy for 2021-2030
+- **Topic (KA):** „საქართველოს 2021 – 2030 წლების მიგრაციის სტრატეგიის დამტკიცების შესახებ“ საქართველოს მთავრობის 2020 წლის 30 დეკემბრის №810 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7113792
+- **Relevance:** 1 | pages: — | topic: Amendment to Georgia's Migration Strategy 2021-2030 | claude
+
+
+## 2026-12-31 08:02 UTC — doc 7095365
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Approval of the Procedure for Provision and Receipt of Healthcare and Social Assistance Envisaged in the 2027 Budget of Ozurgeti Municipality
+- **Title (KA):** ოზურგეთის მუნიციპალიტეტის 2027 წლის ბიუჯეტით გათვალისწინებული ჯანმრთელობის დაცვის და სოციალური დახმარების გაცემისა და მიღების წესის დამტკიცების შესახებ
+- **Topic (EN):** On the approval of the rules for the provision and receipt of healthcare and social assistance envisaged in the 2027 budget of Ozurgeti Municipality
+- **Topic (KA):** ოზურგეთის მუნიციპალიტეტის 2027 წლის ბიუჯეტით გათვალისწინებული ჯანმრთელობის დაცვის და სოციალური დახმარების გაცემისა და მიღების წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7095365
+- **Relevance:** 0 | pages: — | topic: Municipal healthcare and social assistance budget procedure | claude
+
+
+## 2026-12-31 08:02 UTC — doc 7095588
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding amendments to Resolution No. 11 of July 14, 2026 of the Ozurgeti Municipality Assembly "On determining the amounts of official benefits for officials and other employees of the Ozurgeti Municipality Mayor's Office and approving the staffing list"
+- **Title (KA):** „ოზურგეთის მუნიციპალიტეტის მერიის თანამდებობის პირთა და სხვა მოსამსახურეთა თანამდებობრივი სარგოების ოდენობების განსაზღვრისა და საშტატო ნუსხის დამტკიცების შესახებ“ ოზურგეთის მუნიციპალიტეტის საკრებულოს 2026 წლის 14 ივლისის №11 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to Resolution No. 11 of July 14, 2026 of the Ozurgeti Municipality Council "On Determination of the Amounts of Official Benefits for Officials and Other Employees of the Ozurgeti Municipality Mayor's Office and Approval of the Staff List"
+- **Topic (KA):** „ოზურგეთის მუნიციპალიტეტის მერიის თანამდებობის პირთა და სხვა მოსამსახურეთა თანამდებობრივი სარგოების ოდენობების განსაზღვრისა და საშტატო ნუსხის დამტკიცების შესახებ“ ოზურგეთის მუნიციპალიტეტის საკრებულოს 2026 წლის 14 ივლისის №11 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7095588
+- **Relevance:** 0 | pages: — | topic: Municipal salary and staffing in Ozurgeti | claude
+
+
+## 2026-12-31 08:02 UTC — doc 7095736
+
+- **Published:** Fri, 25 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 6 of January 18, 2018 of the Ozurgeti Municipality Council "On Determining the Amount of Official Benefits for Officials of the Ozurgeti Municipality Council, Public Servants of the Council Apparatus, and Approving the Staff List of the Council Apparatus"
+- **Title (KA):** ,,ოზურგეთის მუნიციპალიტეტის საკრებულოს თანამდებობის პირთა, საკრებულოს აპარატის საჯარო მოსამსახურეთა თანამდებობრივი სარგოების ოდენობების განსაზღვრისა და საკრებულოს აპარატის საშტატო ნუსხის დამტკიცების შესახებ“ - ოზურგეთის მუნიციპალიტეტის საკრებულოს 2018 წლის 18 იანვრის №6 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Resolution №6 of January 18, 2018 of the Ozurgeti Municipality Council "Regarding the Determination of the Amount of Official Benefits for Officials of the Ozurgeti Municipality Council, Civil Servants of the Council Apparatus, and the Approval of the Staff List of the Council Apparatus"
+- **Topic (KA):** ,,ოზურგეთის მუნიციპალიტეტის საკრებულოს თანამდებობის პირთა, საკრებულოს აპარატის საჯარო მოსამსახურეთა თანამდებობრივი სარგოების ოდენობების განსაზღვრისა და საკრებულოს აპარატის საშტატო ნუსხის დამტკიცების შესახებ“ - ოზურგეთის მუნიციპალიტეტის საკრებულოს 2018 წლის 18 იანვრის №6 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7095736
+- **Relevance:** 0 | pages: — | topic: Municipal staff benefits and payroll administration | claude
+
+
+## 2026-12-31 08:02 UTC — doc 7104598
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order №242 of the Minister of Justice of Georgia dated September 19, 2017 "On Approval of the Regulation Regarding the Procedure and Conditions for Awarding Special Ranks to Employees of the Ministry of Justice of Georgia"
+- **Title (KA):** „საქართველოს იუსტიციის სამინისტროს მოსამსახურეებისათვის სპეციალური წოდებების მინიჭების წესისა და პირობების შესახებ დებულების დამტკიცების თაობაზე“ საქართველოს იუსტიციის მინისტრის 2017 წლის 19 სექტემბრის №242 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to Order No. 242 of the Minister of Justice of Georgia dated September 19, 2017 "On Approval of the Regulation Regarding the Procedure and Conditions for Conferring Special Ranks to Employees of the Ministry of Justice of Georgia"
+- **Topic (KA):** „საქართველოს იუსტიციის სამინისტროს მოსამსახურეებისათვის სპეციალური წოდებების მინიჭების წესისა და პირობების შესახებ დებულების დამტკიცების თაობაზე“ საქართველოს იუსტიციის მინისტრის 2017 წლის 19 სექტემბრის №242 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7104598
+- **Relevance:** 1 | pages: — | topic: Internal ranks for Justice Ministry staff | claude
+
+
+## 2026-12-31 08:02 UTC — doc 7104655
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 650 of November 11, 2020 of the Minister of Justice of Georgia Regarding the Approval of the Procedure for the Transfer of the Right to Carry Official Service Firearms to Authorized Officials of the Ministry of Justice of Georgia and the Storage and Issuance of Firearms Registered on the Balance Sheet of the National Bureau of Execution, a Public Law Legal Entity
+- **Title (KA):** „საქართველოს იუსტიციის სამინისტროს უფლებამოსილ მოსამსახურეთათვის სამსახურებრივ-საშტატო იარაღის ტარების უფლებით სარგებლობაში გადაცემისა და საჯარო სამართლის იურიდიული პირის – აღსრულების ეროვნული ბიუროს ბალანსზე რიცხული იარაღის შენახვისა და გაცემის წესის დამტკიცების შესახებ“ საქართველოს იუსტიციის მინისტრის 2020 წლის 11 ნოემბრის №650 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amending the Order No. 650 of November 11, 2020 of the Minister of Justice of Georgia "On Approval of the Procedure for Transferring the Right to Carry Service Weapons to Authorized Officials of the Ministry of Justice of Georgia and for Storage and Issuance of Weapons Held on the Balance Sheet of the National Bureau of Execution, a Public Law Legal Entity"
+- **Topic (KA):** „საქართველოს იუსტიციის სამინისტროს უფლებამოსილ მოსამსახურეთათვის სამსახურებრივ-საშტატო იარაღის ტარების უფლებით სარგებლობაში გადაცემისა და საჯარო სამართლის იურიდიული პირის – აღსრულების ეროვნული ბიუროს ბალანსზე რიცხული იარაღის შენახვისა და გაცემის წესის დამტკიცების შესახებ“ საქართველოს იუსტიციის მინისტრის 2020 წლის 11 ნოემბრის №650 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7104655
+- **Relevance:** 0 | pages: — | topic: Service firearm procedures for justice ministry officials | claude
+
+
+## 2026-12-31 08:02 UTC — doc 7104696
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 925 of the Minister of Justice of Georgia dated August 31, 2023 "On Approval of the Rules for Passage of Internship and Practice in Certain Institutions of the System of the Ministry of Justice of Georgia"
+- **Title (KA):** „საქართველოს იუსტიციის სამინისტროს სისტემის ზოგიერთ დაწესებულებაში სტაჟირების გავლისა და ამავე სამინისტროს სისტემაში პრაქტიკის გავლის წესის დამტკიცების შესახებ“ საქართველოს იუსტიციის მინისტრის 2023 წლის 31 აგვისტოს №925 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order No. 925 of the Minister of Justice of Georgia dated August 31, 2023 "On Approval of the Rules for Completion of Internship and Practice in Certain Institutions of the System of the Ministry of Justice of Georgia and in the System of the Same Ministry"
+- **Topic (KA):** „საქართველოს იუსტიციის სამინისტროს სისტემის ზოგიერთ დაწესებულებაში სტაჟირების გავლისა და ამავე სამინისტროს სისტემაში პრაქტიკის გავლის წესის დამტკიცების შესახებ“ საქართველოს იუსტიციის მინისტრის 2023 წლის 31 აგვისტოს №925 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7104696
+- **Relevance:** 1 | pages: — | topic: Internal rules for internships at Georgian Justice Ministry | claude
+
+
+## 2026-12-31 08:02 UTC — doc 7104862
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order №18 of January 31, 2012 of the Minister of Justice of Georgia "On Approval of the Rules for Registration of Civil Acts"
+- **Title (KA):** „სამოქალაქო აქტების რეგისტრაციის წესის დამტკიცების შესახებ“ საქართველოს იუსტიციის მინისტრის 2012 წლის 31 იანვრის №18 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendment to the Order №18 of January 31, 2012 of the Minister of Justice of Georgia Regarding the Approval of the Rules of Registration of Civil Acts
+- **Topic (KA):** „სამოქალაქო აქტების რეგისტრაციის წესის დამტკიცების შესახებ“ საქართველოს იუსტიციის მინისტრის 2012 წლის 31 იანვრის №18 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7104862
+- **Relevance:** 2 | pages: marriage-and-birth-registration-georgia | topic: Civil acts registration rules amendment | claude
+
+
+## 2026-12-31 08:02 UTC — doc 7104889
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order of the Minister of Justice of Georgia No. 134 of May 3, 2016, on the Approval of the Regulations of the National Agency of Public Registry, a Legal Entity of Public Law
+- **Title (KA):** „საჯარო სამართლის იურიდიული პირის – საჯარო რეესტრის ეროვნული სააგენტოს დებულების დამტკიცების შესახებ“ საქართველოს იუსტიციის მინისტრის 2016 წლის 3 მაისის №134 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order №134 of May 3, 2016 of the Minister of Justice of Georgia Regarding the Approval of the Regulations of the National Agency of Public Registry, a Legal Entity of Public Law
+- **Topic (KA):** „საჯარო სამართლის იურიდიული პირის – საჯარო რეესტრის ეროვნული სააგენტოს დებულების დამტკიცების შესახებ“ საქართველოს იუსტიციის მინისტრის 2016 წლის 3 მაისის №134 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7104889
+- **Relevance:** 1 | pages: — | topic: Internal statute amendments to Public Registry agency | claude
+
+
+## 2026-12-31 08:02 UTC — doc 7108389
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 1139 of the Minister of Justice of Georgia dated December 17, 2025 "On Approval of the Rules and Procedure for Selection of Candidates for Judges to be Elected from Georgia to the European Court of Human Rights"
+- **Title (KA):** „ადამიანის უფლებათა ევროპულ სასამართლოში საქართველოდან ასარჩევი მოსამართლეობის კანდიდატების შერჩევის წესისა და პროცედურის დამტკიცების შესახებ“ საქართველოს იუსტიციის მინისტრის 2025 წლის 17 დეკემბრის №1139 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order of the Minister of Justice of Georgia No. 1139 of December 17, 2025 "On Approval of the Procedure and Rules for Selection of Candidates for the Judge Position to be Elected from Georgia to the European Court of Human Rights"
+- **Topic (KA):** „ადამიანის უფლებათა ევროპულ სასამართლოში საქართველოდან ასარჩევი მოსამართლეობის კანდიდატების შერჩევის წესისა და პროცედურის დამტკიცების შესახებ“ საქართველოს იუსტიციის მინისტრის 2025 წლის 17 დეკემბრის №1139 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7108389
+- **Relevance:** 0 | pages: — | topic: ECHR judge selection procedure | claude
+
+
+## 2026-12-31 08:03 UTC — doc 7111125
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Introduction of Amendments to Resolution No. 29 of December 22, 2025 of the Ambrolauri Municipality Council on the Approval of the 2026 Budget of Ambrolauri Municipality
+- **Title (KA):** „ამბროლაურის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ამბროლაურის მუნიციპალიტეტის საკრებულოს 2025 წლის 22 დეკემბრის N29 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On the Amendment to Resolution No. 29 of the Representative Body of Ambrolauri Municipality dated December 22, 2025, Concerning the Approval of the 2026 Budget of Ambrolauri Municipality
+- **Topic (KA):** „ამბროლაურის მუნიციპალიტეტის 2026 წლის ბიუჯეტის დამტკიცების შესახებ“ ამბროლაურის მუნიციპალიტეტის საკრებულოს 2025 წლის 22 დეკემბრის N29 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7111125
+- **Relevance:** 0 | pages: — | topic: Municipal budget amendment for Ambrolauri | claude
+
+
+## 2026-12-31 08:03 UTC — doc 7111963
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Approval of the Rules for Provision of Necessary Information When Rendering Services by a Factor
+- **Title (KA):** ფაქტორის მიერ მომსახურების გაწევისას აუცილებელი ინფორმაციის მიწოდების წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Procedure for Providing Necessary Information During the Provision of Services by a Factor
+- **Topic (KA):** ფაქტორის მიერ მომსახურების გაწევისას აუცილებელი ინფორმაციის მიწოდების წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7111963
+- **Relevance:** 1 | pages: — | topic: Factoring service disclosure rules | claude
+
