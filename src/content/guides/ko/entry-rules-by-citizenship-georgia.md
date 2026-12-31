@@ -1,5 +1,5 @@
 ---
-title: "국적별 조지아 입국 규정(2026년)"
+title: "국적별 조지아 입국 규정(2027년)"
 category: "immigration"
 parent: guide-to-georgian-visas
 lang: "ko"

@@ -1,5 +1,5 @@
 ---
-title: "Einreiseregeln für Georgien nach Staatsangehörigkeit (2026)"
+title: "Einreiseregeln für Georgien nach Staatsangehörigkeit (2027)"
 category: "immigration"
 parent: guide-to-georgian-visas
 lang: "de"

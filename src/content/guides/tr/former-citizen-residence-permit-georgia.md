@@ -1,5 +1,5 @@
 ---
-title: "Gürcistan'da Eski Vatandaş Oturma İzni (2026)"
+title: "Gürcistan'da Eski Vatandaş Oturma İzni (2027)"
 category: immigration
 parent: guide-to-residence-permits
 lang: "tr"

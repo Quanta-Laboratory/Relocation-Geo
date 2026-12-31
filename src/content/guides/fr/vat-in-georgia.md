@@ -1,9 +1,9 @@
 ---
-title: "La TVA en Géorgie : taux, immatriculation et autoliquidation (2026)"
+title: "La TVA en Géorgie : taux, immatriculation et autoliquidation (2027)"
 category: "tax"
 lang: "fr"
 summary: "Le taux normal de TVA en Géorgie est de 18 %. Une personne doit s’immatriculer à la TVA dès que son chiffre d’affaires imposable dépasse 100 000 GEL sur toute période continue de 12 mois ; en dessous, l’immatriculation est facultative. Les livraisons et prestations peuvent être imposables à 18 %, exonérées (par exemple de nombreux services financiers, médicaux et d’enseignement) ou soumises au taux zéro (notamment les exportations). La TVA sur les services achetés à des non-résidents est acquittée par le destinataire géorgien selon le mécanisme d’autoliquidation, et les prestataires non résidents de services numériques aux consommateurs géorgiens doivent s’immatriculer et payer la TVA en Géorgie. Les assujettis immatriculés déposent une déclaration mensuelle, en général avant le 15 du mois suivant, sur rs.ge. Ce guide présente le taux, le seuil d’immatriculation, les catégories d’opérations, l’autoliquidation et les déclarations, vérifiés au regard du Code des impôts et du Service des recettes."
-seoTitle: "La TVA en Géorgie 2026 : taux de 18 %, seuil de 100 000 GEL"
+seoTitle: "La TVA en Géorgie 2027 : taux de 18 %, seuil de 100 000 GEL"
 seoDescription: "La TVA géorgienne est de 18 %. Immatriculation obligatoire au-delà de 100 000 GEL de chiffre d’affaires sur 12 mois. Exonération, taux zéro et autoliquidation."
 reviewed: 2026-08-31
 checked: 2026-12-16

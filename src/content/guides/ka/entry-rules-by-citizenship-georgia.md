@@ -1,5 +1,5 @@
 ---
-title: "საქართველოში შემოსვლის წესები მოქალაქეობის მიხედვით (2026)"
+title: "საქართველოში შემოსვლის წესები მოქალაქეობის მიხედვით (2027)"
 category: "immigration"
 parent: guide-to-georgian-visas
 lang: "ka"

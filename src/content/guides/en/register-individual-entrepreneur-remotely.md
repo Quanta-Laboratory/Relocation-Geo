@@ -1,5 +1,5 @@
 ---
-title: "How to Register an Individual Entrepreneur Remotely (2026)"
+title: "How to Register an Individual Entrepreneur Remotely (2027)"
 category: "work"
 parent: run-a-business-in-georgia
 lang: "en"

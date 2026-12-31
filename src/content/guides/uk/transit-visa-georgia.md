@@ -1,5 +1,5 @@
 ---
-title: "Транзитна віза (T) до Грузії (2026)"
+title: "Транзитна віза (T) до Грузії (2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: uk

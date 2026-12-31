@@ -1,5 +1,5 @@
 ---
-title: "在格鲁吉亚雇用员工：劳动合同、薪酬与养老金（2026）"
+title: "在格鲁吉亚雇用员工：劳动合同、薪酬与养老金（2027）"
 category: work
 parent: run-a-business-in-georgia
 lang: "zh"

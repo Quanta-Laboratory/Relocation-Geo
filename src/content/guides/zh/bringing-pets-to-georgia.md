@@ -1,5 +1,5 @@
 ---
-title: "携带宠物入境格鲁吉亚：猫狗入境规定（2026）"
+title: "携带宠物入境格鲁吉亚：猫狗入境规定（2027）"
 category: live
 parent: everyday-essentials-georgia
 lang: "zh"

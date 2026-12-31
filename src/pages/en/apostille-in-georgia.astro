@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { SITE_YEAR } from '../../lib/site-year';
 import {
   FEES_AS_OF, MAX_PROCESSING_WORKING_DAYS, FEE_TRACKS, TRANSLATION_FEE,
   ELIGIBLE, INELIGIBLE, AUTHORITY, APOSTILLE_VS_LEGALIZATION, SOURCES,
@@ -37,7 +38,7 @@ const datasetLd = {
   ],
 };
 ---
-<BaseLayout title="Apostille in Georgia: Documents, Fees & Timeframes (2026)" description={description} jsonLd={[datasetLd]}>
+<BaseLayout title={`Apostille in Georgia: Documents, Fees & Timeframes (${SITE_YEAR})`} description={description} jsonLd={[datasetLd]}>
   <Breadcrumbs items={crumbs} />
   <main id="main" class="wrap">
     <h1>Apostille &amp; legalization of Georgian documents</h1>

@@ -1,5 +1,5 @@
 ---
-title: Terminating an Individual Entrepreneur in Georgia (2026)
+title: Terminating an Individual Entrepreneur in Georgia (2027)
 category: work
 parent: run-a-business-in-georgia
 lang: en

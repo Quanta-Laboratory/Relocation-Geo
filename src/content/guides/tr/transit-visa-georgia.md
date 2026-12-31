@@ -1,5 +1,5 @@
 ---
-title: "Gürcistan Transit (T) Vizesi (2026)"
+title: "Gürcistan Transit (T) Vizesi (2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: "tr"

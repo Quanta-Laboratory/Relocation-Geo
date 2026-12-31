@@ -1,5 +1,5 @@
 ---
-title: "Règles d’entrée en Géorgie selon la nationalité (2026)"
+title: "Règles d’entrée en Géorgie selon la nationalité (2027)"
 category: "immigration"
 parent: guide-to-georgian-visas
 lang: "fr"

@@ -1,5 +1,5 @@
 ---
-title: "העסקת עובדים בגאורגיה: חוזים, שכר ופנסיה (2026)"
+title: "העסקת עובדים בגאורגיה: חוזים, שכר ופנסיה (2027)"
 category: work
 parent: run-a-business-in-georgia
 lang: "he"

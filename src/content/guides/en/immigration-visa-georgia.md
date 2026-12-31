@@ -1,5 +1,5 @@
 ---
-title: "Immigration (D) Visa for Georgia: D1–D5 Explained (2026)"
+title: "Immigration (D) Visa for Georgia: D1–D5 Explained (2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: en

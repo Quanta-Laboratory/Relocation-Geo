@@ -1,5 +1,5 @@
 ---
-title: "Écoles en Géorgie pour les enfants : publiques, privées et internationales (2026)"
+title: "Écoles en Géorgie pour les enfants : publiques, privées et internationales (2027)"
 category: "students"
 lang: "fr"
 summary: "Un aperçu pratique de la scolarité de la maternelle à la terminale (K-12) en Géorgie pour les familles qui s’installent : l’organisation de l’enseignement général en niveaux primaire, de base et secondaire ; la différence entre écoles publiques, privées et internationales et les programmes qu’elles suivent (national géorgien, britannique, IB et américain) ; la possibilité pour les enfants étrangers de s’inscrire dans une école publique et la langue d’enseignement ; l’année scolaire ; et la reconnaissance de la scolarité suivie à l’étranger. Il s’agit d’informations générales — vérifiez les règles en vigueur et l’accréditation de chaque école auprès du ministère de l’Éducation."

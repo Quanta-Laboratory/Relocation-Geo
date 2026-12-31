@@ -1,5 +1,5 @@
 ---
-title: "ジョージアの個人事業主の廃業手続き（2026年）"
+title: "ジョージアの個人事業主の廃業手続き（2027年）"
 category: work
 parent: run-a-business-in-georgia
 lang: "ja"

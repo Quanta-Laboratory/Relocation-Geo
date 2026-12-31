@@ -1,5 +1,5 @@
 ---
-title: "ジョージアへのペットの持ち込み：猫と犬の輸入ルール（2026年）"
+title: "ジョージアへのペットの持ち込み：猫と犬の輸入ルール（2027年）"
 category: live
 parent: everyday-essentials-georgia
 lang: "ja"

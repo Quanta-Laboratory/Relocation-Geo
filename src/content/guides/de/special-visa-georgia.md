@@ -1,5 +1,5 @@
 ---
-title: "Sondervisum (B) für Georgien: B1–B4 erklärt (2026)"
+title: "Sondervisum (B) für Georgien: B1–B4 erklärt (2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: "de"

@@ -1,5 +1,5 @@
 ---
-title: "個人事業主をリモートで登録する方法（2026年）"
+title: "個人事業主をリモートで登録する方法（2027年）"
 category: "work"
 parent: run-a-business-in-georgia
 lang: "ja"
