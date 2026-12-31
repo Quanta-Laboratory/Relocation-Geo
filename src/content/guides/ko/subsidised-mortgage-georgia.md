@@ -7,7 +7,7 @@ summary: "조지아 국가 프로그램 '이자 지원 주택담보대출'은 �
 seoTitle: "조지아 이자 지원 주택담보대출: 대상자와 5%·7% 지원"
 seoDescription: "조지아의 신생아 가정 대상 주택담보대출 이자 지원: 국적 요건, 국제결혼 부부, 20만 라리 한도, 5년간 5~7%, 참여 은행."
 reviewed: 2026-12-23
-checked: 2026-12-30
+checked: 2026-12-31
 sources:
   - name: "조지아 정부 결정 제388호(2021년 8월 2일) — 국가 프로그램 '이자 지원 주택담보대출'(matsne)"
     url: "https://matsne.gov.ge/ka/document/view/5231778"
