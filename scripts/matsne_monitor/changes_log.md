@@ -31551,3 +31551,421 @@ The text seems to end abruptly mid-sentence. Could you please provide the comple
 - **Link:** https://www.matsne.gov.ge/ka/document/view/7111963
 - **Relevance:** 1 | pages: — | topic: Factoring service disclosure rules | claude
 
+
+## 2026-12-31 16:01 UTC — doc 7099402
+
+- **Published:** Mon, 28 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Resolution No. 18 of July 3, 2026 of the Sighnaghi Municipality Assembly Regarding the Approval of the Staff List of Sighnaghi Municipality Mayor's Office, the Positional Benefits for Persons Holding Positions in the Mayor's Office and Professional Civil Servants
+- **Title (KA):** ,,სიღნაღის მუნიციპალიტეტის მერიის საშტატო ნუსხის, მერიის თანამდებობის პირთა და პროფესიულ საჯარო მოხელეთა თანამდებობრივი სარგოების ოდენობების დამტკიცების შესახებ“ სიღნაღის მუნიციპალიტეტის საკრებულოს 2026 წლის 3 ივლისის №18 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** Regarding the Amendment to Resolution No. 18 of July 3, 2026 of the Sighnaghi Municipality Assembly on the Approval of the Staff List of the Sighnaghi Municipality Mayor's Office, the Amount of Official Benefits for Persons Holding Positions in the Mayor's Office and Professional Public Servants
+- **Topic (KA):** ,,სიღნაღის მუნიციპალიტეტის მერიის საშტატო ნუსხის, მერიის თანამდებობის პირთა და პროფესიულ საჯარო მოხელეთა თანამდებობრივი სარგოების ოდენობების დამტკიცების შესახებ“ სიღნაღის მუნიციპალიტეტის საკრებულოს 2026 წლის 3 ივლისის №18 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7099402
+- **Relevance:** 0 | pages: — | topic: Municipal staff and benefits in Sighnaghi | claude
+
+
+## 2026-12-31 16:01 UTC — doc 7104739
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Rules of Service in the Execution Police Department
+- **Title (KA):** აღსრულების პოლიციაში სამსახურის გავლის წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Rules for Passage Through the Service in the Execution Police
+- **Topic (KA):** აღსრულების პოლიციაში სამსახურის გავლის წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7104739
+- **Relevance:** 0 | pages: — | topic: Internal personnel rules for Execution Police | claude
+
+
+## 2026-12-31 16:01 UTC — doc 7108251
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 195/04 of the President of the National Bank of Georgia dated August 1, 2023 "On Approval of Guidelines for the Use of Cloud Outsourcing Services by Financial Organizations"
+- **Title (KA):** „ფინანსური ორგანიზაციების მიერ ღრუბლოვანი აუთსორსინგული მომსახურების გამოყენების სახელმძღვანელოს დამტკიცების თაობაზე“ საქართველოს ეროვნული ბანკის პრეზიდენტის 2023 წლის 1 აგვისტოს №195/04 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Order No. 195/04 of August 1, 2023 by the President of the National Bank of Georgia "On Approval of the Guidelines for the Use of Cloud Outsourcing Services by Financial Organizations"
+- **Topic (KA):** „ფინანსური ორგანიზაციების მიერ ღრუბლოვანი აუთსორსინგული მომსახურების გამოყენების სახელმძღვანელოს დამტკიცების თაობაზე“ საქართველოს ეროვნული ბანკის პრეზიდენტის 2023 წლის 1 აგვისტოს №195/04 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7108251
+- **Relevance:** 1 | pages: — | topic: NBG cloud outsourcing guidelines for financial institutions | claude
+
+
+## 2026-12-31 16:01 UTC — doc 7108984
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Procedure for Determining, Imposing, and Enforcing Monetary Penalties Against a Factoring Company and Its Administrators
+- **Title (KA):** ფაქტორინგული კომპანიის და მისი ადმინისტრატორების მიმართ ფულადი ჯარიმის ოდენობის განსაზღვრის, დაკისრებისა და აღსრულების წესის დამტკიცების თაობაზე
+- **Topic (EN):** On the Approval of the Procedure for Determining, Imposing, and Enforcing Monetary Penalties Against a Factoring Company and Its Administrators
+- **Topic (KA):** ფაქტორინგული კომპანიის და მისი ადმინისტრატორების მიმართ ფულადი ჯარიმის ოდენობის განსაზღვრის, დაკისრებისა და აღსრულების წესის დამტკიცების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7108984
+- **Relevance:** 1 | pages: — | topic: Factoring company penalties and administrator enforcement | claude
+
+
+## 2026-12-31 16:01 UTC — doc 7109209
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 69/04 of April 13, 2020 of the President of the National Bank of Georgia "On Approval of the Rules for the Use of the NBFI Remote Supervision Portal"
+- **Title (KA):** „NBFI დისტანციური ზედამხედველობის პორტალის გამოყენების წესის დამტკიცების შესახებ“ საქართველოს ეროვნული ბანკის პრეზიდენტის 2020 წლის 13 აპრილის №69/04 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order No. 69/04 of April 13, 2020 of the President of the National Bank of Georgia "On Approval of the Rules for Using the NBFI Remote Supervision Portal"
+- **Topic (KA):** „NBFI დისტანციური ზედამხედველობის პორტალის გამოყენების წესის დამტკიცების შესახებ“ საქართველოს ეროვნული ბანკის პრეზიდენტის 2020 წლის 13 აპრილის №69/04 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7109209
+- **Relevance:** 1 | pages: — | topic: NBG internal portal rules for NBFI supervision | claude
+
+
+## 2026-12-31 16:02 UTC — doc 7109454
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Procedure for Determining, Imposing, and Enforcing the Amount of Monetary Penalties Against a Factoring Platform and Its Administrators
+- **Title (KA):** ფაქტორინგული პლატფორმის და მისი ადმინისტრატორების მიმართ ფულადი ჯარიმის ოდენობის განსაზღვრის, დაკისრებისა და აღსრულების წესის დამტკიცების თაობაზე
+- **Topic (EN):** On the Approval of the Procedure for Determining, Imposing, and Enforcing the Amount of Monetary Fines Against a Factoring Platform and Its Administrators
+- **Topic (KA):** ფაქტორინგული პლატფორმის და მისი ადმინისტრატორების მიმართ ფულადი ჯარიმის ოდენობის განსაზღვრის, დაკისრებისა და აღსრულების წესის დამტკიცების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7109454
+- **Relevance:** 1 | pages: — | topic: Administrative penalties for factoring platform violations | claude
+
+
+## 2026-12-31 16:02 UTC — doc 7111169
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Approval of the Rules for Registration, Deregistration, and Regulation of Factoring Platforms
+- **Title (KA):** ფაქტორინგული პლატფორმის რეგისტრაციის, რეგისტრაციის გაუქმებისა და რეგულირების წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Rules for Registration, Deregistration, and Regulation of Factoring Platforms
+- **Topic (KA):** ფაქტორინგული პლატფორმის რეგისტრაციის, რეგისტრაციის გაუქმებისა და რეგულირების წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7111169
+- **Relevance:** 1 | pages: — | topic: Factoring platform registration and regulation | claude
+
+
+## 2026-12-31 16:02 UTC — doc 7111513
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the Unified Accounting Policy of the Autonomous Republic of Abkhazia
+- **Title (KA):** აფხაზეთის ავტონომიური რესპუბლიკის ერთიანი სააღრიცხვო პოლიტიკის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Unified Accounting Policy of the Autonomous Republic of Abkhazia
+- **Topic (KA):** აფხაზეთის ავტონომიური რესპუბლიკის ერთიანი სააღრიცხვო პოლიტიკის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7111513
+- **Relevance:** 0 | pages: — | topic: Abkhazia accounting policy approval | claude
+
+
+## 2026-12-31 16:02 UTC — doc 7112060
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 32/04 of March 9, 2021 of the President of the National Bank of Georgia on the Approval of the Rules for the Protection of Consumer Rights in the Provision of Services by Financial Organizations
+- **Title (KA):** „ფინანსური ორგანიზაციების მიერ მომსახურების გაწევისას მომხმარებელთა უფლებების დაცვის წესის დამტკიცების თაობაზე“ საქართველოს ეროვნული ბანკის პრეზიდენტის 2021 წლის 9 მარტის №32/04 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On amendments to the Order No. 32/04 of March 9, 2021 of the President of the National Bank of Georgia "On approval of the rules for the protection of consumer rights in the provision of services by financial organizations"
+- **Topic (KA):** „ფინანსური ორგანიზაციების მიერ მომსახურების გაწევისას მომხმარებელთა უფლებების დაცვის წესის დამტკიცების თაობაზე“ საქართველოს ეროვნული ბანკის პრეზიდენტის 2021 წლის 9 მარტის №32/04 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7112060
+- **Relevance:** 2 | pages: banking-in-georgia,nbg-high-risk-jurisdictions-georgia | topic: NBG consumer protection rules for financial services | claude
+
+
+## 2026-12-31 16:02 UTC — doc 7112662
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amending the Order No. 156/04 of September 2, 2020 of the President of the National Bank of Georgia on the Approval of the Rules for Strong Customer Authentication
+- **Title (KA):** „მომხმარებლის ძლიერი ავთენტიფიკაციის წესის დამტკიცების შესახებ“ საქართველოს ეროვნული ბანკის პრეზიდენტის 2020 წლის 2 სექტემბრის №156/04 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order №156/04 of September 2, 2020 of the President of the National Bank of Georgia "On Approval of the Rules of Strong Authentication of Users"
+- **Topic (KA):** „მომხმარებლის ძლიერი ავთენტიფიკაციის წესის დამტკიცების შესახებ“ საქართველოს ეროვნული ბანკის პრეზიდენტის 2020 წლის 2 სექტემბრის №156/04 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7112662
+- **Relevance:** 2 | pages: banking-in-georgia,right-to-work-georgia | topic: Strong customer authentication rules for banks | claude
+
+
+## 2026-12-31 16:02 UTC — doc 7113524
+
+- **Published:** Thu, 31 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Approval of the Regulations of the Administrative Department of the Ministry of Defence of Georgia
+- **Title (KA):** საქართველოს თავდაცვის სამინისტროს ადმინისტრაციული დეპარტამენტის დებულების დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the Regulations of the Administrative Department of the Ministry of Defense of Georgia
+- **Topic (KA):** საქართველოს თავდაცვის სამინისტროს ადმინისტრაციული დეპარტამენტის დებულების დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7113524
+- **Relevance:** 0 | pages: — | topic: Internal ministry regulations | claude
+
+
+## 2026-12-31 16:02 UTC — doc 7113541
+
+- **Published:** Thu, 31 Dec 2026 04:00:00 +04
+- **Title (EN):** On Approval of Additional Qualification Requirements for Officials of the Administrative Department of the Ministry of Defence of Georgia
+- **Title (KA):** საქართველოს თავდაცვის სამინისტროს ადმინისტრაციული დეპარტამენტის მოხელეთა დამატებითი საკვალიფიკაციო მოთხოვნების დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of Additional Qualification Requirements for Employees of the Administrative Department of the Ministry of Defence of Georgia
+- **Topic (KA):** საქართველოს თავდაცვის სამინისტროს ადმინისტრაციული დეპარტამენტის მოხელეთა დამატებითი საკვალიფიკაციო მოთხოვნების დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7113541
+- **Relevance:** 0 | pages: — | topic: Internal staff qualification rules for Defence Ministry | claude
+
+
+## 2026-12-31 16:02 UTC — doc 7113547
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Order No. 68 of October 24, 2025 of the Chairman of the State Procurement Agency Regarding Amendments to Order No. 2 of February 26, 2016 of the Chairman of the State Procurement Agency on the Approval of the Rules and Conditions for the Production of a White List
+- **Title (KA):** „თეთრი სიის წარმოების წესისა და პირობების დამტკიცების შესახებ“ სახელმწიფო შესყიდვების სააგენტოს თავმჯდომარის 2016 წლის 26 თებერვლის №2 ბრძანებაში ცვლილების შეტანის თაობაზე“ სახელმწიფო შესყიდვების სააგენტოს თავმჯდომარის 2025 წლის 24 ოქტომბრის №68 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** Regarding the Introduction of Amendments to Order №68 of October 24, 2025 of the Chairperson of the State Procurement Agency on the Introduction of Amendments to Order №2 of February 26, 2016 of the Chairperson of the State Procurement Agency on the Approval of the Procedures and Conditions for the Compilation of the White List
+- **Topic (KA):** „თეთრი სიის წარმოების წესისა და პირობების დამტკიცების შესახებ“ სახელმწიფო შესყიდვების სააგენტოს თავმჯდომარის 2016 წლის 26 თებერვლის №2 ბრძანებაში ცვლილების შეტანის თაობაზე“ სახელმწიფო შესყიდვების სააგენტოს თავმჯდომარის 2025 წლის 24 ოქტომბრის №68 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7113547
+- **Relevance:** 0 | pages: — | topic: State procurement agency white-list procedures | claude
+
+
+## 2026-12-31 16:02 UTC — doc 7113738
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the State Program for Social Rehabilitation and Child Care for 2027
+- **Title (KA):** სოციალური რეაბილიტაციისა და ბავშვზე ზრუნვის 2027 წლის სახელმწიფო პროგრამის დამტკიცების თაობაზე
+- **Topic (EN):** On the Approval of the 2027 State Program for Social Rehabilitation and Child Care
+- **Topic (KA):** სოციალური რეაბილიტაციისა და ბავშვზე ზრუნვის 2027 წლის სახელმწიფო პროგრამის დამტკიცების თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7113738
+- **Relevance:** 0 | pages: — | topic: State social welfare and child care programme 2027 | claude
+
+
+## 2026-12-31 16:02 UTC — doc 7114307
+
+- **Published:** Thu, 31 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amending the Order No. 111/n of September 5, 2016 of the Minister of Education and Science of Georgia "On Approval of the Rules for Admission to the Educational Program for the Preparation of a Person's Teacher"
+- **Title (KA):** „პირის მასწავლებლის მომზადების საგანმანათლებლო პროგრამაზე მიღების წესის დამტკიცების თაობაზე“ საქართველოს განათლებისა და მეცნიერების მინისტრის 2016 წლის 5 სექტემბრის №111/ნ ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order №111/n of September 5, 2016 of the Minister of Education and Science of Georgia "On Approval of the Rules for Admission to the Educational Program for Teacher Training of Persons"
+- **Topic (KA):** „პირის მასწავლებლის მომზადების საგანმანათლებლო პროგრამაზე მიღების წესის დამტკიცების თაობაზე“ საქართველოს განათლებისა და მეცნიერების მინისტრის 2016 წლის 5 სექტემბრის №111/ნ ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7114307
+- **Relevance:** 1 | pages: — | topic: Teacher training programme admission rules | claude
+
+
+## 2026-12-31 16:03 UTC — doc 7114343
+
+- **Published:** Thu, 31 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 113/n of July 1, 2024 of the Minister of Education and Science of Georgia Regarding the Approval of the Rules for Admission to the Educational Program for Preparation of Special Educators for Persons with Disabilities
+- **Title (KA):** „პირის სპეციალური მასწავლებლის მომზადების საგანმანათლებლო პროგრამაზე მიღების წესის დამტკიცების თაობაზე“ საქართველოს განათლებისა და მეცნიერების მინისტრის 2024 წლის 1 ივლისის №113/ნ ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Order No. 113/n of July 1, 2024 of the Minister of Education and Science of Georgia "On the Approval of the Rules for Admission to the Educational Program for Training of Special Teachers for Persons with Special Educational Needs"
+- **Topic (KA):** „პირის სპეციალური მასწავლებლის მომზადების საგანმანათლებლო პროგრამაზე მიღების წესის დამტკიცების თაობაზე“ საქართველოს განათლებისა და მეცნიერების მინისტრის 2024 წლის 1 ივლისის №113/ნ ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7114343
+- **Relevance:** 1 | pages: — | topic: Special education teacher training programme admission rules | claude
+
+
+## 2026-12-31 16:03 UTC — doc 7114516
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to Order No. 011 of May 14, 2026 of the General Auditor of the State Audit Office Regarding the Approval of the Procedures for Maintaining the Registry of Organizations Acting in the Interests of Foreign Forces, Submission of Financial Declarations, and Monitoring
+- **Title (KA):** „უცხოური ძალის ინტერესების გამტარებელ ორგანიზაციათა რეესტრის წარმოების, საფინანსო დეკლარაციის წარდგენისა და მონიტორინგის წესის დამტკიცების შესახებ“ სახელმწიფო აუდიტის სამსახურის გენერალური აუდიტორის 2026 წლის 14 მაისის №011 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Order No. 011 of May 14, 2026 of the Auditor General of the State Audit Office "On Approval of the Procedure for Maintaining the Registry of Organizations Acting as Conduits for Foreign Interests, Submission of Financial Declarations, and Monitoring"
+- **Topic (KA):** „უცხოური ძალის ინტერესების გამტარებელ ორგანიზაციათა რეესტრის წარმოების, საფინანსო დეკლარაციის წარდგენისა და მონიტორინგის წესის დამტკიცების შესახებ“ სახელმწიფო აუდიტის სამსახურის გენერალური აუდიტორის 2026 წლის 14 მაისის №011 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7114516
+- **Relevance:** 1 | pages: — | topic: Foreign-agent registry administration and monitoring | claude
+
+
+## 2026-12-31 16:03 UTC — doc 7114643
+
+- **Published:** Thu, 03 Dec 2026 04:00:00 +04
+- **Title (EN):** Loan Agreement between Georgia and the Asian Development Bank (Ordinary Operations (Georgia Railway Rolling Stock Project))
+- **Title (KA):** „საქართველოსა და აზიის განვითარების ბანკს შორის სასესხო შეთანხმება (ჩვეულებრივი ოპერაციები (საქართველოს სარკინიგზო მოძრავი შემადგენლობის პროექტი)“
+- **Topic (EN):** Loan Agreement between Georgia and the Asian Development Bank (Ordinary Operations (Georgia Railway Rolling Stock Project))
+- **Topic (KA):** „საქართველოსა და აზიის განვითარების ბანკს შორის სასესხო შეთანხმება (ჩვეულებრივი ოპერაციები (საქართველოს სარკინიგზო მოძრავი შემადგენლობის პროექტი)“
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7114643
+- **Relevance:** 0 | pages: — | topic: Railway rolling stock financing agreement | claude
+
+
+## 2026-12-31 16:03 UTC — doc 7114668
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Government of the Autonomous Republic of Adjara Resolution No. 11 of November 29, 2022 "On Approval of the Regulations of the Batumi Boulevard Public Legal Entity"
+- **Title (KA):** „საჯარო სამართლის იურიდიული პირის – ბათუმის ბულვარის დებულების დამტკიცების შესახებ“ აჭარის ავტონომიური რესპუბლიკის მთავრობის 2022 წლის 29 ნოემბრის №11 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amending Government Resolution No. 11 of November 29, 2022 of the Government of the Autonomous Republic of Adjara "On Approval of the Charter of the Public Law Legal Entity – Batumi Boulevard"
+- **Topic (KA):** „საჯარო სამართლის იურიდიული პირის – ბათუმის ბულვარის დებულების დამტკიცების შესახებ“ აჭარის ავტონომიური რესპუბლიკის მთავრობის 2022 წლის 29 ნოემბრის №11 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7114668
+- **Relevance:** 0 | pages: — | topic: Batumi Boulevard public entity regulations amendment | claude
+
+
+## 2026-12-31 16:03 UTC — doc 7114681
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the State Program for Employment Promotion for 2027
+- **Title (KA):** დასაქმების ხელშეწყობის 2027 წლის სახელმწიფო პროგრამის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the State Program for Employment Promotion for 2027
+- **Topic (KA):** დასაქმების ხელშეწყობის 2027 წლის სახელმწიფო პროგრამის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7114681
+- **Relevance:** 1 | pages: — | topic: State employment promotion programme 2027 | claude
+
+
+## 2026-12-31 16:03 UTC — doc 7114709
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Establishment of the Council for the Reform of State Enterprises and a Working Group
+- **Title (KA):** სახელმწიფო საწარმოთა რეფორმის საბჭოსა და სამუშაო ჯგუფის შექმნის შესახებ
+- **Topic (EN):** Regarding the Establishment of the Council for the Reform of State Enterprises and Working Groups
+- **Topic (KA):** სახელმწიფო საწარმოთა რეფორმის საბჭოსა და სამუშაო ჯგუფის შექმნის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7114709
+- **Relevance:** 0 | pages: — | topic: State enterprise reform council establishment | claude
+
+
+## 2026-12-31 16:03 UTC — doc 7114722
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Government of Georgia Resolution No. 225 of April 26, 2022 on the Approval of the Rules for Certification of Spirits, Ethyl Alcohol of Agricultural Origin, and Distillate of Agricultural Origin
+- **Title (KA):** „სპირტიანი სასმლის, სასოფლო-სამეურნეო წარმოშობის ეთილის სპირტისა და სასოფლო-სამეურნეო წარმოშობის დისტილატის სერტიფიცირების წესის დამტკიცების თაობაზე“ საქართველოს მთავრობის 2022 წლის 26 აპრილის №225 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Government of Georgia Resolution No. 225 of April 26, 2022 on the Approval of the Rules for Certification of Spirits, Ethyl Alcohol of Agricultural Origin, and Distillate of Agricultural Origin
+- **Topic (KA):** „სპირტიანი სასმლის, სასოფლო-სამეურნეო წარმოშობის ეთილის სპირტისა და სასოფლო-სამეურნეო წარმოშობის დისტილატის სერტიფიცირების წესის დამტკიცების თაობაზე“ საქართველოს მთავრობის 2022 წლის 26 აპრილის №225 დადგენილებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7114722
+- **Relevance:** 0 | pages: — | topic: Spirits and alcohol certification rules | claude
+
+
+## 2026-12-31 16:03 UTC — doc 7114734
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Government of Georgia Resolution No. 302 of July 30, 2025 "On Determining the Authorized Successor Bodies of the Public Legal Entity − the Agency for Development of Educational and Scientific Infrastructure and Transfer of Appropriate Powers to Them"
+- **Title (KA):** „საჯარო სამართლის იურიდიული პირის − საგანმანათლებლო და სამეცნიერო ინფრასტრუქტურის განვითარების სააგენტოს უფლებამონაცვლე უწყებების განსაზღვრისა და მათთვის სათანადო უფლებამოსილებების გადაცემის შესახებ“ საქართველოს მთავრობის 2025 წლის 30 ივლისის №302 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to the Government of Georgia Resolution No. 302 of July 30, 2025 "On determining successor agencies of the public law legal entity — the Agency for Development of Educational and Scientific Infrastructure and transferring appropriate powers to them"
+- **Topic (KA):** „საჯარო სამართლის იურიდიული პირის − საგანმანათლებლო და სამეცნიერო ინფრასტრუქტურის განვითარების სააგენტოს უფლებამონაცვლე უწყებების განსაზღვრისა და მათთვის სათანადო უფლებამოსილებების გადაცემის შესახებ“ საქართველოს მთავრობის 2025 წლის 30 ივლისის №302 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7114734
+- **Relevance:** 1 | pages: — | topic: Reorganisation of educational infrastructure agency | claude
+
+
+## 2026-12-31 16:03 UTC — doc 7114746
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the State Program for Business Acceleration
+- **Title (KA):** ბიზნესის აქსელერაციის სახელმწიფო პროგრამის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the State Program for Business Acceleration
+- **Topic (KA):** ბიზნესის აქსელერაციის სახელმწიფო პროგრამის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7114746
+- **Relevance:** 1 | pages: — | topic: State business acceleration programme approval | claude
+
+
+## 2026-12-31 16:04 UTC — doc 7114757
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Government of Georgia Resolution No. 362 of July 30, 2026 Regarding the Approval of the State Program for Supporting International Trade
+- **Title (KA):** „საერთაშორისო ვაჭრობის მხარდაჭერის სახელმწიფო პროგრამის დამტკიცების შესახებ“ საქართველოს მთავრობის 2026 წლის 30 ივლისის №362 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Resolution No. 362 of the Government of Georgia dated July 30, 2026 "On Approval of the State Program for Support of International Trade"
+- **Topic (KA):** „საერთაშორისო ვაჭრობის მხარდაჭერის სახელმწიფო პროგრამის დამტკიცების შესახებ“ საქართველოს მთავრობის 2026 წლის 30 ივლისის №362 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7114757
+- **Relevance:** 0 | pages: — | topic: State programme for international trade support | claude
+
+
+## 2026-12-31 16:04 UTC — doc 7114768
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On amendments to the Government of Georgia Resolution No. 411 of August 1, 2022, regarding the approval of the rules and guiding principles for the implementation of energy efficiency in the field of state procurement, as well as national monetary thresholds for the purpose of implementing energy-efficient state procurement.
+- **Title (KA):** „სახელმწიფო შესყიდვების სფეროში ენერგოეფექტურობის განხორციელების წესებისა და სახელმძღვანელო პრინციპების, აგრეთვე ენერგოეფექტური სახელმწიფო შესყიდვების განხორციელების მიზნით ეროვნული მონეტარული ზღვრების დამტკიცების შესახებ“ საქართველოს მთავრობის 2022 წლის 1 აგვისტოს №411 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Government of Georgia Resolution No. 411 of August 1, 2022 "On the Approval of Rules and Guiding Principles for Implementation of Energy Efficiency in the Field of Public Procurement, and National Monetary Thresholds for the Purpose of Implementation of Energy-Efficient Public Procurement"
+- **Topic (KA):** „სახელმწიფო შესყიდვების სფეროში ენერგოეფექტურობის განხორციელების წესებისა და სახელმძღვანელო პრინციპების, აგრეთვე ენერგოეფექტური სახელმწიფო შესყიდვების განხორციელების მიზნით ეროვნული მონეტარული ზღვრების დამტკიცების შესახებ“ საქართველოს მთავრობის 2022 წლის 1 აგვისტოს №411 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7114768
+- **Relevance:** 0 | pages: — | topic: Energy efficiency in government procurement rules | claude
+
+
+## 2026-12-31 16:04 UTC — doc 7114921
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Resolution of the Government of Georgia No. 476 of September 14, 2015 "On Determination of the Financial Normative Per Student for Financing General Education and the Amount of the Corresponding Standard Voucher"
+- **Title (KA):** „ზოგადი განათლების დასაფინანსებლად ერთ მოსწავლეზე გათვლილი ფინანსური ნორმატივისა და მისი შესაბამისი სტანდარტული ვაუჩერის ოდენობის განსაზღვრის შესახებ“ საქართველოს მთავრობის 2015 წლის 14 სექტემბრის №476 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Government of Georgia Resolution No. 476 of September 14, 2015 "On Determination of the Financial Normative Per Student for Financing General Education and the Amount of the Corresponding Standard Voucher"
+- **Topic (KA):** „ზოგადი განათლების დასაფინანსებლად ერთ მოსწავლეზე გათვლილი ფინანსური ნორმატივისა და მისი შესაბამისი სტანდარტული ვაუჩერის ოდენობის განსაზღვრის შესახებ“ საქართველოს მთავრობის 2015 წლის 14 სექტემბრის №476 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7114921
+- **Relevance:** 0 | pages: — | topic: School financing normative and voucher amounts | claude
+
+
+## 2026-12-31 16:04 UTC — doc 7114953
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Certain Measures to be Undertaken in Connection with State Procurement
+- **Title (KA):** სახელმწიფო შესყიდვებთან დაკავშირებით გასატარებელი ზოგიერთი ღონისძიების შესახებ
+- **Topic (EN):** On Certain Measures to be Undertaken in Connection with State Procurements
+- **Topic (KA):** სახელმწიფო შესყიდვებთან დაკავშირებით გასატარებელი ზოგიერთი ღონისძიების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7114953
+- **Relevance:** 0 | pages: — | topic: State procurement measures and procedures | claude
+
+
+## 2026-12-31 16:04 UTC — doc 7114985
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Government of Georgia Resolution No. 411 of August 3, 2015 "On the Implementation of a Special Regime for Regulating Urban Development in the Cultural Heritage Protection Zones of the City of Mtskheta"
+- **Title (KA):** „ქ. მცხეთის კულტურული მემკვიდრეობის დამცავ ზონებში ქალაქთმშენებლობის რეგულირების განსაკუთრებული რეჟიმის ამოქმედების შესახებ“ საქართველოს მთავრობის 2015 წლის 3 აგვისტოს №411 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Government of Georgia Resolution No. 411 of August 3, 2015 "On the Implementation of a Special Regime for Regulating Urban Development in the Cultural Heritage Protection Zones of Mtskheta"
+- **Topic (KA):** „ქ. მცხეთის კულტურული მემკვიდრეობის დამცავ ზონებში ქალაქთმშენებლობის რეგულირების განსაკუთრებული რეჟიმის ამოქმედების შესახებ“ საქართველოს მთავრობის 2015 წლის 3 აგვისტოს №411 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7114985
+- **Relevance:** 0 | pages: — | topic: Urban development rules in Mtskheta heritage zones | claude
+
+
+## 2026-12-31 16:04 UTC — doc 7115027
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Approval of Special Rules for the Purchase of Goods and Services by LLC Association of Georgian Airports
+- **Title (KA):** შპს საქართველოს აეროპორტების გაერთიანების მიერ საქონლისა და მომსახურების შესყიდვის სპეციალური წესის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of Special Rules for the Procurement of Goods and Services by LLC Association of Georgian Airports
+- **Topic (KA):** შპს საქართველოს აეროპორტების გაერთიანების მიერ საქონლისა და მომსახურების შესყიდვის სპეციალური წესის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7115027
+- **Relevance:** 0 | pages: — | topic: Internal procurement rules for airport operator | claude
+
+
+## 2026-12-31 16:04 UTC — doc 7115682
+
+- **Published:** Thu, 31 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 273/04 of the President of the National Bank of Georgia dated October 9, 2023 "On Approval of the Rules for Screening Messages of the Society for Worldwide Interbank Financial Telecommunication (SWIFT)"
+- **Title (KA):** „მსოფლიო ბანკთაშორისი საფინანსო ტელეკომუნიკაციების საზოგადოების (SWIFT) შეტყობინების სკრინინგის წესის დამტკიცების თაობაზე“ საქართველოს ეროვნული ბანკის პრეზიდენტის 2023 წლის 9 ოქტომბრის №273/04 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Topic (EN):** On Amendments to the Order No. 273/04 of the President of the National Bank of Georgia dated October 9, 2023 "On Approval of the Screening Rules for Messages of the Society for Worldwide Interbank Financial Telecommunication (SWIFT)"
+- **Topic (KA):** „მსოფლიო ბანკთაშორისი საფინანსო ტელეკომუნიკაციების საზოგადოების (SWIFT) შეტყობინების სკრინინგის წესის დამტკიცების თაობაზე“ საქართველოს ეროვნული ბანკის პრეზიდენტის 2023 წლის 9 ოქტომბრის №273/04 ბრძანებაში ცვლილების შეტანის შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7115682
+- **Relevance:** 1 | pages: — | topic: SWIFT message screening rules amendment | claude
+
+
+## 2026-12-31 16:04 UTC — doc 7115893
+
+- **Published:** Thu, 31 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Order No. 34134 of July 18, 2014 of the Head of the Revenue Service Regarding the Approval of the Internal Regulations of the Revenue Service as a Public Law Legal Entity
+- **Title (KA):** „საჯარო სამართლის იურიდიული პირის – შემოსავლების სამსახურის შინაგანაწესის დამტკიცების შესახებ“ შემოსავლების სამსახურის უფროსის 2014 წლის 18 ივლისის №34134 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding Amendments to the Order No. 34134 of July 18, 2014 of the Head of the Revenue Service on the Approval of the Internal Rules of the Revenue Service, a Legal Entity of Public Law
+- **Topic (KA):** „საჯარო სამართლის იურიდიული პირის – შემოსავლების სამსახურის შინაგანაწესის დამტკიცების შესახებ“ შემოსავლების სამსახურის უფროსის 2014 წლის 18 ივლისის №34134 ბრძანებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7115893
+- **Relevance:** 1 | pages: — | topic: Revenue Service internal regulations amendment | claude
+
+
+## 2026-12-31 16:04 UTC — doc 7116101
+
+- **Published:** Thu, 31 Dec 2026 04:00:00 +04
+- **Title (EN):** On Amendments to the Government of Georgia Resolution No. 580 of December 12, 2018 Regarding the Approval of the Statute of the Ministry of Defence of Georgia
+- **Title (KA):** „საქართველოს თავდაცვის სამინისტროს დებულების დამტკიცების შესახებ“ საქართველოს მთავრობის 2018 წლის 12 დეკემბრის №580 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** Regarding amendments to the Government of Georgia Resolution No. 580 of December 12, 2018 on the approval of the Statute of the Ministry of Defence of Georgia
+- **Topic (KA):** „საქართველოს თავდაცვის სამინისტროს დებულების დამტკიცების შესახებ“ საქართველოს მთავრობის 2018 წლის 12 დეკემბრის №580 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7116101
+- **Relevance:** 0 | pages: — | topic: Ministry of Defence internal statute amendments | claude
+
+
+## 2026-12-31 16:04 UTC — doc 7116153
+
+- **Published:** Wed, 30 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding the Conferment of the Name of Giorgi Nemsadze to the Central Stadium of Tsageri City
+- **Title (KA):** ქალაქ ცაგერის ცენტრალური სტადიონისთვის გიორგი ნემსაძის სახელის მინიჭების შესახებ
+- **Topic (EN):** On the Assignment of the Name of Giorgi Nemsadze to the Central Stadium of the City of Tsageri
+- **Topic (KA):** ქალაქ ცაგერის ცენტრალური სტადიონისთვის გიორგი ნემსაძის სახელის მინიჭების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7116153
+- **Relevance:** 0 | pages: — | topic: Municipal stadium naming decision | claude
+
+
+## 2026-12-31 16:05 UTC — doc 7116221
+
+- **Published:** Thu, 31 Dec 2026 04:00:00 +04
+- **Title (EN):** Regarding amendments to the Decree of the Government of Georgia No. 101 of March 2, 2022 "On the approval of the technical specifications of automatic photo and video equipment and the rules of their operation, as well as the list of buildings and structures on the external perimeter of which it is mandatory to place/install automatic photo and/or video equipment"
+- **Title (KA):** „ავტომატური ფოტო- და ვიდეოტექნიკის ტექნიკური მახასიათებლებისა და მათი ექსპლუატაციის წესის, აგრეთვე იმ შენობა-ნაგებობათა ჩამონათვალის დამტკიცების შესახებ, რომელთა გარე პერიმეტრზე სავალდებულოა ავტომატური ფოტო- ან/და ვიდეოტექნიკის განთავსება/დამონტაჟება“ საქართველოს მთავრობის 2022 წლის 2 მარტის №101 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Topic (EN):** On Amendments to the Resolution No. 101 of the Government of Georgia of March 2, 2022 "On Approval of Technical Specifications for Automatic Photo and Video Equipment and Rules for Their Operation, as well as a List of Buildings and Structures on the External Perimeter of Which Installation and Mounting of Automatic Photo and/or Video Equipment is Mandatory"
+- **Topic (KA):** „ავტომატური ფოტო- და ვიდეოტექნიკის ტექნიკური მახასიათებლებისა და მათი ექსპლუატაციის წესის, აგრეთვე იმ შენობა-ნაგებობათა ჩამონათვალის დამტკიცების შესახებ, რომელთა გარე პერიმეტრზე სავალდებულოა ავტომატური ფოტო- ან/და ვიდეოტექნიკის განთავსება/დამონტაჟება“ საქართველოს მთავრობის 2022 წლის 2 მარტის №101 დადგენილებაში ცვლილების შეტანის თაობაზე
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7116221
+- **Relevance:** 0 | pages: — | topic: CCTV equipment specifications for government buildings | claude
+
+
+## 2026-12-31 16:05 UTC — doc 7116236
+
+- **Published:** Thu, 31 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the National Risk Assessment Report on Money Laundering, Terrorism Financing, and Financing of the Proliferation of Weapons of Mass Destruction in Georgia
+- **Title (KA):** საქართველოში ფულის გათეთრების, ტერორიზმის დაფინანსებისა და მასობრივი განადგურების იარაღის გავრცელების დაფინანსების რისკების შეფასების ეროვნული ანგარიშის დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the National Risk Assessment Report on Money Laundering, Terrorism Financing, and Proliferation Financing of Weapons of Mass Destruction in Georgia
+- **Topic (KA):** საქართველოში ფულის გათეთრების, ტერორიზმის დაფინანსებისა და მასობრივი განადგურების იარაღის გავრცელების დაფინანსების რისკების შეფასების ეროვნული ანგარიშის დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7116236
+- **Relevance:** 1 | pages: — | topic: National risk assessment: AML/CFT/PF policy | claude
+
+
+## 2026-12-31 16:05 UTC — doc 7116248
+
+- **Published:** Thu, 31 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of the "National Strategy for 2027-2029 on Prevention, Detection and Counteraction of Money Laundering and Terrorism Financing, as well as Financing of the Proliferation of Weapons of Mass Destruction" and the "Action Plan for 2027-2029 for the Implementation of the National Strategy on Prevention, Detection and Counteraction of Money Laundering and Terrorism Financing, as well as Financing of the Proliferation of Weapons of Mass Destruction"
+- **Title (KA):** „ფულის გათეთრებისა და ტერორიზმის დაფინანსების, აგრეთვე მასობრივი განადგურების იარაღის გავრცელების დაფინანსების პრევენციის, გამოვლენისა და აღკვეთის ხელშეწყობის შესახებ 2027 – 2029 წლების ეროვნული სტრატეგიისა“ და „ფულის გათეთრებისა და ტერორიზმის დაფინანსების, აგრეთვე მასობრივი განადგურების იარაღის გავრცელების დაფინანსების პრევენციის, გამოვლენისა და აღკვეთის ხელშეწყობის ეროვნული სტრატეგიის განხორციელების 2027 – 2029 წლების სამოქმედო გეგმის“ დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of the "National Strategy for 2027-2029 on Prevention, Detection and Counteraction of Money Laundering and Terrorist Financing, as well as Financing of the Proliferation of Weapons of Mass Destruction" and the "Action Plan for 2027-2029 for the Implementation of the National Strategy on Prevention, Detection and Counteraction of Money Laundering and Terrorist Financing, as well as Financing of the Proliferation of Weapons of Mass Destruction"
+- **Topic (KA):** „ფულის გათეთრებისა და ტერორიზმის დაფინანსების, აგრეთვე მასობრივი განადგურების იარაღის გავრცელების დაფინანსების პრევენციის, გამოვლენისა და აღკვეთის ხელშეწყობის შესახებ 2027 – 2029 წლების ეროვნული სტრატეგიისა“ და „ფულის გათეთრებისა და ტერორიზმის დაფინანსების, აგრეთვე მასობრივი განადგურების იარაღის გავრცელების დაფინანსების პრევენციის, გამოვლენისა და აღკვეთის ხელშეწყობის ეროვნული სტრატეგიის განხორციელების 2027 – 2029 წლების სამოქმედო გეგმის“ დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7116248
+- **Relevance:** 1 | pages: — | topic: AML/CFT strategy and action plan 2027–2029 | claude
+
+
+## 2026-12-31 16:05 UTC — doc 7116279
+
+- **Published:** Thu, 31 Dec 2026 04:00:00 +04
+- **Title (EN):** On the Approval of State Health Protection Programs for 2027
+- **Title (KA):** 2027 წლის ჯანმრთელობის დაცვის სახელმწიფო პროგრამების დამტკიცების შესახებ
+- **Topic (EN):** On the Approval of State Health Protection Programs for 2027
+- **Topic (KA):** 2027 წლის ჯანმრთელობის დაცვის სახელმწიფო პროგრამების დამტკიცების შესახებ
+- **Link:** https://www.matsne.gov.ge/ka/document/view/7116279
+- **Relevance:** 0 | pages: — | topic: State health protection programmes 2027 | claude
+
