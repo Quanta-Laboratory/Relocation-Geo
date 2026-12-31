@@ -1,5 +1,5 @@
 ---
-title: "格鲁吉亚移民（D 类）签证：D1–D5 详解（2026）"
+title: "格鲁吉亚移民（D 类）签证：D1–D5 详解（2027）"
 category: immigration
 parent: guide-to-georgian-visas
 lang: zh

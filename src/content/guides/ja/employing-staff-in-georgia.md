@@ -1,5 +1,5 @@
 ---
-title: "ジョージアでの従業員の雇用：雇用契約、給与関連税、年金（2026年）"
+title: "ジョージアでの従業員の雇用：雇用契約、給与関連税、年金（2027年）"
 category: work
 parent: run-a-business-in-georgia
 lang: "ja"

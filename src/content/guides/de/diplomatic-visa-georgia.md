@@ -1,5 +1,5 @@
 ---
-title: "Diplomatenvisum (A) für Georgien: A1–A5 erklärt (2026)"
+title: "Diplomatenvisum (A) für Georgien: A1–A5 erklärt (2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: "de"

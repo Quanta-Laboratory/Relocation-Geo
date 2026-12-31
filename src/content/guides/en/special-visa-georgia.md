@@ -1,5 +1,5 @@
 ---
-title: "Special (B) Visa for Georgia: B1–B4 Explained (2026)"
+title: "Special (B) Visa for Georgia: B1–B4 Explained (2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: en

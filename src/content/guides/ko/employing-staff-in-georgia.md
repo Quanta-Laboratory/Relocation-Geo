@@ -1,5 +1,5 @@
 ---
-title: "조지아에서 직원 고용하기: 근로계약, 급여, 연금(2026)"
+title: "조지아에서 직원 고용하기: 근로계약, 급여, 연금(2027)"
 category: work
 parent: run-a-business-in-georgia
 lang: "ko"

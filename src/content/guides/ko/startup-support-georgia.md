@@ -1,5 +1,5 @@
 ---
-title: "조지아 스타트업 지원: 혁신 세제 지위, 보조금 및 액셀러레이터 (2026)"
+title: "조지아 스타트업 지원: 혁신 세제 지위, 보조금 및 액셀러레이터 (2027)"
 category: work
 parent: business-statuses-georgia
 lang: "ko"

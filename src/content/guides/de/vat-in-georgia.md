@@ -1,9 +1,9 @@
 ---
-title: "Mehrwertsteuer in Georgien: Sätze, Registrierung und Reverse-Charge (2026)"
+title: "Mehrwertsteuer in Georgien: Sätze, Registrierung und Reverse-Charge (2027)"
 category: "tax"
 lang: "de"
 summary: "Der reguläre Mehrwertsteuersatz in Georgien beträgt 18 %. Eine Person muss sich für die Mehrwertsteuer registrieren lassen, sobald ihr steuerpflichtiger Umsatz in einem beliebigen ununterbrochenen Zeitraum von 12 Monaten 100.000 GEL übersteigt; darunter ist die Registrierung freiwillig. Leistungen können mit 18 % steuerpflichtig, steuerbefreit (zum Beispiel viele Finanz-, medizinische und Bildungsleistungen) oder zum Nullsatz steuerpflichtig sein (insbesondere Ausfuhren). Die Mehrwertsteuer auf von Nichtansässigen bezogene Dienstleistungen schuldet der georgische Leistungsempfänger im Reverse-Charge-Verfahren, und nichtansässige Anbieter digitaler Dienstleistungen an georgische Verbraucher müssen sich hier registrieren und Mehrwertsteuer zahlen. Registrierte Steuerpflichtige geben ihre Erklärungen monatlich ab, in der Regel bis zum 15. des Folgemonats, über rs.ge. Dieser Leitfaden erläutert den Steuersatz, die Registrierungsschwelle, die Arten von Leistungen, das Reverse-Charge-Verfahren und die Erklärungspflichten, geprüft anhand des Steuergesetzbuchs und der Finanzverwaltung (Revenue Service)."
-seoTitle: "Mehrwertsteuer in Georgien 2026: 18 %, Schwelle 100.000 GEL"
+seoTitle: "Mehrwertsteuer in Georgien 2027: 18 %, Schwelle 100.000 GEL"
 seoDescription: "Die Mehrwertsteuer in Georgien: 18 %. Registrierungspflicht ab 100.000 GEL Umsatz in 12 Monaten. Befreite vs. Nullsatz-Leistungen, Reverse-Charge auf Auslandsdienste."
 reviewed: 2026-08-31
 checked: 2026-12-16

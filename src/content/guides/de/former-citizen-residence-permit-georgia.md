@@ -1,5 +1,5 @@
 ---
-title: "Aufenthaltserlaubnis für ehemalige georgische Staatsbürger (2026)"
+title: "Aufenthaltserlaubnis für ehemalige georgische Staatsbürger (2027)"
 category: immigration
 parent: guide-to-residence-permits
 lang: de

@@ -1,5 +1,5 @@
 ---
-title: "تأشيرة الهجرة (D) إلى جورجيا: شرح الفئات من D1 إلى D5 (2026)"
+title: "تأشيرة الهجرة (D) إلى جورجيا: شرح الفئات من D1 إلى D5 (2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: "ar"

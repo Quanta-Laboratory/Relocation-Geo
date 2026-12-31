@@ -1,5 +1,5 @@
 ---
-title: "ВНЖ для IT-специалистов в Грузии (2026)"
+title: "ВНЖ для IT-специалистов в Грузии (2027)"
 category: immigration
 parent: guide-to-residence-permits
 lang: ru

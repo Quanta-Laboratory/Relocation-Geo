@@ -1,5 +1,5 @@
 ---
-title: "საინვესტიციო ბინადრობის ნებართვა საქართველოში (2026)"
+title: "საინვესტიციო ბინადრობის ნებართვა საქართველოში (2027)"
 category: "immigration"
 parent: guide-to-residence-permits
 lang: "ka"

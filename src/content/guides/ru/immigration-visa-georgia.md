@@ -1,5 +1,5 @@
 ---
-title: "Иммиграционная виза (D) в Грузию: категории D1–D5 (2026)"
+title: "Иммиграционная виза (D) в Грузию: категории D1–D5 (2027)"
 category: immigration
 parent: guide-to-georgian-visas
 lang: ru

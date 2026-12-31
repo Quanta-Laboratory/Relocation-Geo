@@ -1,5 +1,5 @@
 ---
-title: "Short-Term Residence Permit in Georgia by Property (2026)"
+title: "Short-Term Residence Permit in Georgia by Property (2027)"
 category: "immigration"
 parent: guide-to-residence-permits
 lang: "en"

@@ -1,5 +1,5 @@
 ---
-title: "Припинення діяльності ФОП у Грузії (2026)"
+title: "Припинення діяльності ФОП у Грузії (2027)"
 category: work
 parent: run-a-business-in-georgia
 lang: "uk"
