@@ -7,7 +7,7 @@ summary: "格鲁吉亚国家项目“贴息抵押贷款”在家庭购买或建�
 seoTitle: "格鲁吉亚贴息房贷：谁有资格，补贴 5% 或 7%"
 seoDescription: "格鲁吉亚为有新生儿家庭提供的房贷利息补贴：公民身份要求、跨国夫妇、20 万拉里上限、5 年 5–7% 补贴、合作银行。"
 reviewed: 2026-12-23
-checked: 2026-12-31
+checked: 2027-01-01
 sources:
   - name: "格鲁吉亚政府 2021 年 8 月 2 日第 388 号决议——国家项目“贴息抵押贷款”（matsne）"
     url: "https://matsne.gov.ge/ka/document/view/5231778"

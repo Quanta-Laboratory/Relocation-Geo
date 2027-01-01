@@ -7,7 +7,7 @@ summary: "Das georgische Programm „Subventionierter Hypothekenkredit“ übern
 seoTitle: "Geförderte Hypothek in Georgien: Wer berechtigt ist, 5 % oder 7 %"
 seoDescription: "Staatlicher Zinszuschuss zur Hypothek in Georgien für Familien mit Neugeborenem: Staatsbürgerschaftsregel, gemischte Paare, 200.000 GEL, 5–7 % für 5 Jahre, Banken."
 reviewed: 2026-12-23
-checked: 2026-12-31
+checked: 2027-01-01
 sources:
   - name: "Verordnung Nr. 388 der Regierung Georgiens vom 2. August 2021 — staatliches Programm „Subventionierter Hypothekenkredit“ (Matsne)"
     url: "https://matsne.gov.ge/ka/document/view/5231778"
