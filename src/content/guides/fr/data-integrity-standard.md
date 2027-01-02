@@ -5,7 +5,7 @@ parent: "about"
 lang: "fr"
 summary: "Comment Relocation.ge collecte, structure, vérifie et met à jour l’information juridique et réglementaire afin que ses guides sur la migration et les affaires restent exacts, traçables et fiables dans la durée."
 reviewed: 2026-08-31
-checked: 2027-01-01
+checked: 2027-01-02
 order: 2
 sources:
   - name: "Matsne — Journal législatif de Géorgie"

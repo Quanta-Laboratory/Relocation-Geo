@@ -7,7 +7,7 @@ summary: "Le programme géorgien « Prêt hypothécaire subventionné » prend e
 seoTitle: "Prêt immobilier subventionné en Géorgie : qui y a droit, 5 % ou 7 %"
 seoDescription: "Subvention d’État des intérêts d’un prêt immobilier en Géorgie pour les familles avec un nouveau-né : citoyenneté, couples mixtes, 200 000 GEL, 5–7 % sur 5 ans, banques."
 reviewed: 2026-12-23
-checked: 2027-01-01
+checked: 2027-01-02
 sources:
   - name: "Résolution n° 388 du gouvernement de Géorgie du 2 août 2021 — programme d’État « Prêt hypothécaire subventionné » (matsne)"
     url: "https://matsne.gov.ge/ka/document/view/5231778"

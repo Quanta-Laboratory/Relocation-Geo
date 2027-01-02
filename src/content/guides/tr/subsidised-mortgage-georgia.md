@@ -7,7 +7,7 @@ summary: "Gürcistan'ın \"Sübvansiyonlu İpotekli Kredi\" programı, bir aile 
 seoTitle: "Gürcistan'da Sübvansiyonlu Konut Kredisi: Kimler Yararlanır?"
 seoDescription: "Gürcistan'da yeni doğan çocuklu ailelere konut kredisi faiz desteği: vatandaşlık şartı, karma çiftler, 200.000 GEL sınırı, 5 yıl boyunca %5–7, bankalar."
 reviewed: 2026-12-23
-checked: 2027-01-01
+checked: 2027-01-02
 sources:
   - name: "Gürcistan Hükümeti'nin 2 Ağustos 2021 tarihli ve 388 sayılı Kararı — \"Sübvansiyonlu İpotekli Kredi\" devlet programı (matsne)"
     url: "https://matsne.gov.ge/ka/document/view/5231778"

@@ -5,7 +5,7 @@ parent: "about"
 lang: "de"
 summary: "Wie künstliche Intelligenz bei Relocation.ge eingesetzt wird, um regulatorische Informationen zu strukturieren und darzustellen, und wie menschliche Aufsicht und offizielle Quellen die rechtliche Verlässlichkeit sichern."
 reviewed: 2026-08-31
-checked: 2027-01-01
+checked: 2027-01-02
 order: 4
 sources: []
 faq: []

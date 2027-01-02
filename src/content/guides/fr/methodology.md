@@ -4,7 +4,7 @@ category: "about"
 lang: "fr"
 summary: "Comment Relocation.ge transforme les dispositions juridiques officielles en informations claires : sources, processus de vérification, gestion des versions et périmètre."
 reviewed: 2026-08-31
-checked: 2027-01-01
+checked: 2027-01-02
 order: 1
 sources:
   - name: "Matsne — Journal législatif de Géorgie"
